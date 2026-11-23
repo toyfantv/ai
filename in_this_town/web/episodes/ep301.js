@@ -185,7 +185,7 @@ function shots() {
   // the release, head on: the ring of colour leaves the door and climbs the village into the sky
   add('burst', E.burst, (u) => ({ pos: lp3(v3(D.x + 0.8, 4.0, 23), v3(D.x + 0.8, 5.0, 27.6), easeInOut(u)), look: lp3(v3(D.x + 0.2, 8.2, 0), v3(D.x + 0.2, 16.5, -8), easeInOut(u)), fov: 62 }));
   // from the roofs: the front runs out over the square, the dome, the sea, to the horizon
-  add('ocean', E.ocean, (u) => ({ pos: lp3(v3(M(-2.0), M(8.5), M(-5.0)), v3(M(-2.0), M(9.1), M(-5.6)), easeOut(u)), look: lp3(v3(M(13.7), M(0.6), M(25.2)), v3(M(20), M(2.4), M(41)), easeOut(u)), fov: 60 }));
+  add('ocean', E.ocean, (u) => ({ pos: lp3(v3(M(-2.0), M(8.5), M(-5.0)), v3(M(-2.0), M(9.1), M(-5.6)), easeOut(u)), look: lp3(v3(M(13.7), M(1.9), M(25.2)), v3(M(20), M(3.4), M(41)), easeOut(u)), fov: 60 }));
   add('after', E.after, (u) => ({ pos: lp3(v3(D.x + 1.7, 4.9, 15.5), v3(D.x + 1.5, 5.6, 22.5), easeInOut(u)), look: lp3(v3(D.x + 1.5, 5.2, 0), v3(D.x + 1.0, 9.8, -4), easeInOut(u)), fov: 54 }));
   Sx.forEach((x, i) => { if (Sx[i + 1]) { const v = Sx[i + 1].t0(); x.t1 = () => v; } }); Sx[Sx.length - 1].t1 = () => ctx.dur + 0.5; return Sx;
 }

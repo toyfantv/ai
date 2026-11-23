@@ -388,15 +388,15 @@ export function village(scene) {
   return V;
 }
 
-// the two song covers and a TOY FAN TV tile by the kafeneio (the channel's easter eggs: small, in the background)
+// the two song covers beside the hero door and a TOY FAN TV tile over it (the channel's easter eggs: small, in the background)
 export async function eggs(parent) {
   const load = (u) => new THREE.TextureLoader().loadAsync(u).then((t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; });
   const [ll, so] = await Promise.all([load('/web/assets/eggs/llamacorn.jpg'), load('/web/assets/eggs/roblox_song.jpg')]);
   const frame = (tex, x, y, z, w) => { const gr = new THREE.Group(), b = new Batch(); b.box(paint('#2a4f9a', { roughness: 0.6 }), w + 0.14, w + 0.14, 0.08, 0, 0, 0, { r: 0.02 }); b.done(gr);
     const p = new THREE.Mesh(new THREE.PlaneGeometry(w, w), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.7 })); p.position.z = 0.05; gr.add(p); gr.position.set(M(x), M(y), M(z)); parent.add(gr); return gr; };
-  frame(ll, 5.46, 1.5, 0.03, 0.95); frame(so, 5.82, 1.5, 0.03, 0.95);
+  frame(ll, -1.63, 1.62, 0.02, 0.7); frame(so, -1.63, 1.3, 0.02, 0.7);
   const c = document.createElement('canvas'); c.width = 512; c.height = 192; const x = c.getContext('2d');
   x.fillStyle = '#f7f4ea'; x.fillRect(0, 0, 512, 192); x.strokeStyle = '#1f55c8'; x.lineWidth = 12; x.strokeRect(12, 12, 488, 168); x.fillStyle = '#1f55c8'; x.font = '900 70px ITTInter, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('TOY FAN TV', 256, 100);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
-  const tile = new THREE.Mesh(new THREE.PlaneGeometry(M(0.62), M(0.23)), new THREE.MeshStandardMaterial({ map: t, roughness: 0.35 })); tile.position.set(M(7.5), M(2.55), M(0.03)); parent.add(tile);
+  const tile = new THREE.Mesh(new THREE.PlaneGeometry(M(0.5), M(0.1875)), new THREE.MeshStandardMaterial({ map: t, roughness: 0.35 })); tile.position.set(M(DOOR.hx + DOOR.w / 2), M(2.4), M(0.012)); parent.add(tile);
 }
