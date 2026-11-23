@@ -57,7 +57,7 @@ function reachRoot(c, side, target, yaw, r0, slack = 0.05) {
 
 function events() {
   const s = (i) => L(i).start, e = (i) => L(i).end;
-  const sea = e(0) + 0.32, beside = e(1) + 0.12, cutTouch = s(2) + 0.07, touch = cutTouch + 0.32, fingers = e(2) - 0.12;
+  const sea = e(0) + 0.32, beside = e(1) + 0.12, cutTouch = s(2) + 0.07, touch = cutTouch + 0.32, fingers = s(2) + 1.62;   // the hand stays on the door until the blue has soaked in, whatever the line's length
   const handle = s(3) - 0.97, press = handle + 0.3, crack = handle + 0.5, ask = s(3) - 0.06;
   const burst = e(3) + 0.38, release = burst + 0.5, ocean = s(4) + 0.84, after = ocean + 2.0;
   return { sea, beside, cutTouch, touch, fingers, handle, press, crack, ask, burst, release, ocean, after, end: ctx.dur };
