@@ -70,3 +70,19 @@ paper flags and candle nodes hidden; the planter's blossom is recoloured blue in
 | fish-crate-3c3f7b.glb | Fish Crate | "Fish Crate" by Polyfork, https://polyfork.dev/asset/fish-crate-3c3f7b, CC BY 4.0 |
 | flower-planter-550bfb.glb | Flower Planter | "Flower Planter" by Polyfork, https://polyfork.dev/asset/flower-planter-550bfb, CC BY 4.0 |
 | pante-n-cypress-a667ad.glb | Panteón Cypress | "Panteón Cypress" by Polyfork, https://polyfork.dev/asset/pante-n-cypress-a667ad, CC BY 4.0 |
+
+## Episode 501 (HEART-001, The Last Empty Seat)
+
+Fetched 2026-11-22 from the public `/cdn/<id>.glb` files (no account), same licence as above. The lighthouse and the litter bin
+are also listed above (another episode fetched them the same day). The bus is used for the one far exterior shot; the bus
+interior is built in code (engine/coastbus.js).
+
+| file | model | credit |
+|---|---|---|
+| city-bus-49fd97.glb | City Bus | "City Bus" by Polyfork, https://polyfork.dev/asset/city-bus-49fd97, CC BY 4.0 |
+| bus-shelter-f786b4.glb | Bus Shelter | "Bus Shelter" by Polyfork, https://polyfork.dev/asset/bus-shelter-f786b4, CC BY 4.0 |
+| herring-gull-base.glb | Herring gull | "Herring gull" by Polyfork, https://polyfork.dev/asset/herring-gull-base, CC BY 4.0 |
+| large-coastal-boulder-a2cab1.glb | Large Coastal Boulder | "Large Coastal Boulder" by Polyfork, https://polyfork.dev/asset/large-coastal-boulder-a2cab1, CC BY 4.0 |
+| twisted-pine-on-a-525dc7.glb | Twisted Pine on a Rock | "Twisted Pine on a Rock" by Polyfork, https://polyfork.dev/asset/twisted-pine-on-a-525dc7, CC BY 4.0 |
+| old-lighthouse-48ca6c.glb | Old Lighthouse | "Old Lighthouse" by Polyfork, https://polyfork.dev/asset/old-lighthouse-48ca6c, CC BY 4.0 |
+| seafront-litter-bin-2e001f.glb | Seafront Litter Bin | "Seafront Litter Bin" by Polyfork, https://polyfork.dev/asset/seafront-litter-bin-2e001f, CC BY 4.0 |

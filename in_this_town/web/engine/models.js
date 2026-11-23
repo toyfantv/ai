@@ -33,6 +33,7 @@ import { mallHall, polishedFloor, directoryKiosk, clawMachine, automaticDoor, we
 import { ferrisWheel, carousel, ticketBooth, parkArch, exitGate as parkExitGate, chainFence, midwayStall, parkLamp, paSpeakers as parkPaSpeakers, broom, controlLever, ticketStub, bareStrings, popcornTub, balloon as nameBalloon, teaCups, swingRide, coaster as parkCoaster, blueCreature } from './amusement.js';
 import { street as snStreet, slide as snSlide, swings as snSwings, snRoom, gameScreen as snGameScreen, bedroom as snBedroom, crib as snCrib, blanket as snBlanket, houseRoom as snHouse, cookieJar as snCookieJar, cane as snCane, controller as snController, mug as snMug, newspaper as snNewspaper, spoon as snSpoon, peaBowl as snPeaBowl, briefcase as snBriefcase, walker as snWalker, highChair as snHighChair, stroller as snStroller } from './shufflenight.js';
 import { elevatorCar, liminalHall, floorDisplay as liftDisplay, buttonPanel as liftPanel } from './elevator.js';
+import { coastBus as cbBus, coastRoad as cbRoad, blanket as cbBlanket, photoPrint as cbPhoto, peanut as cbPeanut, trolleyBag as cbTrolley, lunchbox as cbLunchbox } from './coastbus.js';
 import { heroDoor as btDoor, forgetMeNot as btForgetMeNot, seaPlane as btSea, petals as btPetals, village as btVillage, paintStall as btPaintStall } from './bluetown.js';
 
 // ---------- Episode 17 ----------
@@ -612,6 +613,13 @@ export const BUILD = {
   el_hall: (o) => put(o, liminalHall(o.art)),   // an endless pastel hotel corridor running along -z from the lift: Polyfork door bays both sides (load pf_guest_room_door), troffers (.setLight, .flick), the lift lobby wall with its .indicator
   el_display: (o) => put(o, liftDisplay(o)),   // a red dot-matrix floor display with direction arrows: .set('-0', { blank, arrow })
   el_panel: (o) => put(o, liftPanel()),   // a lift button panel (1, 2, -0, 0, L, door open / close, alarm): .press(name, k), .lit(name, k), .at(name) the cap's world position
+  cb_bus: (o) => put(o, cbBus(o.art)),   // the inside (and outer skin) of a 2+1 coast bus on the origin, front to -z, the sea on +x: moquette seats sized for blocky bodies, rails, swinging straps, ad cards, a cab, folding doors with a step well; .door(k), .update(t, sway), .setLights(k), .cull(camPos), .seat(row, col)
+  cb_road: (o) => put(o, cbRoad()),   // what passes that bus's windows (await loadPF(PF_BUS) from engine/coastbus.js first): two lanes, a verge and a cliff rail, poles, pines, a cut bank, and the Gull Point stop; .set(scroll, stopZ)
+  cb_blanket: (o) => put(o, cbBlanket(o)),   // a folded cream blanket with small brown paw prints, a stitched hem and one chewed corner (toward -x, -z); o.w, o.d, o.layers; .H its height
+  cb_photo: (o) => put(o, cbPhoto(o.tex, o)),   // a creased photo print with a white border; o.tex is its picture (a render target or any texture)
+  cb_peanut: (o) => { const d = cbPeanut(); d.root.dog = d; return put(o, d.root); },   // Peanut, a tiny tan terrier (white left ear, folded right ear, chest blaze, red collar, brass tag), faces +z: .dog.set({ x, y, z, yaw, run, phase, lie, curl, sit, wag, eyes, mouth, ... })
+  cb_trolley_bag: (o) => put(o, cbTrolley()),   // a tartan shopping trolley bag on two wheels; .handle its grip
+  cb_lunchbox: (o) => put(o, cbLunchbox()),   // a workman's blue lunchbox
   bt_door: (o) => put(o, btDoor(o)),   // a blue plank door on its hinge (the group sits at the hinge, the leaf along +x, opening to -z): .open(a), .lever(k), .glow(k) the room of light behind it, .keep (its box for engine/colorfront.js), .handleTip(), .gap()
   bt_forget_me_not: (o) => put(o, btForgetMeNot(o)),   // a forget-me-not to hold: five blue petals round a yellow eye on a stem with two leaves (the grip is the origin); o.size
   bt_sea: (o) => put(o, btSea(null, o)),   // an opaque lit sea plane 34 m below the origin: swell, sky reflection, a sun glitter path, shallows; set .u (uT, uSun, uTop, uHor, uFogC, uFog) each frame

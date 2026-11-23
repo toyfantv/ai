@@ -88,6 +88,8 @@ async function shoot(page, t, file) {
     for (let i = s; i < last; i++) {
       const f = path.join(dir, `${String(i).padStart(5, '0')}.jpg`);
       if (fs.existsSync(f)) continue;
+      // RENDER_PAUSE_FILE: while that file exists the worker waits here with its page loaded (a thermal guard can pause a render without paying the start-up again)
+      while (process.env.RENDER_PAUSE_FILE && fs.existsSync(process.env.RENDER_PAUSE_FILE)) await new Promise((r) => setTimeout(r, 1000));
       await shoot(page, i / fps, f + '.tmp.jpg');
       fs.renameSync(f + '.tmp.jpg', f);
       if (i % 30 === 0) console.log(`frame ${i}/${last} ${((Date.now() - t0) / (i - s + 1)).toFixed(0)}ms/frame`);

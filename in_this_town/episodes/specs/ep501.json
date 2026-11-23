@@ -1,0 +1,513 @@
+{
+ "number": 501,
+ "title": "The Last Empty Seat",
+ "output": "HEART001_TheLastEmptySeat.mp4",
+ "youtube_title": "He Saved That Seat for Thirty Days",
+ "tiktok_caption": "He kept one bus seat free for thirty days and never said who it was for. Would you have kept the seat for him?",
+ "hashtags": "#Shorts #Animation #Story #Dog #Wholesome",
+ "thumbnail_text": "THIRTY DAYS",
+ "thumbnail_rec": "A full coast bus at dawn, the sea filling the windows: one free seat with a folded paw-print blanket, a boy in a green hoodie beside it with his hand flat on top. Text at the top: THIRTY DAYS",
+ "tail": 1.5,
+ "fps": 60,
+ "narrator": {
+  "pace": [
+   2.5,
+   2.95
+  ],
+  "min_tempo": 1.04
+ },
+ "cast": {
+  "grayson": {
+   "voice": "liam",
+   "pitch": 1.1,
+   "tempo": 1.0
+  },
+  "oldwoman": {
+   "voice": "matilda",
+   "pitch": 0.92,
+   "tempo": 0.98
+  },
+  "workman": {
+   "voice": "brian",
+   "pitch": 0.92,
+   "tempo": 1.0
+  },
+  "girl": {
+   "voice": "jessica",
+   "pitch": 1.24,
+   "tempo": 1.0
+  }
+ },
+ "highlights": {
+  "THIRTY DAYS.": "yellow",
+  "TAKEN.": "cyan",
+  "WHO": "yellow",
+  "ANYWAY.": "yellow",
+  "PEANUT.": "yellow",
+  "PEANUT?": "yellow",
+  "EMPTY.": "yellow"
+ },
+ "lines": [
+  {
+   "text": "He saved that seat for thirty days.",
+   "tag": "[warm, plain, unhurried]",
+   "pause": 0.4
+  },
+  {
+   "text": "Same bus. Same seat. Same folded blanket.",
+   "tag": "[warm, plain]",
+   "pause": 0.35
+  },
+  {
+   "text": "Is this seat free?",
+   "tag": "[crisp, polite, elderly]",
+   "voice": "oldwoman",
+   "pause": 0.3
+  },
+  {
+   "text": "Sorry. It's taken.",
+   "tag": "[quiet, polite]",
+   "voice": "grayson",
+   "pause": 0.45
+  },
+  {
+   "text": "Nobody knew who it was for.",
+   "tag": "[warm, plain]",
+   "pause": 0.3
+  },
+  {
+   "text": "And no one came to sit there.",
+   "tag": "[plain, quieter]",
+   "pause": 0.4
+  },
+  {
+   "text": "At Gull Point, he always looked out.",
+   "tag": "[warm, plain]",
+   "pause": 0.6
+  },
+  {
+   "text": "You serious, kid?",
+   "tag": "[gruff, tired, flat]",
+   "voice": "workman",
+   "pause": 0.3
+  },
+  {
+   "text": "It's taken.",
+   "tag": "[quiet, steady]",
+   "voice": "grayson",
+   "pause": 0.5
+  },
+  {
+   "text": "By day eleven, the workman stopped asking.",
+   "tag": "[warm, a little dry]",
+   "pause": 0.4
+  },
+  {
+   "text": "Who sits there?",
+   "tag": "[curious, small child]",
+   "voice": "girl",
+   "pause": 0.35
+  },
+  {
+   "text": "He never said.",
+   "tag": "[plain, quiet]",
+   "pause": 0.45
+  },
+  {
+   "text": "The blanket slid. Someone else caught it.",
+   "tag": "[warm, plain]",
+   "pause": 0.4
+  },
+  {
+   "text": "Still taken.",
+   "tag": "[softly, to herself, elderly]",
+   "voice": "oldwoman",
+   "pause": 0.5
+  },
+  {
+   "text": "On day nineteen, he was late.",
+   "tag": "[plain]",
+   "pause": 0.3
+  },
+  {
+   "text": "The driver waited. Doors open. A full minute.",
+   "tag": "[warm, plain]",
+   "pause": 0.4
+  },
+  {
+   "text": "That one's taken.",
+   "tag": "[gruff, flat, final]",
+   "voice": "workman",
+   "pause": 0.45
+  },
+  {
+   "text": "Nobody knew why. They kept it anyway.",
+   "tag": "[warm, plain]",
+   "pause": 0.55
+  },
+  {
+   "text": "Is that your dog?",
+   "tag": "[whispering, curious, small child]",
+   "voice": "girl",
+   "pause": 0.3
+  },
+  {
+   "text": "Peanut.",
+   "tag": "[quietly, fond]",
+   "voice": "grayson",
+   "pause": 0.45
+  },
+  {
+   "text": "In the photo, she's lying on that blanket.",
+   "tag": "[warm, plain, quieter]",
+   "pause": 0.45
+  },
+  {
+   "text": "She ran off at Gull Point.",
+   "tag": "[plain, quiet]",
+   "pause": 0.4
+  },
+  {
+   "text": "He'd looked for her every day since.",
+   "tag": "[plain, quiet]",
+   "pause": 0.7
+  },
+  {
+   "text": "Day thirty. Gull Point. The stop was empty.",
+   "tag": "[plain, quiet]",
+   "pause": 3.2
+  },
+  {
+   "text": "Peanut?",
+   "tag": "[barely a whisper, disbelieving]",
+   "voice": "grayson",
+   "pause": 4.2
+  },
+  {
+   "text": "The seat was never empty.",
+   "tag": "[warm, plain, quiet]",
+   "pause": 0.2
+  }
+ ],
+ "samples": {},
+ "sound": {
+  "key": 60,
+  "music_gain": 0.3,
+  "music": [
+   [
+    "0",
+    "tender"
+   ],
+   [
+    "30.785",
+    "tender_hope"
+   ],
+   [
+    "38.702",
+    "tender"
+   ],
+   [
+    "51.564",
+    "silence"
+   ],
+   [
+    "59.073",
+    "tender_hope"
+   ]
+  ],
+  "cues": [
+   [
+    "0",
+    "rumble",
+    0.045,
+    {
+     "dur": 14.578999999999999
+    }
+   ],
+   [
+    "15.892",
+    "rumble",
+    0.045,
+    {
+     "dur": 12.704
+    }
+   ],
+   [
+    "38.902",
+    "rumble",
+    0.045,
+    {
+     "dur": 12.031999999999996
+    }
+   ],
+   [
+    "14.379",
+    "hum",
+    0.022,
+    {
+     "dur": 1.513,
+     "f": 46
+    }
+   ],
+   [
+    "28.596",
+    "hum",
+    0.022,
+    {
+     "dur": 10.306000000000001,
+     "f": 46
+    }
+   ],
+   [
+    "50.734",
+    "hum",
+    0.022,
+    {
+     "dur": 13.324000000000012,
+     "f": 46
+    }
+   ],
+   [
+    "2.779",
+    "sea",
+    0.05,
+    {
+     "dur": 3.003
+    }
+   ],
+   [
+    "2.779",
+    "wind",
+    0.035,
+    {
+     "dur": 3.003
+    }
+   ],
+   [
+    "3.279",
+    "chirp",
+    0.016,
+    {
+     "f": 980,
+     "up": -1,
+     "dur": 0.4
+    }
+   ],
+   [
+    "4.379",
+    "chirp",
+    0.016,
+    {
+     "f": 1070,
+     "up": -1,
+     "dur": 0.4
+    }
+   ],
+   [
+    "32.005",
+    "sea",
+    0.04,
+    {
+     "dur": 5.404999999999997
+    }
+   ],
+   [
+    "32.005",
+    "wind",
+    0.03,
+    {
+     "dur": 5.404999999999997
+    }
+   ],
+   [
+    "51.184",
+    "sea",
+    0.05,
+    {
+     "dur": 12.87400000000001
+    }
+   ],
+   [
+    "51.184",
+    "wind",
+    0.035,
+    {
+     "dur": 6.738999999999997
+    }
+   ],
+   [
+    "13.229",
+    "sample",
+    0.09,
+    {
+     "name": "brake"
+    }
+   ],
+   [
+    "14.729",
+    "sample",
+    0.1,
+    {
+     "name": "door"
+    }
+   ],
+   [
+    "5.882",
+    "clunk",
+    0.025
+   ],
+   [
+    "9.246",
+    "footsteps",
+    0.025,
+    {
+     "dur": 1.6,
+     "rate": 1.8
+    }
+   ],
+   [
+    "18.419",
+    "footsteps",
+    0.045,
+    {
+     "dur": 2.3,
+     "rate": 2.1
+    }
+   ],
+   [
+    "24.685",
+    "creak",
+    0.03,
+    {
+     "dur": 1.0
+    }
+   ],
+   [
+    "24.735",
+    "paper",
+    0.045,
+    {
+     "dur": 0.9,
+     "seed": 4
+    }
+   ],
+   [
+    "25.775",
+    "paper",
+    0.03,
+    {
+     "dur": 0.35,
+     "seed": 6
+    }
+   ],
+   [
+    "27.599",
+    "paper",
+    0.025,
+    {
+     "dur": 0.25,
+     "seed": 8
+    }
+   ],
+   [
+    "33.961",
+    "footsteps",
+    0.035,
+    {
+     "dur": 0.85,
+     "rate": 2.2
+    }
+   ],
+   [
+    "35.76",
+    "run",
+    0.045,
+    {
+     "dur": 0.95
+    }
+   ],
+   [
+    "37.41",
+    "paper",
+    0.035,
+    {
+     "dur": 0.5,
+     "seed": 9
+    }
+   ],
+   [
+    "37.56",
+    "sample",
+    0.08,
+    {
+     "name": "door"
+    }
+   ],
+   [
+    "38.952",
+    "paper",
+    0.03,
+    {
+     "dur": 0.45,
+     "seed": 11
+    }
+   ],
+   [
+    "49.734",
+    "sample",
+    0.09,
+    {
+     "name": "brake"
+    }
+   ],
+   [
+    "51.134",
+    "sample",
+    0.1,
+    {
+     "name": "door"
+    }
+   ],
+   [
+    "54.396",
+    "sample",
+    0.2,
+    {
+     "name": "bark"
+    }
+   ],
+   [
+    "55.496",
+    "sample",
+    0.06,
+    {
+     "name": "claws",
+     "dur": 1.4769999999999925
+    }
+   ],
+   [
+    "56.973",
+    "sample",
+    0.085,
+    {
+     "name": "claws",
+     "dur": 1.45
+    }
+   ],
+   [
+    "58.903",
+    "clunk",
+    0.03
+   ],
+   [
+    "59.023",
+    "paper",
+    0.03,
+    {
+     "dur": 0.7,
+     "seed": 13
+    }
+   ]
+  ]
+ }
+}

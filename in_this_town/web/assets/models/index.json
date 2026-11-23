@@ -199,6 +199,76 @@
     "type": "builder",
     "url": ""
   },
+  "cb_blanket": {
+    "author": "toyfantv",
+    "desc": "a folded cream blanket with small brown paw prints, a stitched hem and one chewed corner",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep501",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "cb_bus": {
+    "author": "toyfantv",
+    "desc": "the interior of a 2+1 coast bus sized for blocky bodies: moquette seats, rails and swinging straps, ad cards, a cab, folding doors with a step well; .door(k), .update(t, sway), .setLights(k), .cull(camPos)",
+    "kind": "set",
+    "licence": "own",
+    "made_for": "ep501",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "cb_lunchbox": {
+    "author": "toyfantv",
+    "desc": "a workman's blue lunchbox",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep501",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "cb_peanut": {
+    "author": "toyfantv",
+    "desc": "Peanut, a tiny tan terrier with a white left ear, a chest blaze, a red collar and a brass tag: run, jump, sit, lie, curl up, sleep (.dog.set)",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep501",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "cb_photo": {
+    "author": "toyfantv",
+    "desc": "a creased photo print with a white border whose picture is any texture",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep501",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "cb_road": {
+    "author": "toyfantv",
+    "desc": "a coast road past a bus window (Polyfork models: loadPF(PF_BUS) first): two lanes, verge, cliff rail, poles, pines, a cut bank and the Gull Point stop with its shelter; .set(scroll, stopZ)",
+    "kind": "environment",
+    "licence": "own",
+    "made_for": "ep501",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "cb_trolley_bag": {
+    "author": "toyfantv",
+    "desc": "a tartan shopping trolley bag on two wheels",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep501",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
   "bt_village": {
     "author": "toyfantv",
     "desc": "a whitewashed island village on a cliff above the sea, built from Polyfork's Mediterranean Island Village kit (loadPF(KIT_IDS) first): square, lane, terraces, stairs, chapel, bell tower, lower roofs, far islands",

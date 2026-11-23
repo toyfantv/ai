@@ -1,0 +1,8 @@
+{
+ "sunrise": { "fovV": 46, "pitch": 7, "aspect": 1.6875 },
+ "noon": { "fovV": 46, "pitch": 7, "aspect": 1.6875 },
+ "aft": { "fovV": 46, "pitch": 7, "aspect": 1.6875 },
+ "morn": { "fovV": 46, "pitch": 7, "aspect": 1.6875 },
+ "dusk": { "fovV": 46, "pitch": 7, "aspect": 1.6875 },
+ "gold": { "fovV": 46, "pitch": 7, "aspect": 1.6875 }
+}
