@@ -1,0 +1,681 @@
+{
+ "number": 351,
+ "title": "Everyone Forgot the Color Blue (1 minute)",
+ "output": "TWIST001_EveryoneForgotBlue_60s.mp4",
+ "youtube_title": "Everyone Forgot Blue",
+ "tiktok_caption": "Nobody remembers the color blue. One door still does. Who knocked back? Which color would you miss most?",
+ "hashtags": "#Shorts #Mystery #Animation #Twist #Blue",
+ "thumbnail_text": "THE LAST BLUE DOOR",
+ "thumbnail_rec": "A vivid blue door in a whitewashed island lane drained to grey: grey domes, grey sea, grey sky. Charlotte (black bob, white coat) stands small beside it holding a grey flower. Text at the top: THE LAST BLUE DOOR",
+ "tail": 2.8,
+ "fps": 60,
+ "narrator": {
+  "pace": [
+   2.5,
+   2.95
+  ],
+  "min_tempo": 1.04
+ },
+ "cast": {
+  "charlotte": {
+   "voice": "jessica",
+   "pitch": 1.03,
+   "tempo": 1.0
+  },
+  "fisherman": {
+   "voice": "bill",
+   "pitch": 0.95,
+   "tempo": 1.0
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Nobody remembers the color blue.",
+   "tag": "[calm, quiet]",
+   "captions": [
+    [
+     "NOBODY REMEMBERS"
+    ],
+    [
+     "THE COLOR BLUE.",
+     [
+      [
+       "BLUE.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "text": "Even the ocean turned gray.",
+   "tag": "[calm, quiet]",
+   "captions": [
+    [
+     "EVEN THE OCEAN"
+    ],
+    [
+     "TURNED GRAY."
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "The boats. The domes. The flowers in every window.",
+   "tag": "[calm]",
+   "captions": [
+    [
+     "THE BOATS."
+    ],
+    [
+     "THE DOMES."
+    ],
+    [
+     "THE FLOWERS"
+    ],
+    [
+     "IN EVERY WINDOW."
+    ]
+   ],
+   "pause": 0.35
+  },
+  {
+   "text": "The paint shop sells forty shades of gray.",
+   "tag": "[calm, a little dry]",
+   "captions": [
+    [
+     "THE PAINT SHOP SELLS"
+    ],
+    [
+     "FORTY SHADES OF GRAY.",
+     [
+      [
+       "FORTY",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "pause": 0.55
+  },
+  {
+   "text": "Nobody misses it. Nobody knows it's gone.",
+   "tag": "[calm, quiet]",
+   "captions": [
+    [
+     "NOBODY MISSES IT."
+    ],
+    [
+     "NOBODY KNOWS"
+    ],
+    [
+     "IT'S GONE."
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Except Charlotte.",
+   "tag": "[calm, warmer]",
+   "captions": [
+    [
+     "EXCEPT CHARLOTTE.",
+     [
+      [
+       "CHARLOTTE.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "text": "Grandma said this flower was the color of the sea.",
+   "tag": "[softly, wistful]",
+   "captions": [
+    [
+     "GRANDMA SAID"
+    ],
+    [
+     "THIS FLOWER WAS"
+    ],
+    [
+     "THE COLOR OF THE SEA."
+    ]
+   ],
+   "pause": 0.6,
+   "voice": "charlotte"
+  },
+  {
+   "text": "Excuse me. What color is the sea?",
+   "tag": "[curious, polite]",
+   "captions": [
+    [
+     "EXCUSE ME."
+    ],
+    [
+     "WHAT COLOR IS THE SEA?"
+    ]
+   ],
+   "pause": 0.25,
+   "voice": "charlotte"
+  },
+  {
+   "text": "Gray, kid. Always has been.",
+   "tag": "[gruff, flat, amused]",
+   "captions": [
+    [
+     "GRAY, KID."
+    ],
+    [
+     "ALWAYS HAS BEEN."
+    ]
+   ],
+   "pause": 0.9,
+   "voice": "fisherman"
+  },
+  {
+   "text": "Everyone walks past this door. Nobody ever knocks.",
+   "tag": "[calm, a little mysterious]",
+   "captions": [
+    [
+     "EVERYONE WALKS"
+    ],
+    [
+     "PAST THIS DOOR."
+    ],
+    [
+     "NOBODY EVER KNOCKS.",
+     [
+      [
+       "KNOCKS.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "pause": 3.0
+  },
+  {
+   "text": "Hello?",
+   "tag": "[startled, quiet]",
+   "captions": [
+    [
+     "HELLO?"
+    ]
+   ],
+   "pause": 0.5,
+   "voice": "charlotte"
+  },
+  {
+   "text": "But this door remembers.",
+   "tag": "[calm, a little wonder]",
+   "captions": [
+    [
+     "BUT THIS DOOR"
+    ],
+    [
+     "REMEMBERS.",
+     [
+      [
+       "REMEMBERS.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "pause": 0.9
+  },
+  {
+   "text": "It's warm.",
+   "tag": "[whispering, amazed]",
+   "captions": [
+    [
+     "IT'S WARM."
+    ]
+   ],
+   "pause": 1.3,
+   "voice": "charlotte"
+  },
+  {
+   "text": "What's behind it?",
+   "tag": "[curious, softly]",
+   "captions": [
+    [
+     "WHAT'S BEHIND IT?"
+    ]
+   ],
+   "pause": 1.6,
+   "voice": "charlotte"
+  },
+  {
+   "text": "Everything we lost.",
+   "tag": "[softly, with wonder]",
+   "captions": [
+    [
+     "EVERYTHING WE LOST.",
+     [
+      [
+       "EVERYTHING",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "pause": 6.8
+  },
+  {
+   "text": "Huh. Blue.",
+   "tag": "[surprised, gruff, quiet]",
+   "captions": [
+    [
+     "HUH. BLUE.",
+     [
+      [
+       "BLUE.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "pause": 1.1,
+   "voice": "fisherman"
+  },
+  {
+   "text": "Thanks, Grandma.",
+   "tag": "[softly, smiling]",
+   "captions": [
+    [
+     "THANKS, GRANDMA."
+    ]
+   ],
+   "pause": 2.0,
+   "voice": "charlotte"
+  },
+  {
+   "text": "The next morning, everyone forgot red.",
+   "tag": "[calm, quiet, ominous]",
+   "captions": [
+    [
+     "THE NEXT MORNING,"
+    ],
+    [
+     "EVERYONE FORGOT RED.",
+     [
+      [
+       "RED.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "pause": 0.2
+  }
+ ],
+ "samples": {},
+ "sound": {
+  "key": 57,
+  "music_gain": 0.3,
+  "music": [
+   [
+    "0",
+    "tender"
+   ],
+   [
+    "28.172",
+    "silence"
+   ],
+   [
+    "39.45",
+    "wonder"
+   ],
+   [
+    "49.938",
+    "tender"
+   ],
+   [
+    "53.444",
+    "silence"
+   ]
+  ],
+  "cues": [
+   [
+    "0",
+    "wind",
+    0.045,
+    {
+     "dur": 59.258
+    }
+   ],
+   [
+    "0",
+    "sea",
+    0.03,
+    {
+     "dur": 59.258
+    }
+   ],
+   [
+    "2.454",
+    "sea",
+    0.05,
+    {
+     "dur": 5.596000000000001
+    }
+   ],
+   [
+    "40.91",
+    "sea",
+    0.07,
+    {
+     "dur": 8.315999999999995
+    }
+   ],
+   [
+    "4.762",
+    "chirp",
+    0.02,
+    {
+     "f": 1500
+    }
+   ],
+   [
+    "5.162",
+    "chirp",
+    0.02,
+    {
+     "f": 1620
+    }
+   ],
+   [
+    "11.68",
+    "chirp",
+    0.02,
+    {
+     "f": 1740
+    }
+   ],
+   [
+    "44.01",
+    "chirp",
+    0.02,
+    {
+     "f": 1500
+    }
+   ],
+   [
+    "44.71",
+    "chirp",
+    0.02,
+    {
+     "f": 1620
+    }
+   ],
+   [
+    "48.026",
+    "chirp",
+    0.02,
+    {
+     "f": 1740
+    }
+   ],
+   [
+    "8.4",
+    "clunk",
+    0.03
+   ],
+   [
+    "13.813",
+    "footsteps",
+    0.035,
+    {
+     "dur": 4.8000000000000025,
+     "rate": 2.3
+    }
+   ],
+   [
+    "24.224",
+    "footsteps",
+    0.04,
+    {
+     "dur": 3.447999999999999,
+     "rate": 2.4
+    }
+   ],
+   [
+    "28.222",
+    "knock",
+    0.16
+   ],
+   [
+    "28.542",
+    "knock",
+    0.16
+   ],
+   [
+    "29.492",
+    "knock",
+    0.22
+   ],
+   [
+    "29.792",
+    "knock",
+    0.22
+   ],
+   [
+    "30.092",
+    "knock",
+    0.22
+   ],
+   [
+    "29.442",
+    "drone",
+    0.05,
+    {
+     "dur": 4.0539999999999985,
+     "f": 49
+    }
+   ],
+   [
+    "32.366",
+    "chime",
+    0.07,
+    {
+     "note": 81
+    }
+   ],
+   [
+    "32.466",
+    "shimmer",
+    0.05,
+    {
+     "dur": 1.3
+    }
+   ],
+   [
+    "33.696",
+    "dustglitter",
+    0.04,
+    {
+     "dur": 1.4
+    }
+   ],
+   [
+    "36.662",
+    "lockturn",
+    0.09
+   ],
+   [
+    "36.862",
+    "creak",
+    0.075,
+    {
+     "dur": 1.3
+    }
+   ],
+   [
+    "37.062",
+    "shimmer",
+    0.045,
+    {
+     "dur": 2.4879999999999995
+    }
+   ],
+   [
+    "37.272",
+    "creak",
+    0.05,
+    {
+     "dur": 0.9
+    }
+   ],
+   [
+    "37.35",
+    "riser",
+    0.06,
+    {
+     "dur": 2.0
+    }
+   ],
+   [
+    "39.3",
+    "whoosh",
+    0.11,
+    {
+     "dur": 1.8
+    }
+   ],
+   [
+    "39.37",
+    "chime",
+    0.075,
+    {
+     "note": 81
+    }
+   ],
+   [
+    "39.53",
+    "chime",
+    0.067,
+    {
+     "note": 85
+    }
+   ],
+   [
+    "39.69",
+    "chime",
+    0.059,
+    {
+     "note": 88
+    }
+   ],
+   [
+    "39.65",
+    "dustglitter",
+    0.05,
+    {
+     "dur": 2.4
+    }
+   ],
+   [
+    "40.5",
+    "towerbell",
+    0.05,
+    {
+     "dur": 4.5,
+     "note": 57
+    }
+   ],
+   [
+    "41.01",
+    "whoosh",
+    0.07,
+    {
+     "dur": 2.0
+    }
+   ],
+   [
+    "43.81",
+    "dustglitter",
+    0.04,
+    {
+     "dur": 2.2
+    }
+   ],
+   [
+    "45.76",
+    "chime",
+    0.04,
+    {
+     "note": 85
+    }
+   ],
+   [
+    "46.76",
+    "chime",
+    0.035,
+    {
+     "note": 88
+    }
+   ],
+   [
+    "52.564",
+    "tick",
+    0.05
+   ],
+   [
+    "52.594",
+    "chime",
+    0.03,
+    {
+     "note": 93
+    }
+   ],
+   [
+    "53.794",
+    "chirp",
+    0.025,
+    {
+     "f": 1650
+    }
+   ],
+   [
+    "54.244",
+    "chirp",
+    0.02,
+    {
+     "f": 1900,
+     "up": -1
+    }
+   ],
+   [
+    "54.804",
+    "whoosh",
+    0.06,
+    {
+     "dur": 1.6
+    }
+   ],
+   [
+    "54.704",
+    "drone",
+    0.06,
+    {
+     "dur": 4.553999999999999,
+     "f": 46
+    }
+   ],
+   [
+    "55.154",
+    "sting",
+    0.025,
+    {
+     "dur": 3.0
+    }
+   ]
+  ]
+ }
+}

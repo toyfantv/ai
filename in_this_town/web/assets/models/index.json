@@ -189,6 +189,16 @@
     "type": "builder",
     "url": ""
   },
+  "bt_paint_stall": {
+    "author": "toyfantv",
+    "desc": "a paint stall: a stepped wooden display of 40 numbered tins, each a different grey, a striped awning on two posts, a hanging PAINT / 40 SHADES IN STOCK sign and a fan deck of grey swatches",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep351",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
   "bt_village": {
     "author": "toyfantv",
     "desc": "a whitewashed island village on a cliff above the sea, built from Polyfork's Mediterranean Island Village kit (loadPF(KIT_IDS) first): square, lane, terraces, stairs, chapel, bell tower, lower roofs, far islands",

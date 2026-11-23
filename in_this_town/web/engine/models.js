@@ -33,7 +33,7 @@ import { mallHall, polishedFloor, directoryKiosk, clawMachine, automaticDoor, we
 import { ferrisWheel, carousel, ticketBooth, parkArch, exitGate as parkExitGate, chainFence, midwayStall, parkLamp, paSpeakers as parkPaSpeakers, broom, controlLever, ticketStub, bareStrings, popcornTub, balloon as nameBalloon, teaCups, swingRide, coaster as parkCoaster, blueCreature } from './amusement.js';
 import { street as snStreet, slide as snSlide, swings as snSwings, snRoom, gameScreen as snGameScreen, bedroom as snBedroom, crib as snCrib, blanket as snBlanket, houseRoom as snHouse, cookieJar as snCookieJar, cane as snCane, controller as snController, mug as snMug, newspaper as snNewspaper, spoon as snSpoon, peaBowl as snPeaBowl, briefcase as snBriefcase, walker as snWalker, highChair as snHighChair, stroller as snStroller } from './shufflenight.js';
 import { elevatorCar, liminalHall, floorDisplay as liftDisplay, buttonPanel as liftPanel } from './elevator.js';
-import { heroDoor as btDoor, forgetMeNot as btForgetMeNot, seaPlane as btSea, petals as btPetals, village as btVillage } from './bluetown.js';
+import { heroDoor as btDoor, forgetMeNot as btForgetMeNot, seaPlane as btSea, petals as btPetals, village as btVillage, paintStall as btPaintStall } from './bluetown.js';
 
 // ---------- Episode 17 ----------
 // The black package: four walls that fold out (open(angle)), a lid, a RETURN ADDRESS label.
@@ -617,4 +617,5 @@ export const BUILD = {
   bt_sea: (o) => put(o, btSea(null, o)),   // an opaque lit sea plane 34 m below the origin: swell, sky reflection, a sun glitter path, shallows; set .u (uT, uSun, uTop, uHor, uFogC, uFog) each frame
   bt_petals: (o) => put(o, btPetals(null, o)),   // petals drifting on the wind, instanced: o.count, o.box, o.centre, o.wind, o.colours; .update(t)
   bt_village: (o) => { const V = btVillage(null); V.group.V = V; return put(o, V.group); },   // a whitewashed island village on a cliff (Polyfork's Mediterranean kit: await loadPF(KIT_IDS) from engine/bluetown.js first): the square, the lane, terraces, chapel, bell tower; .V.door, .V.update(t)
+  bt_paint_stall: (o) => put(o, btPaintStall()),   // a paint stall: a stepped display of 40 numbered tins in 40 greys, a striped awning, a PAINT / 40 SHADES IN STOCK sign, a fan of grey swatches (origin: the front middle on the ground, facing +z)
 };

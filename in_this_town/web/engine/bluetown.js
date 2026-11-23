@@ -400,3 +400,48 @@ export async function eggs(parent) {
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
   const tile = new THREE.Mesh(new THREE.PlaneGeometry(M(0.5), M(0.1875)), new THREE.MeshStandardMaterial({ map: t, roughness: 0.35 })); tile.position.set(M(DOOR.hx + DOOR.w / 2), M(2.4), M(0.012)); parent.add(tile);
 }
+
+// ---- episode 351: the paint shop that sells forty shades of grey ----
+// A stall against a house front: a stepped wooden display of 40 tins (8 x 5, every one a different grey, labelled 1 to 40),
+// a striped awning on two posts, a hanging PAINT sign and a fan deck of grey swatches. The group's origin is the stall's
+// front middle on the ground; it faces +z. Built in metres (times S).
+export function paintStall() {
+  const g = new THREE.Group(), b = new Batch(), wood = surf('wood', '#a98258', { roughness: 0.85 }), dark = paint('#5d4632', { roughness: 0.8 });
+  const W = 2.6, D = 1.0;
+  // the stepped display: three steps rising to the back
+  for (let i = 0; i < 3; i++) b.box(wood, M(W), M(0.62 + i * 0.26), M(D / 3), 0, M((0.62 + i * 0.26) / 2), M(-D / 6 - i * D / 3), { r: 0.04 });
+  b.box(dark, M(W + 0.1), M(0.06), M(D / 3 + 0.04), 0, M(0.63), M(-D / 6), { r: 0.02 });
+  // the awning: posts and a striped canvas (white and grey stripes: it was blue and white once)
+  for (const sx of [-1, 1]) b.cyl(dark, M(0.045), M(0.05), M(2.35), M(sx * (W / 2 + 0.05)), M(1.175), M(0.25), { seg: 8 });
+  for (let i = 0; i < 8; i++) b.box(paint(i % 2 ? '#2f63d0' : '#f3efe6', { roughness: 0.85, side: THREE.DoubleSide }), M((W + 0.4) / 8), M(0.03), M(1.55), M(-(W + 0.4) / 2 + (i + 0.5) * (W + 0.4) / 8), M(2.28), M(-0.45), { rx: -0.32 });
+  for (let i = 0; i < 8; i++) b.box(paint(i % 2 ? '#2f63d0' : '#f3efe6', { roughness: 0.85 }), M((W + 0.4) / 8), M(0.22), M(0.02), M(-(W + 0.4) / 2 + (i + 0.5) * (W + 0.4) / 8), M(2.04), M(0.3));
+  b.done(g);
+  // the tins: 8 to a row, the greys running dark to light across the steps
+  const tb = new Batch(), tin = paint('#b9bbbe', { roughness: 0.35, metalness: 0.75 }), r = M(0.085), h = M(0.16);
+  const label = (n) => { const c = document.createElement('canvas'); c.width = 64; c.height = 32; const x = c.getContext('2d'); x.fillStyle = '#f4f1e8'; x.fillRect(0, 0, 64, 32); x.fillStyle = '#222'; x.font = '900 22px ITTInter, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(n), 32, 17); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+  let n = 0;
+  for (let row = 0; row < 5; row++) {
+    const step = Math.min(2, Math.floor(row * 3 / 5 + 0.2)), y = M(0.62 + step * 0.26), z = M(-D / 6 - step * D / 3) + (row % 2 ? -M(0.12) : M(0.1));
+    for (let i = 0; i < 8; i++, n++) {
+      const v = 0.14 + 0.82 * n / 39, x = M(-W / 2 + 0.2 + i * (W - 0.4) / 7), yy = y;
+      tb.cyl(tin, r, r, h, x, yy + h / 2, z, { seg: 14 });
+      tb.cyl(paint('#' + new THREE.Color().setRGB(v, v, v, THREE.SRGBColorSpace).getHexString(), { roughness: 0.4 }), r * 1.02, r * 1.02, h * 0.45, x, yy + h * 0.5, z, { seg: 14 });   // the paint band
+      tb.cyl(paint('#' + new THREE.Color().setRGB(v, v, v, THREE.SRGBColorSpace).getHexString(), { roughness: 0.25 }), r * 0.96, r * 0.96, M(0.012), x, yy + h + M(0.006), z, { seg: 14 });   // a drip of it on the lid
+      const lp = new THREE.Mesh(new THREE.PlaneGeometry(r * 1.1, r * 0.55), new THREE.MeshStandardMaterial({ map: label(n + 1), roughness: 0.6 })); lp.position.set(x, yy + h * 0.5, z + r * 1.03); g.add(lp);
+    }
+  }
+  tb.done(g);
+  // the sign on the awning and the fan of swatches on a stand at the front corner
+  const sc = document.createElement('canvas'); sc.width = 512; sc.height = 160; const sx = sc.getContext('2d');
+  sx.fillStyle = '#f6f2e7'; sx.fillRect(0, 0, 512, 160); sx.strokeStyle = '#333'; sx.lineWidth = 10; sx.strokeRect(8, 8, 496, 144);
+  sx.fillStyle = '#2b2b2b'; sx.font = '900 64px ITTInter, sans-serif'; sx.textAlign = 'center'; sx.textBaseline = 'middle'; sx.fillText('PAINT', 256, 62); sx.font = '700 30px ITTInter, sans-serif'; sx.fillText('40 SHADES IN STOCK', 256, 118);
+  const st = new THREE.CanvasTexture(sc); st.colorSpace = THREE.SRGBColorSpace; st.anisotropy = 8;
+  const sign = new THREE.Mesh(new THREE.PlaneGeometry(M(1.3), M(0.4)), new THREE.MeshStandardMaterial({ map: st, roughness: 0.7 })); sign.position.set(0, M(2.42), M(0.33)); g.add(sign);
+  const fc = document.createElement('canvas'); fc.width = 256; fc.height = 512; const fx = fc.getContext('2d');
+  for (let i = 0; i < 10; i++) { const v = Math.round(40 + i * 21); fx.fillStyle = `rgb(${v},${v},${v})`; fx.fillRect(0, i * 51, 256, 51); fx.fillStyle = i < 5 ? '#eee' : '#222'; fx.font = '700 22px ITTInter, sans-serif'; fx.fillText(`GRAY NO. ${i * 4 + 3}`, 16, i * 51 + 32); }
+  const ft = new THREE.CanvasTexture(fc); ft.colorSpace = THREE.SRGBColorSpace;
+  const fan = new THREE.Group(); fan.position.set(M(W / 2 - 0.25), M(0.66), M(0.02)); g.add(fan);
+  for (let i = 0; i < 5; i++) { const p = new THREE.Mesh(new THREE.PlaneGeometry(M(0.12), M(0.42)), new THREE.MeshStandardMaterial({ map: ft, roughness: 0.6, side: THREE.DoubleSide })); p.geometry.translate(0, M(0.2), 0); p.rotation.set(-0.25, 0, -0.55 + i * 0.26); p.position.z = i * 0.01; fan.add(p); }
+  g.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
+  return g;
+}
