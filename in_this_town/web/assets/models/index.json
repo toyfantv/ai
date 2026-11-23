@@ -149,6 +149,56 @@
     "type": "builder",
     "url": ""
   },
+  "bt_door": {
+    "author": "toyfantv",
+    "desc": "a blue plank door on its hinge with strap hinges, studs, a ring knocker and a lever handle; opens, the lever turns, a room of light behind it",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep301",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "bt_forget_me_not": {
+    "author": "toyfantv",
+    "desc": "a forget-me-not to hold in a hand: five blue petals round a yellow eye, a stem, two leaves",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep301",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "bt_petals": {
+    "author": "toyfantv",
+    "desc": "petals drifting on the wind, instanced; .update(t)",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep301",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "bt_sea": {
+    "author": "toyfantv",
+    "desc": "an opaque lit sea plane far below a cliff: swell, sky reflection, a sun glitter path, turquoise shallows",
+    "kind": "environment",
+    "licence": "own",
+    "made_for": "ep301",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "bt_village": {
+    "author": "toyfantv",
+    "desc": "a whitewashed island village on a cliff above the sea, built from Polyfork's Mediterranean Island Village kit (loadPF(KIT_IDS) first): square, lane, terraces, stairs, chapel, bell tower, lower roofs, far islands",
+    "kind": "building",
+    "licence": "own",
+    "made_for": "ep301",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
   "bullet_holes": {
     "author": "toyfantv",
     "desc": "bullet-hole decals appearing on hit times",

@@ -1,0 +1,35 @@
+{
+ "key": "farm_tw_charlotte",
+ "source": {
+  "route": "derived from farm_mia by tools/ep301_avatar.py (no capture): hoodie textures recoloured ivory",
+  "from": "farm_mia",
+  "catalog_items": [
+   117595000264680,
+   3890514537,
+   82316549302120
+  ],
+  "label": "Charlotte (TWIST-001, episode 301): white coat (the skirt, collar and belt are added in code), black pants, shoulder-length black bob"
+ },
+ "obj": "model.obj",
+ "mtl": "model.mtl",
+ "yaw": 0,
+ "fetched": "2026-11-22",
+ "groups": [
+  "Head",
+  "LeftFoot",
+  "LeftHand",
+  "LeftLowerArm",
+  "LeftLowerLeg",
+  "LeftUpperArm",
+  "LeftUpperLeg",
+  "LowerTorso",
+  "RightFoot",
+  "RightHand",
+  "RightLowerArm",
+  "RightLowerLeg",
+  "RightUpperArm",
+  "RightUpperLeg",
+  "UpperTorso",
+  "acc_Accessory_8"
+ ]
+}

@@ -36,3 +36,37 @@ The video descriptions carry the credit line too (models.py credits / the episod
 | fallen-bird-feather-ffbc11.glb | Fallen Bird Feather | "Fallen Bird Feather" by Polyfork, https://polyfork.dev/asset/fallen-bird-feather-ffbc11, CC BY 4.0 |
 | one-storey-shop-row-83c958.glb | One-Storey Shop Row | "One-Storey Shop Row" by Polyfork, https://polyfork.dev/asset/one-storey-shop-row-83c958, CC BY 4.0 |
 | hanging-shop-sign-18d2b0.glb | Hanging Shop Sign | "Hanging Shop Sign" by Polyfork, https://polyfork.dev/asset/hanging-shop-sign-18d2b0, CC BY 4.0 |
+
+## Episode 301 (TWIST-001, Everyone Forgot the Color Blue)
+
+The Mediterranean Island Village kit (polyfork.dev/kit/mediterranean-island-village-4ac936, 28 of 60 parts published on 2026-11-22), fetched
+2026-11-22 from the public `/cdn/<id>.glb` files (no account), plus a planter and a cypress from other kits. Same licence as above:
+free to use in a work, and the re-hosted mesh files are CC BY 4.0 with each part's credit line. The cypress is used with its garland,
+paper flags and candle nodes hidden; the planter's blossom is recoloured blue in code (engine/bluetown.js).
+
+| file | model | credit |
+|---|---|---|
+| cube-house-module-a9b8e8.glb | Cube House Module | "Cube House Module" by Polyfork, https://polyfork.dev/asset/cube-house-module-a9b8e8, CC BY 4.0 |
+| cave-house-front-ed6b36.glb | Cave House Front | "Cave House Front" by Polyfork, https://polyfork.dev/asset/cave-house-front-ed6b36, CC BY 4.0 |
+| blue-domed-chapel-297391.glb | Blue-Domed Chapel | "Blue-Domed Chapel" by Polyfork, https://polyfork.dev/asset/blue-domed-chapel-297391, CC BY 4.0 |
+| domed-church-dcbe85.glb | Domed Church | "Domed Church" by Polyfork, https://polyfork.dev/asset/domed-church-dcbe85, CC BY 4.0 |
+| tiered-bell-tower-e1b706.glb | Tiered Bell Tower | "Tiered Bell Tower" by Polyfork, https://polyfork.dev/asset/tiered-bell-tower-e1b706, CC BY 4.0 |
+| exterior-staircase-run-4e34ea.glb | Exterior Staircase Run | "Exterior Staircase Run" by Polyfork, https://polyfork.dev/asset/exterior-staircase-run-4e34ea, CC BY 4.0 |
+| arched-passage-56393e.glb | Arched Passage | "Arched Passage" by Polyfork, https://polyfork.dev/asset/arched-passage-56393e, CC BY 4.0 |
+| low-garden-wall-run-a34d05.glb | Low Garden Wall Run | "Low Garden Wall Run" by Polyfork, https://polyfork.dev/asset/low-garden-wall-run-a34d05, CC BY 4.0 |
+| bougainvillea-cb4728.glb | Bougainvillea | "Bougainvillea" by Polyfork, https://polyfork.dev/asset/bougainvillea-cb4728, CC BY 4.0 |
+| geraniums-in-olive-oil-70e682.glb | Geraniums in Olive Oil Tins | "Geraniums in Olive Oil Tins" by Polyfork, https://polyfork.dev/asset/geraniums-in-olive-oil-70e682, CC BY 4.0 |
+| basil-pot-125949.glb | Basil Pot | "Basil Pot" by Polyfork, https://polyfork.dev/asset/basil-pot-125949, CC BY 4.0 |
+| flowering-agave-84b67c.glb | Flowering Agave | "Flowering Agave" by Polyfork, https://polyfork.dev/asset/flowering-agave-84b67c, CC BY 4.0 |
+| prickly-pear-cactus-57e065.glb | Prickly Pear Cactus | "Prickly Pear Cactus" by Polyfork, https://polyfork.dev/asset/prickly-pear-cactus-57e065, CC BY 4.0 |
+| olive-tree-3cb4a4.glb | Olive Tree | "Olive Tree" by Polyfork, https://polyfork.dev/asset/olive-tree-3cb4a4, CC BY 4.0 |
+| harbour-lamp-post-3d8032.glb | Harbour Lamp Post | "Harbour Lamp Post" by Polyfork, https://polyfork.dev/asset/harbour-lamp-post-3d8032, CC BY 4.0 |
+| wall-lantern-abf2b1.glb | Wall Lantern | "Wall Lantern" by Polyfork, https://polyfork.dev/asset/wall-lantern-abf2b1, CC BY 4.0 |
+| laundry-line-run-dcbc64.glb | Laundry Line Run | "Laundry Line Run" by Polyfork, https://polyfork.dev/asset/laundry-line-run-dcbc64, CC BY 4.0 |
+| taverna-table-set-6b4bc1.glb | Taverna Table Set | "Taverna Table Set" by Polyfork, https://polyfork.dev/asset/taverna-table-set-6b4bc1, CC BY 4.0 |
+| painted-taverna-chair-f4e97e.glb | Painted Taverna Chair | "Painted Taverna Chair" by Polyfork, https://polyfork.dev/asset/painted-taverna-chair-f4e97e, CC BY 4.0 |
+| kafeneio-table-6d2b91.glb | Kafeneio Table | "Kafeneio Table" by Polyfork, https://polyfork.dev/asset/kafeneio-table-6d2b91, CC BY 4.0 |
+| caique-fishing-boat-262c24.glb | Caique Fishing Boat | "Caique Fishing Boat" by Polyfork, https://polyfork.dev/asset/caique-fishing-boat-262c24, CC BY 4.0 |
+| fish-crate-3c3f7b.glb | Fish Crate | "Fish Crate" by Polyfork, https://polyfork.dev/asset/fish-crate-3c3f7b, CC BY 4.0 |
+| flower-planter-550bfb.glb | Flower Planter | "Flower Planter" by Polyfork, https://polyfork.dev/asset/flower-planter-550bfb, CC BY 4.0 |
+| pante-n-cypress-a667ad.glb | Panteón Cypress | "Panteón Cypress" by Polyfork, https://polyfork.dev/asset/pante-n-cypress-a667ad, CC BY 4.0 |
