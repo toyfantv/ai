@@ -1,0 +1,469 @@
+{
+ "id": "ep202",
+ "number": 202,
+ "title": "The Elevator Has No Ground Floor",
+ "output": "LIM002_ElevatorNoGroundFloor.mp4",
+ "tts": "openrouter",
+ "youtube_title": "This elevator has two zero floors",
+ "tiktok_caption": "The display says 0. Then -0. Then the doors open on me. Which one is the original?",
+ "hashtags": "#Shorts #Backrooms #Liminal #Animation #LiminalSpaces",
+ "thumbnail_text": "TWO ZERO FLOORS",
+ "thumbnail_rec": "Quinn from behind in a fluorescent steel elevator, short black hair and a yellow jacket, looking up at a big red dot-matrix floor display that reads -0 above the closed doors. Text at the top: TWO ZERO FLOORS",
+ "lead_in": 0.3,
+ "tail": 1.2,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.6,
+     3.0
+    ]
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  },
+  "quinn": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "jessica",
+    "pitch": 1.0,
+    "tempo": 1.0,
+    "max_tempo": 1.12,
+    "min_tempo": 0.94,
+    "pace": [
+     2.1,
+     3.3
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "This elevator has two zero floors.",
+   "tag": "[whispers quickly, nervous]",
+   "voice": "quinn",
+   "pause": 1.25,
+   "captions": [
+    [
+     "THIS ELEVATOR HAS"
+    ],
+    [
+     "TWO ZERO FLOORS.",
+     [
+      [
+       "TWO ZERO",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "I've already been here.",
+   "tag": "[whispering, tense]",
+   "voice": "quinn",
+   "pause": 1.78,
+   "captions": [
+    [
+     "I'VE ALREADY"
+    ],
+    [
+     "BEEN HERE.",
+     [
+      [
+       "BEEN HERE.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Why are we going down?",
+   "tag": "[whispering, nervous]",
+   "voice": "quinn",
+   "pause": 1.55,
+   "captions": [
+    [
+     "WHY ARE WE"
+    ],
+    [
+     "GOING DOWN?",
+     [
+      [
+       "DOWN?",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "That's... me.",
+   "tag": "[whispering, shaken]",
+   "voice": "quinn",
+   "pause": 2.75,
+   "captions": [
+    [
+     "THAT'S..."
+    ],
+    [
+     "ME.",
+     [
+      [
+       "ME.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "audio": "build/ep202/lines/line3_take2.wav",
+   "audio_note": "take 2 of this tag (1.43 s, fully whispered); tts.py keeps take 0 for a two-word line, which came back half voiced and 2.1 s"
+  },
+  {
+   "text": "Wait. Which one left?",
+   "tag": "[whispering, panicked]",
+   "voice": "quinn",
+   "pause": 0.0,
+   "captions": [
+    [
+     "WAIT."
+    ],
+    [
+     "WHICH ONE LEFT?",
+     [
+      [
+       "WHICH ONE",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "samples": {},
+ "sound": {
+  "key": 57,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": [
+   [
+    "0",
+    "buzz",
+    0.08,
+    {
+     "dur": 13.768,
+     "f": 120
+    }
+   ],
+   [
+    "0",
+    "vent",
+    0.06,
+    {
+     "dur": 13.948000000000002
+    }
+   ],
+   [
+    "0",
+    "roomtone",
+    0.06,
+    {
+     "dur": 13.748000000000001
+    }
+   ],
+   [
+    "0.5",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "0.84",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "1.26",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "1.52",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "2.0",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "2.3",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "2.822",
+    "ding",
+    0.2
+   ],
+   [
+    "3.022",
+    "servo",
+    0.035,
+    {
+     "dur": 0.9
+    }
+   ],
+   [
+    "3.872",
+    "clunk",
+    0.03
+   ],
+   [
+    "3.802",
+    "footsteps",
+    0.03,
+    {
+     "dur": 0.75,
+     "rate": 3.4
+    }
+   ],
+   [
+    "5.638",
+    "beep",
+    0.03,
+    {
+     "f": 988,
+     "dur": 0.07
+    }
+   ],
+   [
+    "5.648",
+    "flick",
+    0.05,
+    {
+     "dur": 0.05
+    }
+   ],
+   [
+    "5.688",
+    "servo",
+    0.035,
+    {
+     "dur": 0.66
+    }
+   ],
+   [
+    "6.308",
+    "clunk",
+    0.05
+   ],
+   [
+    "6.338",
+    "drone",
+    0.1,
+    {
+     "dur": 3.269000000000001,
+     "f": 46
+    }
+   ],
+   [
+    "6.698",
+    "beep",
+    0.012,
+    {
+     "f": 740,
+     "dur": 0.045
+    }
+   ],
+   [
+    "7.058",
+    "beep",
+    0.012,
+    {
+     "f": 740,
+     "dur": 0.045
+    }
+   ],
+   [
+    "7.418",
+    "beep",
+    0.012,
+    {
+     "f": 740,
+     "dur": 0.045
+    }
+   ],
+   [
+    "7.778",
+    "beep",
+    0.012,
+    {
+     "f": 740,
+     "dur": 0.045
+    }
+   ],
+   [
+    "8.138",
+    "beep",
+    0.012,
+    {
+     "f": 740,
+     "dur": 0.045
+    }
+   ],
+   [
+    "8.498",
+    "beep",
+    0.012,
+    {
+     "f": 740,
+     "dur": 0.045
+    }
+   ],
+   [
+    "8.858",
+    "beep",
+    0.012,
+    {
+     "f": 740,
+     "dur": 0.045
+    }
+   ],
+   [
+    "8.857",
+    "winddown",
+    0.03,
+    {
+     "dur": 0.9,
+     "key": 40
+    }
+   ],
+   [
+    "9.107",
+    "ding",
+    0.2
+   ],
+   [
+    "9.327",
+    "servo",
+    0.035,
+    {
+     "dur": 0.9
+    }
+   ],
+   [
+    "10.177",
+    "clunk",
+    0.03
+   ],
+   [
+    "12.048",
+    "footsteps",
+    0.09,
+    {
+     "dur": 1.5000000000000007,
+     "rate": 3.0
+    }
+   ],
+   [
+    "13.648",
+    "flick",
+    0.2,
+    {
+     "dur": 0.3
+    }
+   ],
+   [
+    "14.988",
+    "servo",
+    0.04,
+    {
+     "dur": 1.55
+    }
+   ],
+   [
+    "16.488",
+    "clunk",
+    0.07
+   ],
+   [
+    "14.688",
+    "buzz",
+    0.08,
+    {
+     "dur": 2.9529999999999985,
+     "f": 120
+    }
+   ],
+   [
+    "14.688",
+    "vent",
+    0.06,
+    {
+     "dur": 2.9529999999999985
+    }
+   ],
+   [
+    "14.688",
+    "roomtone",
+    0.06,
+    {
+     "dur": 2.9529999999999985
+    }
+   ],
+   [
+    "16.601",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "16.861",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "17.341",
+    "flick",
+    0.03,
+    {
+     "dur": 0.07
+    }
+   ]
+  ]
+ }
+}

@@ -32,6 +32,7 @@ import { greenhouse as sgGreenhouse, breadCart, gardenBench, cakeTable, partyHat
 import { mallHall, polishedFloor, directoryKiosk, clawMachine, automaticDoor, wetSign, mop as mallMop, bucket as mopBucket, shoppingBag, phoneProp, blockWall, exteriorFacade, paHorn } from './mall.js';
 import { ferrisWheel, carousel, ticketBooth, parkArch, exitGate as parkExitGate, chainFence, midwayStall, parkLamp, paSpeakers as parkPaSpeakers, broom, controlLever, ticketStub, bareStrings, popcornTub, balloon as nameBalloon, teaCups, swingRide, coaster as parkCoaster, blueCreature } from './amusement.js';
 import { street as snStreet, slide as snSlide, swings as snSwings, snRoom, gameScreen as snGameScreen, bedroom as snBedroom, crib as snCrib, blanket as snBlanket, houseRoom as snHouse, cookieJar as snCookieJar, cane as snCane, controller as snController, mug as snMug, newspaper as snNewspaper, spoon as snSpoon, peaBowl as snPeaBowl, briefcase as snBriefcase, walker as snWalker, highChair as snHighChair, stroller as snStroller } from './shufflenight.js';
+import { elevatorCar, liminalHall, floorDisplay as liftDisplay, buttonPanel as liftPanel } from './elevator.js';
 import { heroDoor as btDoor, forgetMeNot as btForgetMeNot, seaPlane as btSea, petals as btPetals, village as btVillage } from './bluetown.js';
 
 // ---------- Episode 17 ----------
@@ -607,6 +608,10 @@ export const BUILD = {
   sn_walker: (o) => put(o, snWalker()),   // a metal walking frame
   sn_high_chair: (o) => put(o, snHighChair()),   // a baby high chair; .seatY, .tray
   sn_stroller: (o) => put(o, snStroller()),   // a baby stroller; .seat and .handle local points
+  el_car: (o) => put(o, elevatorCar(o.art)),   // a fluorescent lift car on the origin (doors in z -0.7..0.3, inside along +z): .open(k) slides the doors, .display, .panel, .setLight(k), .cull(camPos) hides what hangs on a wall the camera is behind
+  el_hall: (o) => put(o, liminalHall(o.art)),   // an endless pastel hotel corridor running along -z from the lift: Polyfork door bays both sides (load pf_guest_room_door), troffers (.setLight, .flick), the lift lobby wall with its .indicator
+  el_display: (o) => put(o, liftDisplay(o)),   // a red dot-matrix floor display with direction arrows: .set('-0', { blank, arrow })
+  el_panel: (o) => put(o, liftPanel()),   // a lift button panel (1, 2, -0, 0, L, door open / close, alarm): .press(name, k), .lit(name, k), .at(name) the cap's world position
   bt_door: (o) => put(o, btDoor(o)),   // a blue plank door on its hinge (the group sits at the hinge, the leaf along +x, opening to -z): .open(a), .lever(k), .glow(k) the room of light behind it, .keep (its box for engine/colorfront.js), .handleTip(), .gap()
   bt_forget_me_not: (o) => put(o, btForgetMeNot(o)),   // a forget-me-not to hold: five blue petals round a yellow eye on a stem with two leaves (the grip is the origin); o.size
   bt_sea: (o) => put(o, btSea(null, o)),   // an opaque lit sea plane 34 m below the origin: swell, sky reflection, a sun glitter path, shallows; set .u (uT, uSun, uTop, uHor, uFogC, uFog) each frame

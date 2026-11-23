@@ -509,6 +509,46 @@
     "type": "builder",
     "url": ""
   },
+  "el_car": {
+    "author": "toyfantv",
+    "desc": "a fluorescent lift car: brushed steel over a laminate band, handrails, a luminous ceiling panel, sliding doors (.open(k)), the dot-matrix display and the button panel; one-sided walls, so a camera can sit outside (.cull(camPos))",
+    "kind": "set",
+    "licence": "own",
+    "made_for": "ep202",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "el_display": {
+    "author": "toyfantv",
+    "desc": "a red dot-matrix floor display, 13 x 9 dots, with up / down arrows: .set('-0', { blank, arrow })",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep202",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "el_hall": {
+    "author": "toyfantv",
+    "desc": "an endless pastel hotel corridor in front of the lift: Polyfork guest-room door bays recoloured pink and teal, a faded carpet, troffers with one failing, the lift lobby wall with its indicator and call plate (needs pf_guest_room_door loaded)",
+    "kind": "set",
+    "licence": "own",
+    "made_for": "ep202",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "el_panel": {
+    "author": "toyfantv",
+    "desc": "a lift button panel with two zero floors (1, 2, -0, 0, L, door open / close, alarm): .press(name, k), .lit(name, k), .at(name)",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep202",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
   "endless_ward": {
     "author": "toyfantv",
     "desc": "instanced endless rows of occupied hospital beds with sleeping patients",
@@ -1639,6 +1679,17 @@
     "type": "builder",
     "url": ""
   },
+  "pf_exit_sign": {
+    "author": "Polyfork",
+    "desc": "green running-man exit sign, wall or ceiling mounted (0.35 m wide; the mesh sits 2.2 m above its origin)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Polyfork",
+    "title": "Illuminated Exit Sign",
+    "type": "file",
+    "url": "https://polyfork.dev/asset/illuminated-exit-sign-23becd"
+  },
   "pf_fire_extinguisher": {
     "author": "Polyfork",
     "desc": "red fire extinguisher (0.55 m)",
@@ -1660,6 +1711,28 @@
     "title": "Floor Houseplant",
     "type": "file",
     "url": "https://polyfork.dev/asset/floor-houseplant-8fad17"
+  },
+  "pf_guest_room_door": {
+    "author": "Polyfork",
+    "desc": "hotel corridor wall bay with a panelled guest-room door, 2 m wide x 4 m tall (nodes corridor-wall, door-leaf, lever-handles; engine/elevator.js instances and recolours it)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Polyfork",
+    "title": "Guest Room Door Set",
+    "type": "file",
+    "url": "https://polyfork.dev/asset/guest-room-door-set-849df1"
+  },
+  "pf_ice_machine": {
+    "author": "Polyfork",
+    "desc": "hotel corridor ice machine with two dispenser paddles (1.8 m)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Polyfork",
+    "title": "Hotel Ice Machine",
+    "type": "file",
+    "url": "https://polyfork.dev/asset/hotel-ice-machine-e71ab2"
   },
   "pf_mop_trolley": {
     "author": "Polyfork",
@@ -1726,6 +1799,17 @@
     "title": "Waste Bin",
     "type": "file",
     "url": "https://polyfork.dev/asset/waste-bin-sharps-bca988"
+  },
+  "pf_wet_floor_sign": {
+    "author": "Polyfork",
+    "desc": "yellow folding wet-floor A-sign (0.62 m; its origin is at the hinge on top, so lift it by its height)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Polyfork",
+    "title": "Wet Floor Sign",
+    "type": "file",
+    "url": "https://polyfork.dev/asset/wet-floor-sign-d39967"
   },
   "phone_445": {
     "author": "toyfantv",
