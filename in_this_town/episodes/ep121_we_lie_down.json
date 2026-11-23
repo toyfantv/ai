@@ -5,7 +5,7 @@
  "output": "LORE001_WeLieDownWhenTheShadowComes.mp4",
  "tts": "openrouter",
  "youtube_title": "We Lie Down When The Shadow Comes",
- "tiktok_caption": "Every day at noon a shadow crosses our town and everyone lies down. Today it stopped over our house. Would you have stood up, or stayed down with your mom?",
+ "tiktok_caption": "Every day at noon a shadow crosses our town and everyone lies down. Today it stopped over Wren's house. Would you have stood up, or stayed down with your mom?",
  "hashtags": "#Shorts #Lore #Storytime #Animation #PlotTwist",
  "thumbnail_text": "NOBODY HERE LOOKS UP",
  "thumbnail_rec": "A sunny village street, everyone face-down in the dirt, one girl in a yellow dress standing in a vast wing-shaped shadow, looking up at a burning sky. Text in the sky, clear of faces: NOBODY HERE LOOKS UP",
@@ -15,16 +15,15 @@
   "narrator": {
    "openrouter": {
     "model": "elevenlabs/eleven-v3-conversational",
-    "voice": "jessica",
-    "pitch": 1.12,
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
     "tempo": 1.12,
     "max_tempo": 1.15,
     "pace": [
      2.5,
      2.95
     ],
-    "min_tempo": 1.04,
-    "note": "LORE-001: the narrator is Wren, a 12-year-old girl (voice = her gender); jessica is used by no character here"
+    "min_tempo": 1.04
    },
    "kokoro": "am_michael",
    "speed": 1.0,
@@ -68,7 +67,7 @@
   "FLAT.": "yellow",
   "CROOKED.": "yellow",
   "TODAY": "red",
-  "OUR HOUSE.": "red",
+  "WREN'S HOUSE.": "red",
   "WANTS.": "red",
   "NOON.": "yellow",
   "TEN BREATHS,": "yellow",
@@ -99,7 +98,7 @@
   "CALLING US.": "cyan",
   "OPEN.": "cyan",
   "REACH.": "cyan",
-  "STAND UP.": "yellow",
+  "STANDS UP.": "yellow",
   "COMING DOWN.": "red"
  },
  "lines": [
@@ -119,7 +118,7 @@
    "pause": 0.4
   },
   {
-   "text": "Today it stopped over our house.",
+   "text": "Today it stopped over Wren's house.",
    "tag": "[quietly]",
    "pause": 0.45
   },
@@ -150,12 +149,12 @@
    "pause": 0.24
   },
   {
-   "text": "Every summer is hotter. Mom says that's just summer.",
+   "text": "Every summer is hotter. Moms say that's just summer.",
    "tag": "[flat]",
    "pause": 0.4
   },
   {
-   "text": "My brother Pip is five. When it comes, I count for him.",
+   "text": "Wren's brother Pip is five. When it comes, she counts for him.",
    "tag": "[warm]",
    "pause": 0.24
   },
@@ -177,7 +176,7 @@
    "pause": 0.24
   },
   {
-   "text": "Mom says if you look up, you go up.",
+   "text": "Her mom says if you look up, you go up.",
    "tag": "[whispers]",
    "pause": 0.24
   },
@@ -224,20 +223,20 @@
    "pause": 0.24
   },
   {
-   "text": "I was there. He was waving.",
+   "text": "Wren was there. He was waving.",
    "tag": "[quietly]",
    "pause": 0.45
   },
   {
-   "text": "Something drops into the road beside me.",
+   "text": "Something drops into the road beside her.",
    "tag": "[tense]",
    "pause": 0.24
   },
   {
-   "text": "A feather. Longer than our front door.",
+   "text": "A feather. Longer than her front door.",
    "tag": "[awed]",
    "pause": 0.24,
-   "speak": "A feather... Longer than our front door."
+   "speak": "A feather... Longer than her front door."
   },
   {
    "text": "Its tips are burnt black.",
@@ -264,14 +263,15 @@
    "speak": "Is it... hungry?"
   },
   {
-   "text": "I don't know.",
-   "tag": "[whispers]",
+   "text": "She doesn't know.",
+   "tag": "[quietly]",
    "pause": 0.24
   },
   {
-   "text": "So I look up.",
-   "tag": "[quietly]",
-   "pause": 5.7
+   "text": "So she looks up.",
+   "tag": "[matter-of-fact]",
+   "pause": 5.7,
+   "audio": "build/ep121/pinned/line30_mof_t0.wav"
   },
   {
    "text": "It isn't hunting us.",
@@ -317,7 +317,7 @@
    "pause": 0.24
   },
   {
-   "text": "I stand up.",
+   "text": "She stands up.",
    "tag": "[quietly]",
    "pause": 0.5
   },
@@ -325,7 +325,8 @@
    "text": "One, two... up.",
    "tag": "[quietly]",
    "pause": 0.0,
-   "speak": "One... two... up."
+   "speak": "One... two... up.",
+   "audio": "build/ep121/pinned/line40_t0.wav"
   }
  ],
  "samples": {},
@@ -338,51 +339,51 @@
     "tender"
    ],
    [
-    "8.751",
+    "8.472",
     "silence"
    ],
    [
-    "13.796",
+    "13.276",
     "tender"
    ],
    [
-    "29.502",
+    "28.429",
     "tender_hope"
    ],
    [
-    "36.884",
+    "36.402",
     "silence"
    ],
    [
-    "41.577",
+    "41.011",
     "dread"
    ],
    [
-    "64.922",
+    "63.063",
     "mystery"
    ],
    [
-    "74.579",
+    "71.203",
     "suspense"
    ],
    [
-    "92.558",
+    "88.837",
     "silence"
    ],
    [
-    "98.874",
+    "94.742",
     "cosmic"
    ],
    [
-    "110.646",
+    "105.847",
     "dread"
    ],
    [
-    "115.762",
+    "110.45",
     "silence"
    ],
    [
-    "118.588",
+    "113.386",
     "cosmic"
    ]
   ],
@@ -392,15 +393,15 @@
     "suburb",
     0.06,
     {
-     "dur": 8.801
+     "dur": 8.522
     }
    ],
    [
-    "13.846",
+    "13.326",
     "suburb",
     0.06,
     {
-     "dur": 23.088
+     "dur": 23.126000000000005
     }
    ],
    [
@@ -408,7 +409,7 @@
     "wind",
     0.05,
     {
-     "dur": 122.852
+     "dur": 117.901
     }
    ],
    [
@@ -458,7 +459,7 @@
     0.05
    ],
    [
-    "3.405",
+    "3.402",
     "riser",
     0.08,
     {
@@ -466,7 +467,7 @@
     }
    ],
    [
-    "3.605",
+    "3.602",
     "whoosh",
     0.1,
     {
@@ -474,7 +475,7 @@
     }
    ],
    [
-    "5.732",
+    "5.486",
     "chime",
     0.05,
     {
@@ -482,7 +483,7 @@
     }
    ],
    [
-    "5.982",
+    "5.736",
     "chime",
     0.05,
     {
@@ -490,40 +491,40 @@
     }
    ],
    [
-    "6.942",
+    "6.736",
     "roomtone",
     0.07,
     {
-     "dur": 2.059
+     "dur": 1.9860000000000007
     }
    ],
    [
-    "7.142",
+    "6.936",
     "scratch",
     0.05
    ],
    [
-    "7.362",
+    "7.156",
     "scratch",
     0.05
    ],
    [
-    "7.582",
+    "7.376",
     "scratch",
     0.05
    ],
    [
-    "7.802",
+    "7.596",
     "scratch",
     0.05
    ],
    [
-    "8.022",
+    "7.816",
     "scratch",
     0.05
    ],
    [
-    "8.801",
+    "8.522",
     "whoosh",
     0.12,
     {
@@ -531,7 +532,7 @@
     }
    ],
    [
-    "10.201",
+    "9.922",
     "rumble",
     0.1,
     {
@@ -539,20 +540,20 @@
     }
    ],
    [
-    "10.601",
+    "10.322",
     "sting",
     0.1
    ],
    [
-    "11.34",
+    "11.084",
     "drone",
     0.06,
     {
-     "dur": 2.406
+     "dur": 2.142000000000001
     }
    ],
    [
-    "12.746",
+    "12.226",
     "shimmer",
     0.08,
     {
@@ -560,12 +561,12 @@
     }
    ],
    [
-    "14.046",
+    "13.526",
     "towerbell",
     0.1
    ],
    [
-    "16.166",
+    "15.226",
     "whoosh",
     0.12,
     {
@@ -573,7 +574,7 @@
     }
    ],
    [
-    "16.466",
+    "15.526",
     "flutter",
     0.05,
     {
@@ -581,27 +582,27 @@
     }
    ],
    [
-    "18.951",
+    "18.329",
     "clunk",
     0.04
    ],
    [
-    "19.551",
+    "18.929",
     "chirp",
     0.04
    ],
    [
-    "20.968",
+    "20.164",
     "bodyfall",
     0.07
    ],
    [
-    "21.698",
+    "20.894",
     "bodyfall",
     0.08
    ],
    [
-    "23.915",
+    "23.055",
     "suburb",
     0.05,
     {
@@ -609,30 +610,30 @@
     }
    ],
    [
-    "25.604",
+    "24.645",
     "hum",
     0.05,
     {
-     "dur": 3.8980000000000024
+     "dur": 3.7840000000000016
     }
    ],
    [
-    "27.364",
+    "26.505",
     "swish",
     0.04
    ],
    [
-    "27.764",
+    "26.905",
     "swish",
     0.04
    ],
    [
-    "30.602",
+    "29.529",
     "creak",
     0.06
    ],
    [
-    "35.093",
+    "34.404",
     "whoosh",
     0.1,
     {
@@ -640,30 +641,30 @@
     }
    ],
    [
-    "36.113",
+    "35.424",
     "bodyfall",
     0.1
    ],
    [
-    "36.293",
+    "35.604",
     "bodyfall",
     0.09
    ],
    [
-    "36.443",
+    "35.754",
     "bodyfall",
     0.08
    ],
    [
-    "36.984",
+    "36.502",
     "heartbeat",
     0.07,
     {
-     "dur": 4.292999999999999
+     "dur": 4.208999999999996
     }
    ],
    [
-    "40.104",
+    "39.382",
     "rumble",
     0.06,
     {
@@ -671,38 +672,38 @@
     }
    ],
    [
-    "41.677",
+    "41.111",
     "drone",
     0.05,
     {
-     "dur": 16.988
+     "dur": 16.067
     }
    ],
    [
-    "48.238",
+    "47.107",
     "towerbell",
     0.08
    ],
    [
-    "55.892",
+    "54.663",
     "groan",
     0.04
    ],
    [
-    "57.292",
+    "56.063",
     "groan",
     0.035
    ],
    [
-    "58.665",
+    "57.178",
     "crackle",
     0.06,
     {
-     "dur": 6.357000000000006
+     "dur": 5.984999999999999
     }
    ],
    [
-    "58.865",
+    "57.378",
     "wind",
     0.04,
     {
@@ -710,7 +711,7 @@
     }
    ],
    [
-    "64.922",
+    "63.063",
     "shimmer",
     0.06,
     {
@@ -718,7 +719,7 @@
     }
    ],
    [
-    "65.472",
+    "63.613",
     "wind",
     0.1,
     {
@@ -726,7 +727,7 @@
     }
    ],
    [
-    "65.572",
+    "63.713",
     "whoosh",
     0.08,
     {
@@ -734,15 +735,15 @@
     }
    ],
    [
-    "68.642",
+    "66.33",
     "crackle",
     0.05,
     {
-     "dur": 3.1980000000000075
+     "dur": 2.423000000000002
     }
    ],
    [
-    "71.54",
+    "68.453",
     "riser",
     0.06,
     {
@@ -750,7 +751,7 @@
     }
    ],
    [
-    "73.729",
+    "70.353",
     "whoosh",
     0.1,
     {
@@ -758,12 +759,12 @@
     }
    ],
    [
-    "74.929",
+    "71.553",
     "impact",
     0.13
    ],
    [
-    "74.979",
+    "71.603",
     "dustglitter",
     0.06,
     {
@@ -771,15 +772,15 @@
     }
    ],
    [
-    "75.229",
+    "71.853",
     "crackle",
     0.07,
     {
-     "dur": 7.9140000000000015
+     "dur": 7.480000000000004
     }
    ],
    [
-    "82.943",
+    "79.133",
     "whoosh",
     0.16,
     {
@@ -787,12 +788,12 @@
     }
    ],
    [
-    "83.143",
+    "79.333",
     "thunder",
     0.07
    ],
    [
-    "83.343",
+    "79.533",
     "wind",
     0.14,
     {
@@ -800,7 +801,7 @@
     }
    ],
    [
-    "84.703",
+    "80.953",
     "rumble",
     0.14,
     {
@@ -808,20 +809,20 @@
     }
    ],
    [
-    "82.843",
+    "79.033",
     "heartbeat",
     0.08,
     {
-     "dur": 9.514999999999995
+     "dur": 9.603999999999994
     }
    ],
    [
-    "86.36",
+    "82.609",
     "bodyfall",
     0.06
    ],
    [
-    "88.158",
+    "84.407",
     "wind",
     0.05,
     {
@@ -829,7 +830,7 @@
     }
    ],
    [
-    "92.258",
+    "88.537",
     "scrape",
     0.04,
     {
@@ -837,7 +838,7 @@
     }
    ],
    [
-    "93.174",
+    "89.042",
     "riser",
     0.05,
     {
@@ -845,23 +846,23 @@
     }
    ],
    [
-    "93.424",
+    "89.292",
     "drone",
     0.08,
     {
-     "dur": 13.799000000000007
+     "dur": 13.216999999999999
     }
    ],
    [
-    "93.924",
+    "89.792",
     "crackle",
     0.06,
     {
-     "dur": 28.92800000000001
+     "dur": 28.108999999999995
     }
    ],
    [
-    "94.624",
+    "90.492",
     "shimmer",
     0.07,
     {
@@ -869,7 +870,7 @@
     }
    ],
    [
-    "96.274",
+    "92.142",
     "flutter",
     0.04,
     {
@@ -877,7 +878,7 @@
     }
    ],
    [
-    "100.961",
+    "96.681",
     "shimmer",
     0.08,
     {
@@ -885,7 +886,7 @@
     }
    ],
    [
-    "104.18",
+    "99.818",
     "crackle",
     0.09,
     {
@@ -893,7 +894,7 @@
     }
    ],
    [
-    "104.38",
+    "100.018",
     "firewall",
     0.05,
     {
@@ -901,7 +902,7 @@
     }
    ],
    [
-    "107.123",
+    "102.409",
     "shimmer",
     0.06,
     {
@@ -909,7 +910,7 @@
     }
    ],
    [
-    "109.032",
+    "104.31",
     "chime",
     0.05,
     {
@@ -917,7 +918,7 @@
     }
    ],
    [
-    "109.432",
+    "104.71",
     "chime",
     0.05,
     {
@@ -925,7 +926,7 @@
     }
    ],
    [
-    "110.396",
+    "105.597",
     "whoosh",
     0.14,
     {
@@ -933,12 +934,12 @@
     }
    ],
    [
-    "112.346",
+    "107.547",
     "stomp",
     0.16
    ],
    [
-    "112.396",
+    "107.597",
     "rumble",
     0.12,
     {
@@ -946,7 +947,7 @@
     }
    ],
    [
-    "112.446",
+    "107.647",
     "dustglitter",
     0.06,
     {
@@ -954,30 +955,30 @@
     }
    ],
    [
-    "110.546",
+    "105.747",
     "creak",
     0.1
    ],
    [
-    "111.046",
+    "106.247",
     "creak",
     0.08
    ],
    [
-    "114.157",
+    "108.845",
     "scarehit",
     0.08
    ],
    [
-    "115.862",
+    "110.55",
     "drone",
     0.06,
     {
-     "dur": 2.676000000000002
+     "dur": 2.7860000000000014
     }
    ],
    [
-    "118.588",
+    "113.386",
     "scrape",
     0.06,
     {
@@ -985,23 +986,23 @@
     }
    ],
    [
-    "118.788",
+    "113.586",
     "riser",
     0.08,
     {
-     "dur": 3.615000000000009
+     "dur": 3.784000000000006
     }
    ],
    [
-    "119.893",
+    "114.67",
     "heartbeat",
     0.08,
     {
-     "dur": 2.3100000000000023
+     "dur": 2.5
     }
    ],
    [
-    "122.503",
+    "117.47",
     "whoosh",
     0.12,
     {
@@ -1009,5 +1010,6 @@
     }
    ]
   ]
- }
+ },
+ "fps": 60
 }

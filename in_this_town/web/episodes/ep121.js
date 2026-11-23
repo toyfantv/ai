@@ -47,11 +47,11 @@ const capT = (word, after = 0) => { const c = CAP.find((x) => x.start >= after -
 function events() {
   const s = (i) => L(i).start, e = (i) => L(i).end;
   return { open: 0, rise: s(1) + 0.7, wed: s(2), barber: capT('HAIRCUTS', s(2)) - 0.15, halt: s(3) + 1.7, glare: e(4) - 0.6, noon: s(5) + 0.15, cross: capT('TEN', s(5)) - 0.35,
-    getup: s(6) + 0.2, drop7: capT('DROP', s(7)) - 0.05, kites: s(8), heat: s(9), fan: capT('MOM', s(9)) - 0.1, step: s(10), flat: s(11) + 2.3, one: s(11), two: s(11) + 1.54,
+    getup: s(6) + 0.2, drop7: capT('DROP', s(7)) - 0.05, kites: s(8), heat: s(9), fan: capT('MOM', s(9)) - 0.1, step: s(10), flat: s(11) + 2.48, one: s(11), two: s(11) + 1.16,
     still: capT('STILL', s(12)) - 0.3, pool: s(13), whisper: s(14), one13: s(15) + 0.1, rows: s(15) + 1.2, faces: s(16), abara: s(17), edge: s(18), mrslee: s(19), mem1: s(20), gust: s(20) + 0.45,
     hers: s(21), mem2: s(22), drop23: capT('DROPS', s(23)) + 0.25, door: s(24), tips: s(25), grow: s(26) + 0.3, down: capT('COMING', s(26)), flatter: s(27), pip: s(28), dunno: s(29),
     roll: s(30) + 0.3, pov: e(30) + 0.05, pov2: e(30) + 2.9, gold: s(31), sunfill: s(32), burn: s(33), mem3: s(34), mem4: s(35), feet: s(36) - 0.35, open36: capT('OPEN', s(36)) - 0.2,
-    stay: s(37), town: s(38), stand: s(39) + 0.05, reach: s(40), up: s(40) + 2.31, end: ctx.dur };
+    stay: s(37), town: s(38), stand: s(39) + 0.05, reach: s(40), up: s(40) + 2.5, end: ctx.dur };   // two / flat / up: the spoken words in the storyteller's takes (faster-whisper)
 }
 
 // ---- helpers (from Remakes 11-14) ----
@@ -556,5 +556,5 @@ export async function setup() {
   people();
   W.shots = shots();
   window.__ep121 = { W, THREE, ctx, L, EV };
-  return expose(ctx, renderAt, 101.5, EV);
+  return expose(ctx, renderAt, EV.sunfill + 0.54, EV);   // the thumbnail: the 'behind it' shot, keyed to its line
 }
