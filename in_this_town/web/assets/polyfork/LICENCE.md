@@ -86,3 +86,32 @@ interior is built in code (engine/coastbus.js).
 | twisted-pine-on-a-525dc7.glb | Twisted Pine on a Rock | "Twisted Pine on a Rock" by Polyfork, https://polyfork.dev/asset/twisted-pine-on-a-525dc7, CC BY 4.0 |
 | old-lighthouse-48ca6c.glb | Old Lighthouse | "Old Lighthouse" by Polyfork, https://polyfork.dev/asset/old-lighthouse-48ca6c, CC BY 4.0 |
 | seafront-litter-bin-2e001f.glb | Seafront Litter Bin | "Seafront Litter Bin" by Polyfork, https://polyfork.dev/asset/seafront-litter-bin-2e001f, CC BY 4.0 |
+
+## Episode 122 (LORE-002, Our Shadows Leave Before We Do)
+
+Nineteen parts for a seaside town, most from the Coast and Boardwalk kit (polyfork.dev/kit/coast-and-boardwalk-d883fd), with a townhouse, a
+cottage and a lighthouse from other kits; fetched 2026-11-22 from the public `/cdn/<id>.glb` files (no account). Same licence as above: free
+to use in a work, and the re-hosted mesh files are CC BY 4.0 with each part's credit line. The townhouses' paint is re-tinted per house in
+code (engine/shadowbay.js); the episode also uses the caique, fish crate, barrel, garden rock and flower planter listed above.
+
+| file | model | credit |
+|---|---|---|
+| townhouse-row-unit-b9544b.glb | Townhouse Row Unit | "Townhouse Row Unit" by Polyfork, https://polyfork.dev/asset/townhouse-row-unit-b9544b, CC BY 4.0 |
+| seafront-lamp-post-28bada.glb | Seafront Lamp Post | "Seafront Lamp Post" by Polyfork, https://polyfork.dev/asset/seafront-lamp-post-28bada, CC BY 4.0 |
+| back-to-back-promenade-8c153b.glb | Back-to-Back Promenade Bench | "Back-to-Back Promenade Bench" by Polyfork, https://polyfork.dev/asset/back-to-back-promenade-8c153b, CC BY 4.0 |
+| lifebuoy-on-a-post-57421b.glb | Lifebuoy on a Post | "Lifebuoy on a Post" by Polyfork, https://polyfork.dev/asset/lifebuoy-on-a-post-57421b, CC BY 4.0 |
+| bunting-run-2ac207.glb | Bunting Run | "Bunting Run" by Polyfork, https://polyfork.dev/asset/bunting-run-2ac207, CC BY 4.0 |
+| lobster-pot-stack-d870f0.glb | Lobster Pot Stack | "Lobster Pot Stack" by Polyfork, https://polyfork.dev/asset/lobster-pot-stack-d870f0, CC BY 4.0 |
+| net-pile-0bd489.glb | Net Pile | "Net Pile" by Polyfork, https://polyfork.dev/asset/net-pile-0bd489, CC BY 4.0 |
+| mooring-bollard-2d4bc9.glb | Mooring Bollard | "Mooring Bollard" by Polyfork, https://polyfork.dev/asset/mooring-bollard-2d4bc9, CC BY 4.0 |
+| small-fishing-boat-4ac0e3.glb | Small Fishing Boat | "Small Fishing Boat" by Polyfork, https://polyfork.dev/asset/small-fishing-boat-4ac0e3, CC BY 4.0 |
+| rowing-dinghy-022673.glb | Rowing Dinghy | "Rowing Dinghy" by Polyfork, https://polyfork.dev/asset/rowing-dinghy-022673, CC BY 4.0 |
+| rock-armour-revetment-aea1ca.glb | Rock Armour Revetment | "Rock Armour Revetment" by Polyfork, https://polyfork.dev/asset/rock-armour-revetment-aea1ca, CC BY 4.0 |
+| tamarisk-bush-ba4337.glb | Tamarisk Bush | "Tamarisk Bush" by Polyfork, https://polyfork.dev/asset/tamarisk-bush-ba4337, CC BY 4.0 |
+| old-lighthouse-48ca6c.glb | Old Lighthouse | "Old Lighthouse" by Polyfork, https://polyfork.dev/asset/old-lighthouse-48ca6c, CC BY 4.0 |
+| marram-grass-tuft-8c7a99.glb | Marram Grass Tuft | "Marram Grass Tuft" by Polyfork, https://polyfork.dev/asset/marram-grass-tuft-8c7a99, CC BY 4.0 |
+| porch-front-cottage-620c29.glb | Porch-Front Cottage | "Porch-Front Cottage" by Polyfork, https://polyfork.dev/asset/porch-front-cottage-620c29, CC BY 4.0 |
+| seafront-litter-bin-2e001f.glb | Seafront Litter Bin | "Seafront Litter Bin" by Polyfork, https://polyfork.dev/asset/seafront-litter-bin-2e001f, CC BY 4.0 |
+| beach-flag-pole-2bf334.glb | Beach Flag Pole | "Beach Flag Pole" by Polyfork, https://polyfork.dev/asset/beach-flag-pole-2bf334, CC BY 4.0 |
+| boat-shed-74c94f.glb | Boat Shed | "Boat Shed" by Polyfork, https://polyfork.dev/asset/boat-shed-74c94f, CC BY 4.0 |
+| harbour-master-s-hut-226f34.glb | Harbour Master's Hut | "Harbour Master's Hut" by Polyfork, https://polyfork.dev/asset/harbour-master-s-hut-226f34, CC BY 4.0 |

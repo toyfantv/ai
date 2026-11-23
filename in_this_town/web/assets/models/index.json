@@ -2081,6 +2081,46 @@
     "type": "builder",
     "url": ""
   },
+  "sb_bay": {
+    "author": "toyfantv",
+    "desc": "a seaside town at golden hour: a promenade of painted townhouses (Polyfork: loadPF(PF_IDS) from engine/shadowbay.js first) with a bakery, a clock wall and a noticeboard, a three-arch stone bridge over the inlet, a headland with a road, cottages and a lighthouse",
+    "kind": "set",
+    "licence": "own",
+    "made_for": "ep122",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "sb_boots": {
+    "author": "toyfantv",
+    "desc": "a pair of rubber boots",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep122",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "sb_bridge": {
+    "author": "toyfantv",
+    "desc": "a three-arch stone bridge, every stone an instance: it can crack along the deck and fall into the sea span by span",
+    "kind": "building",
+    "licence": "own",
+    "made_for": "ep122",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "sb_clock_board": {
+    "author": "toyfantv",
+    "desc": "a wall of twenty small clocks with paper name tags; one can be stopped and gets a black ribbon",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep122",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
   "school_corridor": {
     "author": "toyfantv",
     "desc": "a long abandoned school corridor with lockers, flickering ceiling tubes, loose papers and double exit doors with a green sign",

@@ -33,6 +33,7 @@ import { mallHall, polishedFloor, directoryKiosk, clawMachine, automaticDoor, we
 import { ferrisWheel, carousel, ticketBooth, parkArch, exitGate as parkExitGate, chainFence, midwayStall, parkLamp, paSpeakers as parkPaSpeakers, broom, controlLever, ticketStub, bareStrings, popcornTub, balloon as nameBalloon, teaCups, swingRide, coaster as parkCoaster, blueCreature } from './amusement.js';
 import { street as snStreet, slide as snSlide, swings as snSwings, snRoom, gameScreen as snGameScreen, bedroom as snBedroom, crib as snCrib, blanket as snBlanket, houseRoom as snHouse, cookieJar as snCookieJar, cane as snCane, controller as snController, mug as snMug, newspaper as snNewspaper, spoon as snSpoon, peaBowl as snPeaBowl, briefcase as snBriefcase, walker as snWalker, highChair as snHighChair, stroller as snStroller } from './shufflenight.js';
 import { elevatorCar, liminalHall, floorDisplay as liftDisplay, buttonPanel as liftPanel } from './elevator.js';
+import { bay as sbBay, bridge as sbBridge, clockBoard as sbClockBoard, boots as sbBoots } from './shadowbay.js';
 import { coastBus as cbBus, coastRoad as cbRoad, blanket as cbBlanket, photoPrint as cbPhoto, peanut as cbPeanut, trolleyBag as cbTrolley, lunchbox as cbLunchbox } from './coastbus.js';
 import { heroDoor as btDoor, forgetMeNot as btForgetMeNot, seaPlane as btSea, petals as btPetals, village as btVillage, paintStall as btPaintStall } from './bluetown.js';
 
@@ -626,4 +627,8 @@ export const BUILD = {
   bt_petals: (o) => put(o, btPetals(null, o)),   // petals drifting on the wind, instanced: o.count, o.box, o.centre, o.wind, o.colours; .update(t)
   bt_village: (o) => { const V = btVillage(null); V.group.V = V; return put(o, V.group); },   // a whitewashed island village on a cliff (Polyfork's Mediterranean kit: await loadPF(KIT_IDS) from engine/bluetown.js first): the square, the lane, terraces, chapel, bell tower; .V.door, .V.update(t)
   bt_paint_stall: (o) => put(o, btPaintStall()),   // a paint stall: a stepped display of 40 numbered tins in 40 greys, a striped awning, a PAINT / 40 SHADES IN STOCK sign, a fan of grey swatches (origin: the front middle on the ground, facing +z)
+  sb_bay: (o) => { const h = new THREE.Group(), B = sbBay(h); h.B = B; return put(o, h); },   // a seaside town at golden hour (Polyfork models: await loadPF(PF_IDS) from engine/shadowbay.js first): a promenade of painted townhouses with a bakery and a clock wall, a stone bridge over the inlet, a headland with a road, cottages and a lighthouse; .B (.bridge, .crack, .spray, .clocks, .boots, .update(t))
+  sb_bridge: (o) => put(o, sbBridge(new THREE.Group()).parent),   // a three-arch stone bridge along +x (x 8..120, deck top at y 0, the sea at -11), every stone an instance: .children[0].set(t, { at: (x) => time, loose: [[x, z, t]] }) cracks it and drops it into the sea
+  sb_clock_board: (o) => put(o, sbClockBoard(o.names || ['ABE', 'MAY', 'OTIS', 'PIP'])),   // a wall of twenty small clocks with paper name tags: .set(t, { index: stopTime }) (a stopped clock gets a black ribbon), .at(i)
+  sb_boots: (o) => put(o, sbBoots(o.color)),   // a pair of rubber boots, toes to +z
 };

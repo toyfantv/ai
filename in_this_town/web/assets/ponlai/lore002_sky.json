@@ -1,0 +1,28 @@
+{
+ "el_min": -23.30078125,
+ "el_max": 63.88671875,
+ "width": 12288,
+ "height": 2976,
+ "sun": [
+  0.9434303393984779,
+  0.10490104629344507,
+  -0.3145392903740539
+ ],
+ "elevation": 6.02146544565501,
+ "hour": null,
+ "vfov": 50,
+ "eye": [
+  0,
+  1.7,
+  0
+ ],
+ "island": [
+  -430,
+  0,
+  40
+ ],
+ "sea_y": -3.235,
+ "query": "review&debug&paused&dpr=1&cameraInput=off&quality=medium&weather=fair&t=12&hour=17.49",
+ "views": 18,
+ "source": "Ponlai (MIT, github.com/HuberyLL/ponlai) panorama, video-farm tools/ponlai_pano.py pano lore002_sky"
+}
