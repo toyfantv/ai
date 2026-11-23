@@ -115,3 +115,17 @@ code (engine/shadowbay.js); the episode also uses the caique, fish crate, barrel
 | beach-flag-pole-2bf334.glb | Beach Flag Pole | "Beach Flag Pole" by Polyfork, https://polyfork.dev/asset/beach-flag-pole-2bf334, CC BY 4.0 |
 | boat-shed-74c94f.glb | Boat Shed | "Boat Shed" by Polyfork, https://polyfork.dev/asset/boat-shed-74c94f, CC BY 4.0 |
 | harbour-master-s-hut-226f34.glb | Harbour Master's Hut | "Harbour Master's Hut" by Polyfork, https://polyfork.dev/asset/harbour-master-s-hut-226f34, CC BY 4.0 |
+
+## Episode 401 (RULE-001, Never Answer the Second Knock)
+
+The pier under the watch hut (engine/watchhut.js, `HUT_PF`): fetched 2026-11-22 from the public `/cdn/<id>.glb` files (no account). Same licence as above:
+free to use in a work, and the re-hosted mesh files are CC BY 4.0 with each part's credit line. The episode also uses the barrel, the wooden crate and the
+fish crate listed above, and the lobster pot stack and the lifebuoy on a post of Episode 122's section. The lantern posts' lanterns are given
+a warm emissive colour in code.
+
+| file | model | credit |
+|---|---|---|
+| pier-deck-section-7047d7.glb | Pier Deck Section | "Pier Deck Section" by Polyfork, https://polyfork.dev/asset/pier-deck-section-7047d7, CC BY 4.0 |
+| dock-lantern-post-5e58a4.glb | Dock Lantern Post | "Dock Lantern Post" by Polyfork, https://polyfork.dev/asset/dock-lantern-post-5e58a4, CC BY 4.0 |
+| mooring-post-2b83a4.glb | Mooring Post | "Mooring Post" by Polyfork, https://polyfork.dev/asset/mooring-post-2b83a4, CC BY 4.0 |
+| rope-coil-776dcc.glb | Rope Coil | "Rope Coil" by Polyfork, https://polyfork.dev/asset/rope-coil-776dcc, CC BY 4.0 |

@@ -1,0 +1,741 @@
+{
+ "id": "ep401",
+ "number": 401,
+ "title": "Never Answer the Second Knock",
+ "output": "RULE001_NeverAnswerTheSecondKnock.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Never Answer the Second Knock",
+ "tiktok_caption": "The old night guard left four rules by the door. The first knock always comes from outside. Would you have waved back?",
+ "hashtags": "#Shorts #Horror #RulesHorror #Animation #ScaryStories",
+ "thumbnail_text": "THE SECOND KNOCK",
+ "thumbnail_rec": "Over a night guard's shoulder in a small lamp-lit watch hut: the big black window is a mirror with the moonlit sea behind it, and in it his reflection has a fist raised against the inside of the glass while his own hands lie flat on the desk. Text at the top: THE SECOND KNOCK",
+ "lead_in": 0.3,
+ "tail": 2.28,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  },
+  "eli": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "liam",
+    "pitch": 1.0,
+    "tempo": 1.0,
+    "max_tempo": 1.1,
+    "min_tempo": 0.94,
+    "pace": [
+     2.0,
+     3.3
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Never answer the second knock.",
+   "tag": "[calm, low, a warning]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "NEVER ANSWER"
+    ],
+    [
+     "THE SECOND KNOCK.",
+     [
+      [
+       "SECOND KNOCK.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The old guard taped four rules by the door.",
+   "tag": "[slowly, low, deliberate]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "THE OLD GUARD"
+    ],
+    [
+     "TAPED FOUR RULES",
+     [
+      [
+       "FOUR RULES",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "BY THE DOOR."
+    ]
+   ]
+  },
+  {
+   "text": "Keep the lamp on. Always face the window.",
+   "tag": "[calm, reading a list]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "KEEP THE LAMP ON."
+    ],
+    [
+     "ALWAYS FACE"
+    ],
+    [
+     "THE WINDOW."
+    ]
+   ]
+  },
+  {
+   "text": "Don't wave at the boats.",
+   "tag": "[low, deliberate]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "DON'T WAVE"
+    ],
+    [
+     "AT THE BOATS.",
+     [
+      [
+       "BOATS.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Last night, he answered. Tonight, Eli keeps watch.",
+   "tag": "[calm, steady, low]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "LAST NIGHT,"
+    ],
+    [
+     "HE ANSWERED.",
+     [
+      [
+       "ANSWERED.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "TONIGHT,"
+    ],
+    [
+     "ELI KEEPS WATCH."
+    ]
+   ]
+  },
+  {
+   "text": "The end of a pier. Nothing out here but the sea.",
+   "tag": "[slowly, low, measured]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "THE END OF A PIER."
+    ],
+    [
+     "NOTHING OUT HERE"
+    ],
+    [
+     "BUT THE SEA."
+    ]
+   ]
+  },
+  {
+   "text": "The old guard logged one knock, every night, at two.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 2.75,
+   "captions": [
+    [
+     "THE OLD GUARD LOGGED"
+    ],
+    [
+     "ONE KNOCK,",
+     [
+      [
+       "ONE KNOCK,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "EVERY NIGHT,"
+    ],
+    [
+     "AT TWO.",
+     [
+      [
+       "TWO.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Who's out there?",
+   "tag": "[quietly, nervous, dry mouth]",
+   "voice": "eli",
+   "pause": 0.55,
+   "captions": [
+    [
+     "WHO'S OUT THERE?"
+    ]
+   ]
+  },
+  {
+   "text": "Nobody. Just planks and water. The first knock always comes from outside.",
+   "tag": "[calm, quiet]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "NOBODY."
+    ],
+    [
+     "JUST PLANKS"
+    ],
+    [
+     "AND WATER."
+    ],
+    [
+     "THE FIRST KNOCK",
+     [
+      [
+       "FIRST",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "ALWAYS COMES"
+    ],
+    [
+     "FROM OUTSIDE."
+    ]
+   ]
+  },
+  {
+   "text": "Okay. One knock. That's normal.",
+   "tag": "[relieved, breathing out, a nervous half laugh]",
+   "voice": "eli",
+   "pause": 0.4,
+   "captions": [
+    [
+     "OKAY."
+    ],
+    [
+     "ONE KNOCK."
+    ],
+    [
+     "THAT'S NORMAL."
+    ]
+   ]
+  },
+  {
+   "text": "He logged it. He faced the window, like the rules said.",
+   "tag": "[calm, quiet]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "HE LOGGED IT."
+    ],
+    [
+     "HE FACED THE WINDOW,"
+    ],
+    [
+     "LIKE THE RULES SAID."
+    ]
+   ]
+  },
+  {
+   "text": "Then he noticed his reflection. It was a beat behind.",
+   "tag": "[low, slower, uneasy]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "THEN HE NOTICED"
+    ],
+    [
+     "HIS REFLECTION."
+    ],
+    [
+     "IT WAS A BEAT",
+     [
+      [
+       "A BEAT",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "BEHIND."
+    ]
+   ]
+  },
+  {
+   "text": "Then two beats behind.",
+   "tag": "[low, quiet]",
+   "pause": 2.3,
+   "captions": [
+    [
+     "THEN TWO BEATS",
+     [
+      [
+       "TWO",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "BEHIND."
+    ]
+   ]
+  },
+  {
+   "text": "That's not my hand.",
+   "tag": "[whispers, shaken]",
+   "voice": "eli",
+   "pause": 0.5,
+   "captions": [
+    [
+     "THAT'S NOT"
+    ],
+    [
+     "MY HAND.",
+     [
+      [
+       "MY HAND.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Keep the lamp on, so you can see it.",
+   "speak": "Keep the lamp on... so you can see it.",
+   "tag": "[low, grave]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "KEEP THE LAMP ON,"
+    ],
+    [
+     "SO YOU CAN"
+    ],
+    [
+     "SEE IT.",
+     [
+      [
+       "SEE IT.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "There were never any boats out here.",
+   "tag": "[slowly, low, grave]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "THERE WERE NEVER"
+    ],
+    [
+     "ANY BOATS",
+     [
+      [
+       "BOATS",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "OUT HERE."
+    ]
+   ]
+  },
+  {
+   "text": "Last night, the old guard waved back.",
+   "tag": "[low, grave]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "LAST NIGHT,"
+    ],
+    [
+     "THE OLD GUARD"
+    ],
+    [
+     "WAVED BACK.",
+     [
+      [
+       "WAVED BACK.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The second knock comes from inside.",
+   "tag": "[slowly, very low, grave, final]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "THE SECOND KNOCK"
+    ],
+    [
+     "COMES FROM INSIDE.",
+     [
+      [
+       "INSIDE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "samples": {},
+ "sound": {
+  "key": 57,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": [
+   [
+    "0",
+    "roomtone",
+    0.05,
+    {
+     "dur": 15.056000000000001
+    }
+   ],
+   [
+    "0",
+    "hum",
+    0.012,
+    {
+     "dur": 15.056000000000001,
+     "f": 100
+    }
+   ],
+   [
+    "0",
+    "sea",
+    0.03,
+    {
+     "dur": 15.856000000000002
+    }
+   ],
+   [
+    "0",
+    "tick",
+    0.016,
+    {
+     "dur": 15.056000000000001,
+     "rate": 1.0
+    }
+   ],
+   [
+    "18.953",
+    "roomtone",
+    0.05,
+    {
+     "dur": 39.554
+    }
+   ],
+   [
+    "18.953",
+    "hum",
+    0.012,
+    {
+     "dur": 39.554,
+     "f": 100
+    }
+   ],
+   [
+    "18.953",
+    "sea",
+    0.03,
+    {
+     "dur": 40.354
+    }
+   ],
+   [
+    "18.953",
+    "tick",
+    0.016,
+    {
+     "dur": 39.554,
+     "rate": 1.0
+    }
+   ],
+   [
+    "58.107",
+    "sea",
+    0.014,
+    {
+     "dur": 3.309000000000002
+    }
+   ],
+   [
+    "0.1",
+    "paper",
+    0.035,
+    {
+     "dur": 0.7
+    }
+   ],
+   [
+    "7.004",
+    "flick",
+    0.02,
+    {
+     "dur": 0.08
+    }
+   ],
+   [
+    "12.117",
+    "scrape",
+    0.012,
+    {
+     "dur": 0.25
+    }
+   ],
+   [
+    "12.967",
+    "scratch",
+    0.02,
+    {
+     "dur": 1.7089999999999996,
+     "rate": 7
+    }
+   ],
+   [
+    "19.453",
+    "scratch",
+    0.02,
+    {
+     "dur": 3.125,
+     "rate": 7
+    }
+   ],
+   [
+    "14.756",
+    "sea",
+    0.1,
+    {
+     "dur": 4.997
+    }
+   ],
+   [
+    "14.756",
+    "wind",
+    0.05,
+    {
+     "dur": 4.797
+    }
+   ],
+   [
+    "16.356",
+    "chime",
+    0.012,
+    {
+     "note": 69
+    }
+   ],
+   [
+    "22.878",
+    "clunk",
+    0.03
+   ],
+   [
+    "22.898",
+    "flick",
+    0.03,
+    {
+     "dur": 0.06
+    }
+   ],
+   [
+    "23.378",
+    "knock",
+    0.3,
+    {
+     "pan": 0.2
+    }
+   ],
+   [
+    "23.408",
+    "flick",
+    0.025,
+    {
+     "dur": 0.05,
+     "pan": 0.2
+    }
+   ],
+   [
+    "24.038",
+    "knock",
+    0.3,
+    {
+     "pan": 0.2
+    }
+   ],
+   [
+    "24.068",
+    "flick",
+    0.025,
+    {
+     "dur": 0.05,
+     "pan": 0.2
+    }
+   ],
+   [
+    "24.698",
+    "knock",
+    0.3,
+    {
+     "pan": 0.2
+    }
+   ],
+   [
+    "24.728",
+    "flick",
+    0.025,
+    {
+     "dur": 0.05,
+     "pan": 0.2
+    }
+   ],
+   [
+    "24.778",
+    "creak",
+    0.035,
+    {
+     "dur": 0.6
+    }
+   ],
+   [
+    "24.878",
+    "footsteps",
+    0.03,
+    {
+     "dur": 0.5,
+     "rate": 3.2
+    }
+   ],
+   [
+    "26.6",
+    "lockturn",
+    0.06
+   ],
+   [
+    "26.85",
+    "creak",
+    0.06,
+    {
+     "dur": 1.0
+    }
+   ],
+   [
+    "27.05",
+    "sea",
+    0.085,
+    {
+     "dur": 5.094999999999999
+    }
+   ],
+   [
+    "27.05",
+    "wind",
+    0.04,
+    {
+     "dur": 4.894999999999999
+    }
+   ],
+   [
+    "31.865",
+    "clunk",
+    0.075
+   ],
+   [
+    "31.885",
+    "knock",
+    0.05
+   ],
+   [
+    "34.786",
+    "creak",
+    0.03,
+    {
+     "dur": 0.5
+    }
+   ],
+   [
+    "35.156",
+    "scratch",
+    0.02,
+    {
+     "dur": 1.2999999999999972,
+     "rate": 7
+    }
+   ],
+   [
+    "36.856",
+    "scrape",
+    0.01,
+    {
+     "dur": 0.2
+    }
+   ],
+   [
+    "49.894",
+    "chainslide",
+    0.012
+   ],
+   [
+    "61.236",
+    "knock",
+    0.34
+   ],
+   [
+    "61.896",
+    "knock",
+    0.34
+   ],
+   [
+    "62.556",
+    "knock",
+    0.34
+   ]
+  ]
+ },
+ "fps": 60
+}

@@ -36,6 +36,7 @@ import { elevatorCar, liminalHall, floorDisplay as liftDisplay, buttonPanel as l
 import { bay as sbBay, bridge as sbBridge, clockBoard as sbClockBoard, boots as sbBoots } from './shadowbay.js';
 import { coastBus as cbBus, coastRoad as cbRoad, blanket as cbBlanket, photoPrint as cbPhoto, peanut as cbPeanut, trolleyBag as cbTrolley, lunchbox as cbLunchbox } from './coastbus.js';
 import { heroDoor as btDoor, forgetMeNot as btForgetMeNot, seaPlane as btSea, petals as btPetals, village as btVillage, paintStall as btPaintStall } from './bluetown.js';
+import { watchHut as whHut, logbook as whLogbook, deskLamp as whLamp, stool as whStool, wallClock as whClock, torch as whTorch } from './watchhut.js';
 
 // ---------- Episode 17 ----------
 // The black package: four walls that fold out (open(angle)), a lid, a RETURN ADDRESS label.
@@ -631,4 +632,10 @@ export const BUILD = {
   sb_bridge: (o) => put(o, sbBridge(new THREE.Group()).parent),   // a three-arch stone bridge along +x (x 8..120, deck top at y 0, the sea at -11), every stone an instance: .children[0].set(t, { at: (x) => time, loose: [[x, z, t]] }) cracks it and drops it into the sea
   sb_clock_board: (o) => put(o, sbClockBoard(o.names || ['ABE', 'MAY', 'OTIS', 'PIP'])),   // a wall of twenty small clocks with paper name tags: .set(t, { index: stopTime }) (a stopped clock gets a black ribbon), .at(i)
   sb_boots: (o) => put(o, sbBoots(o.color)),   // a pair of rubber boots, toes to +z
+  wh_hut: (o) => put(o, whHut(o)),   // a harbour watch hut at the end of a pier (await loadPF(HUT_PF) from engine/watchhut.js first): one board-lined room built to o.deskY / o.seatY / o.footY, a three-light sea window, .door (.open .jolt .latch .handle), .note, .clock, .lamp, .book, .stool, .outside (pier head, pier, rail, lanterns)
+  wh_logbook: (o) => put(o, whLogbook()),   // a top-bound watch log lying open: the old guard's rows, a leaf that turns up and over (.turn(k)), tonight's page (.entry(n))
+  wh_lamp: (o) => put(o, whLamp()),   // a brass desk lamp with a green glass shade and a bead pull chain: .setOn(k), .swing(a), .chainTip(), .bulb()
+  wh_stool: (o) => put(o, whStool(o.seatY, o.footY)),   // a tall watch stool with a foot ring and a low back, built to a seat and a foot height
+  wh_clock: (o) => put(o, whClock()),   // a round wall clock, numbered: .set(hours, minute)
+  wh_torch: (o) => put(o, whTorch()),   // a hand torch pointing along -z with its spot light: .setOn(k, intensity), .tip()
 };

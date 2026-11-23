@@ -3061,6 +3061,66 @@
     "type": "builder",
     "url": ""
   },
+  "wh_clock": {
+    "author": "toyfantv",
+    "desc": "a round wall clock with numbers; the hands are set by hour and minute",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep401",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "wh_hut": {
+    "author": "toyfantv",
+    "desc": "a harbour watch hut at the end of a pier: one board-lined room built to the avatar (desk, sill, stool), a three-light sea window, a door that opens out, the rules note, a clock, a green-shaded lamp, a top-bound log; outside, the pier head and pier from Polyfork parts (loadPF(HUT_PF) first)",
+    "kind": "building",
+    "licence": "own",
+    "made_for": "ep401",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "wh_lamp": {
+    "author": "toyfantv",
+    "desc": "a brass desk lamp with a green glass shade and a bead pull chain",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep401",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "wh_logbook": {
+    "author": "toyfantv",
+    "desc": "a top-bound watch log lying open: rows of the same entry, a leaf that turns up and over, tonight's page",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep401",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "wh_stool": {
+    "author": "toyfantv",
+    "desc": "a tall watch stool with a foot ring and a low back, built to a seat and a foot height",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep401",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
+  "wh_torch": {
+    "author": "toyfantv",
+    "desc": "a hand torch with its spot light",
+    "kind": "prop",
+    "licence": "own",
+    "made_for": "ep401",
+    "source": "this renderer",
+    "type": "builder",
+    "url": ""
+  },
   "white_greatsword": {
     "author": "toyfantv",
     "desc": "a glowing white greatsword",
