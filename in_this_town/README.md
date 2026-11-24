@@ -820,3 +820,19 @@ Lessons: in this director `aimArm(c, 0, ...)` is the avatar's LEFT arm because e
 ## GHOST-001 notes (The Woman With No Face, episode 601)
 
 Ghost Stories Around the World 01 (Japan, the Noppera-bō), 28 s. Kagenomori, a small suburban station at 23:58 built in code (`web/engine/nopperastation.js`: `station()` platform, track, canopy tubes with one flickering, the name board, departure LED, the posters (the song covers and the TOY FAN TV card), the lit station office with its ticket window; `streets()` Polyfork machiya / shophouse rows and utility poles behind; `commuterTrain()` stainless cars with a green band, the cab lights; `trainX()` a braking stop as a pure function of t). Director `web/episodes/ep601.js` (`?dbgcam=x,y,z,lx,ly,lz,fov`, `?refl=` the mirror gain). The faceless have no face sheet at all (the head's plain skin); Ren's face sheet is redrawn by `fadeFace()` with eyes, brows and mouth at their own opacity (`altiLayers` / `altiImage` / `altiIndex`, exported from `altiface.js` for it). The train window is `nightGlass` (ep401): the set is posed as the reflection first (his reflection loses its eyes first, the woman stands behind him only there), the train itself hidden from the mirror pass (the mirror camera sits inside or behind the car). The attendant's cap meshes leave his head and follow a matrix (head, hand, desk); grey hair is boxes under it. Avatars `farm_ep601_*` are recoloured copies (`tools/ep601/avatars.py`). Sound `tools/ep601_sound.py` with samples from `tools/ep601/make_samples.py` (crossing bell, brakes, rail clacks, the Lyria score from video-farm `assets/music/ghost01_noppera_score.mp3`); everything stops 0.45 s before "You found it.". `tools/ep601/prep.sh` then `render_guarded.py ep601` then `tools/ep601/finish.sh`. Sky: `web/assets/ponlai/ghost01_sky.jpg` (`ponlai.py still ghost01_sky --preset midnight --weather fair --turn 204 --pitch 24 --fov 60`), four plates round the horizon.
+
+## GHOST-002 notes (The Crying Woman, episode 602)
+
+Ghost Stories Around the World, video 2 (Mexico): a fictional adaptation of La Llorona, 42 s, 9:16. Director
+`web/episodes/ep602.js`, sets `web/engine/cryingriver.js` (a river heightfield with shader water, the adobe house interior, a
+planar mirror shared by the river and a spreading puddle, a hair curtain and a knitted shawl, a phone with a live video feed).
+Build: `bash tools/ep602/prep.sh` (spec, TTS, captions, `tools/ep602/voicefx.py`, events, `tools/ep602_sound.py`, mix), then
+`STUDIO_OWNER=ghost-02 python tools/render_guarded.py ep602`, then `bash tools/ep602/finish.sh`.
+- The ghost's lines are Sofia's own takes: line 12 is the byte-identical cached take of line 4. voicefx.py places them (across
+  the water, through glass, behind the door) and points the timeline at the copies; audio2.py adds an fx it doesn't know as it is.
+- The puddle: the woman stands before the door only in the mirror pass (`planeMirror.render(..., hide, show)`), so the
+  reflection shows a figure where nobody stands. A low camera makes her legs fill the puddle; a high one (4.6 up, 54 fov)
+  shows the whole upside-down figure.
+- A Roblox avatar's hair accessory hides by its texture's src (`acc_` in the file name: the meshes carry no names).
+- Shawl: no flat board over the shoulders (it read as a collar over the face).
+- Score: Lyria (`assets/music/ghost602/score_a.mp3` in video-farm), a `sample` cue cut to end 3 s before the video.

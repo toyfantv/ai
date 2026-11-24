@@ -1,0 +1,710 @@
+{
+ "id": "ep602",
+ "number": 602,
+ "title": "The Crying Woman",
+ "output": "GHOST02_TheCryingWoman.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Never Follow the Crying Woman",
+ "tiktok_caption": "She sounded exactly like my little sister. Would you investigate if you heard someone you loved crying?",
+ "hashtags": "#Shorts #Horror #GhostStory #LaLlorona #Folklore #Animation #ScaryStories",
+ "thumbnail_text": "SHE KNEW MY SISTER'S VOICE",
+ "thumbnail_rec": "A white-dressed woman standing on a moonlit river, her long dark hair over her face, a boy with a flashlight on the bank.",
+ "lead_in": 0.3,
+ "tail": 0.32,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  },
+  "sofia": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "jessica",
+    "pitch": 1.3,
+    "tempo": 1.0,
+    "max_tempo": 1.1,
+    "min_tempo": 0.9,
+    "pace": [
+     1.6,
+     3.4
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  },
+  "mateo": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "liam",
+    "pitch": 1.04,
+    "tempo": 1.0,
+    "max_tempo": 1.12,
+    "min_tempo": 0.94,
+    "pace": [
+     2.2,
+     3.4
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  },
+  "llorona": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "laura",
+    "pitch": 0.92,
+    "tempo": 0.95
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  },
+  "grandma": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "matilda",
+    "pitch": 0.9,
+    "tempo": 0.94,
+    "max_tempo": 1.05,
+    "min_tempo": 0.88,
+    "pace": [
+     1.9,
+     3.0
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Mateo... please come help me.",
+   "tag": "[a frightened little girl, tearful, pleading]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "MATEO...",
+     [
+      [
+       "MATEO...",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "PLEASE"
+    ],
+    [
+     "COME HELP"
+    ],
+    [
+     "ME."
+    ]
+   ],
+   "voice": "sofia",
+   "fx": "river"
+  },
+  {
+   "text": "She sounded exactly like my little sister.",
+   "tag": "[low, uneasy, restrained]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "SHE SOUNDED"
+    ],
+    [
+     "EXACTLY",
+     [
+      [
+       "EXACTLY",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "LIKE MY"
+    ],
+    [
+     "LITTLE SISTER."
+    ]
+   ]
+  },
+  {
+   "text": "Never follow crying near the river, mijo.",
+   "tag": "[gentle but serious, a quiet warning]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "NEVER FOLLOW"
+    ],
+    [
+     "CRYING",
+     [
+      [
+       "CRYING",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "NEAR THE"
+    ],
+    [
+     "RIVER, MIJO."
+    ]
+   ],
+   "voice": "grandma"
+  },
+  {
+   "text": "Grandma always warned us about the woman.",
+   "tag": "[low, restrained]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "GRANDMA"
+    ],
+    [
+     "ALWAYS WARNED"
+    ],
+    [
+     "US ABOUT"
+    ],
+    [
+     "THE WOMAN.",
+     [
+      [
+       "THE WOMAN.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Mateo... I'm scared.",
+   "tag": "[a frightened little girl, tearful, pleading]",
+   "pause": 0.9,
+   "captions": [
+    [
+     "MATEO..."
+    ],
+    [
+     "I'M SCARED.",
+     [
+      [
+       "I'M SCARED.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "voice": "sofia",
+   "fx": "outside"
+  },
+  {
+   "text": "I didn't even check her bedroom.",
+   "tag": "[low, regretful]",
+   "pause": 0.7,
+   "captions": [
+    [
+     "I DIDN'T"
+    ],
+    [
+     "EVEN CHECK"
+    ],
+    [
+     "HER BEDROOM.",
+     [
+      [
+       "BEDROOM.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Someone was standing beyond the riverbank.",
+   "tag": "[slowly, low, uneasy]",
+   "pause": 0.8,
+   "captions": [
+    [
+     "SOMEONE",
+     [
+      [
+       "SOMEONE",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "WAS STANDING"
+    ],
+    [
+     "BEYOND THE"
+    ],
+    [
+     "RIVERBANK."
+    ]
+   ]
+  },
+  {
+   "text": "Come closer. I can't get out.",
+   "tag": "[a frightened little girl, tearful, pleading]",
+   "pause": 1.7,
+   "captions": [
+    [
+     "COME"
+    ],
+    [
+     "CLOSER.",
+     [
+      [
+       "CLOSER.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "I CAN'T"
+    ],
+    [
+     "GET OUT."
+    ]
+   ],
+   "voice": "sofia",
+   "fx": "mimicriver"
+  },
+  {
+   "text": "Where are you? Grandma's looking everywhere.",
+   "tag": "[a little girl on the phone, worried, whispering fast]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "WHERE",
+     [
+      [
+       "WHERE",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "ARE YOU?"
+    ],
+    [
+     "GRANDMA'S"
+    ],
+    [
+     "LOOKING"
+    ],
+    [
+     "EVERYWHERE.",
+     [
+      [
+       "WHERE",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "voice": "sofia",
+   "fx": "phone"
+  },
+  {
+   "text": "My sister had never left the house.",
+   "tag": "[slowly, low, chilling]",
+   "pause": 2.7,
+   "captions": [
+    [
+     "MY SISTER"
+    ],
+    [
+     "HAD NEVER",
+     [
+      [
+       "NEVER",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "LEFT"
+    ],
+    [
+     "THE HOUSE."
+    ]
+   ]
+  },
+  {
+   "text": "I think she followed me home.",
+   "tag": "[out of breath, scared, whispering]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "I THINK"
+    ],
+    [
+     "SHE FOLLOWED",
+     [
+      [
+       "FOLLOWED",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "ME HOME."
+    ]
+   ],
+   "voice": "mateo"
+  },
+  {
+   "text": "Your sister is sleeping in my room.",
+   "tag": "[quiet, very serious, slowly]",
+   "pause": 2.0,
+   "captions": [
+    [
+     "YOUR SISTER"
+    ],
+    [
+     "IS SLEEPING"
+    ],
+    [
+     "IN MY ROOM.",
+     [
+      [
+       "MY ROOM.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "voice": "grandma"
+  },
+  {
+   "text": "Mateo... I'm scared.",
+   "tag": "[a frightened little girl, tearful, pleading]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "MATEO..."
+    ],
+    [
+     "I'M SCARED.",
+     [
+      [
+       "I'M SCARED.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "voice": "sofia",
+   "fx": "door"
+  }
+ ],
+ "samples": {
+  "sob": {
+   "text": "Hhh... hhh... mm... hhh...",
+   "voice": "llorona",
+   "tag": "[crying softly, quiet sobbing, far away]"
+  }
+ },
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": [
+   [
+    "0",
+    "sample",
+    0.5,
+    {
+     "name": "music",
+     "rev": 0.1,
+     "wet": 0.0
+    }
+   ],
+   [
+    "0",
+    "sample",
+    0.05,
+    {
+     "name": "crickets",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 6.077999999999999
+    }
+   ],
+   [
+    "0",
+    "sample",
+    0.09,
+    {
+     "name": "river",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 6.077999999999999
+    }
+   ],
+   [
+    "0",
+    "wind",
+    0.025,
+    {
+     "dur": 6.077999999999999
+    }
+   ],
+   [
+    "16.194",
+    "sample",
+    0.05,
+    {
+     "name": "crickets",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 14.485
+    }
+   ],
+   [
+    "16.194",
+    "sample",
+    0.07,
+    {
+     "name": "river",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 14.485
+    }
+   ],
+   [
+    "16.194",
+    "wind",
+    0.025,
+    {
+     "dur": 14.485
+    }
+   ],
+   [
+    "30.479",
+    "sample",
+    0.035,
+    {
+     "name": "crickets",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 1.5999999999999992
+    }
+   ],
+   [
+    "6.078",
+    "roomtone",
+    0.04,
+    {
+     "dur": 10.165999999999999
+    }
+   ],
+   [
+    "5.978",
+    "curtain",
+    0.06,
+    {
+     "dur": 1.1
+    }
+   ],
+   [
+    "10.356",
+    "flick",
+    0.04,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "11.587",
+    "sample",
+    0.02,
+    {
+     "name": "crickets",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 4.606999999999998
+    }
+   ],
+   [
+    "12.637",
+    "creak",
+    0.03,
+    {
+     "dur": 0.7
+    }
+   ],
+   [
+    "15.894",
+    "flick",
+    0.06,
+    {
+     "dur": 0.06
+    }
+   ],
+   [
+    "15.904",
+    "clunk",
+    0.025
+   ],
+   [
+    "16.194",
+    "run",
+    0.05,
+    {
+     "dur": 1.6929999999999985
+    }
+   ],
+   [
+    "18.737",
+    "drone",
+    0.05,
+    {
+     "dur": 5.431000000000001,
+     "f": 49
+    }
+   ],
+   [
+    "20.635",
+    "riser",
+    0.02,
+    {
+     "dur": 1.6
+    }
+   ],
+   [
+    "23.868",
+    "phonebuzz",
+    0.06,
+    {
+     "dur": 0.4
+    }
+   ],
+   [
+    "24.418",
+    "phonebuzz",
+    0.06,
+    {
+     "dur": 0.4
+    }
+   ],
+   [
+    "24.968",
+    "phonebuzz",
+    0.06,
+    {
+     "dur": 0.4
+    }
+   ],
+   [
+    "24.818",
+    "flick",
+    0.02,
+    {
+     "dur": 0.05
+    }
+   ],
+   [
+    "27.503",
+    "scarehit",
+    0.05,
+    {
+     "dur": 2.4
+    }
+   ],
+   [
+    "27.903",
+    "heartbeat",
+    0.05,
+    {
+     "dur": 2.6759999999999984,
+     "bpm": 118
+    }
+   ],
+   [
+    "30.279",
+    "run",
+    0.07,
+    {
+     "dur": 1.7999999999999994
+    }
+   ],
+   [
+    "30.779",
+    "sample",
+    0.05,
+    {
+     "name": "sob",
+     "rev": 2.2,
+     "wet": 0.5
+    }
+   ],
+   [
+    "31.929",
+    "doorboom",
+    0.05
+   ],
+   [
+    "32.279",
+    "lockturn",
+    0.08
+   ],
+   [
+    "31.979",
+    "roomtone",
+    0.04,
+    {
+     "dur": 10.189
+    }
+   ],
+   [
+    "37.34",
+    "drone",
+    0.04,
+    {
+     "dur": 4.8279999999999985,
+     "f": 41
+    }
+   ],
+   [
+    "37.64",
+    "sample",
+    0.05,
+    {
+     "name": "drip",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 4.527999999999999
+    }
+   ],
+   [
+    "37.84",
+    "water",
+    0.012,
+    {
+     "dur": 4.527999999999999
+    }
+   ]
+  ]
+ },
+ "fps": 60
+}

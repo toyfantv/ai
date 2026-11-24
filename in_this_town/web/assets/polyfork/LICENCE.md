@@ -133,3 +133,22 @@ a warm emissive colour in code.
 | two-storey-shophouse-183790.glb | Two-Storey Shophouse | "Two-Storey Shophouse" by Polyfork, https://polyfork.dev/asset/two-storey-shophouse-183790, CC BY 4.0 |
 | wide-shophouse-089f20.glb | Wide Shophouse | "Wide Shophouse" by Polyfork, https://polyfork.dev/asset/wide-shophouse-089f20, CC BY 4.0 |
 | utility-pole-574130.glb | Utility Pole | "Utility Pole" by Polyfork, https://polyfork.dev/asset/utility-pole-574130, CC BY 4.0 |
+
+## Episode 602 (GHOST-02 The Crying Woman)
+
+The river, the willows, the reeds and the farmhouse up the path (web/engine/cryingriver.js). Prickly pear, marram grass, olive
+tree and flowering agave are listed above.
+
+| file | model | credit |
+|---|---|---|
+| weeping-willow-55e38c.glb | Weeping Willow | "Weeping Willow" by Polyfork, https://polyfork.dev/asset/weeping-willow-55e38c, CC BY 4.0 |
+| adobe-colonial-farmhouse-cf13d8.glb | Adobe Colonial Farmhouse | "Adobe Colonial Farmhouse" by Polyfork, https://polyfork.dev/asset/adobe-colonial-farmhouse-cf13d8, CC BY 4.0 |
+| adobe-tapia-wall-run-074dd5.glb | Adobe Tapia Wall Run | "Adobe Tapia Wall Run" by Polyfork, https://polyfork.dev/asset/adobe-tapia-wall-run-074dd5, CC BY 4.0 |
+| river-reed-cluster-cba87e.glb | River Reed Cluster | "River Reed Cluster" by Polyfork, https://polyfork.dev/asset/river-reed-cluster-cba87e, CC BY 4.0 |
+| cattail-reed-6abbb3.glb | Cattail Reed | "Cattail Reed" by Polyfork, https://polyfork.dev/asset/cattail-reed-6abbb3, CC BY 4.0 |
+| river-stone-cluster-0b55bc.glb | River Stone Cluster | "River Stone Cluster" by Polyfork, https://polyfork.dev/asset/river-stone-cluster-0b55bc, CC BY 4.0 |
+| reed-bed-bbbefb.glb | Reed Bed | "Reed Bed" by Polyfork, https://polyfork.dev/asset/reed-bed-bbbefb, CC BY 4.0 |
+| agave-faf53a.glb | Agave | "Agave" by Polyfork, https://polyfork.dev/asset/agave-faf53a, CC BY 4.0 |
+| clay-storage-pot-626452.glb | Clay Storage Pot | "Clay Storage Pot" by Polyfork, https://polyfork.dev/asset/clay-storage-pot-626452, CC BY 4.0 |
+| cempas-chil-pot-04c481.glb | Cempasúchil Pot | "Cempasúchil Pot" by Polyfork, https://polyfork.dev/asset/cempas-chil-pot-04c481, CC BY 4.0 |
+| mulberry-tree-032f4e.glb | Mulberry Tree | "Mulberry Tree" by Polyfork, https://polyfork.dev/asset/mulberry-tree-032f4e, CC BY 4.0 |
