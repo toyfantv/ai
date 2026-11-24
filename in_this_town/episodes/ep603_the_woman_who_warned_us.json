@@ -1,0 +1,649 @@
+{
+ "id": "ep603",
+ "number": 603,
+ "title": "The Woman Who Warned Us",
+ "output": "GHOST03_TheWomanWhoWarnedUs.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The Woman Who Warned Us",
+ "tiktok_caption": "Every Irish kid knows: when the banshee cries, someone is going to die. Would you fear the banshee or trust her? (A fictional take on the Irish legend.)",
+ "hashtags": "#Shorts #Horror #Banshee #IrishFolklore #GhostStories #Animation",
+ "thumbnail_text": "SHE WARNED US",
+ "thumbnail_rec": "A rain-soaked country lane at night: a family hatchback's headlights on a huge oak lying across the road, a boy and his father beside the car, and a pale translucent silver-haired woman in a grey cloak in the rain behind them. Text at the top: SHE WARNED US",
+ "lead_in": 0.3,
+ "tail": 1.7,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  },
+  "finn": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "liam",
+    "pitch": 1.03,
+    "tempo": 1.0,
+    "max_tempo": 1.12,
+    "min_tempo": 0.94,
+    "pace": [
+     2.2,
+     3.4
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  },
+  "dad": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "brian",
+    "pitch": 0.97,
+    "tempo": 1.0,
+    "max_tempo": 1.1,
+    "min_tempo": 0.94,
+    "pace": [
+     2.0,
+     3.3
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "When she screams, someone is going to die.",
+   "tag": "[low, grave, a warning]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "WHEN SHE"
+    ],
+    [
+     "SCREAMS,"
+    ],
+    [
+     "SOMEONE"
+    ],
+    [
+     "IS GOING"
+    ],
+    [
+     "TO DIE.",
+     [
+      [
+       "DIE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "My father told me never to listen.",
+   "tag": "[quiet, serious]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "MY FATHER"
+    ],
+    [
+     "TOLD ME"
+    ],
+    [
+     "NEVER",
+     [
+      [
+       "NEVER",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "TO LISTEN."
+    ]
+   ],
+   "speak": "My father... told me never to listen."
+  },
+  {
+   "text": "It's just the wind. Go to sleep.",
+   "tag": "[tired, firm, dismissive]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "IT'S JUST"
+    ],
+    [
+     "THE WIND.",
+     [
+      [
+       "WIND.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "GO TO"
+    ],
+    [
+     "SLEEP."
+    ]
+   ],
+   "voice": "dad"
+  },
+  {
+   "text": "But tonight, she wouldn't leave our house.",
+   "tag": "[low, uneasy]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "BUT"
+    ],
+    [
+     "TONIGHT,"
+    ],
+    [
+     "SHE"
+    ],
+    [
+     "WOULDN'T LEAVE",
+     [
+      [
+       "WOULDN'T LEAVE",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "OUR HOUSE."
+    ]
+   ],
+   "speak": "But tonight... she wouldn't leave our house."
+  },
+  {
+   "text": "She followed Dad all the way outside.",
+   "tag": "[low, tense]",
+   "pause": 2.5,
+   "captions": [
+    [
+     "SHE FOLLOWED"
+    ],
+    [
+     "DAD",
+     [
+      [
+       "DAD",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "ALL"
+    ],
+    [
+     "THE WAY"
+    ],
+    [
+     "OUTSIDE.",
+     [
+      [
+       "OUTSIDE.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Dad, please don't drive tonight.",
+   "tag": "[desperate, pleading, out of breath]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "DAD,",
+     [
+      [
+       "DAD",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "PLEASE"
+    ],
+    [
+     "DON'T DRIVE",
+     [
+      [
+       "DON'T DRIVE",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "TONIGHT."
+    ]
+   ],
+   "voice": "finn"
+  },
+  {
+   "text": "What has gotten into you?",
+   "tag": "[frustrated, raised voice]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "WHAT HAS"
+    ],
+    [
+     "GOTTEN",
+     [
+      [
+       "GOTTEN",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "INTO YOU?"
+    ]
+   ],
+   "voice": "dad"
+  },
+  {
+   "text": "Then we heard something beyond the hill.",
+   "tag": "[slowly, hushed]",
+   "pause": 3.1,
+   "captions": [
+    [
+     "THEN"
+    ],
+    [
+     "WE HEARD"
+    ],
+    [
+     "SOMETHING"
+    ],
+    [
+     "BEYOND"
+    ],
+    [
+     "THE HILL.",
+     [
+      [
+       "HILL.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Then... we heard something, beyond the hill."
+  },
+  {
+   "text": "We would have been right underneath it.",
+   "tag": "[quiet, shaken]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "WE WOULD"
+    ],
+    [
+     "HAVE BEEN"
+    ],
+    [
+     "RIGHT"
+    ],
+    [
+     "UNDERNEATH IT.",
+     [
+      [
+       "UNDERNEATH IT.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "speak": "We would have been... right underneath it."
+  },
+  {
+   "text": "She wasn't trying to hurt us.",
+   "tag": "[slowly, soft, realising]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "SHE WASN'T"
+    ],
+    [
+     "TRYING"
+    ],
+    [
+     "TO HURT US.",
+     [
+      [
+       "HURT US.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "She wasn't trying... to hurt us."
+  },
+  {
+   "text": "She was trying to warn us.",
+   "tag": "[slowly, soft, moved]",
+   "pause": 2.3,
+   "captions": [
+    [
+     "SHE WAS"
+    ],
+    [
+     "TRYING"
+    ],
+    [
+     "TO WARN US.",
+     [
+      [
+       "WARN US.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "She was trying... to warn us."
+  },
+  {
+   "text": "Then she went to the next house.",
+   "tag": "[very slowly, low, final]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "THEN SHE"
+    ],
+    [
+     "WENT"
+    ],
+    [
+     "TO THE"
+    ],
+    [
+     "NEXT HOUSE.",
+     [
+      [
+       "NEXT HOUSE.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Then... she went to the next house."
+  }
+ ],
+ "samples": {},
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": [
+   [
+    "0",
+    "rain",
+    0.07,
+    {
+     "dur": 45.203
+    }
+   ],
+   [
+    "0",
+    "wind",
+    0.04,
+    {
+     "dur": 45.203
+    }
+   ],
+   [
+    "1.3",
+    "thunder",
+    0.16,
+    {
+     "seed": 4
+    }
+   ],
+   [
+    "3.55",
+    "thunder",
+    0.06,
+    {
+     "seed": 7
+    }
+   ],
+   [
+    "23.913",
+    "thunder",
+    0.18,
+    {
+     "seed": 5
+    }
+   ],
+   [
+    "35.981",
+    "thunder",
+    0.05,
+    {
+     "seed": 9
+    }
+   ],
+   [
+    "0",
+    "sample",
+    0.1,
+    {
+     "name": "score",
+     "rev": 0.6,
+     "wet": 0.05
+    }
+   ],
+   [
+    "0",
+    "sample",
+    0.2,
+    {
+     "name": "lament1",
+     "rev": 2.4,
+     "wet": 0.3
+    }
+   ],
+   [
+    "15.084",
+    "sample",
+    0.4,
+    {
+     "name": "lament2",
+     "rev": 2.4,
+     "wet": 0.3
+    }
+   ],
+   [
+    "38.492",
+    "sample",
+    0.2,
+    {
+     "name": "lament3",
+     "rev": 3.6,
+     "wet": 0.55
+    }
+   ],
+   [
+    "4.425",
+    "curtain",
+    0.06,
+    {
+     "dur": 1.3
+    }
+   ],
+   [
+    "7.804",
+    "chainslide",
+    0.035
+   ],
+   [
+    "9.314",
+    "creak",
+    0.045,
+    {
+     "dur": 0.8
+    }
+   ],
+   [
+    "10.214",
+    "clunk",
+    0.06
+   ],
+   [
+    "9.614",
+    "footsteps",
+    0.03,
+    {
+     "dur": 5.119999999999998,
+     "rate": 2.4
+    }
+   ],
+   [
+    "14.784",
+    "clunk",
+    0.09
+   ],
+   [
+    "14.904",
+    "chug",
+    0.05,
+    {
+     "dur": 0.5,
+     "rate": 9.0
+    }
+   ],
+   [
+    "15.254",
+    "rumble",
+    0.05,
+    {
+     "dur": 28.949000000000005
+    }
+   ],
+   [
+    "15.354",
+    "chug",
+    0.03,
+    {
+     "dur": 27.949000000000005,
+     "rate": 4.0
+    }
+   ],
+   [
+    "14.634",
+    "creak",
+    0.035,
+    {
+     "dur": 0.6
+    }
+   ],
+   [
+    "14.834",
+    "run",
+    0.045,
+    {
+     "dur": 2.7499999999999982
+    }
+   ],
+   [
+    "19.479",
+    "clunk",
+    0.08
+   ],
+   [
+    "23.863",
+    "creak",
+    0.07,
+    {
+     "dur": 2.2
+    }
+   ],
+   [
+    "25.222",
+    "creak",
+    0.09,
+    {
+     "dur": 1.0
+    }
+   ],
+   [
+    "26.122",
+    "crackopen",
+    0.2
+   ],
+   [
+    "26.142",
+    "rockbreak",
+    0.08,
+    {
+     "seed": 6
+    }
+   ],
+   [
+    "27.022",
+    "whoosh",
+    0.08,
+    {
+     "dur": 1.2750000000000257
+    }
+   ],
+   [
+    "28.197",
+    "impact",
+    0.34
+   ],
+   [
+    "28.217",
+    "wallcrash",
+    0.14
+   ],
+   [
+    "28.247",
+    "rockbreak",
+    0.1,
+    {
+     "seed": 8
+    }
+   ],
+   [
+    "28.302",
+    "footsteps",
+    0.025,
+    {
+     "dur": 1.6,
+     "rate": 2.2
+    }
+   ],
+   [
+    "34.681",
+    "shimmer",
+    0.035,
+    {
+     "dur": 2.6
+    }
+   ]
+  ]
+ },
+ "fps": 60
+}
