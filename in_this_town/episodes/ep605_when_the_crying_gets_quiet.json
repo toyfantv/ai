@@ -1,0 +1,710 @@
+{
+ "id": "ep605",
+ "number": 605,
+ "title": "When the Crying Gets Quiet",
+ "output": "GHOST05_WhenTheCryingGetsQuiet.mp4",
+ "tts": "openrouter",
+ "youtube_title": "When the Crying Gets Quiet",
+ "tiktok_caption": "The quieter she cries, the closer she is. Would you run toward the sound or away from it?",
+ "hashtags": "#Shorts #Horror #GhostStories #Pontianak #Malaysia #Folklore #Animation",
+ "thumbnail_text": "SHE STOPPED CRYING",
+ "thumbnail_rec": "Two boys with flashlights on a dark banana-lined road; above them a woman in white hangs upside down, long black hair falling to their shoulders.",
+ "lead_in": 0.3,
+ "tail": 0.9,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  },
+  "amir": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "liam",
+    "pitch": 1.03,
+    "tempo": 1.0,
+    "max_tempo": 1.1,
+    "min_tempo": 0.94,
+    "pace": [
+     2.0,
+     3.3
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  },
+  "daniel": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "will",
+    "pitch": 1.0,
+    "tempo": 1.0,
+    "max_tempo": 1.1,
+    "min_tempo": 0.94,
+    "pace": [
+     2.0,
+     3.4
+    ]
+   },
+   "kokoro": "af_heart",
+   "speed": 1.0
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "The quieter she cries, the closer she is.",
+   "tag": "[hushed, low, ominous]",
+   "pause": 0.55,
+   "captions": [
+    [
+     "THE QUIETER"
+    ],
+    [
+     "SHE CRIES,",
+     [
+      [
+       "CRIES,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "THE CLOSER"
+    ],
+    [
+     "SHE IS.",
+     [
+      [
+       "IS.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Amir and Daniel took the shortcut home that night.",
+   "tag": "[calm, low, storytelling]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "AMIR AND"
+    ],
+    [
+     "DANIEL TOOK"
+    ],
+    [
+     "THE SHORTCUT",
+     [
+      [
+       "SHORTCUT",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "HOME THAT"
+    ],
+    [
+     "NIGHT."
+    ]
+   ]
+  },
+  {
+   "voice": "daniel",
+   "text": "Do you smell those flowers?",
+   "tag": "[sniffing, curious, casual]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "DO YOU"
+    ],
+    [
+     "SMELL THOSE",
+     [
+      [
+       "SMELL",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "FLOWERS?"
+    ]
+   ]
+  },
+  {
+   "text": "There weren't any flowering trees nearby.",
+   "tag": "[low, uneasy]",
+   "pause": 1.5,
+   "captions": [
+    [
+     "THERE WEREN'T"
+    ],
+    [
+     "ANY"
+    ],
+    [
+     "FLOWERING TREES",
+     [
+      [
+       "FLOWERING",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "NEARBY."
+    ]
+   ]
+  },
+  {
+   "voice": "amir",
+   "text": "We should probably keep walking.",
+   "tag": "[nervous, quiet, quick]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "WE SHOULD"
+    ],
+    [
+     "PROBABLY"
+    ],
+    [
+     "KEEP WALKING.",
+     [
+      [
+       "WALKING.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "daniel",
+   "text": "Sounds like someone's lost out there.",
+   "tag": "[skeptical, shrugging]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "SOUNDS LIKE"
+    ],
+    [
+     "SOMEONE'S LOST",
+     [
+      [
+       "LOST",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "OUT THERE."
+    ]
+   ]
+  },
+  {
+   "text": "They walked faster. The crying grew quieter.",
+   "tag": "[low, tense]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "THEY WALKED"
+    ],
+    [
+     "FASTER."
+    ],
+    [
+     "THE CRYING",
+     [
+      [
+       "CRYING",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "GREW QUIETER.",
+     [
+      [
+       "QUIETER.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "They thought they were getting farther away.",
+   "tag": "[low, uneasy]",
+   "pause": 2.0,
+   "captions": [
+    [
+     "THEY THOUGHT"
+    ],
+    [
+     "THEY WERE"
+    ],
+    [
+     "GETTING FARTHER",
+     [
+      [
+       "FARTHER",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "AWAY."
+    ]
+   ]
+  },
+  {
+   "voice": "amir",
+   "text": "Daniel, don't move.",
+   "tag": "[frozen, whispering, scared]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "DANIEL,"
+    ],
+    [
+     "DON'T MOVE.",
+     [
+      [
+       "MOVE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "daniel",
+   "text": "It's probably from a tree.",
+   "tag": "[dismissive, a nervous laugh]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "IT'S PROBABLY"
+    ],
+    [
+     "FROM A TREE."
+    ]
+   ]
+  },
+  {
+   "text": "Then Amir remembered what his grandmother told him.",
+   "tag": "[slowly, low]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "THEN AMIR"
+    ],
+    [
+     "REMEMBERED",
+     [
+      [
+       "REMEMBERED",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "WHAT HIS"
+    ],
+    [
+     "GRANDMOTHER"
+    ],
+    [
+     "TOLD HIM."
+    ]
+   ]
+  },
+  {
+   "text": "When she sounds far away, she's close.",
+   "tag": "[slowly, very low, grave]",
+   "pause": 1.3,
+   "captions": [
+    [
+     "WHEN SHE"
+    ],
+    [
+     "SOUNDS FAR",
+     [
+      [
+       "FAR",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "AWAY,"
+    ],
+    [
+     "SHE'S CLOSE.",
+     [
+      [
+       "CLOSE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "daniel",
+   "text": "Amir... what's above us?",
+   "tag": "[whispering, terrified]",
+   "pause": 3.1,
+   "captions": [
+    [
+     "AMIR..."
+    ],
+    [
+     "WHAT'S"
+    ],
+    [
+     "ABOVE US?",
+     [
+      [
+       "ABOVE",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then she stopped crying.",
+   "tag": "[very quiet, slow, final]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "THEN SHE"
+    ],
+    [
+     "STOPPED CRYING.",
+     [
+      [
+       "STOPPED",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "samples": {},
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": [
+   [
+    "0",
+    "sample",
+    0.42,
+    {
+     "name": "music",
+     "rev": 0.1,
+     "wet": 0.0
+    }
+   ],
+   [
+    "0",
+    "drone",
+    0.035,
+    {
+     "dur": 3.973,
+     "f": 41
+    }
+   ],
+   [
+    "0",
+    "sample",
+    0.03,
+    {
+     "name": "leaves",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 3.873
+    }
+   ],
+   [
+    "0.3",
+    "creak",
+    0.02,
+    {
+     "dur": 1.8
+    }
+   ],
+   [
+    "3.573",
+    "sample",
+    0.06,
+    {
+     "name": "insects",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 20.177
+    }
+   ],
+   [
+    "3.573",
+    "sample",
+    0.05,
+    {
+     "name": "frogs",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 18.630000000000003
+    }
+   ],
+   [
+    "3.573",
+    "sample",
+    0.035,
+    {
+     "name": "leaves",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 28.662
+    }
+   ],
+   [
+    "23.75",
+    "sample",
+    0.012,
+    {
+     "name": "insects",
+     "rev": 0.3,
+     "wet": 0.05,
+     "dur": 4.413
+    }
+   ],
+   [
+    "3.273",
+    "footsteps",
+    0.045,
+    {
+     "dur": 3.477,
+     "rate": 2.1
+    }
+   ],
+   [
+    "13.35",
+    "footsteps",
+    0.045,
+    {
+     "dur": 1.3499999999999996,
+     "rate": 2.1
+    }
+   ],
+   [
+    "16.95",
+    "footsteps",
+    0.045,
+    {
+     "dur": 6.800000000000001,
+     "rate": 2.8
+    }
+   ],
+   [
+    "6.441",
+    "wind",
+    0.03,
+    {
+     "dur": 2.2
+    }
+   ],
+   [
+    "9.054",
+    "shimmer",
+    0.012,
+    {
+     "dur": 2.0
+    }
+   ],
+   [
+    "11.585",
+    "sample",
+    0.2,
+    {
+     "name": "cry_loud",
+     "rev": 2.6,
+     "wet": 0.55,
+     "dur": 3.3050000000000006
+    }
+   ],
+   [
+    "14.79",
+    "sample",
+    0.1,
+    {
+     "name": "cry_loud",
+     "rev": 2.0,
+     "wet": 0.42,
+     "dur": 2.528
+    }
+   ],
+   [
+    "17.418",
+    "sample",
+    0.06,
+    {
+     "name": "cry_loud",
+     "rev": 1.4,
+     "wet": 0.28,
+     "dur": 3.2850000000000024
+    }
+   ],
+   [
+    "20.403",
+    "sample",
+    0.035,
+    {
+     "name": "cry_soft",
+     "rev": 0.9,
+     "wet": 0.15,
+     "dur": 3.347
+    }
+   ],
+   [
+    "24.05",
+    "sample",
+    0.022,
+    {
+     "name": "cry_soft",
+     "rev": 0.5,
+     "wet": 0.06,
+     "dur": 4.013
+    }
+   ],
+   [
+    "28.163",
+    "sample",
+    0.016,
+    {
+     "name": "cry_whisper",
+     "rev": 0.4,
+     "wet": 0.03
+    }
+   ],
+   [
+    "29.463",
+    "sample",
+    0.014,
+    {
+     "name": "cry_whisper",
+     "rev": 0.4,
+     "wet": 0.03
+    }
+   ],
+   [
+    "31.435",
+    "sample",
+    0.012,
+    {
+     "name": "cry_whisper",
+     "rev": 0.4,
+     "wet": 0.03
+    }
+   ],
+   [
+    "32.835",
+    "sample",
+    0.01,
+    {
+     "name": "cry_whisper",
+     "rev": 0.4,
+     "wet": 0.03
+    }
+   ],
+   [
+    "22.103",
+    "drone",
+    0.04,
+    {
+     "dur": 1.8500000000000008,
+     "f": 46
+    }
+   ],
+   [
+    "23.9",
+    "heartbeat",
+    0.05,
+    {
+     "dur": 13.370000000000003,
+     "bpm": 96
+    }
+   ],
+   [
+    "26.261",
+    "sample",
+    0.05,
+    {
+     "name": "rustle",
+     "rev": 0.4,
+     "wet": 0.05
+    }
+   ],
+   [
+    "27.963",
+    "drone",
+    0.035,
+    {
+     "dur": 9.257000000000003,
+     "f": 38
+    }
+   ],
+   [
+    "32.235",
+    "riser",
+    0.03,
+    {
+     "dur": 4.985000000000004
+    }
+   ],
+   [
+    "37.92",
+    "creak",
+    0.025,
+    {
+     "dur": 1.6
+    }
+   ],
+   [
+    "39.72",
+    "creak",
+    0.035,
+    {
+     "dur": 2.2
+    }
+   ],
+   [
+    "40.82",
+    "scarehit",
+    0.045,
+    {
+     "dur": 2.4
+    }
+   ]
+  ]
+ },
+ "fps": 60
+}
