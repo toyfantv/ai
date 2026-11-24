@@ -3300,5 +3300,16 @@
     "source": "this renderer",
     "type": "builder",
     "url": ""
+  },
+  "ph_balete": {
+    "author": "Valery.Li",
+    "desc": "a huge banyan / balete street tree with hanging aerial roots (alpha-masked leaves and vines)",
+    "file": "model.glb",
+    "kind": "environment",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Chinese Banyan (Ficus Microcarpa)",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/chinese-banyan-ficus-microcarpa-2a0dbcdf8f5d48f5ad79987c7a8170ce"
   }
 }
