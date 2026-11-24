@@ -259,7 +259,7 @@ function shots() {
   // D2: the office ahead, lit; he reaches its window
   add('arrive', 10.55, (u) => ({ pos: lp3(v3(16, 6.2, 3.2), v3(18.5, 6.0, 3.6), u), look: v3(36, 4.6, 12.5), fov: 44 }));
   // E: from inside the office, over the attendant's shoulder: Ren at the glass
-  add('plead', E.run1 + 0.04, (u) => ({ pos: lp3(v3(ch.x + 6.0, 7.4, ch.z + 4.6), v3(ch.x + 5.4, 7.3, ch.z + 4.3), u), look: v3(G.Rwin.x, 5.0, G.Rwin.z - 1.0), fov: 42 }));
+  add('plead', E.run1 + 0.04, (u) => ({ pos: lp3(v3(ch.x + 4.9, 6.25, ch.z + 6.6), v3(ch.x + 4.6, 6.15, ch.z + 6.75), u), look: v3(G.Rwin.x, 4.0, G.Rwin.z - 1.05), fov: 44 }));
   // F: over Ren's shoulder at the attendant, bowed under his cap; he takes it off
   add('cap', s(5) - 0.1, (u) => ({ pos: lp3(v3(G.Rwin.x - 3.4, 6.5, G.Rwin.z - 2.4), v3(G.Rwin.x - 3.0, 6.4, G.Rwin.z - 2.2), u), look: v3(ch.x, 5.6, ch.z), fov: 38 }));
   // G: the face, through the glass (no one speaks)
