@@ -1,0 +1,35 @@
+{
+ "key": "farm_ep601_ren",
+ "source": {
+  "route": "derived from farm_ep34_eli by tools/ep601/avatars.py (no capture)",
+  "from": "farm_ep34_eli",
+  "catalog_items": [
+   11946822518,
+   11834613943,
+   128660233600965
+  ],
+  "label": "Ren (ep601): 17, short black hair, navy gakuran school uniform and trousers, black shoes"
+ },
+ "obj": "model.obj",
+ "mtl": "model.mtl",
+ "yaw": 0,
+ "fetched": "2026-11-23",
+ "groups": [
+  "Head",
+  "LeftFoot",
+  "LeftHand",
+  "LeftLowerArm",
+  "LeftLowerLeg",
+  "LeftUpperArm",
+  "LeftUpperLeg",
+  "LowerTorso",
+  "RightFoot",
+  "RightHand",
+  "RightLowerArm",
+  "RightLowerLeg",
+  "RightUpperArm",
+  "RightUpperLeg",
+  "UpperTorso",
+  "acc_Accessory_Short_Black_Hair"
+ ]
+}

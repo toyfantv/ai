@@ -1,0 +1,35 @@
+{
+ "key": "farm_ep601_woman",
+ "source": {
+  "route": "derived from farm_ep33_quinn by tools/ep601/avatars.py (no capture)",
+  "from": "farm_ep33_quinn",
+  "catalog_items": [
+   8809832363,
+   1203006843,
+   17170710034
+  ],
+  "label": "The woman (ep601): about 30, long straight black hair, cream coat over a white blouse, dark trousers"
+ },
+ "obj": "model.obj",
+ "mtl": "model.mtl",
+ "yaw": 0,
+ "fetched": "2026-11-23",
+ "groups": [
+  "Head",
+  "LeftFoot",
+  "LeftHand",
+  "LeftLowerArm",
+  "LeftLowerLeg",
+  "LeftUpperArm",
+  "LeftUpperLeg",
+  "LowerTorso",
+  "RightFoot",
+  "RightHand",
+  "RightLowerArm",
+  "RightLowerLeg",
+  "RightUpperArm",
+  "RightUpperLeg",
+  "UpperTorso",
+  "acc_Accessory_Meshes_hair"
+ ]
+}

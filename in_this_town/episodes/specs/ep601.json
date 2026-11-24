@@ -1,0 +1,520 @@
+{
+ "number": 601,
+ "title": "The Woman With No Face",
+ "output": "GHOST01_TheWomanWithNoFace.mp4",
+ "youtube_title": "The Woman With No Face",
+ "tiktok_caption": "The last train, an empty platform, and a woman asking if you've seen her face. At what point would you have started running?",
+ "hashtags": "#Shorts #Horror #GhostStories #JapaneseFolklore #Noppera-bo #Animation",
+ "thumbnail_text": "SHE HAD NO FACE",
+ "thumbnail_rec": "A deserted Japanese night platform under one flickering fluorescent tube: a woman in a cream coat with long black hair, her face completely smooth and blank, a schoolboy in a navy uniform backing away.",
+ "tail": 0.7,
+ "fps": 60,
+ "narrator": {
+  "pace": [
+   2.5,
+   2.95
+  ],
+  "min_tempo": 1.04
+ },
+ "cast": {
+  "ren": {
+   "voice": "liam",
+   "pitch": 1.04,
+   "tempo": 1.0,
+   "max_tempo": 1.12,
+   "min_tempo": 0.94,
+   "pace": [
+    2.2,
+    3.6
+   ]
+  },
+  "woman": {
+   "voice": "sarah",
+   "pitch": 0.97,
+   "tempo": 0.92,
+   "max_tempo": 1.0,
+   "min_tempo": 0.86,
+   "pace": [
+    1.4,
+    2.8
+   ]
+  },
+  "attendant": {
+   "voice": "bill",
+   "pitch": 0.96,
+   "tempo": 0.95,
+   "max_tempo": 1.04,
+   "min_tempo": 0.88,
+   "pace": [
+    1.6,
+    3.0
+   ]
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "The woman beside Ren had no face.",
+   "tag": "[quiet, uneasy, low]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "THE WOMAN"
+    ],
+    [
+     "BESIDE REN"
+    ],
+    [
+     "HAD NO"
+    ],
+    [
+     "FACE.",
+     [
+      [
+       "FACE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "He was waiting for the last train.",
+   "tag": "[quiet, uneasy]",
+   "pause": 0.5,
+   "captions": [
+    [
+     "HE WAS"
+    ],
+    [
+     "WAITING"
+    ],
+    [
+     "FOR THE"
+    ],
+    [
+     "LAST TRAIN.",
+     [
+      [
+       "LAST TRAIN.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "He was waiting, for the last train."
+  },
+  {
+   "text": "Have you seen my face?",
+   "voice": "woman",
+   "tag": "[softly, flat, emotionless]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "HAVE YOU"
+    ],
+    [
+     "SEEN"
+    ],
+    [
+     "MY FACE?",
+     [
+      [
+       "MY FACE?",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "He ran straight to the station attendant.",
+   "tag": "[quiet, tense]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "HE RAN"
+    ],
+    [
+     "STRAIGHT TO"
+    ],
+    [
+     "THE STATION"
+    ],
+    [
+     "ATTENDANT.",
+     [
+      [
+       "ATTENDANT.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "He ran, straight to the station attendant."
+  },
+  {
+   "text": "There's something wrong with that woman!",
+   "voice": "ren",
+   "tag": "[panicked, out of breath]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "THERE'S"
+    ],
+    [
+     "SOMETHING"
+    ],
+    [
+     "WRONG",
+     [
+      [
+       "WRONG",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "WITH THAT"
+    ],
+    [
+     "WOMAN!"
+    ]
+   ]
+  },
+  {
+   "text": "Did she look like this?",
+   "voice": "attendant",
+   "tag": "[calm, gentle, slow]",
+   "pause": 2.9,
+   "captions": [
+    [
+     "DID SHE"
+    ],
+    [
+     "LOOK"
+    ],
+    [
+     "LIKE THIS?",
+     [
+      [
+       "LIKE THIS?",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "He thought the train would save him.",
+   "tag": "[quiet, uneasy]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "HE THOUGHT"
+    ],
+    [
+     "THE TRAIN"
+    ],
+    [
+     "WOULD"
+    ],
+    [
+     "SAVE HIM.",
+     [
+      [
+       "SAVE HIM.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "He thought... the train would save him."
+  },
+  {
+   "text": "Then he saw his reflection.",
+   "tag": "[low, slow, dread]",
+   "pause": 1.9,
+   "captions": [
+    [
+     "THEN"
+    ],
+    [
+     "HE SAW"
+    ],
+    [
+     "HIS REFLECTION.",
+     [
+      [
+       "REFLECTION.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You found it.",
+   "voice": "woman",
+   "tag": "[whispers, softly, flat]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "YOU"
+    ],
+    [
+     "FOUND IT.",
+     [
+      [
+       "FOUND IT.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "samples": {},
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": [
+   [
+    "0",
+    "roomtone",
+    0.045,
+    {
+     "dur": 25.045
+    }
+   ],
+   [
+    "0",
+    "buzz",
+    0.018,
+    {
+     "dur": 11.86,
+     "f": 100
+    }
+   ],
+   [
+    "0",
+    "drone",
+    0.04,
+    {
+     "dur": 25.045,
+     "f": 41
+    }
+   ],
+   [
+    "0",
+    "sample",
+    0.17,
+    {
+     "name": "score",
+     "rev": 0.3,
+     "wet": 0.0,
+     "dur": 25.045
+    }
+   ],
+   [
+    "0",
+    "wind",
+    0.012,
+    {
+     "dur": 25.045
+    }
+   ],
+   [
+    "6.611",
+    "flick",
+    0.018,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "7.231",
+    "flick",
+    0.018,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "7.851",
+    "flick",
+    0.018,
+    {
+     "dur": 0.07
+    }
+   ],
+   [
+    "8.486",
+    "clunk",
+    0.03
+   ],
+   [
+    "8.686",
+    "flick",
+    0.025,
+    {
+     "dur": 0.08
+    }
+   ],
+   [
+    "3.263",
+    "footsteps",
+    0.03,
+    {
+     "dur": 2.698,
+     "rate": 2.4
+    }
+   ],
+   [
+    "6.611",
+    "footsteps",
+    0.022,
+    {
+     "dur": 1.3999999999999992,
+     "rate": 1.4
+    }
+   ],
+   [
+    "8.736",
+    "run",
+    0.05,
+    {
+     "dur": 3.024000000000001
+    }
+   ],
+   [
+    "11.68",
+    "clunk",
+    0.04
+   ],
+   [
+    "11.66",
+    "hum",
+    0.014,
+    {
+     "dur": 6.789999999999999,
+     "f": 60
+    }
+   ],
+   [
+    "15.977",
+    "paper",
+    0.02,
+    {
+     "dur": 0.4
+    }
+   ],
+   [
+    "17.227",
+    "flick",
+    0.02,
+    {
+     "dur": 0.08
+    }
+   ],
+   [
+    "16.127",
+    "riser",
+    0.02,
+    {
+     "dur": 0.9
+    }
+   ],
+   [
+    "17.677",
+    "creak",
+    0.02,
+    {
+     "dur": 0.4
+    }
+   ],
+   [
+    "16.8",
+    "sample",
+    0.035,
+    {
+     "name": "crossing",
+     "rev": 0.2,
+     "wet": 0.0,
+     "dur": 5.4
+    }
+   ],
+   [
+    "15.6",
+    "rumble",
+    0.06,
+    {
+     "dur": 7.500000000000002
+    }
+   ],
+   [
+    "16.0",
+    "sample",
+    0.05,
+    {
+     "name": "clacks",
+     "rev": 0.2,
+     "wet": 0.0
+    }
+   ],
+   [
+    "18.55",
+    "sample",
+    0.045,
+    {
+     "name": "brakes",
+     "rev": 0.2,
+     "wet": 0.0
+    }
+   ],
+   [
+    "18.55",
+    "run",
+    0.05,
+    {
+     "dur": 2.9500000000000006
+    }
+   ],
+   [
+    "21.9",
+    "hum",
+    0.012,
+    {
+     "dur": 3.1450000000000005,
+     "f": 50
+    }
+   ],
+   [
+    "21.95",
+    "heartbeat",
+    0.04,
+    {
+     "dur": 3.0949999999999998,
+     "bpm": 96
+    }
+   ],
+   [
+    "22.614",
+    "whisper",
+    0.012,
+    {
+     "dur": 1.0
+    }
+   ],
+   [
+    "24.2",
+    "scarehit",
+    0.06,
+    {
+     "dur": 0.8
+    }
+   ]
+  ]
+ }
+}

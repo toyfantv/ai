@@ -201,3 +201,9 @@ export function visemeAt(text, t0, t1, t) {
 
 // a whole face as a canvas (Episode 23: a photograph's face): the preset must be loaded with loadAlti()
 export const altiCanvas = (name, o = {}) => texFor(layersOf(name, o)).image;
+
+// Ghost Stories 01 (ep601): the layers of a face, so an episode can draw its features with their own opacity (a face that fades
+// feature by feature). altiLayers(name, o) are image ids in draw order; altiImage(id) the loaded image; altiIndex() the pack index.
+export const altiLayers = (name, o = {}) => layersOf(name, o);
+export const altiImage = (id) => IMG.get(id);
+export const altiIndex = () => IDX;

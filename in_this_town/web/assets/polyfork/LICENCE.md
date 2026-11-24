@@ -129,3 +129,7 @@ a warm emissive colour in code.
 | dock-lantern-post-5e58a4.glb | Dock Lantern Post | "Dock Lantern Post" by Polyfork, https://polyfork.dev/asset/dock-lantern-post-5e58a4, CC BY 4.0 |
 | mooring-post-2b83a4.glb | Mooring Post | "Mooring Post" by Polyfork, https://polyfork.dev/asset/mooring-post-2b83a4, CC BY 4.0 |
 | rope-coil-776dcc.glb | Rope Coil | "Rope Coil" by Polyfork, https://polyfork.dev/asset/rope-coil-776dcc, CC BY 4.0 |
+| machiya-townhouse-8ef64e.glb | Machiya Townhouse | "Machiya Townhouse" by Polyfork, https://polyfork.dev/asset/machiya-townhouse-8ef64e, CC BY 4.0 |
+| two-storey-shophouse-183790.glb | Two-Storey Shophouse | "Two-Storey Shophouse" by Polyfork, https://polyfork.dev/asset/two-storey-shophouse-183790, CC BY 4.0 |
+| wide-shophouse-089f20.glb | Wide Shophouse | "Wide Shophouse" by Polyfork, https://polyfork.dev/asset/wide-shophouse-089f20, CC BY 4.0 |
+| utility-pole-574130.glb | Utility Pole | "Utility Pole" by Polyfork, https://polyfork.dev/asset/utility-pole-574130, CC BY 4.0 |

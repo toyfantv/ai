@@ -1,0 +1,31 @@
+{
+ "key": "farm_ep601_attendant",
+ "source": {
+  "route": "derived from farm_prison_guard by tools/ep601/avatars.py (no capture)",
+  "from": "farm_prison_guard",
+  "catalog_items": [],
+  "label": "Station attendant (ep601): about 60, navy uniform and peaked cap, grey hair (added in code)"
+ },
+ "obj": "model.obj",
+ "mtl": "model.mtl",
+ "yaw": 0,
+ "fetched": "2026-11-23",
+ "groups": [
+  "Head",
+  "LeftFoot",
+  "LeftHand",
+  "LeftLowerArm",
+  "LeftLowerLeg",
+  "LeftUpperArm",
+  "LeftUpperLeg",
+  "LowerTorso",
+  "RightFoot",
+  "RightHand",
+  "RightLowerArm",
+  "RightLowerLeg",
+  "RightUpperArm",
+  "RightUpperLeg",
+  "UpperTorso",
+  "acc_Accessory_TraditionalPoliceHat"
+ ]
+}
