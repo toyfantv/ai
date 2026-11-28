@@ -35,3 +35,19 @@ Script: `D:\Claude\crash-sandbox\stories\scripts\UNH-003_in_the_event_of_a_pop_q
 - The Polyfork bus's front is +z: rotated pi. The sea sits at y -2 (z-fighting with the lawns at 0).
 - The energy dome must be gone before touchdown (it went dark and read as a black circle at the crystal frame).
 - The villager models are local only: never commit or upload them, never name them.
+
+## Ponlai (required, 2026-11-28)
+
+- **Plates**: `web/assets/ponlai/fight_sky0..5.jpg` (six Ponlai sky/sea stills, 60 degrees apart, pitch 10, fov 54),
+  drawn on every exterior and through every bus / cafeteria window by `skyDome()` in popquiz762.js: the `seaSky`
+  idea (nightglass.js) with soft plate edges and a graded zenith, because `seaSky` showed a hard seam at the plates'
+  top edge from the bus's climbing camera. Plate yaw offset 227 (`?plateoff=`): their sun lands at yaw 310,
+  elevation 23, and the 3D sun (`SUNDIR`) matches it (the eclipse beat crosses it). The 3D sea in front is the
+  episode's own shader (`sea()`), coloured to the plates' horizon.
+- **ponlook.js finish on every shot** (setup in ep762.js): `heightFog(scene, { colour '#cddff0', density 0.0011,
+  top 2, falloff 0.014 })` (a sea-level haze: thin above ~100 units, nothing inside the cabin);
+  `installPonlai(ctx, { key 0.24, strength 0.4, maxEV 0.6, localTone { hinge 0.2, high 0.26, low 0.16, width 100 },
+  shadowContrast { pivot 0.05, slope 0.1 }, lut { white [1, 0.995, 0.985], shadows tint [-0.004, 0.002, 0.012] sat 0.96,
+  mids tint [0.004, 0.002, -0.002] sat 1.04, highs tint [0.01, 0.006, -0.006] sat 0.97, contrast 0.08 } })`.
+  (Until 2026-11-28 the call passed ep501-style `fog` / `minEx` / `local` keys installPonlai ignores, and no LUT or
+  height fog: fixed before the full render.)

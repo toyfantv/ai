@@ -12,7 +12,7 @@ import { makeCharacter } from '../engine/character.js';
 import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY, mixP } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai } from '../engine/ponlook.js';
+import { installPonlai, heightFog } from '../engine/ponlook.js';
 import { smoke } from '../engine/inventcar.js';
 import { loadPlate } from '../engine/nightglass.js';
 import { loadVillagers, makeVillager, talkEnvelope, blinkEyes, sitAt } from '../engine/acnh.js';
@@ -812,7 +812,13 @@ export async function setup() {
   W.ringC = v3(0, 0, Z0 - V0 * T.lift);
   W.smoke = smoke(scene, 420);
   W.shots = shots();
-  W.pl = installPonlai(ctx, { fog: { density: 0.0006, falloff: 0.02, base: 0 }, key: 0.24, strength: 0.4, minEx: 0.8, maxEx: 1.3, local: 0.22 });
+  // the Ponlai finish on every shot: a sea-level height haze (thin above ~100 units, nothing inside the cabin), metered
+  // exposure, local tone, shadow contrast and a gentle daylight grade (warm highs, cool shadows, colour kept vivid)
+  W.hf = heightFog(scene, { colour: '#cddff0', density: +(Q.get('hfd') || 0.0011), top: 2.0, falloff: 0.014 });
+  W.pl = installPonlai(ctx, { key: 0.24, strength: 0.4, maxEV: 0.6,
+    localTone: { hinge: 0.2, high: 0.26, low: 0.16, width: 100 }, shadowContrast: { pivot: 0.05, slope: 0.1 },
+    lut: { white: [1.0, 0.995, 0.985], shadows: { tint: [-0.004, 0.002, 0.012], sat: 0.96 }, mids: { tint: [0.004, 0.002, -0.002], sat: 1.04 }, highs: { tint: [0.01, 0.006, -0.006], sat: 0.97 },
+      contrast: 0.08 } });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   console.warn('T ' + JSON.stringify(Object.fromEntries(Object.entries(T).map(([k, v]) => [k, Array.isArray(v) ? v.map((x) => +x.toFixed(2)) : +v.toFixed(2)]))));
   console.warn('shots ' + W.shots.map((x) => `${x.name}:${x.t0().toFixed(2)}`).join(' '));
