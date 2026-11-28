@@ -67,17 +67,52 @@ python tools/local_voice.py episodes/specs/ep21.json --check          # faster-w
 
 ### Rendering on RunPod
 
-`tools/runpod_render.py` rents a GPU pod at **$0.50/hr or less**. It reads live prices, requests only GPUs under
-the cap, and deletes the pod if its actual rate is higher. The pod receives the code as a 42 KB bundle, finds a
-hardware WebGL backend (EGL on NVIDIA), renders every frame and serves the encoded video on
-`https://<podId>-8000.proxy.runpod.net`. The script downloads it and deletes the pod. If no GPU under the cap is
-available, or the pod can't get hardware WebGL, `make_episode.sh` renders locally instead.
-GPU and CPU frames are identical. Episode 6 rendered in minutes on an RTX 4000 Ada ($0.18–0.24/hr) instead of
-about 25 minutes on a 4-core CPU.
+```bash
+python tools/runpod_render.py render ep801 --fps 60 --samples 4                 # -> build/ep801/video_gpu.mp4
+python tools/runpod_render.py render ep801 --fps 60 --samples 4 --from 1500 --to 1560 --output frames \
+    --work build/_runpod/test --frames-dir build/_runpod/test/pod                 # a test range, build/ep801 untouched
+python tools/runpod_render.py assets ep801                                       # what would ship (84 files, 14.8 MB)
+```
 
-A real avatar's textures may not fit on a pod: the bundle travels in an env var, and the pod API answers 500 with
-`invalid character 'I'` at 1.25 MB (0.06 MB is fine). `launch` stops above 1 MB; render those episodes locally with
-`node render.js frames <ep> 30 <start> <end> 1` in a few parallel workers.
+`tools/runpod_render.py` rents a GPU pod at **$0.50/hr or less** (a hard cap: `RUNPOD_MAX_PRICE` can only lower it),
+cheapest first, through RunPod's REST v2 (`api.runpod.io/v2`; the old `rest.runpod.io` no longer resolves). `render`
+does the whole job: launch, upload, wait, fetch the video (or the frames), delete the pod and print what it cost
+(also appended to `<work>/runpod_cost.jsonl`). A pod without hardware WebGL is deleted and another tried (`--tries 3`).
+If no GPU under the cap is in stock, the upload fails or the render fails, it exits 2 and `make_episode.sh` renders
+locally instead. `launch` / `status` / `fetch` / `delete` are the same steps one at a time. Pass the local render's
+`--fps` and `--samples` (60 and 4 for `render_guarded.py` finals): the frames only match when those match.
+
+**What goes to the pod.** Episodes with real models (Polyfork kits, Roblox avatars, Ponlai sky plates) are tens of MB,
+and the pod API takes its bundle as an env var that answers 500 at about 1.25 MB. So:
+
+- `tools/runpod/trace.js` opens the episode here in software GL (no GPU, no `gpu` lock), renders it every 10 s and
+  records every file the page requests. That list, not the whole of `web/assets`, is what ships (ep801: 84 files,
+  14.8 MB of its 30 MB of folders). It is cached per code fingerprint in `build/_runpod/` (about 2.5 minutes for
+  ep801 the first time). A page that doesn't load here doesn't go to a pod (`TRACE_FAILED`), and files under
+  `web/assets/models/local` (licence: this PC only) never leave it (`LOCAL_ONLY`).
+- When code + assets fit in 1 MB they go in the env var as before. Otherwise only the pod's scripts do (10 KB), and the
+  episode's code and assets go up as one plain tar in 8 MB chunks, `PUT` to the pod's own proxy port
+  (`https://<podId>-8000.proxy.runpod.net/up/<i>`) with a random one-pod token, checked against its SHA-256 on the pod
+  and sent again if it doesn't match. The pod installs Chromium meanwhile, so the upload costs no pod time (17 MB in
+  5-9 s from this PC).
+- On the pod the trace runs again with the GPU backend: a file that loaded here and doesn't there stops the render
+  (`FAILED missing ...`) instead of making different frames.
+
+Why this way (2026-11-27): a public or expiring tarball URL would put licensed models on a third-party host, and a
+network volume pins pods to one data centre, needs separate S3 keys or a pod to fill it, and bills monthly to save
+seconds of upload. The proxy upload needs nothing but the pod and `RUNPOD_API_KEY`.
+
+**Same frames as here.** Chrome runs with `--disable-gpu-compositing` on the pod: WebGL stays on the NVIDIA GPU,
+the page is composited in software. Without it, through ANGLE on Linux NVIDIA a layer that isn't redrawn between two
+frames (ep801's action-lines canvas while the lines hold) was clobbered from a worker's second frame on: a blue haze
+over every later frame. With it, ep801 frames 1500-1560, 2100-2160 (hit 10's impact frames) and 600-1200 match
+`render_guarded.py`'s frames from this PC: SSIM 0.979-0.995, PSNR 31-50 dB (JPEG and anti-aliasing; no visible
+difference). The pod picks ANGLE Vulkan or GL-EGL, whichever finds the NVIDIA card.
+
+**Speed and cost** (2026-11-28): ep801 at 60 fps and 4 sub-frames, 600 frames in about 60 s on an RTX 2000 Ada
+($0.24/hr, 4 workers), about 10 frames a second against 1.5 at home; a pod is ready and has its assets about 1.5-2
+minutes after launch. A whole 60 s episode (3600 frames) should take about 10 minutes of pod time, about $0.04. The
+15 pods of the build and test cost $0.11 in all.
 
 ### Mix
 
@@ -598,8 +633,8 @@ Options: `<part>=#rrggbb` (a skin-coloured cover), `split:<part>=<x>` (cut layer
   costume overrides in an episode (`{...CAST.x, shirt: ...}`) don't apply; R15 elbows and knees stay
   straight (the rig has one joint per limb). If a limb splits wrongly, set `landmarks`
   (`hipY`, `neckY`, `shoulderX`), `head_only` or `yaw` in `avatar.json`; the tool's docstring lists them.
-* RunPod: avatars travel in the code bundle. Above 4 MB (`RUNPOD_MAX_BUNDLE_MB`) the launch refuses and
-  `make_episode.sh` renders locally.
+* RunPod: the avatars an episode loads go to the pod with its other assets (the asset trace and the proxy upload,
+  "Rendering on RunPod" above), so episodes with real avatars render there too.
 * Tested here on a synthetic R15 avatar in the 3D-thumbnail format (named parts, a hat, a backpack, a
   layered jacket, a textured face), through both the `fetch` save path and `import`. The live Roblox
   download itself is untested: Roblox's 3D endpoints need a signed-in cookie and aren't reachable from

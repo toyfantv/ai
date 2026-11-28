@@ -11,14 +11,10 @@ OUT=$(node -e "console.log(require('./$EPJSON').output)")
 FPS=${FPS:-30}
 mkdir -p output
 $PY tools/tts.py "$EPJSON"
-# 1) try a RunPod GPU (<= $0.50/hr, see tools/runpod_render.py); 2) otherwise render locally
+# 1) try a RunPod GPU (<= $0.50/hr, see tools/runpod_render.py: code + the assets the page loads go up, the video comes
+#    back, the pod is deleted, a pod without hardware WebGL is swapped); 2) otherwise render locally
 GPU_OK=0
-if [ "${USE_RUNPOD:-1}" = 1 ] && python3 tools/runpod_render.py launch "$EP"; then
-  echo "Allow https://$(python3 -c "import json;print(json.load(open('build/$EP/runpod.json'))['host'])") if your network is restricted."
-  until s=$(python3 tools/runpod_render.py status "$EP" 2>&1 | grep "status.txt:"); echo "$s" | grep -qE "DONE|NOGPU|FAILED"; do sleep 15; done
-  if echo "$s" | grep -q DONE && python3 tools/runpod_render.py fetch "$EP"; then GPU_OK=1; fi
-  python3 tools/runpod_render.py delete "$EP"
-fi
+if [ "${USE_RUNPOD:-1}" = 1 ] && python3 tools/runpod_render.py render "$EP" --fps "$FPS" --samples "${RENDER_SAMPLES:-1}"; then GPU_OK=1; fi
 if [ $GPU_OK = 0 ]; then
   DUR=$(node -e "console.log(require('./build/$EP/timeline.json').duration)")
   N=$(node -e "console.log(Math.ceil($DUR*$FPS))")
