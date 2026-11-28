@@ -1,0 +1,816 @@
+{
+ "id": "ep761",
+ "number": 761,
+ "title": "What to Do If Homework Eats Your Dog",
+ "output": "DOG761_HomeworkEatsYourDog.mp4",
+ "tts": "openrouter",
+ "youtube_title": "What to do if your homework eats your dog",
+ "tiktok_caption": "My dog got an A and I didn't.",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "MY HOMEWORK ATE MY DOG",
+ "reference": "UNH-002 (original script, RelatableDZack style)",
+ "lead_in": 0.15,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If your homework eats your dog,",
+   "tag": "[deadpan, matter-of-fact, storytelling]",
+   "pause": 0.332,
+   "at": 0.0,
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "your"
+    ],
+    [
+     "homework"
+    ],
+    [
+     "eats"
+    ],
+    [
+     "your"
+    ],
+    [
+     "dog,",
+     [
+      [
+       "dog,",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "most people will immediately sit in a bathtub, holding a peach.",
+   "tag": "[deadpan, matter-of-fact, storytelling]",
+   "pause": 0.12,
+   "at": 2.4,
+   "captions": [
+    [
+     "most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "sit"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "bathtub,",
+     [
+      [
+       "bathtub,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "holding"
+    ],
+    [
+     "a"
+    ],
+    [
+     "peach.",
+     [
+      [
+       "peach.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "most people will immediately... sit in a bathtub, holding a peach."
+  },
+  {
+   "text": "This is a mistake.",
+   "tag": "[firm, flat, serious]",
+   "pause": 0.12,
+   "at": 6.3,
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "speak": "This is... a mistake."
+  },
+  {
+   "text": "Instead, give the notebook sunglasses.",
+   "tag": "[confident, instructive]",
+   "pause": 0.12,
+   "at": 7.9,
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "give"
+    ],
+    [
+     "the"
+    ],
+    [
+     "notebook"
+    ],
+    [
+     "sunglasses.",
+     [
+      [
+       "sunglasses.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then carry it to the top of the tallest pear in town.",
+   "tag": "[confident, instructive]",
+   "pause": 0.12,
+   "at": 10.3,
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "carry"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "top"
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "tallest"
+    ],
+    [
+     "pear",
+     [
+      [
+       "pear",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "town."
+    ]
+   ],
+   "speak": "Then, carry it to the top... of the tallest pear in town."
+  },
+  {
+   "text": "Read it the nine times table until it burps.",
+   "tag": "[confident, instructive]",
+   "pause": 1.5,
+   "at": 14.6,
+   "captions": [
+    [
+     "Read"
+    ],
+    [
+     "it"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nine",
+     [
+      [
+       "nine",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "times",
+     [
+      [
+       "times",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "table",
+     [
+      [
+       "table",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "until"
+    ],
+    [
+     "it"
+    ],
+    [
+     "burps.",
+     [
+      [
+       "burps.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If it burps out a horse, keep the horse.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.12,
+   "at": 19.6,
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "it"
+    ],
+    [
+     "burps"
+    ],
+    [
+     "out"
+    ],
+    [
+     "a"
+    ],
+    [
+     "horse,",
+     [
+      [
+       "horse,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "keep"
+    ],
+    [
+     "the"
+    ],
+    [
+     "horse."
+    ]
+   ],
+   "speak": "If it burps out a horse... keep the horse."
+  },
+  {
+   "text": "The dog is next.",
+   "tag": "[calm, ominous]",
+   "pause": 0.12,
+   "at": 22.4,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "dog"
+    ],
+    [
+     "is"
+    ],
+    [
+     "next.",
+     [
+      [
+       "next.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Unfortunately, a tiger in your class has the same homework.",
+   "tag": "[deadpan, slightly annoyed]",
+   "pause": 0.12,
+   "at": 24.3,
+   "captions": [
+    [
+     "Unfortunately,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "tiger",
+     [
+      [
+       "tiger",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "your"
+    ],
+    [
+     "class"
+    ],
+    [
+     "has"
+    ],
+    [
+     "the"
+    ],
+    [
+     "same"
+    ],
+    [
+     "homework."
+    ]
+   ]
+  },
+  {
+   "text": "Her pear is taller.",
+   "tag": "[deadpan]",
+   "pause": 0.12,
+   "at": 27.9,
+   "captions": [
+    [
+     "Her"
+    ],
+    [
+     "pear"
+    ],
+    [
+     "is"
+    ],
+    [
+     "taller.",
+     [
+      [
+       "taller.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Her horse has a hat.",
+   "tag": "[deadpan]",
+   "pause": 0.12,
+   "at": 29.6,
+   "captions": [
+    [
+     "Her"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "has"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hat.",
+     [
+      [
+       "hat.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Her horse... has a hat."
+  },
+  {
+   "text": "Her notebook has better sunglasses.",
+   "tag": "[deadpan, slightly bitter]",
+   "pause": 0.12,
+   "at": 31.3,
+   "captions": [
+    [
+     "Her"
+    ],
+    [
+     "notebook"
+    ],
+    [
+     "has"
+    ],
+    [
+     "better"
+    ],
+    [
+     "sunglasses.",
+     [
+      [
+       "sunglasses.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Trade your horse to the fox for one enormous apple.",
+   "tag": "[confident, instructive]",
+   "pause": 0.12,
+   "at": 33.3,
+   "captions": [
+    [
+     "Trade"
+    ],
+    [
+     "your"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "fox",
+     [
+      [
+       "fox",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "for"
+    ],
+    [
+     "one"
+    ],
+    [
+     "enormous"
+    ],
+    [
+     "apple.",
+     [
+      [
+       "apple.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The fox gives you change: a slightly smaller horse.",
+   "tag": "[deadpan, matter-of-fact]",
+   "pause": 0.12,
+   "at": 36.9,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "fox"
+    ],
+    [
+     "gives"
+    ],
+    [
+     "you"
+    ],
+    [
+     "change:"
+    ],
+    [
+     "a"
+    ],
+    [
+     "slightly"
+    ],
+    [
+     "smaller",
+     [
+      [
+       "smaller",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "horse.",
+     [
+      [
+       "horse.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "The fox gives you change... a slightly smaller horse."
+  },
+  {
+   "text": "Now roll the apple at her pear.",
+   "tag": "[confident, instructive]",
+   "pause": 1.7,
+   "at": 40.2,
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "roll"
+    ],
+    [
+     "the"
+    ],
+    [
+     "apple"
+    ],
+    [
+     "at"
+    ],
+    [
+     "her"
+    ],
+    [
+     "pear.",
+     [
+      [
+       "pear.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Now... roll the apple at her pear."
+  },
+  {
+   "text": "Ride to school.",
+   "tag": "[calm, instructive]",
+   "pause": 0.12,
+   "at": 44.8,
+   "captions": [
+    [
+     "Ride"
+    ],
+    [
+     "to"
+    ],
+    [
+     "school.",
+     [
+      [
+       "school.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your homework is due in five seconds.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.12,
+   "at": 46.0,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "homework"
+    ],
+    [
+     "is"
+    ],
+    [
+     "due"
+    ],
+    [
+     "in"
+    ],
+    [
+     "five",
+     [
+      [
+       "five",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "seconds.",
+     [
+      [
+       "seconds.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Your homework is due... in five seconds."
+  },
+  {
+   "text": "Hand it to the eagle.",
+   "tag": "[calm, instructive]",
+   "pause": 0.12,
+   "at": 48.4,
+   "captions": [
+    [
+     "Hand"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "eagle.",
+     [
+      [
+       "eagle.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Hand it... to the eagle."
+  },
+  {
+   "text": "Don't make eye contact.",
+   "tag": "[calm, hushed]",
+   "pause": 3.0,
+   "at": 49.9,
+   "captions": [
+    [
+     "Don't"
+    ],
+    [
+     "make"
+    ],
+    [
+     "eye"
+    ],
+    [
+     "contact.",
+     [
+      [
+       "contact.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "And just like that, your dog gets an A.",
+   "tag": "[calm, matter-of-fact, proud]",
+   "pause": 0.12,
+   "at": 55.2,
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "just"
+    ],
+    [
+     "like"
+    ],
+    [
+     "that,"
+    ],
+    [
+     "your"
+    ],
+    [
+     "dog"
+    ],
+    [
+     "gets"
+    ],
+    [
+     "an"
+    ],
+    [
+     "A.",
+     [
+      [
+       "A.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "And just like that... your dog gets an A."
+  },
+  {
+   "text": "This is a mistake.",
+   "tag": "[firm, flat, serious]",
+   "pause": 0.3,
+   "at": 58.4,
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "speak": "This is... a mistake."
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
