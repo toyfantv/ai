@@ -1,0 +1,742 @@
+{
+ "id": "ep763",
+ "number": 763,
+ "title": "Load the Dishwasher in Five Easy Steps",
+ "output": "DISH763_LoadTheDishwasher.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How to load the dishwasher in five easy steps",
+ "tiktok_caption": "There is always one fork.",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "THERE IS ALWAYS ONE FORK",
+ "reference": "original script UNH-004 (video-farm stories/scripts), RelatableDZack style",
+ "lead_in": 0.12,
+ "tail": 2.45,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Step one: pull out the bottom rack.",
+   "tag": "[calm, cheerful tutorial voice]",
+   "pause": 0.12,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "one:",
+     [
+      [
+       "one:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "pull"
+    ],
+    [
+     "out"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bottom"
+    ],
+    [
+     "rack.",
+     [
+      [
+       "rack.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Keep pulling until it reaches the neighbour. Say hello.",
+   "tag": "[calm, cheerful tutorial voice]",
+   "pause": 0.12,
+   "captions": [
+    [
+     "Keep"
+    ],
+    [
+     "pulling"
+    ],
+    [
+     "until"
+    ],
+    [
+     "it"
+    ],
+    [
+     "reaches"
+    ],
+    [
+     "the"
+    ],
+    [
+     "neighbour.",
+     [
+      [
+       "neighbour.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Say"
+    ],
+    [
+     "hello."
+    ]
+   ]
+  },
+  {
+   "text": "Step two: every plate must face your mum. She knows why.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 1.05,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "two:",
+     [
+      [
+       "two:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "every"
+    ],
+    [
+     "plate"
+    ],
+    [
+     "must"
+    ],
+    [
+     "face"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mum.",
+     [
+      [
+       "mum.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "She"
+    ],
+    [
+     "knows"
+    ],
+    [
+     "why."
+    ]
+   ]
+  },
+  {
+   "text": "There is no step three.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.15,
+   "captions": [
+    [
+     "There"
+    ],
+    [
+     "is"
+    ],
+    [
+     "no"
+    ],
+    [
+     "step"
+    ],
+    [
+     "three.",
+     [
+      [
+       "three.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step four: cups go upside down. Not that upside down.",
+   "tag": "[cheerful, then a little firm]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "four:",
+     [
+      [
+       "four:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "cups"
+    ],
+    [
+     "go"
+    ],
+    [
+     "upside"
+    ],
+    [
+     "down."
+    ],
+    [
+     "Not"
+    ],
+    [
+     "that"
+    ],
+    [
+     "upside"
+    ],
+    [
+     "down."
+    ]
+   ]
+  },
+  {
+   "text": "Careful. Every mistake makes the dishwasher bigger, and your mum quieter.",
+   "tag": "[calm, slightly ominous]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Careful."
+    ],
+    [
+     "Every"
+    ],
+    [
+     "mistake"
+    ],
+    [
+     "makes"
+    ],
+    [
+     "the"
+    ],
+    [
+     "dishwasher"
+    ],
+    [
+     "bigger,",
+     [
+      [
+       "bigger,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mum",
+     [
+      [
+       "mum",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "quieter.",
+     [
+      [
+       "quieter.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step four again. The big pan doesn't fit.",
+   "tag": "[patient, matter-of-fact]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "four",
+     [
+      [
+       "four",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "again."
+    ],
+    [
+     "The"
+    ],
+    [
+     "big"
+    ],
+    [
+     "pan"
+    ],
+    [
+     "doesn't"
+    ],
+    [
+     "fit.",
+     [
+      [
+       "fit.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "That counts.",
+   "tag": "[flat, deadpan]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "That"
+    ],
+    [
+     "counts.",
+     [
+      [
+       "counts.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step eleven: load the sofa, the car, and one polite horse.",
+   "tag": "[cheerful tutorial voice]",
+   "pause": 0.15,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "eleven:",
+     [
+      [
+       "eleven:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "load"
+    ],
+    [
+     "the"
+    ],
+    [
+     "sofa,"
+    ],
+    [
+     "the"
+    ],
+    [
+     "car,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "one"
+    ],
+    [
+     "polite"
+    ],
+    [
+     "horse.",
+     [
+      [
+       "horse.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "He's done this before.",
+   "tag": "[warm, matter-of-fact]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "He's"
+    ],
+    [
+     "done"
+    ],
+    [
+     "this"
+    ],
+    [
+     "before."
+    ]
+   ]
+  },
+  {
+   "text": "The horse must also face your mum.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "must"
+    ],
+    [
+     "also"
+    ],
+    [
+     "face"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mum.",
+     [
+      [
+       "mum.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step B. There is still one fork.",
+   "tag": "[quiet, serious]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "B.",
+     [
+      [
+       "B.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "There"
+    ],
+    [
+     "is"
+    ],
+    [
+     "still"
+    ],
+    [
+     "one"
+    ],
+    [
+     "fork.",
+     [
+      [
+       "fork.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Step B. ... There is still one fork."
+  },
+  {
+   "text": "There is no room for the fork. There never is.",
+   "tag": "[quiet, wistful]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "There"
+    ],
+    [
+     "is"
+    ],
+    [
+     "no"
+    ],
+    [
+     "room"
+    ],
+    [
+     "for"
+    ],
+    [
+     "the"
+    ],
+    [
+     "fork.",
+     [
+      [
+       "fork.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "There"
+    ],
+    [
+     "never"
+    ],
+    [
+     "is."
+    ]
+   ]
+  },
+  {
+   "text": "Throw it in from across the street.",
+   "tag": "[calm, unhurried, instructive]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Throw"
+    ],
+    [
+     "it"
+    ],
+    [
+     "in"
+    ],
+    [
+     "from"
+    ],
+    [
+     "across"
+    ],
+    [
+     "the"
+    ],
+    [
+     "street.",
+     [
+      [
+       "street.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Throw it in... from across the street."
+  },
+  {
+   "text": "Choose a cycle. Not that one.",
+   "tag": "[calm, then firm]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Choose"
+    ],
+    [
+     "a"
+    ],
+    [
+     "cycle."
+    ],
+    [
+     "Not"
+    ],
+    [
+     "that"
+    ],
+    [
+     "one."
+    ]
+   ]
+  },
+  {
+   "text": "Press start. Stand behind the neighbour.",
+   "tag": "[calm, a little urgent]",
+   "pause": 4.15,
+   "captions": [
+    [
+     "Press"
+    ],
+    [
+     "start."
+    ],
+    [
+     "Stand"
+    ],
+    [
+     "behind"
+    ],
+    [
+     "the"
+    ],
+    [
+     "neighbour.",
+     [
+      [
+       "neighbour.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Open the door. Everything is spotless.",
+   "tag": "[calm, proud]",
+   "pause": 0.15,
+   "captions": [
+    [
+     "Open"
+    ],
+    [
+     "the"
+    ],
+    [
+     "door."
+    ],
+    [
+     "Everything"
+    ],
+    [
+     "is"
+    ],
+    [
+     "spotless.",
+     [
+      [
+       "spotless.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Even the neighbour. Even the moon.",
+   "tag": "[calm, proud]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Even"
+    ],
+    [
+     "the"
+    ],
+    [
+     "neighbour."
+    ],
+    [
+     "Even"
+    ],
+    [
+     "the"
+    ],
+    [
+     "moon.",
+     [
+      [
+       "moon.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step five: Mum walks in.",
+   "tag": "[quiet, ominous]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "five:",
+     [
+      [
+       "five:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Mum",
+     [
+      [
+       "Mum",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "walks"
+    ],
+    [
+     "in."
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
