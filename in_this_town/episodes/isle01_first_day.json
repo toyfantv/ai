@@ -1,0 +1,321 @@
+{
+ "id": "isle01",
+ "number": 901,
+ "title": "Today Is My First Day on This Island",
+ "output": "ISLE01_FirstDay.mp4",
+ "tts": "openrouter",
+ "reference": "ISLE-001 (The Island That Keeps Me, ep 1; Flicky style)",
+ "lead_in": 0.12,
+ "tail": 1.3,
+ "fps": 60,
+ "thumbnail_text": "GRAVE 42",
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  },
+  "dot": {
+   "note": "TikTok en_us_001 (Jessie), female; voice_samples/isle01/dot_*.wav"
+  },
+  "mayor": {
+   "note": "TikTok en_uk_001, male, through a PA; voice_samples/isle01/mayor_*.wav"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "today is my first day on this island.",
+   "speak": "Today is my first day on this island.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "today is my"
+    ],
+    [
+     "first day"
+    ],
+    [
+     "on this island."
+    ]
+   ]
+  },
+  {
+   "text": "[welcome back!]",
+   "voice": "dot",
+   "audio": "voice_samples/isle01/dot_back.wav",
+   "pause": 0.55,
+   "captions": [
+    [
+     "[welcome back!]"
+    ]
+   ]
+  },
+  {
+   "text": "[i mean... welcome!]",
+   "voice": "dot",
+   "audio": "voice_samples/isle01/dot_mean.wav",
+   "pause": 0.3,
+   "captions": [
+    [
+     "[i mean..."
+    ],
+    [
+     "welcome!]"
+    ]
+   ]
+  },
+  {
+   "text": "back? i've never been here.",
+   "speak": "Back? I've never been here.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "back?"
+    ],
+    [
+     "i've never been here."
+    ]
+   ]
+  },
+  {
+   "text": "my ticket says getaway package. the back says sentence.",
+   "speak": "My ticket says getaway package. The back says... sentence.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "my ticket says"
+    ],
+    [
+     "getaway package."
+    ],
+    [
+     "the back says"
+    ],
+    [
+     "sentence."
+    ]
+   ]
+  },
+  {
+   "text": "[good morning, res-resident. plant three trees.]",
+   "voice": "mayor",
+   "audio": "voice_samples/isle01/mayor_full.wav",
+   "pause": 0.2,
+   "captions": [
+    [
+     "[good morning,"
+    ],
+    [
+     "res-resident."
+    ],
+    [
+     "plant three trees.]"
+    ]
+   ]
+  },
+  {
+   "text": "that's the mayor. nobody's ever seen him.",
+   "speak": "That's the mayor. Nobody's ever seen him.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "that's the mayor."
+    ],
+    [
+     "nobody's ever"
+    ],
+    [
+     "seen him."
+    ]
+   ]
+  },
+  {
+   "text": "everyone here works. everyone here owes.",
+   "speak": "Everyone here works. Everyone here owes.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "everyone here works."
+    ],
+    [
+     "everyone here owes."
+    ]
+   ]
+  },
+  {
+   "text": "i owe ninety-eight thousand bells. for a holiday.",
+   "speak": "I owe ninety-eight thousand bells. For a holiday.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "i owe ninety-eight"
+    ],
+    [
+     "thousand bells."
+    ],
+    [
+     "for a holiday."
+    ]
+   ]
+  },
+  {
+   "text": "so i swam home.",
+   "speak": "So I swam home.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "so i swam home."
+    ]
+   ]
+  },
+  {
+   "text": "i swam for hours. the island never got smaller.",
+   "speak": "I swam for hours. The island never got smaller.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 4.0,
+   "captions": [
+    [
+     "i swam for hours."
+    ],
+    [
+     "the island never"
+    ],
+    [
+     "got smaller."
+    ]
+   ]
+  },
+  {
+   "text": "[good morning, res-resident.]",
+   "voice": "mayor",
+   "audio": "voice_samples/isle01/mayor_cut.wav",
+   "pause": 0.1,
+   "captions": [
+    [
+     "[good morning,"
+    ],
+    [
+     "res-resident.]"
+    ]
+   ]
+  },
+  {
+   "text": "i woke up in a tent.",
+   "speak": "I woke up in a tent.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "i woke up in a tent."
+    ]
+   ]
+  },
+  {
+   "text": "so drowning doesn't count as leaving.",
+   "speak": "So... drowning doesn't count as leaving.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.5,
+   "captions": [
+    [
+     "so drowning doesn't"
+    ],
+    [
+     "count as leaving."
+    ]
+   ]
+  },
+  {
+   "text": "[don't go up the hill tonight.]",
+   "voice": "dot",
+   "audio": "voice_samples/isle01/dot_hill_low.wav",
+   "pause": 0.5,
+   "captions": [
+    [
+     "[don't go up"
+    ],
+    [
+     "the hill tonight.]"
+    ]
+   ]
+  },
+  {
+   "text": "so, obviously, i went up the hill.",
+   "speak": "So, obviously, I went up the hill.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "so, obviously,"
+    ],
+    [
+     "i went up the hill."
+    ]
+   ]
+  },
+  {
+   "text": "every grave had my hat on it.",
+   "speak": "Every grave... had my hat on it.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "every grave"
+    ],
+    [
+     "had my hat on it."
+    ]
+   ]
+  },
+  {
+   "text": "the newest said forty-one. still wet.",
+   "speak": "The newest said forty-one. Still wet.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 2.1,
+   "captions": [
+    [
+     "the newest said"
+    ],
+    [
+     "forty-one."
+    ],
+    [
+     "still wet."
+    ]
+   ]
+  },
+  {
+   "text": "and someone had already dug tomorrow's.",
+   "speak": "And someone had already dug tomorrow's.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "and someone had"
+    ],
+    [
+     "already dug tomorrow's."
+    ]
+   ]
+  }
+ ]
+}
