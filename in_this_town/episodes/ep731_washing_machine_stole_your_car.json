@@ -1,0 +1,635 @@
+{
+  "id": "ep731",
+  "number": 731,
+  "title": "What to Do If Your Washing Machine Stole Your Car",
+  "output": "WASH731_WashingMachineStoleYourCar.mp4",
+  "tts": "openrouter",
+  "youtube_title": "What to do if your washing machine stole your car",
+  "tiktok_caption": "Step one: do NOT put cheese on the roof.",
+  "hashtags": "#Shorts #Relatable #Comedy #Animation",
+  "thumbnail_text": "IT STOLE MY CAR",
+  "lead_in": 0.15,
+  "tail": 0.8,
+  "fps": 60,
+  "voices": {
+    "narrator": {
+      "openrouter": {
+        "model": "elevenlabs/eleven-v3-conversational",
+        "voice": "ErXwobaYiN019PkySvjV",
+        "pitch": 1.1,
+        "tempo": 1.12,
+        "max_tempo": 1.15,
+        "pace": [
+          2.5,
+          2.95
+        ],
+        "min_tempo": 1.04
+      },
+      "kokoro": "am_michael",
+      "speed": 1.0,
+      "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+    }
+  },
+  "highlights": {},
+  "lines": [
+    {
+      "text": "If your washing machine stole your car,",
+      "tag": "[deadpan, matter-of-fact, storytelling]",
+      "pause": 0.12,
+      "captions": [
+        [
+          "If"
+        ],
+        [
+          "your"
+        ],
+        [
+          "washing",
+          [
+            [
+              "washing",
+              "cyan"
+            ]
+          ]
+        ],
+        [
+          "machine",
+          [
+            [
+              "machine",
+              "cyan"
+            ]
+          ]
+        ],
+        [
+          "stole"
+        ],
+        [
+          "your"
+        ],
+        [
+          "car,",
+          [
+            [
+              "car,",
+              "red"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "text": "most people will immediately lay cheese on the roof.",
+      "tag": "[deadpan, matter-of-fact]",
+      "pause": 0.25,
+      "captions": [
+        [
+          "most"
+        ],
+        [
+          "people"
+        ],
+        [
+          "will"
+        ],
+        [
+          "immediately"
+        ],
+        [
+          "lay"
+        ],
+        [
+          "cheese",
+          [
+            [
+              "cheese",
+              "yellow"
+            ]
+          ]
+        ],
+        [
+          "on"
+        ],
+        [
+          "the"
+        ],
+        [
+          "roof.",
+          [
+            [
+              "roof.",
+              "yellow"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "text": "This is a mistake.",
+      "tag": "[firm, serious]",
+      "pause": 0.2,
+      "captions": [
+        [
+          "This"
+        ],
+        [
+          "is"
+        ],
+        [
+          "a"
+        ],
+        [
+          "mistake.",
+          [
+            [
+              "mistake.",
+              "red"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "text": "Instead, wrap Santa in tin foil,",
+      "tag": "[confident, instructive]",
+      "pause": 0.08,
+      "captions": [
+        [
+          "Instead,"
+        ],
+        [
+          "wrap"
+        ],
+        [
+          "Santa",
+          [
+            [
+              "Santa",
+              "red"
+            ]
+          ]
+        ],
+        [
+          "in"
+        ],
+        [
+          "tin"
+        ],
+        [
+          "foil,",
+          [
+            [
+              "foil,",
+              "cyan"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "text": "and hug the first Statue of Liberty you see until it takes you on a roller coaster.",
+      "tag": "[confident, building excitement]",
+      "pause": 0.2,
+      "captions": [
+        [
+          "and"
+        ],
+        [
+          "hug"
+        ],
+        [
+          "the"
+        ],
+        [
+          "first"
+        ],
+        [
+          "Statue"
+        ],
+        [
+          "of"
+        ],
+        [
+          "Liberty",
+          [
+            [
+              "Liberty",
+              "green"
+            ]
+          ]
+        ],
+        [
+          "you"
+        ],
+        [
+          "see"
+        ],
+        [
+          "until"
+        ],
+        [
+          "it"
+        ],
+        [
+          "takes"
+        ],
+        [
+          "you"
+        ],
+        [
+          "on"
+        ],
+        [
+          "a"
+        ],
+        [
+          "roller"
+        ],
+        [
+          "coaster.",
+          [
+            [
+              "coaster.",
+              "red"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "text": "You then have to read a bedtime story to your neighbour lying on a parking meter.",
+      "tag": "[calm, matter-of-fact]",
+      "pause": 0.15,
+      "captions": [
+        [
+          "You"
+        ],
+        [
+          "then"
+        ],
+        [
+          "have"
+        ],
+        [
+          "to"
+        ],
+        [
+          "read"
+        ],
+        [
+          "a"
+        ],
+        [
+          "bedtime",
+          [
+            [
+              "bedtime",
+              "yellow"
+            ]
+          ]
+        ],
+        [
+          "story",
+          [
+            [
+              "story",
+              "yellow"
+            ]
+          ]
+        ],
+        [
+          "to"
+        ],
+        [
+          "your"
+        ],
+        [
+          "neighbour"
+        ],
+        [
+          "lying"
+        ],
+        [
+          "on"
+        ],
+        [
+          "a"
+        ],
+        [
+          "parking"
+        ],
+        [
+          "meter.",
+          [
+            [
+              "meter.",
+              "cyan"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "text": "And just like that, you are now driving to work in the washing machine.",
+      "tag": "[proud, upbeat]",
+      "pause": 0.0,
+      "captions": [
+        [
+          "And"
+        ],
+        [
+          "just"
+        ],
+        [
+          "like"
+        ],
+        [
+          "that,"
+        ],
+        [
+          "you"
+        ],
+        [
+          "are"
+        ],
+        [
+          "now"
+        ],
+        [
+          "driving"
+        ],
+        [
+          "to"
+        ],
+        [
+          "work",
+          [
+            [
+              "work",
+              "green"
+            ]
+          ]
+        ],
+        [
+          "in"
+        ],
+        [
+          "the"
+        ],
+        [
+          "washing",
+          [
+            [
+              "washing",
+              "cyan"
+            ]
+          ]
+        ],
+        [
+          "machine."
+        ]
+      ]
+    }
+  ],
+  "sound": {
+    "key": 50,
+    "music_gain": 0.32,
+    "music": [
+      [
+        "0",
+        "playful"
+      ],
+      [
+        "5.2",
+        "silence"
+      ],
+      [
+        "5.7",
+        "playful"
+      ],
+      [
+        "14.4",
+        "musicbox"
+      ],
+      [
+        "18.66",
+        "playful"
+      ]
+    ],
+    "cues": [
+      [
+        "0.05",
+        "sample",
+        0.75,
+        {
+          "name": "vroom",
+          "rev": 0.8,
+          "wet": 0.12
+        }
+      ],
+      [
+        "0.9",
+        "run",
+        0.3,
+        {
+          "dur": 1.0
+        }
+      ],
+      [
+        "2.40",
+        "whoosh",
+        0.45,
+        {
+          "dur": 0.8
+        }
+      ],
+      [
+        "3.55",
+        "creak",
+        0.25,
+        {
+          "dur": 1.0
+        }
+      ],
+      [
+        "3.80",
+        "splat",
+        0.22,
+        {}
+      ],
+      [
+        "4.10",
+        "splat",
+        0.22,
+        {
+          "seed": 51
+        }
+      ],
+      [
+        "4.40",
+        "splat",
+        0.22,
+        {
+          "seed": 52
+        }
+      ],
+      [
+        "4.70",
+        "splat",
+        0.22,
+        {
+          "seed": 53
+        }
+      ],
+      [
+        "5.20",
+        "sample",
+        0.8,
+        {
+          "name": "record_scratch",
+          "rev": 0.8,
+          "wet": 0.12
+        }
+      ],
+      [
+        "6.38",
+        "stomp",
+        0.35,
+        {}
+      ],
+      [
+        "7.25",
+        "whoosh",
+        0.45,
+        {
+          "dur": 0.8
+        }
+      ],
+      [
+        "8.00",
+        "crackle",
+        0.45,
+        {
+          "dur": 1.5,
+          "density": 90
+        }
+      ],
+      [
+        "9.20",
+        "shimmer",
+        0.35,
+        {
+          "dur": 1.4
+        }
+      ],
+      [
+        "9.58",
+        "run",
+        0.28,
+        {
+          "dur": 0.6
+        }
+      ],
+      [
+        "11.98",
+        "shockboom",
+        0.75,
+        {
+          "dur": 3.0
+        }
+      ],
+      [
+        "11.99",
+        "shimmer",
+        0.45,
+        {
+          "dur": 1.8
+        }
+      ],
+      [
+        "12.45",
+        "chug",
+        0.3,
+        {
+          "dur": 1.9,
+          "rate": 9.0
+        }
+      ],
+      [
+        "12.5",
+        "ridehum",
+        0.45,
+        {
+          "dur": 1.9
+        }
+      ],
+      [
+        "12.6",
+        "screams",
+        0.3,
+        {
+          "dur": 1.7
+        }
+      ],
+      [
+        "14.40",
+        "sample",
+        0.35,
+        {
+          "name": "crickets",
+          "rev": 0.8,
+          "wet": 0.12,
+          "dur": 4.2
+        }
+      ],
+      [
+        "15.40",
+        "paper",
+        0.35,
+        {}
+      ],
+      [
+        "18.66",
+        "sample",
+        0.65,
+        {
+          "name": "vroom",
+          "rev": 0.8,
+          "wet": 0.12
+        }
+      ],
+      [
+        "18.68",
+        "shimmer",
+        0.5,
+        {
+          "dur": 1.6
+        }
+      ],
+      [
+        "19.8",
+        "pop",
+        0.22,
+        {}
+      ],
+      [
+        "20.5",
+        "pop",
+        0.2,
+        {}
+      ],
+      [
+        "21.2",
+        "pop",
+        0.22,
+        {}
+      ],
+      [
+        "22.05",
+        "ding",
+        0.35,
+        {}
+      ]
+    ]
+  }
+}
