@@ -160,6 +160,8 @@ def tar_bytes(files, extra=None):
             tf.addfile(ti, io.BytesIO(data))
         for p in sorted(set(files)):
             data = open(os.path.join(ROOT, p), "rb").read()
+            if p.endswith(".sh"):   # a Windows checkout (core.autocrlf) gives CRLF, which bash on the pod can't run
+                data = data.replace(b"\r\n", b"\n")
             ti = tarfile.TarInfo(p); ti.size = len(data); ti.mode = 0o644
             tf.addfile(ti, io.BytesIO(data))
     return buf.getvalue()
