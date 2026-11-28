@@ -3,8 +3,18 @@
 <head>
 <meta charset="utf-8">
 <title>In This Town — renderer</title>
-<script type="importmap">
-{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+<script>
+  // three.js version per episode (2026-11-28): 0.170 for every older episode; the newest release (node_modules/three187)
+  // for episodes named isle* or any page opened with ?three=next (RENDER_QUERY="three=next" to test an old one on it).
+  (() => {
+    const q = new URLSearchParams(location.search);
+    const ep = q.get('ep') || '';
+    const pkg = (q.get('three') === 'next' || /^isle/.test(ep)) && q.get('three') !== 'old' ? 'three187' : 'three';
+    window.__threePkg = pkg;
+    const m = document.createElement('script'); m.type = 'importmap';
+    m.textContent = JSON.stringify({ imports: { three: `/node_modules/${pkg}/build/three.module.js`, 'three/addons/': `/node_modules/${pkg}/examples/jsm/` } });
+    document.currentScript.after(m);
+  })();
 </script>
 <style>
   @font-face { font-family: 'ITTInter'; font-weight: 900; src: url('/web/fonts/Inter-Black.otf') format('opentype'); }

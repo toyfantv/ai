@@ -10,6 +10,10 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "three": "^0.170.0"
+    "three": "^0.170.0",
+    "three187": "npm:three@^0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "1.65.0"
   }
 }

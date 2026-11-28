@@ -70,9 +70,11 @@ export function installLook(ctx, { samples = 1, fps = 30 } = {}) {
   gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 4, radiusExponent: 1, rings: 2, samples: 16 });
   gtao.blendIntensity = 1;
   // glows, light shafts and other soft cards aren't surfaces: keep them out of the occlusion
-  const ovr = gtao.overrideVisibility.bind(gtao), res = gtao.restoreVisibility.bind(gtao), hid = [];
-  gtao.overrideVisibility = () => { ovr(); scene.traverse((o) => { if (o.visible && (o.isSprite || o.userData.noAO)) { o.visible = false; hid.push(o); } }); };
-  gtao.restoreVisibility = () => { for (const o of hid) o.visible = true; hid.length = 0; res(); };
+  // (three r170 names them overrideVisibility / restoreVisibility, r187 _overrideVisibility / _restoreVisibility)
+  const OV = gtao.overrideVisibility ? 'overrideVisibility' : '_overrideVisibility', RV = gtao.restoreVisibility ? 'restoreVisibility' : '_restoreVisibility';
+  const ovr = gtao[OV].bind(gtao), res = gtao[RV].bind(gtao), hid = [];
+  gtao[OV] = () => { ovr(); scene.traverse((o) => { if (o.visible && (o.isSprite || o.userData.noAO)) { o.visible = false; hid.push(o); } }); };
+  gtao[RV] = () => { for (const o of hid) o.visible = true; hid.length = 0; res(); };
   composer.insertPass(gtao, 1);
 
   const grade = new ShaderPass(GradeShader);
