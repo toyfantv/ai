@@ -284,7 +284,7 @@ function poseMum(t, sh) {
     fc = 'neutral'; look = null;
   } else if (/^m_/.test(sh) && sh !== 'm_stare') {          // up the giant door, the fork
     c.root.visible = true;
-    const d0 = W.rampAt(0.45).add(Xp(1.8, 0, 0)), d1 = W.rampAt(0.07).add(Xp(1.8, 0, 0));
+    const d0 = W.rampAt(0.45).add(Xp(1.8, 0, 0)), d1 = (() => { const sl = W.dw.slotWorld(), o = W.rampAt(0.07).add(Xp(1.8, 0, 0)), d = o.clone().sub(sl); d.y = 0; d.setLength(0.42 * S); const p = sl.clone().add(d); p.y = W.rampY(p); return p; })();   // within arm's reach of the basket (clipping review: the fork was floating)
     if (sh === 'm_walk') {
       const r = walkTo(c, t, T.s5 + 0.2, T.fork0 - 0.1, d0, d1, { stride: 0.55, amp: 0.45 });
       c.root.position.y = W.rampY(r.p);
@@ -387,6 +387,7 @@ function propsAt(t, sh) {
   // the rack's plates: in the kitchen and on the lawn they're plates; in the giant one they stand at the back only
   DW.plates.forEach((p, i) => { p.visible = st.k < 4 || i >= 5; });
   DW.mugs.forEach((m, i) => { m.visible = st.k < 4 ? !(/^cup/.test(sh) && i < 2 && t > T.cup2 - 0.3) : (i === 0 || i === 2); });
+  DW.mugs[2].position.x = st.k < 4 ? 0.06 : 0.175;   // the giant racks: the right mug clear of the seated horse (clipping review)
   // the cups flying UP to the ceiling (pure: a constant upward "gravity" from each release time)
   const ceil = Kp(0, 2.6, 0).y;
   const flyUp = (cup, t0, from, i) => {
@@ -438,7 +439,7 @@ function propsAt(t, sh) {
   // the pickup on the drive: away while the car loads (there is one family car)
   if (W.pickup) W.pickup.visible = !big;
   // fork: held, flying, in the basket, lifted by Mum
-  W.forkF.visible = false;
+  W.forkF.visible = false; W.forkF.scale.setScalar(S * (sh === 'm_fork' ? 2.2 : 1));   // Mum's fork reads in her hand (a serving-size fork)
   if (/^t_fly|^t_slam/.test(sh) || (/^(t_wind)/.test(sh) && t > T.throwAt)) {
     const p = W.forkPath(t); W.forkF.visible = true; W.forkF.position.copy(p.p); W.forkF.rotation.set(t * 22, 0.6, t * 9);
   }
@@ -601,13 +602,14 @@ function shots() {
   add('e_moon', () => T.even2 - 0.05, (u) => { const m = W.moon.group.position; const c = Xp(26, 1.5, 6); const lk = c.clone().lerp(m, 0.12 + 0.88 * easeInOut(clamp(u * 1.6))); return { pos: c, look: lk, fov: 46 - 16 * easeInOut(clamp(u * 1.6)) }; });
   // ---- Mum's fork
   add('m_walk', () => T.s5, (u) => { const m = W.mum.root.position; return { pos: Xp(27, 2.8, -4.5), look: m.clone().add(Xp(0, 0.9, 0)), fov: 56 }; });
-  add('m_fork', () => T.fork0 - 0.15, (u) => { const s = W.dw.slotWorld(); const p0 = Xp(23.6, 3.3, -9.6), lk = s.clone().add(Xp(-0.3, 0.1, 0.6)); const p = p0.clone().lerp(lk, 0.16 * easeInOut(u)); p.y = p0.y - 0.25 * S * u; return { pos: p, look: lk, fov: 52 - 4 * u }; });
+  add('m_fork', () => T.fork0 - 0.15, (u) => { const sl = W.dw.slotWorld(), m = W.mum.root.position; const f = sl.clone().sub(m); f.y = 0; f.normalize(); const r = v3(-f.z, 0, f.x); if (r.x < 0) r.negate();   // side-on to Mum and the basket: her hand, the fork, her face
+    const c = m.clone().lerp(sl, 0.5); c.y = sl.y + 0.55 * S; return { pos: c.clone().addScaledVector(r, (1.75 - 0.15 * u) * S).addScaledVector(f, -0.25 * S).add(v3(0, 0.12 * S, 0)), look: c, fov: 56 }; });
   add('m_stare', () => T.stare, (u) => { const h = H(W.lead); return { pos: h.clone().add(Xp(0.25, -0.35, 3.0 - u * 0.15)), look: h.clone().add(Xp(0, -0.42, 0)), fov: 50 }; });
   Sx.sort((a, b) => a.t0() - b.t0());
   Sx.forEach((x, i) => { if (Sx[i + 1]) { const nx = Sx[i + 1]; x.t1 = () => nx.t0(); } }); Sx[Sx.length - 1].t1 = () => ctx.dur + 1; return Sx;
 }
 
-function probe(t, sh) { if (!Q.get('probe')) return; const f = (v) => v ? `(${(v.x / S).toFixed(2)},${(v.y / S).toFixed(2)},${(v.z / S).toFixed(2)})` : '-'; console.warn(`probe t=${t} ${sh} mum ${f(W.mum.root.position)} lead ${f(W.lead.root.position)} slot ${f(W.dw.slotWorld())} ramp0 ${f(W.rampAt(0))} ramp1 ${f(W.rampAt(1))} car ${f(W.car.position)} sofa ${f(W.sofa.position)} horse ${f(W.horse.root.position)} cat ${f(W.cat.root.position)} dial ${f(W.dw.dialWorld())} k ${W.dwK} cam ${f(ctx.camera.position)} vis car ${W.car.visible} sofa ${W.sofa.visible} horse ${W.horse.root.visible} carBox ${(() => { const bb = new THREE.Box3().setFromObject(W.car); return f(bb.min) + f(bb.max); })()} horseBox ${(() => { const bb = new THREE.Box3().setFromObject(W.horse.root); return f(bb.min) + f(bb.max); })()}`); }
+function probe(t, sh) { if (!Q.get('probe')) return; const f = (v) => v ? `(${(v.x / S).toFixed(2)},${(v.y / S).toFixed(2)},${(v.z / S).toFixed(2)})` : '-'; console.warn(`probe t=${t} ${sh} mum ${f(W.mum.root.position)} lead ${f(W.lead.root.position)} slot ${f(W.dw.slotWorld())} ramp0 ${f(W.rampAt(0))} ramp1 ${f(W.rampAt(1))} car ${f(W.car.position)} sofa ${f(W.sofa.position)} horse ${f(W.horse.root.position)} cat ${f(W.cat.root.position)} dial ${f(W.dw.dialWorld())} k ${W.dwK} cam ${f(ctx.camera.position)} fork ${W.forkF.visible} ${f(W.forkF.position)} sc ${W.forkF.scale.x.toFixed(2)} ff ${W.forkFlip ? W.forkFlip.k.toFixed(2) + '/' + W.forkFlip.lift.toFixed(2) : '-'} vis car ${W.car.visible} sofa ${W.sofa.visible} horse ${W.horse.root.visible} carBox ${(() => { const bb = new THREE.Box3().setFromObject(W.car); return f(bb.min) + f(bb.max); })()} horseBox ${(() => { const bb = new THREE.Box3().setFromObject(W.horse.root); return f(bb.min) + f(bb.max); })()}`); }
 function renderAt(t) {
   let sh0 = shotAt(W.shots, t).name;
   const set = W.setOf(sh0);
@@ -619,6 +621,7 @@ function renderAt(t) {
   W.scene.updateMatrixWorld(true);
   probe(t, sh0);
   let sh = shotAt(W.shots, t);
+  { const al = Q.get('alt'); if (al) { const a = (+al) * Math.PI / 180, d = sh.pos.clone().sub(sh.look); const c = Math.cos(a), sn = Math.sin(a); sh = { ...sh, pos: sh.look.clone().add(v3(d.x * c - d.z * sn, d.y + (+(Q.get('altY') || 0)) * S, d.x * sn + d.z * c)), fov: sh.fov + (+(Q.get('altF') || 0)) }; } }   // clipping review: the same shot seen from `alt` degrees round its look point
   { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(',').map(Number); sh = { ...sh, pos: v3(o[0], o[1], o[2]), look: v3(o[3], o[4], o[5]), fov: o[6] || 50 }; } }
   ctx.camera.position.copy(sh.pos); ctx.camera.fov = sh.fov; ctx.camera.updateProjectionMatrix(); ctx.camera.lookAt(sh.look); ctx.camera.updateMatrixWorld();
   if (sh.name === 'g_est' || sh.name === 'm_stare') { poseLead(t, sh.name); }
