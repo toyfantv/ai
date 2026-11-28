@@ -1,0 +1,758 @@
+{
+ "id": "ep762",
+ "number": 762,
+ "title": "In the Event of a Pop Quiz",
+ "output": "POPQUIZ762_InTheEventOfAPopQuiz.mp4",
+ "tts": "openrouter",
+ "youtube_title": "In the event of a pop quiz, oxygen masks drop",
+ "tiktok_caption": "My school bus has a safety briefing",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "THE DRIVER IS A DODO",
+ "description_question": "What would you use your seat cushion for?",
+ "reference": "original script UNH-003 (video-farm stories/scripts), RelatableDZack style (assets/youtube/WougJ0JXP4U, PWtIXobUd9E)",
+ "lead_in": 0.15,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "In the event of a pop quiz, oxygen masks drop.",
+   "tag": "[slowly, calm, practised cabin announcement]",
+   "pause": 0.281,
+   "at": 0.0,
+   "captions": [
+    [
+     "In"
+    ],
+    [
+     "the"
+    ],
+    [
+     "event"
+    ],
+    [
+     "of"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pop",
+     [
+      [
+       "pop",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "quiz,",
+     [
+      [
+       "quiz,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "oxygen"
+    ],
+    [
+     "masks",
+     [
+      [
+       "masks",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "drop."
+    ]
+   ],
+   "speak": "In the event of a pop quiz... oxygen masks drop."
+  },
+  {
+   "text": "Secure your own mask before helping the substitute.",
+   "tag": "[calm, practised announcement]",
+   "pause": 0.298,
+   "at": 3.9,
+   "captions": [
+    [
+     "Secure"
+    ],
+    [
+     "your"
+    ],
+    [
+     "own"
+    ],
+    [
+     "mask"
+    ],
+    [
+     "before"
+    ],
+    [
+     "helping"
+    ],
+    [
+     "the"
+    ],
+    [
+     "substitute.",
+     [
+      [
+       "substitute.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The substitute is an alligator. He'll need a minute.",
+   "tag": "[slowly, calm, matter-of-fact]",
+   "pause": 0.22,
+   "at": 6.9,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "substitute"
+    ],
+    [
+     "is"
+    ],
+    [
+     "an"
+    ],
+    [
+     "alligator.",
+     [
+      [
+       "alligator.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "He'll"
+    ],
+    [
+     "need"
+    ],
+    [
+     "a"
+    ],
+    [
+     "minute."
+    ]
+   ],
+   "speak": "The substitute is an alligator... He'll need a minute."
+  },
+  {
+   "text": "Please note the exits: front, back, and the horse.",
+   "tag": "[calm, practised announcement]",
+   "pause": 0.22,
+   "at": 10.2,
+   "captions": [
+    [
+     "Please"
+    ],
+    [
+     "note"
+    ],
+    [
+     "the"
+    ],
+    [
+     "exits:"
+    ],
+    [
+     "front,"
+    ],
+    [
+     "back,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "the"
+    ],
+    [
+     "horse.",
+     [
+      [
+       "horse.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your cushion is also a flotation device, a hat, and a vote.",
+   "tag": "[calm, practised announcement]",
+   "pause": 0.22,
+   "at": 13.5,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "cushion"
+    ],
+    [
+     "is"
+    ],
+    [
+     "also"
+    ],
+    [
+     "a"
+    ],
+    [
+     "flotation"
+    ],
+    [
+     "device,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hat,",
+     [
+      [
+       "hat,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "a"
+    ],
+    [
+     "vote.",
+     [
+      [
+       "vote.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If your driver is a dodo in a pilot's hat,",
+   "tag": "[slowly, calm, matter-of-fact]",
+   "pause": 0.22,
+   "at": 17.8,
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "your"
+    ],
+    [
+     "driver"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dodo",
+     [
+      [
+       "dodo",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pilot's"
+    ],
+    [
+     "hat,"
+    ]
+   ],
+   "speak": "If your driver... is a dodo, in a pilot's hat,"
+  },
+  {
+   "text": "this bus will now take off.",
+   "tag": "[slowly, calm, matter-of-fact]",
+   "pause": 2.2,
+   "at": 21.3,
+   "captions": [
+    [
+     "this"
+    ],
+    [
+     "bus"
+    ],
+    [
+     "will"
+    ],
+    [
+     "now"
+    ],
+    [
+     "take",
+     [
+      [
+       "take",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "off.",
+     [
+      [
+       "off.",
+       "orange"
+      ]
+     ]
+    ]
+   ],
+   "speak": "this bus... will now take off."
+  },
+  {
+   "text": "Keep your homework in the upright position.",
+   "tag": "[slowly, calm, practised cabin announcement]",
+   "pause": 0.22,
+   "at": 25.9,
+   "captions": [
+    [
+     "Keep"
+    ],
+    [
+     "your"
+    ],
+    [
+     "homework"
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "upright",
+     [
+      [
+       "upright",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "position."
+    ]
+   ],
+   "speak": "Keep your homework, in the upright position."
+  },
+  {
+   "text": "We are experiencing light turbulence, also called fractions.",
+   "tag": "[calm, brisk cabin announcement]",
+   "pause": 0.22,
+   "at": 28.7,
+   "captions": [
+    [
+     "We"
+    ],
+    [
+     "are"
+    ],
+    [
+     "experiencing"
+    ],
+    [
+     "light"
+    ],
+    [
+     "turbulence,",
+     [
+      [
+       "turbulence,",
+       "purple"
+      ]
+     ]
+    ],
+    [
+     "also"
+    ],
+    [
+     "called"
+    ],
+    [
+     "fractions.",
+     [
+      [
+       "fractions.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Please do not look out of the window.",
+   "tag": "[slowly, calm, practised cabin announcement]",
+   "pause": 0.22,
+   "at": 31.7,
+   "captions": [
+    [
+     "Please"
+    ],
+    [
+     "do"
+    ],
+    [
+     "not"
+    ],
+    [
+     "look"
+    ],
+    [
+     "out"
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "window.",
+     [
+      [
+       "window.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Please... do not look, out of the window."
+  },
+  {
+   "text": "If you looked, you are now the driver.",
+   "tag": "[slowly, calm, matter-of-fact]",
+   "pause": 0.22,
+   "at": 35.3,
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "you"
+    ],
+    [
+     "looked,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now"
+    ],
+    [
+     "the"
+    ],
+    [
+     "driver.",
+     [
+      [
+       "driver.",
+       "green"
+      ]
+     ]
+    ]
+   ],
+   "speak": "If you looked... you are now the driver."
+  },
+  {
+   "text": "Fly it the way a dodo would: badly.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.22,
+   "at": 38.3,
+   "captions": [
+    [
+     "Fly"
+    ],
+    [
+     "it"
+    ],
+    [
+     "the"
+    ],
+    [
+     "way"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dodo"
+    ],
+    [
+     "would:"
+    ],
+    [
+     "badly.",
+     [
+      [
+       "badly.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Begin your descent toward the cafeteria.",
+   "tag": "[calm, practised announcement]",
+   "pause": 3.6,
+   "at": 41.1,
+   "captions": [
+    [
+     "Begin"
+    ],
+    [
+     "your"
+    ],
+    [
+     "descent"
+    ],
+    [
+     "toward"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cafeteria.",
+     [
+      [
+       "cafeteria.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Please remain seated until the school comes to a complete stop.",
+   "tag": "[slowly, calm, practised cabin announcement]",
+   "pause": 0.253,
+   "at": 47.5,
+   "captions": [
+    [
+     "Please"
+    ],
+    [
+     "remain"
+    ],
+    [
+     "seated"
+    ],
+    [
+     "until"
+    ],
+    [
+     "the"
+    ],
+    [
+     "school"
+    ],
+    [
+     "comes"
+    ],
+    [
+     "to"
+    ],
+    [
+     "a"
+    ],
+    [
+     "complete",
+     [
+      [
+       "complete",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "stop.",
+     [
+      [
+       "stop.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Please remain seated, until the school comes to a complete stop."
+  },
+  {
+   "text": "Take all your belongings with you, including the horse.",
+   "tag": "[slowly, calm, practised cabin announcement]",
+   "pause": 0.22,
+   "at": 51.7,
+   "captions": [
+    [
+     "Take"
+    ],
+    [
+     "all"
+    ],
+    [
+     "your"
+    ],
+    [
+     "belongings"
+    ],
+    [
+     "with"
+    ],
+    [
+     "you,"
+    ],
+    [
+     "including"
+    ],
+    [
+     "the"
+    ],
+    [
+     "horse.",
+     [
+      [
+       "horse.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Take all your belongings with you... including the horse."
+  },
+  {
+   "text": "Thank you for riding the 7:40.",
+   "tag": "[slowly, warm, tired cabin announcement]",
+   "pause": 0.22,
+   "at": 54.9,
+   "captions": [
+    [
+     "Thank"
+    ],
+    [
+     "you"
+    ],
+    [
+     "for"
+    ],
+    [
+     "riding"
+    ],
+    [
+     "the"
+    ],
+    [
+     "7:40.",
+     [
+      [
+       "7:40.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Thank you, for riding the seven forty."
+  },
+  {
+   "text": "First period is a pop quiz.",
+   "tag": "[slowly, calm, matter-of-fact]",
+   "pause": 0.0,
+   "at": 57.4,
+   "captions": [
+    [
+     "First"
+    ],
+    [
+     "period"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pop",
+     [
+      [
+       "pop",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "quiz.",
+     [
+      [
+       "quiz.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "First period... is a pop quiz."
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
