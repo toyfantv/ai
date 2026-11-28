@@ -51,3 +51,16 @@ Script: `D:\Claude\crash-sandbox\stories\scripts\UNH-003_in_the_event_of_a_pop_q
   mids tint [0.004, 0.002, -0.002] sat 1.04, highs tint [0.01, 0.006, -0.006] sat 0.97, contrast 0.08 } })`.
   (Until 2026-11-28 the call passed ep501-style `fog` / `minEx` / `local` keys installPonlai ignores, and no LUT or
   height fog: fixed before the full render.)
+
+## The final (2026-11-28)
+
+- Rendered locally under the `gpu` lock (`render_guarded.py ep762`, 3677 frames, 60 fps, 4 sub-frames, 16:11-17:16).
+  The dodo's cap / aviators were fixed after the GPU run had passed his shots: frames 1026-1320, 2148-2334 and
+  2483-2523 were re-rendered on the Intel graphics (`RENDER_FRAMES_DIR=build/ep762/fix_frames`, 4 sub-frames) and
+  copied over (they match the GPU frames' look).
+- `PYTHONPATH='C:\tools\Manim\Lib\site-packages' python tools/ep762/mix.py`, then `python tools/ep762/finish.py`:
+  -14.0 LUFS, true peak -3.0 dBTP, 1080x1920 + 1920x1080, 60 fps, 3677 frames, 61.28 s, decodes clean.
+- Moodreel `origin` on the final: 43 shots, mean 1.42 s, median 1.38 s, longest 2.65 s (references: WougJ0JXP4U 0.95 s,
+  PWtIXobUd9E 2.07 s). The preview pass (33 detected shots, several 3-5 s merged stretches) led to nine extra cuts.
+- Finals: crash-sandbox `recordings/finals/in_the_event_of_a_pop_quiz/in_the_event_of_a_pop_quiz_392_{9x16,16x9}.mp4`
+  (+ Google Drive `Video Farm Finals`).
