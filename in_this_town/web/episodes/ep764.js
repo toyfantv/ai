@@ -149,7 +149,7 @@ function shots() {
   // S21: the jury box: three ostriches, heads tilting together
   add('jury', () => T.l13, (u) => { const j = W.juryP(); return { pos: j.clone().add(v3(-12.5 + u * 2.0, 5.6, 13.5 - u * 1.6)), look: j.clone().add(v3(0, 4.0, 0)), fov: 50 }; }, 'court');
   // S22: the lead asleep at the defence table, the pillow in a tiny tie beside him
-  add('lawyer', () => T.l14, (u) => { const d = W.defP(); return { pos: d.clone().add(v3(0.1 + u * 0.8, 3.7 - u * 0.2, -7.6 + u * 1.4)), look: d.clone().add(v3(0.1, 2.7, 2.45)), fov: 54 }; }, 'court');
+  add('lawyer', () => T.l14, (u) => { const d = W.defP(); return { pos: d.clone().add(v3(0.1 + u * 0.6, 4.4 - u * 0.2, -11.6 + u * 1.2)), look: d.clone().add(v3(0.1, 2.8, 2.45)), fov: 54 }; }, 'court');
   // S23: low medium on the owl at the bench, the coffee beside the gavel
   add('owl', () => T.l15, (u) => { const b = W.owlHead(); return { pos: b.clone().add(v3(1.6 - u * 0.9, -2.2, 10.5 - u * 2.0)), look: b.clone().add(v3(0, -0.7, 0)), fov: 48 }; }, 'court');
   add('owlWide', () => T.owl2 - 0.1, (u) => { const b = W.owlHead(); const k = easeInOut(u); return { pos: b.clone().add(v3(0.6, -0.3 - 0.2 * k, 7.5 - 3.2 * k)), look: b.clone().add(v3(0, 0.1, 0)), fov: 42 - 6 * k }; }, 'court');
@@ -698,7 +698,7 @@ export async function setup() {
   W.daisTop = N.BENCH.y + 3.6;
   // the court chairs: the lead's seat height, his chair x; the pillow on the other chair
   W.seatTop = N764.COURTY + N.SEAT + 0.12; W.leadDX = N.chairs[0].position.x - N.DEF.x;
-  W.placePillow = (t) => { const ch = N.chairs[1], p = ch.position.clone(); N.pillowL.position.set(p.x, W.seatTop + 1.0, p.z - 0.2); N.pillowL.rotation.set(-0.12, Math.PI, 0); N.tie.position.set(p.x, W.seatTop + 1.55, p.z - 0.65); N.tie.rotation.set(-0.15, Math.PI, 0); };
+  W.placePillow = (t) => { const ch = N.chairs[1], p = ch.position.clone(); N.pillowL.position.set(p.x, W.seatTop + 1.3, p.z - 0.15); N.pillowL.rotation.set(-0.12, Math.PI, 0); N.tie.position.set(p.x, W.seatTop + 2.15, p.z - 0.62); N.tie.rotation.set(-0.15, Math.PI, 0); };
   W.placeRoll = () => { const a = bonePos(W.twinA, 'Wrist_R'), b = bonePos(W.twinB, 'Wrist_L'), m = a.clone().lerp(b, 0.5); N.roll.position.copy(N.court.worldToLocal(m.add(v3(0, 0.2, 0.3)))); N.roll.rotation.set(0, -0.15, 0); };
   // the Moai's brows: two stone ledges over its eyes
   { const mb = N764.sizeOf(N.moai), h = mb.max.y - mb.min.y, w = mb.max.x - mb.min.x; W.brows = [];

@@ -568,7 +568,7 @@ export async function snoozeSets(scene) {
   N.gavel = gavel(1.3); court.add(N.gavel); N.block = soundBlock(1.3); court.add(N.block);
   N.coffee = coffee(1.25); court.add(N.coffee);
   N.coffee.position.set(N.BENCH.x - 3.2, N.benchTop, N.BENCH.z + 0.9); N.block.position.set(N.BENCH.x + 2.0, N.benchTop + 0.08, N.BENCH.z + 1.1);
-  N.pillowL = pillow(2.2, 1.7, 0.9); court.add(N.pillowL); N.tie = tinyTie(1.4); court.add(N.tie);
+  N.pillowL = pillow(2.1, 2.5, 0.95); /* propped up tall on its chair, so it shows over the table */ court.add(N.pillowL); N.tie = tinyTie(1.4); court.add(N.tie);
   // the contract roll the clerks hold, its sheet trailing on the sand
   { const g = new THREE.Group(); const roll = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.7, 5.2, 24), std('#f3efe4', { roughness: 0.8 })); roll.rotation.z = Math.PI / 2; g.add(roll);
     const t = contractTex(5); t.wrapS = THREE.ClampToEdgeWrapping; t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, 3);
