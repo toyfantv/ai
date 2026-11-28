@@ -20,6 +20,18 @@ Lead `farm_trend_street_boy` with an animated Alti Wyre face (bored / angry / gr
 Alti "bored"); Mum `farm_classic_mom`, silent, with a coffee mug; the neighbour = the cat in a sweater (`punchy`); the
 polite horse (`colton`) sits in the top rack. Villager models stay local (never committed, never uploaded).
 
+## Ponlai (required since 2026-11-28, added mid-production)
+- Plates: `web/assets/ponlai/heart_dusk.jpg` (a Ponlai dusk sea plate: orange horizon band, sunset clouds, sun path on
+  the sea), placed five times around the horizon (yaw -10, 62, 134, 206, 278; pitch -7, fov 46, aspect 1.6875; gain
+  1.0 / 0.9) by `plateBand()` in `dishwasher763.js`: blended over the stage's dusk gradient and stars, fading out toward
+  each plate's top, so up-looking shots (the fork's flight, the beam to the moon) keep the night sky. It shows through
+  the kitchen windows (the sunset sea) and on the street's horizon.
+- Finish: `heightFog(scene, { colour '#c99aa6', density 0.0011, top 6, falloff 0.04, far 2400 })` (sprites get
+  `fog = false`: the patched chunk needs `transformed`), `installPonlai(ctx, { key 0.22, strength 0.4, localTone
+  { hinge 0.18, high 0.24, low 0.16, width 90 }, lut { shadows tint [-0.012, 0, 0.016] sat 1.0, mids tint
+  [0.006, 0.002, -0.006] sat 1.07, highs tint [0.014, 0.007, -0.01] sat 0.97, contrast 0.06 } })` on every shot, then
+  the impact pass and colormono.
+
 ## Debug
 - `RENDER_QUERY="probe=1"` prints positions (lead, mum, racks, car, sofa, horse boxes) per still.
 - `RENDER_QUERY="dbgcam=x,y,z,lx,ly,lz,fov"` (world units = metres x 3.4) overrides the camera.
