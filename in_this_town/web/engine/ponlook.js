@@ -154,6 +154,7 @@ export function installPonlai(ctx, o = {}) {
     let s = 0, w = 0;
     for (let y = 0; y < 28; y++) for (let x = 0; x < 16; x++) {
       const i = 4 * (x + y * 16), L = 0.2126 * buf[i] + 0.7152 * buf[i + 1] + 0.0722 * buf[i + 2];
+      if (!Number.isFinite(L)) continue; // a NaN / Inf pixel (a bad normal, a first-frame texture) must not black out the frame
       const cx = (x + 0.5) / 16 - 0.5, cy = (y + 0.5) / 28 - 0.5, wt = Math.exp(-(cx * cx * 6 + cy * cy * 4));
       s += Math.log2(Math.min(Math.max(L, 1e-4), cfg.key * cfg.highlight)) * wt; w += wt;
     }
@@ -163,7 +164,7 @@ export function installPonlai(ctx, o = {}) {
   const render0 = hdr.render.bind(hdr);
   hdr.render = (r, wb, rb, dt, mask) => {
     const avg = meter(rb.texture) * renderer.toneMappingExposure;
-    const ev = Math.pow(cfg.key / Math.max(avg, 1e-4), cfg.strength);
+    const ev0 = Math.pow(cfg.key / Math.max(avg, 1e-4), cfg.strength), ev = Number.isFinite(ev0) ? ev0 : 1;
     hdr.uniforms.ev.value = Math.min(Math.pow(2, cfg.maxEV), Math.max(Math.pow(2, -cfg.maxEV), ev));
     pl.lastEV = Math.log2(hdr.uniforms.ev.value); pl.lastAvg = avg;
     render0(r, wb, rb, dt, mask);

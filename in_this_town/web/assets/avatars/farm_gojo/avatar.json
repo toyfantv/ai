@@ -1,0 +1,31 @@
+{
+ "key": "farm_gojo",
+ "source": {
+  "farm_cast": "gojo",
+  "route": "tools/farm_avatars.py"
+ },
+ "obj": "model.obj",
+ "mtl": "model.mtl",
+ "yaw": 0,
+ "fetched": "2026-11-27",
+ "groups": [
+  "Head",
+  "LeftFoot",
+  "LeftHand",
+  "LeftLowerArm",
+  "LeftLowerLeg",
+  "LeftUpperArm",
+  "LeftUpperLeg",
+  "LowerTorso",
+  "RightFoot",
+  "RightHand",
+  "RightLowerArm",
+  "RightLowerLeg",
+  "RightUpperArm",
+  "RightUpperLeg",
+  "UpperTorso",
+  "acc_Accessory_Gojo_White_Hair_w_Blindfold",
+  "acc_Accessory_Meshes_aaaaaaaAccessory",
+  "acc_Gojo_Face"
+ ]
+}
