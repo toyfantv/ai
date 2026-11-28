@@ -226,7 +226,7 @@ function shots() {
   S('s10a', () => T.s10, () => T.s10b, 'gold', swimCam, { steady: true });
   S('s10b', () => T.s10b, () => T.s11, 'dusk', swimCam, { steady: true });
   // S11: wide from the rocks, full body: the wave rears behind him, throws him onto the rock
-  S('s11', () => T.s11, () => T.ink + 0.02, 'dusk', (u, t) => { const R = W.rock; return cam(R.cam, R.top.clone().lerp(W.waveP, 0.4).add(v3(0, 5 - 2 * smooth(T.lift, T.hit, t), 0)), 56); }, { steady: true });
+  S('s11', () => T.s11, () => T.ink + 0.02, 'dusk', (u, t) => { const R = W.rock; const k = smooth(T.lift + 0.2, T.hit, t); return cam(R.cam, R.top.clone().lerp(W.waveP, 0.4 - 0.36 * k).add(v3(0, 5 - 3.2 * k, 0)), 56 + 4 * k); }, { steady: true });
   S('s12', () => T.ink + 0.02, () => T.wake, 'black', () => cam(W.rock.cam, W.rock.top, 60), { steady: true });
   // S14: the tent, sepia: he jolts upright
   S('s14', () => T.wake, () => T.s15, 'sepia', (u) => { const tt = W.tentG; return cam(tt.localToWorld(v3(W.tentG.cot.x + 2.3, 3.8, 8.4 - u * 0.6)), tt.localToWorld(v3(W.tentG.cot.x, 3.0, 0.0)), 66 - u * 3); }, { steady: true });
@@ -269,7 +269,7 @@ function maskPass(t) {
   const parts = { Head: part(c.neck, v3(0, 1.3, 0), v3(0, 0.05, 0)), Torso: part(c.torso, v3(0, 2, 0), v3(0, 0, 0)),
     'Left Arm': part(c.arms[0], v3(0, 0, 0), v3(0, -1.85, 0)), 'Right Arm': part(c.arms[1], v3(0, 0, 0), v3(0, -1.85, 0)),
     'Left Leg': part(c.legs[0], v3(0, 0, 0), v3(0, -2, 0)), 'Right Leg': part(c.legs[1], v3(0, 0, 0), v3(0, -2, 0)) };
-  console.warn('MASK ' + JSON.stringify({ t, parts }));
+  for (const k in parts) console.warn('MASKP ' + JSON.stringify([k, parts[k]]));
 }
 
 // ---- each frame ----
