@@ -221,7 +221,8 @@ function sitV(v, seat, t, o = {}) {
 }
 const bone = (v, n) => v.bones[n] || (v.bones[n] = v.model.getObjectByName(n));
 function armUp(v, side, k, spread = 0.3) {   // a villager raises an arm (side 'L' / 'R'), k 0..1
-  const a = bone(v, 'Arm_1_' + side); if (!a) return;
+  // the upper arm is skinned to Arm_1_X_Sub, a sibling of Arm_1_X: turn the clavicle (the parent of both) or nothing shows
+  const a = (W.armBone !== 'arm' && bone(v, 'Clavicle_' + side)) || bone(v, 'Arm_1_' + side); if (!a) return;
   const s = side === 'L' ? 1 : -1, ax = W.armAxis || 'z';
   if (ax === 'z') a.rotation.z += s * k * (W.armUp ?? 1.9); else if (ax === 'x') a.rotation.x += -k * (W.armUp ?? 1.9); else a.rotation.y += s * k * (W.armUp ?? 1.9);
   a.rotation.x += -k * spread;
@@ -403,7 +404,8 @@ function poseVillagers(t) {
         const turn = smooth(T.dodo1 - 0.3, T.dodo1 + 0.35, t) * (1 - smooth(T.s6 - 0.3, T.s6, t));
         v.root.rotation.y = Math.PI - 2.35 * turn;
         const th = smooth(T.hat2 - 0.25, T.hat2 + 0.05, t) * (1 - smooth(T.s6 - 0.2, T.s6 + 0.1, t));
-        armUp(v, 'R', th * 0.75, -0.6);
+        if (th > 0) v.body('sit', t + 0.9, { blend: ['cheer', 0.35 + 0.25 * th, th * 0.65, false] });   // the wing up (the stubby arms only read in a gesture clip)
+        if (Q.get('dbgbones')) console.warn('ARM1', t.toFixed(2), th.toFixed(2), JSON.stringify(bone(v, 'Arm_1_R').quaternion.toArray().map((x) => +x.toFixed(3))), bone(v, 'Arm_1_R').uuid);
         v.face({ eyes: th > 0.5 ? 'happy' : blinkF(v, 6), talk: talkEnvelope(t, [[T.hat2 + 0.05, T.hat2 + 0.5]], { seed: 13 }) });
       } else { sitV(v, busSeat('lead'), t, { ph: 0.9 }); headNod(v, 0.35); v.face({ eyes: blinkF(v, 6, 'half') }); W.holdSheet(v, 'dodo', t, true); }
     }
@@ -651,6 +653,7 @@ function renderAt(t) {
   const sk = (a, d, s) => (t > a && t < a + d ? s * (1 - (t - a) / d) : 0);
   const shake = Math.max(sk(T.lift, 0.6, 0.5), sk(T.touch, 0.5, 1.1), sk(T.trays, 0.4, 0.5), sh.name === 'stormIn' ? 0.35 * storm : 0, sh.name === 'stormOut' ? 0.25 * storm : 0);
   const flash = sh.name.startsWith('storm') ? 0.18 * (W.boltFlash || 0) * storm : 0;
+  if (Q.get('dbgbones')) { const b = bone(W.V.dodo, 'Arm_1_R'); let sk = null; W.V.dodo.model.traverse((o) => { if (o.isSkinnedMesh && !sk) sk = o.skeleton; }); console.warn('ARM2', JSON.stringify(b.quaternion.toArray().map((x) => +x.toFixed(3))), sk && sk.bones.includes(b), sk && sk.bones.map((x) => x.name).filter((n) => /Arm_1_R/.test(n)).join('/')); }
   if (Q.get('dbgc')) console.warn('CUSH', t.toFixed(2), window.__dbgC(), 'lead', W.leadCushion.visible, W.leadCushion.parent && W.leadCushion.parent.name, JSON.stringify(W.leadCushion.getWorldPosition(v3()).toArray().map((x) => +x.toFixed(2))), JSON.stringify(H(W.lead).toArray().map((x) => +x.toFixed(2))));
   frame(ctx, t, sh, { steady: !['street', 'stormOut', 'roll', 'sail'].includes(sh.name), shake, flash, flashColor: '#e8eeff', shadowSpan: inCab ? 40 : ['street', 'shock', 'climb'].includes(sh.name) ? 160 : ['sail', 'land', 'dive'].includes(sh.name) ? 140 : 60, captionsOff: T.end - 0.02 });
   return sh.name;
@@ -691,6 +694,8 @@ export async function setup() {
   console.warn('villager clips', W.V.dodo.clips.join(','), 'bones', (() => { const n = []; W.V.dodo.model.traverse((o) => { if (o.isBone && n.length < 40) n.push(o.name); }); return n.join(','); })());
   const matNames = (v) => { const n = new Set(); v.model.traverse((o) => { if (o.isMesh) [].concat(o.material).forEach((m) => n.add(m.name)); }); return [...n].join(','); };
   console.warn('colton mats', matNames(W.V.colton), '| alfonso mats', matNames(W.V.alfonso), '| dodo mats', matNames(W.V.dodo));
+  if (Q.get('dbgbones')) { const names = []; W.V.dodo.model.traverse((o) => { if (o.isBone) names.push(o.name); }); console.warn('DODOBONES', names.join(',')); }
+  W.armBone = Q.get('armbone') || 'arm';
   W.armAxis = Q.get('armaxis') || 'z'; W.armUp = +(Q.get('armup') || 1.9);
   // anchor points on the villagers, measured from their skinned vertices (seated at the origin, facing +z)
   const scan = (v, pred, step = 2) => { v.root.position.set(0, 0, 0); v.root.rotation.set(0, 0, 0); v.body('sit', 0).fx({}); v.root.updateMatrixWorld(true); const out = [], p = v3();
