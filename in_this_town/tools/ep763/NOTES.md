@@ -32,6 +32,17 @@ polite horse (`colton`) sits in the top rack. Villager models stay local (never 
   [0.006, 0.002, -0.006] sat 1.07, highs tint [0.014, 0.007, -0.01] sat 0.97, contrast 0.06 } })` on every shot, then
   the impact pass and colormono.
 
+## Clipping review (2026-11-28, before the full render)
+`bash tools/ep763/clipcheck.sh <tag> <alt deg> <t...>` renders each moment as shot and from `alt` degrees round the
+shot's look point (`?alt=&altY=&altF=`); `python tools/ep763/clipsheet.py <out> <t...>` tiles shot / +90 / -90.
+Checked (three angles each): 0.65 rack grip, 1.95, 6.38 loading plates, 7.92 / 9.37 / 20.93 Mum's mug, 15.14 / 16.26
+cups, 23.77 pot on the plates, 27.5 sofa, 28.1 car, 28.9 horse up the ramp, 30.36 / 31.61 / 32.84 horse seated in the
+top rack, 37.39, 43.7 / 45.0 the dial, 47.0, 49.0, 50.3 beam (no dark rim), 51.6 lead crouched behind the cat, 53.8
+horse rolled out, 55.2, 58.2 / 58.9 Mum on the ramp, 59.9 Mum at the basket, 61.2 the stare; gestures 5.0 / 5.4 (wave),
+30.9 (the horse's nod), 59.3-60.6 (the fork turned round). Fixed: the right top-rack mug (giant racks) moved clear of
+the horse; Mum stood 1.2 m from the basket so the fork floated beside her hand: she now stands within reach, the fork is
+serving-size (2.2x) and the shot is side-on to her hand, the fork and the basket.
+
 ## Debug
 - `RENDER_QUERY="probe=1"` prints positions (lead, mum, racks, car, sofa, horse boxes) per still.
 - `RENDER_QUERY="dbgcam=x,y,z,lx,ly,lz,fov"` (world units = metres x 3.4) overrides the camera.
