@@ -19,7 +19,8 @@ import { dust, shaft, sparkles } from '../engine/atmos.js';
 import { palmTime } from '../engine/isles.js';
 import * as K from '../engine/vfxkit/index.js';
 import { loadVillagers, makeVillager, talkEnvelope, blinkEyes, loadProp } from '../engine/acnh.js';
-import { buildIsland, loadFaces, makeLead, rest, walk, sitFloor, lei, ticket, paHorn, noticeboard, feather, tent, cemetery, owlEyes, lantern, bridge, ushanka,
+import { loadAlti } from '../engine/altiface.js';
+import { buildIsland, loadFaces, makeLead, LEAD_AVATARS, strawHat, rest, walk, sitFloor, lei, ticket, paHorn, noticeboard, feather, tent, cemetery, owlEyes, lantern, bridge, ushanka,
   palms, scatter, rockGeo, bushGeo, hash, tex } from '../engine/isle.js';
 
 let ctx;
@@ -266,9 +267,10 @@ function maskPass(t) {
   const c = W.lead; c.root.updateMatrixWorld(true);
   const px = (p) => { const q = p.clone().project(camera); return [+((q.x * 0.5 + 0.5) * 1080).toFixed(1), +((1 - (q.y * 0.5 + 0.5)) * 1920).toFixed(1)]; };
   const part = (obj, top, bot) => ({ c: px(obj.localToWorld(top.clone().lerp(bot, 0.5))), top: px(obj.localToWorld(top)), bottom: px(obj.localToWorld(bot)) });
-  const parts = { Head: part(c.neck, v3(0, 1.3, 0), v3(0, 0.05, 0)), Torso: part(c.torso, v3(0, 2, 0), v3(0, 0, 0)),
-    'Left Arm': part(c.arms[0], v3(0, 0, 0), v3(0, -1.85, 0)), 'Right Arm': part(c.arms[1], v3(0, 0, 0), v3(0, -1.85, 0)),
-    'Left Leg': part(c.legs[0], v3(0, 0, 0), v3(0, -2, 0)), 'Right Leg': part(c.legs[1], v3(0, 0, 0), v3(0, -2, 0)) };
+  const d = c.dims || { arm: 1.85, leg: 2, torso: 2, head: 1.25 };
+  const parts = { Head: part(c.neck, v3(0, d.head + 0.05, 0), v3(0, 0.05, 0)), Torso: part(c.torso, v3(0, d.torso, 0), v3(0, 0, 0)),
+    'Left Arm': part(c.arms[0], v3(0, 0, 0), v3(0, -d.arm, 0)), 'Right Arm': part(c.arms[1], v3(0, 0, 0), v3(0, -d.arm, 0)),
+    'Left Leg': part(c.legs[0], v3(0, 0, 0), v3(0, -d.leg, 0)), 'Right Leg': part(c.legs[1], v3(0, 0, 0), v3(0, -d.leg, 0)) };
   for (const k in parts) console.warn('MASKP ' + JSON.stringify([k, parts[k]]));
 }
 
@@ -329,7 +331,8 @@ function renderAt(t) {
 export async function setup() {
   // the hand-lettered caption face (Gochi Hand, OFL)
   const ff = new FontFace('GochiHand', 'url(/web/fonts/GochiHand-Regular.ttf)'); await ff.load(); document.fonts.add(ff);
-  ctx = await initStage('isle01', { look: 'pro' });
+  ctx = await initStage('isle01', { look: 'pro', avatars: LEAD_AVATARS });
+  await loadAlti(['neutral']);   // the face sheet's index (the castaway wears the Flicky faces on it)
   { const s = ctx.cap.style; s.fontFamily = 'GochiHand, sans-serif'; s.fontWeight = '400'; s.fontSize = '86px'; s.letterSpacing = '0px'; s.lineHeight = '1.0';
     s.webkitTextStroke = '0px'; s.textShadow = '0 0 14px rgba(0,0,0,0.85), 0 3px 4px rgba(0,0,0,0.9)'; s.top = '1330px'; s.textTransform = 'lowercase'; }
   timeline();
@@ -423,7 +426,7 @@ export async function setup() {
   // the hill and the cemetery
   { const H = {}; W.hill = H; const aH = aB - 0.05;
     H.gravesC = g(W.at(0.16, aH)); H.fwd = v3(-Math.cos(aH), 0, -Math.sin(aH));
-    W.cem = cemetery({ ground: W.ground, origin: H.gravesC }); W.cem.position.copy(H.gravesC); W.cem.rotation.y = Math.atan2(-H.fwd.x, -H.fwd.z); scene.add(W.cem); W.cem.updateMatrixWorld(true);
+    W.cem = cemetery({ ground: W.ground, origin: H.gravesC, hat: strawHat }); W.cem.position.copy(H.gravesC); W.cem.rotation.y = Math.atan2(-H.fwd.x, -H.fwd.z); scene.add(W.cem); W.cem.updateMatrixWorld(true);
     // re-seat each marker on the ground under it
     W.cem.markers.forEach((m) => { if (!m) return; const wp = m.getWorldPosition(v3()); m.position.y += W.ground(wp.x, wp.z) - wp.y; });
     { const wp = W.cem.pit.getWorldPosition(v3()); W.cem.pit.position.y += W.ground(wp.x, wp.z) - wp.y + 0.03; }

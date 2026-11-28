@@ -6,6 +6,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { v3, rng, clamp, lerp, smooth } from './core.js';
 import { makeCharacter } from './character.js';
+import { farm } from './farm_cast.js';
 import { makeIsland, buildSea, palms, scatter, rockGeo, bushGeo, tuftGeo, tuftMat } from './isles.js';
 import { Batch, surf, paint } from './kit.js';
 
@@ -22,7 +23,10 @@ export function buildIsland(scene) {
   return { I, sea, at, ground };
 }
 
-// ---- the lead: classic R6, black puffer, black trousers, a brown fur ushanka, the Flicky flat face ----
+// ---- the lead: the castaway (a blocky R15 avatar, farm_isle_castaway: messy brown hair, woven straw hat, torn dirty white
+// undershirt, frayed denim shorts, tanned; the user 2026-11-28) with the Flicky flat face. The first look (classic R6, black
+// puffer, brown fur ushanka) is still makeLead(faces, { r6: true }). Episodes load the avatar: initStage(ep, { avatars: LEAD_AVATARS }).
+export const LEAD_AVATARS = ['farm_isle_castaway'];
 let FACES = null;
 export async function loadFaces() {
   if (FACES) return FACES;
@@ -32,7 +36,7 @@ export async function loadFaces() {
     return tex(512, 512, (c, W, H) => { const [x0, y0, x1, y1] = box, s = Math.max(x1 - x0, y1 - y0) * 1.18, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
       c.drawImage(img, cx - s / 2, cy - s / 2, s, s, 0, 0, W, H); });
   };
-  FACES = { flat: await crop('/web/assets/faces/flicky/flicky_flat.png', [357, 279, 668, 680]),
+  FACES = { flat: await crop('/web/assets/faces/flicky/flicky_flat.png', [130, 43, 895, 808]),   // eyes ~0.36 down, the mouth ~0.76 (the avatar's face sheet; the R6 plane used [357, 279, 668, 680])
     emoji: await crop('/web/assets/faces/flicky/flicky_emoji.png', [236, 552, 789, 896]) };
   void L; return FACES;
 }
@@ -60,7 +64,8 @@ export function ushanka(o = {}) {
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 function RoundBox(w, h, d, r) { return new RoundedBoxGeometry(w, h, d, 2, r); }
 
-export function makeLead(faces) {
+export function makeLead(faces, o = {}) {
+  if (!o.r6) return makeCastaway(faces);
   const c = makeCharacter({ skin: '#f3cfa6', shirt: '#1b1c21', sleeves: '#1b1c21', pants: '#101114', shoes: '#0b0b0c', hair: '#2a1d14', hairStyle: 'short', caustic: false });
   // the puffer's quilting: slightly wider bands round the torso and the sleeves
   const puff = new THREE.MeshStandardMaterial({ color: '#202127', roughness: 0.42, metalness: 0.05 });
@@ -82,15 +87,53 @@ export function makeLead(faces) {
   return c;
 }
 
-// rig helpers (procedural R6)
+// the castaway: the avatar's own face swapped for a face sheet (altiface's, no double face) that carries the Flicky faces;
+// the straw hat's meshes gathered into c.hat (the sea takes it; the graves wear copies: strawHat())
+let HAT = null;
+function makeCastaway(faces) {
+  const c = makeCharacter(farm('isle_castaway', { alti: true, skin: '#c48a64', caustic: false }));
+  const mat = c.faceSheet.material;
+  c.setFace = () => {}; c.lid = null;
+  c.setFlicky = (name) => { mat.map = mat.emissiveMap = faces[name]; mat.needsUpdate = true; };
+  c.setFlicky('flat'); c.faces = faces; c.faceMesh = c.faceSheet;
+  c.hat = new THREE.Group(); c.head.add(c.hat);
+  [...c.head.children].forEach((m) => { if (m.isMesh && /Straw_Hat/i.test(m.material.map?.image?.src || m.material.map?.source?.data?.src || '')) c.hat.add(m); });
+  if (!HAT && c.hat.children.length) {   // a copy for the graves: its brim's underside at y 0, centred
+    const g = new THREE.Group(); c.hat.children.forEach((m) => g.add(new THREE.Mesh(m.geometry, m.material)));
+    const b = new THREE.Box3().setFromObject(g), ctr = b.getCenter(v3()); g.children.forEach((m) => m.position.set(-ctr.x, -b.min.y, -ctr.z)); HAT = g;
+  }
+  // the fringe: drop the hair triangles in front of the eyes so the Flicky face reads (ep761's cut, head-local; the hat kept)
+  c.root.updateMatrixWorld(true);
+  { const hInv = new THREE.Matrix4().copy(c.head.matrixWorld).invert(), box3 = new THREE.Box3();
+    c.headParts?.forEach((m) => { m.geometry.computeBoundingBox(); box3.union(m.geometry.boundingBox.clone().applyMatrix4(new THREE.Matrix4().multiplyMatrices(hInv, m.matrixWorld))); });
+    if (!box3.isEmpty()) { const cz = (box3.min.z + box3.max.z) / 2, Hh = box3.max.y - box3.min.y, top = box3.min.y + Hh * 0.8, lo = box3.min.y + Hh * 0.28, hx = (box3.max.x - box3.min.x) / 2, cx = (box3.min.x + box3.max.x) / 2;
+      c.head.traverse((m) => { if (!m.isMesh || c.headParts.includes(m) || m === c.faceSheet || m.parent === c.hat) return;
+        const M = new THREE.Matrix4().multiplyMatrices(hInv, m.matrixWorld), g = m.geometry.clone(), q = g.attributes.position, n = g.index ? g.index.count : q.count, keep = [], p = new THREE.Vector3();
+        const inBox = (i) => { p.fromBufferAttribute(q, i).applyMatrix4(M); return p.z > cz + 0.05 && p.y < top && p.y > lo && Math.abs(p.x - cx) < hx * 0.92; };
+        for (let i = 0; i < n; i += 3) { const ids = g.index ? [g.index.getX(i), g.index.getX(i + 1), g.index.getX(i + 2)] : [i, i + 1, i + 2]; if (!ids.some(inBox)) keep.push(...ids); }
+        if (keep.length < n) { g.setIndex(keep); m.geometry = g; } }); } }
+  // the rig's lengths, measured at rest (for the mask pass's joints and the poses)
+  const len = (grp) => { const b = new THREE.Box3(); grp.traverse((m) => { if (m.isMesh && m.parent === grp) b.expandByObject(m); }); const p = grp.getWorldPosition(v3()); return p.y - b.min.y; };
+  c.dims = { arm: len(c.arms[0]), leg: len(c.legs[0]), torso: c.neck.getWorldPosition(v3()).y - c.hips.getWorldPosition(v3()).y, head: 1.25 };
+  return c;
+}
+export function strawHat(o = {}) {
+  if (!HAT) return ushanka(o);
+  const g = HAT.clone(true);
+  if (o.wet) g.traverse((m) => { if (m.isMesh) { m.material = m.material.clone(); m.material.color.multiplyScalar(0.55); m.material.roughness = 0.3; } });
+  g.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
+  return g;
+}
+
+// rig helpers (both bodies: the hips at c.hipY, 2 on the procedural R6)
 export function rest(c) {
-  c.root.rotation.set(0, 0, 0); c.root.scale.set(1, 1, 1); c.hips.position.set(0, 2, 0); c.hips.rotation.set(0, 0, 0);
+  c.root.rotation.set(0, 0, 0); c.root.scale.set(1, 1, 1); c.hips.position.set(0, c.hipY ?? 2, 0); c.hips.rotation.set(0, 0, 0);
   c.torso.rotation.set(0, 0, 0); c.neck.rotation.set(0, 0, 0); c.arms.forEach((a, i) => { a.quaternion.identity(); a.rotation.set(0, 0, (i ? -1 : 1) * 0.05); });
   c.legs.forEach((l) => l.rotation.set(0, 0, 0));
 }
 export function walk(c, ph, amp = 0.55) {
   const s = Math.sin(ph); c.legs[0].rotation.x = s * amp; c.legs[1].rotation.x = -s * amp;
-  c.arms[0].rotation.x = -s * amp * 0.8; c.arms[1].rotation.x = s * amp * 0.8; c.hips.position.y = 2 + Math.abs(Math.cos(ph)) * 0.08;
+  c.arms[0].rotation.x = -s * amp * 0.8; c.arms[1].rotation.x = s * amp * 0.8; c.hips.position.y = (c.hipY ?? 2) + Math.abs(Math.cos(ph)) * 0.08;
 }
 export function sitFloor(c) {   // sitting on the ground, legs out in front
   c.legs.forEach((l) => { l.rotation.x = -Math.PI / 2; }); c.hips.position.y = 0.5;
@@ -153,8 +196,8 @@ export function noticeboard(debt = '98,000') {
     c.fillStyle = '#3a2a1a'; c.font = '24px Courier New'; c.textAlign = 'left';
     const rows = [['PURRL', '12,400'], ['STRIPE', '31,050'], ['PLUMEA', '8,800'], ['PLUMEO', '9,120'], ['', ''], ['YOU', debt], ['', ''], ['GRUFF', '44,600'], ['MOLLY', '2,300']];
     rows.forEach(([n, v], i) => { if (!n) return; c.font = n === 'YOU' ? '900 34px Courier New' : '24px Courier New'; c.fillStyle = n === 'YOU' ? '#8a1010' : '#3a2a1a'; c.fillText(n, 40, 120 + i * 52); c.fillText(v + ' BELLS', 220, 120 + i * 52); });
-    // the ushanka doodle beside his line
-    c.strokeStyle = '#3a2a1a'; c.lineWidth = 3; c.beginPath(); c.arc(145, 372, 22, Math.PI, 0); c.stroke(); c.strokeRect(118, 372, 54, 14); c.strokeRect(112, 380, 10, 22); c.strokeRect(168, 380, 10, 22);
+    // the straw-hat doodle beside his line
+    c.strokeStyle = '#3a2a1a'; c.lineWidth = 3; c.beginPath(); c.arc(145, 380, 18, Math.PI, 0); c.stroke(); c.beginPath(); c.ellipse(145, 382, 40, 8, 0, 0, Math.PI * 2); c.stroke(); c.beginPath(); c.moveTo(127, 374); c.lineTo(163, 374); c.stroke();
     c.strokeStyle = 'rgba(138,16,16,0.85)'; c.lineWidth = 4; c.strokeRect(28, 330, W - 56, 64);
   });
   const paper = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 3.75), new THREE.MeshStandardMaterial({ map: list, roughness: 0.85 })); paper.position.set(-0.9, 5.2, 0.19); paper.rotation.z = 0.02; g.add(paper);
@@ -228,7 +271,7 @@ export function cemetery(o = {}) {
     const m = new THREE.Mesh(markerGeo, [wood][0]); m.position.set(p.x, y, p.z); m.rotation.set(Math.sin(i * 5.3) * 0.05, Math.sin(i * 2.9) * 0.12, Math.sin(i * 4.1) * 0.06); m.castShadow = true; m.receiveShadow = true; g.add(m);
     const plate = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 1.0), new THREE.MeshStandardMaterial({ map: numT(num), roughness: 0.9 })); plate.position.set(0, 1.25, 0.115); m.add(plate);
     m.userData.num = num; g.markers[num] = m;
-    if (num <= n) { const h = ushanka({ wet: num === n }); h.scale.setScalar(0.92); h.position.set(0, 2.1 - 0.95 * 0.92, 0); h.rotation.set(0.12, Math.sin(i) * 0.4, Math.sin(i * 2.2) * 0.12); m.add(h); g.hats[num] = h; }
+    if (num <= n) { const h = (o.hat || ushanka)({ wet: num === n }); if (o.hat) { h.scale.setScalar(0.82); h.position.set(0, 2.1 - 0.42, 0.02); } else { h.scale.setScalar(0.92); h.position.set(0, 2.1 - 0.95 * 0.92, 0); } h.rotation.set(0.12, Math.sin(i) * 0.4, Math.sin(i * 2.2) * 0.12); m.add(h); g.hats[num] = h; }
   });
   // the dug grave in front of marker 42: a pit, a dirt pile, a shovel
   const m42 = g.markers[n + 1], P42 = m42.position;
