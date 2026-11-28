@@ -30,3 +30,12 @@ Script: crash-sandbox `stories/scripts/UNH-002_homework_eats_your_dog.md`. Brief
   raised so the horse is never occluded).
 - The fringe of farm_trend_emo_boy covers the Alti eyes: triangles below the brow line are cut in head-local space.
 - Villagers are bipedal: "riding the smaller horse" is the lead sitting on a 0.6-scale horse villager's back.
+
+## Ponlai (required, the user 2026-11-28)
+- Plates: Ponlai's clear-day ring `web/assets/ponlai/fight_sky0..5.jpg` on `seaSky` (nightglass.js): yaw -i*60+49
+  (their sun on ENV's sun), pitch 10, fov 54, 16:9, gain 1.0, sea '#2d649e', sky '#3c7ccf'; behind every exterior
+  (street, pear hills, market, school road) and cropped into the bedroom window (fight_sky2) and the three classroom
+  panes (fight_sky1..3). The stage sky and the old heart_morn cylinder (homework761.js skyPlate) are hidden.
+- ponlook.js `installPonlai` on every shot: height fog density 0.0010 / falloff 0.02 / base 0, auto exposure key 0.24,
+  strength 0.4, exposure 0.8..1.3, local tone 0.22, and a light LUT (cool shadows +0.012 b, warm highs, sat 1.04/1.05/1.0,
+  contrast 0.08, a +0.08 chroma band on skin hues 32 deg).

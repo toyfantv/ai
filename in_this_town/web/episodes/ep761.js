@@ -17,6 +17,7 @@ import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
 import { installPonlai } from '../engine/ponlook.js';
+import { seaSky, loadPlate } from '../engine/nightglass.js';
 import { installColorMono } from '../engine/colormono.js';
 import { smoke } from '../engine/inventcar.js';
 import * as K from '../engine/vfxkit/index.js';
@@ -785,7 +786,19 @@ export async function setup() {
   W.F.leakL = new THREE.PointLight('#ffe9a8', 0, 30, 1.5); scene.add(W.F.leakL);
   W.smoke = smoke(scene, 220);
   W.shots = shots();
-  W.pl = installPonlai(ctx, { fog: { density: 0.0010, falloff: 0.02, base: 0 }, key: 0.24, strength: 0.4, minEx: 0.8, maxEx: 1.3, local: 0.22 });
+  // the sky everywhere: Ponlai's clear-day ring (fight_sky0..5, six turns of 60 degrees), its sun put where ENV's sun is;
+  // the bedroom and classroom windows show crops of the same plates (the island town looks out to sea)
+  { const SKY_OFF = 49, plates = [];
+    for (let i = 0; i < 6; i++) plates.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60 + SKY_OFF, pitch: 10, fov: 54, aspect: 16 / 9, gain: 1 });
+    W.sky = seaSky(scene, plates, { gain: 1.0, twinkle: 0, sea: '#2d649e', sky: '#3c7ccf' });
+    if (ctx.sky && ctx.sky.mesh) ctx.sky.mesh.visible = false;
+    if (W.N.plate) W.N.plate.visible = false;
+    const crop = (t, a, y0) => { const c = t.clone(); const k = a / (16 / 9); c.repeat.set(k, 0.62); c.offset.set((1 - k) / 2, y0); c.needsUpdate = true; return c; };
+    if (W.N.winMat) { W.N.winMat.map = crop(plates[2].tex, 1.6 / 1.2, 0.3); W.N.winMat.needsUpdate = true; }
+    (W.N.paneMats || []).forEach((m, i) => { m.map = crop(plates[(i + 1) % 6].tex, 1.6 / 1.4, 0.3); m.needsUpdate = true; }); }
+  W.pl = installPonlai(ctx, { fog: { density: 0.0010, falloff: 0.02, base: 0 }, key: 0.24, strength: 0.4, minEx: 0.8, maxEx: 1.3, local: 0.22,
+    lut: { white: [1.0, 1.0, 1.0], shadows: { tint: [-0.004, 0.0, 0.012], sat: 1.04 }, mids: { tint: [0.004, 0.002, -0.002], sat: 1.05 }, highs: { tint: [0.008, 0.004, -0.006], sat: 1.0 },
+      contrast: 0.08, bands: [{ hue: 32, width: 26, chroma: 0.08, bright: 0.01 }] } });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx);
   for (const o of [W.lead.root, W.pearBPivot, W.V.bianca.root, W.V.peaches.root, W.hat, ...W.peaches, W.peachEnd[0]]) W.cm.keep(o);
