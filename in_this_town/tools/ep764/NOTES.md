@@ -19,6 +19,16 @@ button, the contract not yet out, the clock at 7:00, TUESDAY on the calendar).
   music box), `finish.py` (master to -14 LUFS, 9:16 + 16:9 blurred-fill encodes, audit, take folder).
   The mix needs `PYTHONPATH='C:\tools\Manim\Lib\site-packages'` (scipy there; the default numpy 2 breaks it).
 
+## Ponlai (required on every video since 2026-11-28)
+- **Plates** (made with crash-sandbox `tools/ponlai.py`, 3240x1920): `web/assets/ponlai/snooze764_rise.jpg` (a sunrise sea:
+  behind the bedroom window, the beach, the launch and the island court) and `snooze764_dusk.jpg` (the low-sun sea for the
+  sea section), through `seaSky` (pitch -7, fov 46, aspect 1.6875, gain 1.0); the plate turns to each shot's opening
+  heading at sea and in court, faces the sea-side window (yaw 90) in the room. The sea surface under them is
+  `snooze764.seaSurface` (its colours follow the plate: dusk at sea, morning elsewhere).
+- **ponlook finish** on every shot (`installPonlai`): height fog density 0.0006 / falloff 0.02, auto-exposure key 0.24,
+  strength 0.4, exposure 0.8..1.3, local tone hinge 0.18 / high 0.24 / low 0.16 / width 90, and a LUT (cool shadows
+  [-0.012, 0, 0.016], mids sat 1.07 with a warm tint, warm highlights sat 0.97, contrast 0.06).
+
 ## How the hard parts work
 - **Lying in bed**: the lead is posed lying (root at mattress top + legT), the duvet is an analytic hump (`lieFn`) over
   his body, not a raycast: the raycast tented over the hair box. Duvet vertices past the mattress edge hang free

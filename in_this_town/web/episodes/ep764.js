@@ -735,7 +735,10 @@ export async function setup() {
   W.sandFall = () => {};
   // sun shafts through the window
   W.shots = shots();
-  W.pl = installPonlai(ctx, { fog: { density: 0.0006, falloff: 0.02, base: 0 }, key: 0.24, strength: 0.4, minEx: 0.8, maxEx: 1.3, local: 0.22 });
+  W.pl = installPonlai(ctx, { fog: { density: 0.0006, falloff: 0.02, base: 0 }, key: 0.24, strength: 0.4, minEx: 0.8, maxEx: 1.3,
+    localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },
+    // the grade: cool shadows, warm skin and highlights, a touch more colour in the mids (the house story / Blender look)
+    lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.07 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx);
   W.cm.keep(W.clipboard);
