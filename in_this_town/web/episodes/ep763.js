@@ -15,7 +15,8 @@ import { makeCharacter } from '../engine/character.js';
 import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DUSK } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai } from '../engine/ponlook.js';
+import { installPonlai, heightFog } from '../engine/ponlook.js';
+import { loadPlate } from '../engine/nightglass.js';
 import { installColorMono } from '../engine/colormono.js';
 import { smoke } from '../engine/inventcar.js';
 import { sparkles } from '../engine/atmos.js';
@@ -23,7 +24,7 @@ import * as K from '../engine/vfxkit/index.js';
 import { loadVillagers, makeVillager, walkBetween, talkEnvelope, blinkEyes, hopAt } from '../engine/acnh.js';
 import { buildKit } from '/web/assets/pfkits/neighborhood/kit.mjs';
 import { buildKit as buildKitOP } from '/web/assets/pfkits/openplan/kit.mjs';
-import { S, MAT, dishwasher, rackLine, groundPath, mug, coffee, stockPot, fork, moon, fridgeNotes, DIAL_ANG, plateGeos } from '../engine/dishwasher763.js';
+import { S, MAT, dishwasher, rackLine, groundPath, mug, coffee, stockPot, fork, moon, fridgeNotes, DIAL_ANG, plateGeos, plateBand } from '../engine/dishwasher763.js';
 
 let ctx;
 const W = {};
@@ -820,7 +821,16 @@ export async function setup() {
   // which set a shot is on
   W.setOf = (n) => (/^(rack|load|mum|stare|fridge|cup|grow|pan|pop2|f_mono)/.test(n) ? 'kitchen' : 'street');
   W.shots = shots();
-  W.pl = installPonlai(ctx, { fog: { density: 0.0006, falloff: 0.02, base: 0 }, key: 0.22, strength: 0.4, minEx: 0.8, maxEx: 1.4, local: 0.22 });
+  // ---- the Ponlai pipeline: sea / sky plates around the horizon (outdoors and through the kitchen windows), height fog, the finish
+  { const dusk = await loadPlate('/web/assets/ponlai/heart_dusk.jpg');
+    W.plates = [0, 72, 144, 216, 288].map((yaw, i) => ({ tex: dusk, yaw: yaw - 10, pitch: -7, fov: 46, aspect: 1.6875, gain: i === 0 ? 1.0 : 0.9 }));
+    W.band = plateBand(scene, W.plates, { gain: 1.0, fadeTop: 0.5 }); }
+  scene.traverse((o) => { if (o.isSprite && o.material) o.material.fog = false; });   // the height-fog chunk needs `transformed` (sprites lack it)
+  W.hf = heightFog(scene, { colour: '#c99aa6', density: 0.0011, top: 6, falloff: 0.04, far: 2400 }); W.hf.hookAll();
+  W.pl = installPonlai(ctx, { key: 0.22, strength: 0.4,
+    localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },
+    // the grade: cool shadows, warm skin and highlights, a touch more colour in the mids (the house story / Blender look)
+    lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.07 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx);
   W.cm.keep(W.forkC);

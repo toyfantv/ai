@@ -309,3 +309,40 @@ export function fridgeNotes() {
   const m = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 0.525), new THREE.MeshStandardMaterial({ map: tex, transparent: true, roughness: 0.7 }));
   return m;
 }
+
+// ---- Ponlai plates as a horizon band over the stage sky ----
+// The stage's gradient sky (and its stars) stays behind; Ponlai sea / sky plates (rendered by Ponlai, the Ponlai pipeline's
+// stills in web/assets/ponlai) are blended over it around the horizon, fading out toward their top edge, so a shot that
+// looks up still meets the night gradient and the stars. Plates are sampled by view direction (at infinity), as in
+// nightglass.js seaSky: { tex, yaw (deg from -z toward +x), pitch (deg above the horizon), fov (vertical deg), aspect, gain }.
+export function plateBand(scene, plates, { gain = 1, fadeTop = 0.45, renderOrder = -9 } = {}) {
+  const N = plates.length;
+  const basis = (p) => {
+    const y = THREE.MathUtils.degToRad(p.yaw || 0), e = THREE.MathUtils.degToRad(p.pitch || 0);
+    const f = new THREE.Vector3(Math.sin(y) * Math.cos(e), Math.sin(e), -Math.cos(y) * Math.cos(e));
+    const r = new THREE.Vector3(Math.cos(y), 0, Math.sin(y)), u = new THREE.Vector3().crossVectors(r, f);
+    return new THREE.Matrix3().set(r.x, r.y, r.z, u.x, u.y, u.z, f.x, f.y, f.z);
+  };
+  const U = { tex: { value: plates.map((p) => p.tex) }, M: { value: plates.map(basis) },
+    tn: { value: plates.map((p) => { const ty = Math.tan(THREE.MathUtils.degToRad(p.fov) / 2); return new THREE.Vector2(ty * p.aspect, ty); }) },
+    g: { value: plates.map((p) => p.gain ?? 1) }, gain: { value: gain }, fadeTop: { value: fadeTop }, opacity: { value: 1 } };
+  const m = new THREE.ShaderMaterial({ uniforms: U, side: THREE.BackSide, transparent: true, depthWrite: false, depthTest: true, fog: false,
+    vertexShader: `varying vec3 d; void main(){ d = position; vec4 p = projectionMatrix * vec4(mat3(viewMatrix) * position, 1.0); gl_Position = p.xyww; }`,
+    fragmentShader: `varying vec3 d; uniform sampler2D tex[${N}]; uniform mat3 M[${N}]; uniform vec2 tn[${N}]; uniform float g[${N}];
+      uniform float gain, fadeTop, opacity;
+      vec4 plate(sampler2D t, mat3 m, vec2 tg, float gi, vec3 dir){
+        vec3 q = m * dir; if (q.z <= 0.001 || gi <= 0.0) return vec4(0.0);
+        vec2 uv = vec2(q.x / q.z / tg.x, q.y / q.z / tg.y) * 0.5 + 0.5;
+        if (uv.x <= 0.0 || uv.x >= 1.0 || uv.y <= 0.0 || uv.y >= 1.0) return vec4(0.0);
+        float w = smoothstep(0.0, 0.18, uv.x) * smoothstep(0.0, 0.18, 1.0 - uv.x) * smoothstep(0.0, 0.03, uv.y) * smoothstep(0.0, fadeTop, 1.0 - uv.y);
+        return vec4(texture2D(t, uv).rgb * gi * w, w); }
+      void main(){
+        vec3 dir = normalize(d); vec4 a = vec4(0.0);
+        ${Array.from({ length: N }, (_, i) => `a += plate(tex[${i}], M[${i}], tn[${i}], g[${i}], dir);`).join('\n        ')}
+        if (a.a <= 0.0001) discard;
+        gl_FragColor = vec4(a.rgb / a.a * gain, min(a.a, 1.0) * opacity); }` });
+  const mesh = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 24), m);
+  mesh.frustumCulled = false; mesh.renderOrder = renderOrder; mesh.userData.noAO = true; mesh.castShadow = false;
+  scene.add(mesh); mesh.U = U;
+  return mesh;
+}
