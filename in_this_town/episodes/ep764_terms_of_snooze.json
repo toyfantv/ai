@@ -1,0 +1,820 @@
+{
+ "id": "ep764",
+ "number": 764,
+ "title": "The Terms and Conditions of Snooze",
+ "output": "SNOOZE764_TermsOfSnooze.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The terms and conditions of snooze",
+ "tiktok_caption": "Nobody reads the snooze contract. How many times did you press snooze this morning?",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "I LOST TUESDAY",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-005_the_terms_and_conditions_of_snooze.md",
+ "lead_in": 0.15,
+ "tail": 1.4,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "By pressing snooze, you agree to the following terms.",
+   "tag": "[smooth, calm, legal fine print]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "By"
+    ],
+    [
+     "pressing"
+    ],
+    [
+     "snooze,",
+     [
+      [
+       "snooze,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "agree"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "following"
+    ],
+    [
+     "terms.",
+     [
+      [
+       "terms.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Nobody reads them.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "Nobody"
+    ],
+    [
+     "reads"
+    ],
+    [
+     "them."
+    ]
+   ]
+  },
+  {
+   "text": "Snooze one: nine more minutes, taken from your Tuesday.",
+   "tag": "[smooth, slightly fast legal read]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Snooze",
+     [
+      [
+       "Snooze",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "one:",
+     [
+      [
+       "one:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "nine"
+    ],
+    [
+     "more"
+    ],
+    [
+     "minutes,"
+    ],
+    [
+     "taken"
+    ],
+    [
+     "from"
+    ],
+    [
+     "your"
+    ],
+    [
+     "Tuesday.",
+     [
+      [
+       "Tuesday.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Snooze one: nine more minutes, taken from your Tuesday."
+  },
+  {
+   "text": "A boar will collect them.",
+   "tag": "[pleasant, matter-of-fact]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "boar",
+     [
+      [
+       "boar",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "will"
+    ],
+    [
+     "collect"
+    ],
+    [
+     "them."
+    ]
+   ]
+  },
+  {
+   "text": "Snooze two: you agree to be watched by an eagle.",
+   "tag": "[smooth legal read]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Snooze",
+     [
+      [
+       "Snooze",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "two:",
+     [
+      [
+       "two:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "agree"
+    ],
+    [
+     "to"
+    ],
+    [
+     "be"
+    ],
+    [
+     "watched"
+    ],
+    [
+     "by"
+    ],
+    [
+     "an"
+    ],
+    [
+     "eagle.",
+     [
+      [
+       "eagle.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The eagle is taking notes. The notes are bad.",
+   "tag": "[calm, deadpan]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "eagle"
+    ],
+    [
+     "is"
+    ],
+    [
+     "taking"
+    ],
+    [
+     "notes.",
+     [
+      [
+       "notes.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "notes"
+    ],
+    [
+     "are"
+    ],
+    [
+     "bad.",
+     [
+      [
+       "bad.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "These terms may change while you sleep.",
+   "tag": "[calm, pleasant]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "These"
+    ],
+    [
+     "terms"
+    ],
+    [
+     "may"
+    ],
+    [
+     "change"
+    ],
+    [
+     "while"
+    ],
+    [
+     "you"
+    ],
+    [
+     "sleep.",
+     [
+      [
+       "sleep.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Snooze three: your bed is now legally a boat,",
+   "tag": "[smooth legal read]",
+   "pause": 0.1,
+   "captions": [
+    [
+     "Snooze",
+     [
+      [
+       "Snooze",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "three:",
+     [
+      [
+       "three:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "bed"
+    ],
+    [
+     "is"
+    ],
+    [
+     "now"
+    ],
+    [
+     "legally"
+    ],
+    [
+     "a"
+    ],
+    [
+     "boat,",
+     [
+      [
+       "boat,",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "and the eagle is the crew.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 2.2,
+   "captions": [
+    [
+     "and"
+    ],
+    [
+     "the"
+    ],
+    [
+     "eagle"
+    ],
+    [
+     "is"
+    ],
+    [
+     "the"
+    ],
+    [
+     "crew.",
+     [
+      [
+       "crew.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Snooze four: the alarm clock is now the captain,",
+   "tag": "[smooth legal read]",
+   "pause": 0.1,
+   "captions": [
+    [
+     "Snooze",
+     [
+      [
+       "Snooze",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "four:",
+     [
+      [
+       "four:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "alarm"
+    ],
+    [
+     "clock"
+    ],
+    [
+     "is"
+    ],
+    [
+     "now"
+    ],
+    [
+     "the"
+    ],
+    [
+     "captain,",
+     [
+      [
+       "captain,",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "and you are the anchor.",
+   "tag": "[calm, pleasant]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "and"
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "the"
+    ],
+    [
+     "anchor.",
+     [
+      [
+       "anchor.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The anchor may keep sleeping.",
+   "tag": "[calm, reassuring]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "anchor"
+    ],
+    [
+     "may"
+    ],
+    [
+     "keep"
+    ],
+    [
+     "sleeping.",
+     [
+      [
+       "sleeping.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Snooze five: you are taken to court.",
+   "tag": "[smooth legal read]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Snooze",
+     [
+      [
+       "Snooze",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "five:",
+     [
+      [
+       "five:",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "taken"
+    ],
+    [
+     "to"
+    ],
+    [
+     "court.",
+     [
+      [
+       "court.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The jury is mostly ostriches.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "jury"
+    ],
+    [
+     "is"
+    ],
+    [
+     "mostly"
+    ],
+    [
+     "ostriches.",
+     [
+      [
+       "ostriches.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your lawyer is your pillow.",
+   "tag": "[calm, deadpan]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "lawyer"
+    ],
+    [
+     "is"
+    ],
+    [
+     "your"
+    ],
+    [
+     "pillow.",
+     [
+      [
+       "pillow.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The judge is an owl. The owl is wide awake.",
+   "tag": "[calm, deadpan]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "judge"
+    ],
+    [
+     "is"
+    ],
+    [
+     "an"
+    ],
+    [
+     "owl.",
+     [
+      [
+       "owl.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "owl"
+    ],
+    [
+     "is"
+    ],
+    [
+     "wide",
+     [
+      [
+       "wide",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "awake.",
+     [
+      [
+       "awake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The alarm clock gives evidence.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 3.4,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "alarm"
+    ],
+    [
+     "clock"
+    ],
+    [
+     "gives"
+    ],
+    [
+     "evidence.",
+     [
+      [
+       "evidence.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You are found guilty of sleeping, and sentenced to nine more minutes.",
+   "tag": "[smooth, pleasant, a verdict]",
+   "pause": 1.1,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "are"
+    ],
+    [
+     "found"
+    ],
+    [
+     "guilty"
+    ],
+    [
+     "of"
+    ],
+    [
+     "sleeping,",
+     [
+      [
+       "sleeping,",
+       "purple"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "sentenced"
+    ],
+    [
+     "to"
+    ],
+    [
+     "nine",
+     [
+      [
+       "nine",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "more",
+     [
+      [
+       "more",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "minutes.",
+     [
+      [
+       "minutes.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You wake up on Wednesday.",
+   "tag": "[calm, pleasant]",
+   "pause": 0.5,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "wake"
+    ],
+    [
+     "up"
+    ],
+    [
+     "on"
+    ],
+    [
+     "Wednesday.",
+     [
+      [
+       "Wednesday.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Tuesday was lovely.",
+   "tag": "[warm, pleasant, a little wistful]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "Tuesday",
+     [
+      [
+       "Tuesday",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "was"
+    ],
+    [
+     "lovely.",
+     [
+      [
+       "lovely.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
