@@ -1,0 +1,389 @@
+{
+ "id": "ep751",
+ "number": 751,
+ "title": "What to Do If Your Neighbour Builds a Nuclear Power Plant",
+ "output": "NUKE751_NeighbourNuclearPlant.mp4",
+ "tts": "openrouter",
+ "youtube_title": "What to do if your neighbour builds a nuclear power plant",
+ "tiktok_caption": "Step one: do NOT shave your head.",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "HE BUILT A WHAT",
+ "reference": "RelatableDZack PWtIXobUd9E (video-farm assets/youtube/PWtIXobUd9E)",
+ "lead_in": 0.15,
+ "tail": 0.9,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If your neighbour builds a nuclear power plant in his garden,",
+   "tag": "[deadpan, matter-of-fact, storytelling]",
+   "pause": 0.12,
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "your"
+    ],
+    [
+     "neighbour"
+    ],
+    [
+     "builds"
+    ],
+    [
+     "a"
+    ],
+    [
+     "nuclear",
+     [
+      [
+       "nuclear",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "power",
+     [
+      [
+       "power",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "plant",
+     [
+      [
+       "plant",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "his"
+    ],
+    [
+     "garden,"
+    ]
+   ]
+  },
+  {
+   "text": "most people will immediately shave their head.",
+   "tag": "[deadpan, matter-of-fact]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "shave",
+     [
+      [
+       "shave",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "their"
+    ],
+    [
+     "head."
+    ]
+   ]
+  },
+  {
+   "text": "This is a mistake.",
+   "tag": "[firm, serious]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Instead, put a fish inside your mailbox",
+   "tag": "[confident, instructive]",
+   "pause": 0.08,
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "put"
+    ],
+    [
+     "a"
+    ],
+    [
+     "fish",
+     [
+      [
+       "fish",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "inside"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mailbox",
+     [
+      [
+       "mailbox",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "and walk backwards to the nearest dentist, whispering the word Tuesday.",
+   "tag": "[confident, instructive]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "and"
+    ],
+    [
+     "walk"
+    ],
+    [
+     "backwards",
+     [
+      [
+       "backwards",
+       "purple"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "dentist,",
+     [
+      [
+       "dentist,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "whispering"
+    ],
+    [
+     "the"
+    ],
+    [
+     "word"
+    ],
+    [
+     "Tuesday.",
+     [
+      [
+       "Tuesday.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If the dentist whispers back, you are now the dentist.",
+   "tag": "[calm, matter-of-fact, then proud]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "the"
+    ],
+    [
+     "dentist",
+     [
+      [
+       "dentist",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "whispers"
+    ],
+    [
+     "back,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now"
+    ],
+    [
+     "the"
+    ],
+    [
+     "dentist.",
+     [
+      [
+       "dentist.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your first task as the dentist is to find out why your neighbour has a horse on his house.",
+   "tag": "[calm, matter-of-fact]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "first"
+    ],
+    [
+     "task"
+    ],
+    [
+     "as"
+    ],
+    [
+     "the"
+    ],
+    [
+     "dentist",
+     [
+      [
+       "dentist",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "to"
+    ],
+    [
+     "find"
+    ],
+    [
+     "out"
+    ],
+    [
+     "why"
+    ],
+    [
+     "your"
+    ],
+    [
+     "neighbour"
+    ],
+    [
+     "has"
+    ],
+    [
+     "a"
+    ],
+    [
+     "horse",
+     [
+      [
+       "horse",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "on"
+    ],
+    [
+     "his"
+    ],
+    [
+     "house.",
+     [
+      [
+       "house.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
