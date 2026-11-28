@@ -711,8 +711,8 @@ export async function setup() {
     const crown = pick(scan(v, (p, mn) => !/cap/i.test(mn)), (p) => p.y), ec = avg(eyes), front = pick(eyes, (p) => p.z);
     v.model.traverse((o) => { if (o.isMesh && [].concat(o.material).some((m) => /cap/i.test(m.name))) o.visible = false; });
     console.warn('dodo crown', JSON.stringify(crown.toArray().map((x) => +x.toFixed(2))), 'eyes', JSON.stringify(ec.toArray().map((x) => +x.toFixed(2))), 'front', front.z.toFixed(2), 'h', v.height.toFixed(2), all.length);
-    W.dodoCap = att(v, 'Head', pilotCap(+(Q.get('capr') || 0.62)), crown.clone().add(v3(0, -0.12 + +(Q.get('capy') || 0), 0)));
-    W.dodoAv = att(v, 'Head', aviators(+(Q.get('avw') || 0.36)), v3(0, ec.y, front.z + 0.04)); }
+    W.dodoCap = att(v, 'Head', pilotCap(+(Q.get('capr') || 0.62)), crown.clone().add(v3(0, -0.54 + +(Q.get('capy') || 0), 0)));
+    W.dodoAv = att(v, 'Head', aviators(+(Q.get('avw') || 0.6)), v3(0, ec.y, front.z + 0.04)); }
   // the substitute's snout tip (the mask goes on its end), in his head's frame
   { const v = W.V.alfonso, h = v.height; const sn = scan(v, (p) => p.y > h * 0.55, 1); const tip = pick(sn, (p) => p.z), near = avg(sn.filter((p) => p.z > tip.z - 0.12));
     v.root.updateMatrixWorld(true); W.snoutL = bone(v, 'Head').worldToLocal(near.clone()); console.warn('snout', JSON.stringify(near.toArray().map((x) => +x.toFixed(2))), 'h', h.toFixed(2)); }
