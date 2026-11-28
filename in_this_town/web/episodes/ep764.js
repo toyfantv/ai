@@ -529,6 +529,8 @@ function renderAt(t) {
   { const hq = Q.get('hide'); if (hq) for (const k of hq.split(',')) { const o = W[k] || W.N[k]; const r = o && (o.root || o); if (r) r.visible = false; } }
   W.scene.updateMatrixWorld(true);
   sh = shotAt(W.shots, t);   // the shots frame the posed cast
+  { const oq = Q.get('orbit'); if (oq) { const [deg, k = 1, dy = 0] = oq.split(',').map(Number), d = sh.pos.clone().sub(sh.look).applyAxisAngle(v3(0, 1, 0), THREE.MathUtils.degToRad(deg)).multiplyScalar(k);
+    sh = { ...sh, pos: sh.look.clone().add(d).add(v3(0, dy, 0)) }; } }   // debug: the same shot seen from another side (clipping checks)
   { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(',').map(Number); sh = { ...sh, pos: v3(o[0], o[1], o[2]), look: v3(o[3], o[4], o[5]), fov: o[6] || 50 }; } }
   ctx.camera.position.copy(sh.pos); ctx.camera.fov = sh.fov; ctx.camera.updateProjectionMatrix(); ctx.camera.lookAt(sh.look); ctx.camera.updateMatrixWorld();
   // the backdrop plate faces the shot's opening direction (sea / court) or the sea-side window (room)

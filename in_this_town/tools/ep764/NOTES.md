@@ -8,7 +8,8 @@ button, the contract not yet out, the clock at 7:00, TUESDAY on the calendar).
 - `web/episodes/ep764.js`: the director. The timeline comes from the narration's word times (`wordT`); 39 shots, each
   with a location (room / beach / sea / court) that switches the sets, the backdrop plate and the light.
   Debug query options: `dbgcam=x,y,z,lx,ly,lz,fov` (a fixed camera), `hide=key,...` (hide W/N objects), `nod=1` (no
-  duvet), `dbgarm=1`, `dbgbox=1`. The director also exports `water` (the splash time), `stop`, `reRing` and `cuts`
+  duvet), `dbgarm=1`, `dbgbox=1`, `orbit=deg,k,dy` (the shot's own camera turned about its look point: two-angle
+  clipping stills). The director also exports `water` (the splash time), `stop`, `reRing` and `cuts`
   (shot start times) into build/ep764/events.json for the mix.
 - `web/engine/snooze764.js`: the sets (bedroom + hall with the +x wall as a dock gate, the beach, the sea surface, the
   island court) and the props (twin-bell alarm clock at two scales with faces 7:00..7:45 and a captain's hat, the
