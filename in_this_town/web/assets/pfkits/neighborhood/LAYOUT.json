@@ -1,0 +1,2679 @@
+[
+  {
+    "part": "_terrain",
+    "module": "terrain.mjs",
+    "params": {
+      "colorway": "summer-block",
+      "edges": "island",
+      "res": 1,
+      "span": 2,
+      "relief": 1,
+      "rises": 1,
+      "grading": 0.05,
+      "berm": 1,
+      "basins": 0.15,
+      "greenway": 0.15,
+      "terrace": 0,
+      "pad": 0,
+      "flatten": 0.8,
+      "erosion": 0,
+      "lawn": "#6FA45C",
+      "rough": "#9CC46E",
+      "soil": "#9C7A4F",
+      "gravel": "#A9B4B9",
+      "shade": "#4A3927",
+      "cx": 6,
+      "cz": 1,
+      "seed": 1
+    },
+    "x": -448,
+    "y": -14.25,
+    "z": -128,
+    "ry": 0
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -38,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -34,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -30,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -26,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -22,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -18,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "no-parking"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -14,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "no-parking"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -10,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -6,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -2,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 2,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "crosswalk"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 10,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 14,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 18,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 22,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 26,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 30,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 34,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 38,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "markings": "dashed"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": -42,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "piece": "cul-de-sac",
+      "markings": "none"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "piece": "crossroads",
+      "markings": "none"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": -2,
+    "ry": 0,
+    "params": {
+      "markings": "stop-bar"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": -6,
+    "ry": 0,
+    "params": {
+      "markings": "none"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": 6,
+    "ry": 0,
+    "params": {
+      "markings": "none"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": 10,
+    "ry": 0,
+    "params": {
+      "markings": "none"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": 14,
+    "ry": 0,
+    "params": {
+      "markings": "none"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": 18,
+    "ry": 0,
+    "params": {
+      "markings": "none"
+    }
+  },
+  {
+    "part": "residential-street-tile",
+    "x": 6,
+    "y": 0,
+    "z": 22,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "piece": "cul-de-sac",
+      "markings": "none"
+    }
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -34,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -30,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -26,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -22,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -18,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -14,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -10,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -6,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -2,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 2,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 10,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 14,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 18,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 22,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 26,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 30,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0,
+    "params": {
+      "piece": "drive"
+    }
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 34,
+    "y": 0,
+    "z": -0.28,
+    "ry": 0
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -34,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -30,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -26,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -22,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -18,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -14,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -10,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -6,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": -2,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 2,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 10,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 14,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 18,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 22,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 26,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 30,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "piece": "drive"
+    }
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 34,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "kerb-storm-drain-inlet",
+    "x": 4.5,
+    "y": 0,
+    "z": 4.28,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "debris": "silted"
+    }
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 3.72,
+    "y": 0,
+    "z": 12,
+    "ry": 90
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 8.28,
+    "y": 0,
+    "z": 12,
+    "ry": -90
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 3.72,
+    "y": 0,
+    "z": 16,
+    "ry": 90
+  },
+  {
+    "part": "rolled-kerb-run",
+    "x": 8.28,
+    "y": 0,
+    "z": 16,
+    "ry": -90
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -34,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -30,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -26,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -22,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0,
+    "params": {
+      "piece": "treepit"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -18,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -14,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -10,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -6,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -2,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0,
+    "params": {
+      "piece": "utility"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 2,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 10,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 14,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0,
+    "params": {
+      "piece": "treepit"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 18,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0,
+    "params": {
+      "piece": "cracked"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 22,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 26,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 30,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 34,
+    "y": 0,
+    "z": -2.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -34,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -30,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -26,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -22,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -18,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0,
+    "params": {
+      "piece": "treepit"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -14,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -10,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -6,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": -2,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 2,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 10,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0,
+    "params": {
+      "piece": "cracked"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 14,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 18,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 22,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0,
+    "params": {
+      "piece": "treepit"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 26,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 30,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0,
+    "params": {
+      "piece": "driveway"
+    }
+  },
+  {
+    "part": "sidewalk-slab-tile",
+    "x": 34,
+    "y": 0,
+    "z": 6.56,
+    "ry": 0
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": -12,
+    "y": 0,
+    "z": -6.56,
+    "ry": 0,
+    "params": {
+      "surface": "ribbons"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": -12,
+    "y": 0,
+    "z": -10.56,
+    "ry": 0,
+    "params": {
+      "surface": "ribbons"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": -12,
+    "y": 0,
+    "z": -14.56,
+    "ry": 0,
+    "params": {
+      "surface": "ribbons"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": -12,
+    "y": 0,
+    "z": -18.56,
+    "ry": 0,
+    "params": {
+      "surface": "ribbons"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": -12,
+    "y": 0,
+    "z": -22.56,
+    "ry": 0,
+    "params": {
+      "surface": "ribbons"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": 28,
+    "y": 0,
+    "z": -6.56,
+    "ry": 0
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": 28,
+    "y": 0,
+    "z": -10.56,
+    "ry": 0
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": 6,
+    "y": 0,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "surface": "asphalt"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": 6,
+    "y": 0,
+    "z": -14,
+    "ry": 0,
+    "params": {
+      "surface": "asphalt"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": 30,
+    "y": 0,
+    "z": 10.56,
+    "ry": 0,
+    "params": {
+      "surface": "pavers"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": 30,
+    "y": 0,
+    "z": 14.56,
+    "ry": 0,
+    "params": {
+      "surface": "pavers"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": 2,
+    "y": 0,
+    "z": 26,
+    "ry": 0,
+    "params": {
+      "surface": "pavers"
+    }
+  },
+  {
+    "part": "driveway-slab-tile",
+    "x": -2,
+    "y": 0,
+    "z": 26,
+    "ry": 0,
+    "params": {
+      "surface": "pavers"
+    }
+  },
+  {
+    "part": "porch-front-cottage",
+    "x": -22,
+    "y": 0,
+    "z": -18.54,
+    "ry": 0,
+    "params": {
+      "dormer": true,
+      "colorway": "sage-cottage"
+    }
+  },
+  {
+    "part": "front-porch-bay-module",
+    "x": -23.5,
+    "y": 0,
+    "z": -13.55,
+    "ry": 0
+  },
+  {
+    "part": "two-storey-family-house",
+    "x": -6,
+    "y": 0,
+    "z": -18.54,
+    "ry": 0,
+    "params": {
+      "colorway": "colonial-white"
+    }
+  },
+  {
+    "part": "front-porch-bay-module",
+    "x": -6,
+    "y": 0,
+    "z": -13.55,
+    "ry": 0,
+    "params": {
+      "piece": "open",
+      "postStyle": "square"
+    }
+  },
+  {
+    "part": "single-storey-ranch-house",
+    "x": 20,
+    "y": 0,
+    "z": -16.56,
+    "ry": 0,
+    "params": {
+      "colorway": "olive-ranch"
+    }
+  },
+  {
+    "part": "open-carport",
+    "x": -12,
+    "y": 0,
+    "z": -18.54,
+    "ry": -90,
+    "params": {
+      "posts": "two-wall",
+      "colorway": "painted-white"
+    }
+  },
+  {
+    "part": "detached-garage",
+    "x": 6,
+    "y": 0,
+    "z": -18,
+    "ry": 0,
+    "params": {
+      "colorway": "sage-green"
+    }
+  },
+  {
+    "part": "townhouse-row-unit",
+    "x": 16.56,
+    "y": 0,
+    "z": 11,
+    "ry": -90,
+    "params": {
+      "piece": "left-end"
+    }
+  },
+  {
+    "part": "townhouse-row-unit",
+    "x": 16.56,
+    "y": 0,
+    "z": 15,
+    "ry": -90,
+    "params": {
+      "colorway": "cream-clapboard"
+    }
+  },
+  {
+    "part": "townhouse-row-unit",
+    "x": 16.56,
+    "y": 0,
+    "z": 19,
+    "ry": -90,
+    "params": {
+      "piece": "right-end",
+      "colorway": "olive-front"
+    }
+  },
+  {
+    "part": "split-level-house",
+    "x": 6,
+    "y": 0,
+    "z": 32,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "sage-ledge"
+    }
+  },
+  {
+    "part": "open-carport",
+    "x": -2,
+    "y": 0,
+    "z": 32,
+    "ry": -90,
+    "params": {
+      "posts": "two-wall",
+      "colorway": "warm-taupe"
+    }
+  },
+  {
+    "part": "porch-front-cottage",
+    "x": 30,
+    "y": 0,
+    "z": 22.54,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "brick-red"
+    }
+  },
+  {
+    "part": "front-porch-bay-module",
+    "x": 31.55,
+    "y": 0,
+    "z": 17.55,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "piece": "screened"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -23.5,
+    "y": 0,
+    "z": -6.56,
+    "ry": 0,
+    "params": {
+      "piece": "flare",
+      "finish": "pavers"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -23.5,
+    "y": 0,
+    "z": -10.56,
+    "ry": 0,
+    "params": {
+      "finish": "pavers"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -6,
+    "y": 0,
+    "z": -6.56,
+    "ry": 0,
+    "params": {
+      "piece": "flare"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -6,
+    "y": 0,
+    "z": -10.56,
+    "ry": 0
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 20.55,
+    "y": 0,
+    "z": -6.56,
+    "ry": 0,
+    "params": {
+      "piece": "flare",
+      "finish": "flagstone"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 20.55,
+    "y": 0,
+    "z": -10.56,
+    "ry": 0,
+    "params": {
+      "finish": "flagstone"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 31.55,
+    "y": 0,
+    "z": 10.56,
+    "ry": 0,
+    "params": {
+      "piece": "flare"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 31.55,
+    "y": 0,
+    "z": 14.56,
+    "ry": 0
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 6,
+    "y": 0,
+    "z": 26,
+    "ry": 0
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 10.56,
+    "y": 0,
+    "z": 11,
+    "ry": 90,
+    "params": {
+      "edging": false
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 10.56,
+    "y": 0,
+    "z": 15,
+    "ry": 90,
+    "params": {
+      "edging": false
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": 10.56,
+    "y": 0,
+    "z": 19,
+    "ry": 90,
+    "params": {
+      "edging": false
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -22,
+    "y": 0,
+    "z": 10.56,
+    "ry": 0,
+    "params": {
+      "piece": "flare"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -22,
+    "y": 0,
+    "z": 14.56,
+    "ry": 0,
+    "params": {
+      "piece": "tee"
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -18,
+    "y": 0,
+    "z": 14.56,
+    "ry": 90,
+    "params": {
+      "edging": false
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -14,
+    "y": 0,
+    "z": 14.56,
+    "ry": 90,
+    "params": {
+      "edging": false
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -19,
+    "y": 0,
+    "z": 26.56,
+    "ry": 0,
+    "params": {
+      "edging": false
+    }
+  },
+  {
+    "part": "front-walk-path-run",
+    "x": -4,
+    "y": 0,
+    "z": -28.54,
+    "ry": 0,
+    "params": {
+      "piece": "step-up"
+    }
+  },
+  {
+    "part": "picket-fence-run",
+    "x": -31.5,
+    "y": 0,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "picket-fence-run",
+    "x": -27.5,
+    "y": 0,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "picket-fence-run",
+    "x": -19.5,
+    "y": 0,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "picket-fence-run",
+    "x": -15.5,
+    "y": 0,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "yard-fence-gate-bay",
+    "x": -23.5,
+    "y": 0,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "colorway": "classic-white"
+    }
+  },
+  {
+    "part": "board-privacy-fence-run",
+    "x": -14,
+    "y": 0,
+    "z": -30.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "board-privacy-fence-run",
+    "x": -10,
+    "y": 0,
+    "z": -30.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "board-privacy-fence-run",
+    "x": -2,
+    "y": 0,
+    "z": -30.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "board-privacy-fence-run",
+    "x": 2,
+    "y": 0,
+    "z": -30.5,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "board-privacy-fence-run",
+    "x": -6,
+    "y": 0,
+    "z": -30.5,
+    "ry": 0
+  },
+  {
+    "part": "chain-link-fence-run",
+    "x": 12,
+    "y": 0,
+    "z": -25,
+    "ry": 0
+  },
+  {
+    "part": "chain-link-fence-run",
+    "x": 16,
+    "y": 0,
+    "z": -25,
+    "ry": 0,
+    "params": {
+      "piece": "sagged"
+    }
+  },
+  {
+    "part": "chain-link-fence-run",
+    "x": 24,
+    "y": 0,
+    "z": -25,
+    "ry": 0
+  },
+  {
+    "part": "yard-fence-gate-bay",
+    "x": 20,
+    "y": 0,
+    "z": -25,
+    "ry": 0,
+    "params": {
+      "style": "chainLink",
+      "colorway": "galvanised"
+    }
+  },
+  {
+    "part": "chain-link-fence-run",
+    "x": 28,
+    "y": 0,
+    "z": -25,
+    "ry": 0,
+    "params": {
+      "piece": "corner"
+    }
+  },
+  {
+    "part": "chain-link-fence-run",
+    "x": 29.93,
+    "y": 0,
+    "z": -21,
+    "ry": 90
+  },
+  {
+    "part": "chain-link-fence-run",
+    "x": 29.93,
+    "y": 0,
+    "z": -17,
+    "ry": 90
+  },
+  {
+    "part": "clipped-boundary-hedge-run",
+    "x": -8,
+    "y": 0,
+    "z": 10,
+    "ry": 90
+  },
+  {
+    "part": "clipped-boundary-hedge-run",
+    "x": -8,
+    "y": 0,
+    "z": 14,
+    "ry": 90
+  },
+  {
+    "part": "clipped-boundary-hedge-run",
+    "x": -8,
+    "y": 0,
+    "z": 18,
+    "ry": 90
+  },
+  {
+    "part": "clipped-boundary-hedge-run",
+    "x": -8,
+    "y": 0,
+    "z": 22,
+    "ry": 90
+  },
+  {
+    "part": "garden-birdbath",
+    "x": 23,
+    "y": 0,
+    "z": 12,
+    "ry": 90,
+    "params": {
+      "contents": "mossy"
+    }
+  },
+  {
+    "part": "garden-birdbath",
+    "x": 23,
+    "y": 0,
+    "z": 16,
+    "ry": 90,
+    "params": {
+      "contents": "mossy"
+    }
+  },
+  {
+    "part": "garden-birdbath",
+    "x": 23,
+    "y": 0,
+    "z": 20,
+    "ry": 90,
+    "params": {
+      "contents": "mossy"
+    }
+  },
+  {
+    "part": "garden-birdbath",
+    "x": 23,
+    "y": 0,
+    "z": 24,
+    "ry": 90,
+    "params": {
+      "contents": "mossy"
+    }
+  },
+  {
+    "part": "landscape-block-retaining-wall",
+    "x": -14.35,
+    "y": 0,
+    "z": -6.56,
+    "ry": 90
+  },
+  {
+    "part": "landscape-block-retaining-wall",
+    "x": -14.35,
+    "y": 0,
+    "z": -10.56,
+    "ry": 90
+  },
+  {
+    "part": "landscape-block-retaining-wall",
+    "x": -14.35,
+    "y": 0,
+    "z": -14.56,
+    "ry": 90
+  },
+  {
+    "part": "park-picnic-shelter",
+    "x": -22,
+    "y": 0,
+    "z": 20.56,
+    "ry": 4,
+    "params": {
+      "roofEnds": "hipped"
+    }
+  },
+  {
+    "part": "backyard-swing-set",
+    "x": -12.5,
+    "y": 0,
+    "z": 15.5,
+    "ry": 18,
+    "params": {
+      "seats": "belt-and-bucket"
+    }
+  },
+  {
+    "part": "playground-slide",
+    "x": -9.5,
+    "y": 0,
+    "z": 19,
+    "ry": -65,
+    "params": {
+      "form": "wavy",
+      "colorway": "sky-blue"
+    }
+  },
+  {
+    "part": "teeter-totter",
+    "x": -13.5,
+    "y": 0,
+    "z": 21.5,
+    "ry": 35
+  },
+  {
+    "part": "sandbox",
+    "x": -20,
+    "y": 0,
+    "z": 27.5,
+    "ry": -22,
+    "params": {
+      "cover": "half"
+    }
+  },
+  {
+    "part": "playground-roundabout",
+    "x": -16.5,
+    "y": 0,
+    "z": 25.5,
+    "ry": 12,
+    "params": {
+      "colorway": "safety-blue"
+    }
+  },
+  {
+    "part": "spring-rider",
+    "x": -22.5,
+    "y": 0,
+    "z": 27.5,
+    "ry": 40,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "shape": "duck"
+    }
+  },
+  {
+    "part": "spring-rider",
+    "x": -13.5,
+    "y": 0,
+    "z": 29.5,
+    "ry": -40,
+    "params": {
+      "shape": "motorbike"
+    }
+  },
+  {
+    "part": "park-drinking-fountain",
+    "x": -10.5,
+    "y": 0,
+    "z": 11,
+    "ry": 20,
+    "params": {
+      "colorway": "painted-green",
+      "wear": 0.25
+    }
+  },
+  {
+    "part": "little-free-library-post",
+    "x": -12.5,
+    "y": 0,
+    "z": 9.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "folding-lawn-chair",
+    "x": -23.4,
+    "y": 0,
+    "z": 19.4,
+    "ry": 60,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "meadow-green"
+    }
+  },
+  {
+    "part": "folding-lawn-chair",
+    "x": -21.2,
+    "y": 0,
+    "z": 21.6,
+    "ry": -50
+  },
+  {
+    "part": "backyard-deck-module",
+    "x": -8,
+    "y": 0,
+    "z": -24.54,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "piece": "railed"
+    }
+  },
+  {
+    "part": "backyard-deck-module",
+    "x": -4,
+    "y": 0,
+    "z": -24.54,
+    "ry": 0
+  },
+  {
+    "part": "backyard-deck-module",
+    "x": 0,
+    "y": 0,
+    "z": -24.54,
+    "ry": 0,
+    "params": {
+      "piece": "stair"
+    }
+  },
+  {
+    "part": "backyard-barbecue-grill",
+    "x": -7.2,
+    "y": 0.45,
+    "z": -25.4,
+    "ry": -65,
+    "rx": 180,
+    "rz": 180
+  },
+  {
+    "part": "folding-lawn-chair",
+    "x": -1.4,
+    "y": 0.45,
+    "z": -25.6,
+    "ry": 35
+  },
+  {
+    "part": "above-ground-pool",
+    "x": -9.5,
+    "y": 0,
+    "z": -29.5,
+    "ry": -15
+  },
+  {
+    "part": "folding-lawn-chair",
+    "x": -12.8,
+    "y": 0,
+    "z": -28.6,
+    "ry": 70,
+    "params": {
+      "colorway": "sunset-orange"
+    }
+  },
+  {
+    "part": "backyard-trampoline",
+    "x": -25,
+    "y": 0,
+    "z": -27,
+    "ry": 22,
+    "params": {
+      "enclosure": "full"
+    }
+  },
+  {
+    "part": "backyard-garden-shed",
+    "x": -20.5,
+    "y": 0,
+    "z": -26.5,
+    "ry": -12,
+    "params": {
+      "material": "ribbed-metal"
+    }
+  },
+  {
+    "part": "backyard-doghouse",
+    "x": -29,
+    "y": 0,
+    "z": -24,
+    "ry": 48,
+    "params": {
+      "material": "boards"
+    }
+  },
+  {
+    "part": "riding-lawn-tractor",
+    "x": -16.5,
+    "y": 0,
+    "z": -24.5,
+    "ry": -20,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "attachment": "collector"
+    }
+  },
+  {
+    "part": "push-lawn-mower",
+    "x": 22,
+    "y": 0,
+    "z": -22.5,
+    "ry": 65
+  },
+  {
+    "part": "raked-leaf-pile",
+    "x": 25.4,
+    "y": 0,
+    "z": -22.2,
+    "ry": 30,
+    "params": {
+      "state": "settled"
+    },
+    "s": [
+      1.15,
+      1.15,
+      1.15
+    ]
+  },
+  {
+    "part": "backyard-garden-shed",
+    "x": 26.5,
+    "y": 0,
+    "z": -19,
+    "ry": 84,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "sage-garden"
+    }
+  },
+  {
+    "part": "backyard-trampoline",
+    "x": 33,
+    "y": 0.026,
+    "z": 30.5,
+    "ry": -35
+  },
+  {
+    "part": "backyard-doghouse",
+    "x": 27.4,
+    "y": 0,
+    "z": 28.6,
+    "ry": -20,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "material": "plastic",
+      "colorway": "painted-sage"
+    }
+  },
+  {
+    "part": "garden-birdbath",
+    "x": -29,
+    "y": 0,
+    "z": -9.5,
+    "ry": 15,
+    "params": {
+      "contents": "mossy"
+    }
+  },
+  {
+    "part": "hvac-condenser-unit",
+    "x": -1.45,
+    "y": 0,
+    "z": -20,
+    "ry": -90
+  },
+  {
+    "part": "yard-sign",
+    "x": 15.5,
+    "y": 0,
+    "z": -8.5,
+    "ry": -25
+  },
+  {
+    "part": "kids-bmx-bike",
+    "x": -2.6,
+    "y": 0,
+    "z": -8.4,
+    "ry": 75,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "stance": "dropped"
+    }
+  },
+  {
+    "part": "skateboard",
+    "x": 9.6,
+    "y": 0.05,
+    "z": -3.4,
+    "ry": 15
+  },
+  {
+    "part": "driveway-basketball-hoop",
+    "x": 28,
+    "y": 0,
+    "z": -13.4,
+    "ry": 0,
+    "params": {
+      "condition": "weathered"
+    }
+  },
+  {
+    "part": "roll-out-wheelie-bin",
+    "x": -16.4,
+    "y": 0.05,
+    "z": -1.3,
+    "ry": 8
+  },
+  {
+    "part": "roll-out-wheelie-bin",
+    "x": -15.1,
+    "y": 0.05,
+    "z": -1.4,
+    "ry": -14,
+    "params": {
+      "colorway": "recycling"
+    }
+  },
+  {
+    "part": "roll-out-wheelie-bin",
+    "x": 3.2,
+    "y": 0,
+    "z": -8.6,
+    "ry": 24,
+    "params": {
+      "colorway": "garden"
+    }
+  },
+  {
+    "part": "curbside-mailbox",
+    "x": -20.6,
+    "y": 0.05,
+    "z": -1.3,
+    "ry": 0
+  },
+  {
+    "part": "curbside-mailbox",
+    "x": -3.2,
+    "y": 0.05,
+    "z": -1.3,
+    "ry": 0
+  },
+  {
+    "part": "curbside-mailbox",
+    "x": 23.6,
+    "y": 0.05,
+    "z": -1.3,
+    "ry": 0,
+    "params": {
+      "colorway": "black-and-cedar"
+    }
+  },
+  {
+    "part": "curbside-mailbox",
+    "x": 33.4,
+    "y": 0.05,
+    "z": 5.3,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "cream-and-slate"
+    }
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": -25.2,
+    "y": 0,
+    "z": -14.1,
+    "ry": 20,
+    "s": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": -19.4,
+    "y": 0,
+    "z": -14.1,
+    "ry": -40,
+    "params": {
+      "shape": "cone"
+    },
+    "s": [
+      0.9,
+      0.9,
+      0.9
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": -9.2,
+    "y": 0,
+    "z": -14.1,
+    "ry": 65,
+    "params": {
+      "shape": "block"
+    }
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": -3.1,
+    "y": 0,
+    "z": -14.1,
+    "ry": -10,
+    "params": {
+      "shape": "hydrangea"
+    },
+    "s": [
+      1.2,
+      1.2,
+      1.2
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 15.4,
+    "y": 0,
+    "z": -12.1,
+    "ry": 60,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      0.85,
+      0.85,
+      0.85
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 18.2,
+    "y": 0,
+    "z": -12.1,
+    "ry": -70,
+    "params": {
+      "shape": "hydrangea"
+    }
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 24.8,
+    "y": 0,
+    "z": -12.1,
+    "ry": 30,
+    "s": [
+      1.15,
+      1.15,
+      1.15
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 3.2,
+    "y": 0,
+    "z": 27.6,
+    "ry": -25,
+    "params": {
+      "shape": "cone"
+    },
+    "s": [
+      1.05,
+      1.05,
+      1.05
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 10.4,
+    "y": 0,
+    "z": 27.6,
+    "ry": 15,
+    "s": [
+      0.95,
+      0.95,
+      0.95
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 13.4,
+    "y": 0,
+    "z": 8.6,
+    "ry": 50,
+    "params": {
+      "shape": "block"
+    },
+    "s": [
+      0.9,
+      0.9,
+      0.9
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 27.1,
+    "y": 0,
+    "z": 18.6,
+    "ry": -15,
+    "s": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "part": "trimmed-foundation-shrub",
+    "x": 33.2,
+    "y": 0,
+    "z": 18.6,
+    "ry": 70,
+    "params": {
+      "shape": "hydrangea"
+    },
+    "s": [
+      0.95,
+      0.95,
+      0.95
+    ]
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": -26.6,
+    "y": 0,
+    "z": -14.9,
+    "ry": 30
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": -17.6,
+    "y": 0,
+    "z": -15.4,
+    "ry": -15
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": -10.6,
+    "y": 0,
+    "z": -15.2,
+    "ry": 70
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 13.4,
+    "y": 0,
+    "z": -13.2,
+    "ry": -50
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 13.4,
+    "y": 0,
+    "z": 21.4,
+    "ry": 25
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 34.8,
+    "y": 0,
+    "z": 19.4,
+    "ry": -35
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": -22,
+    "y": 0,
+    "z": -2.56,
+    "ry": 35
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 14,
+    "y": 0,
+    "z": -2.56,
+    "ry": -20
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": -18,
+    "y": 0,
+    "z": 6.56,
+    "ry": 65
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 22,
+    "y": 0,
+    "z": 6.56,
+    "ry": -50
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": -16.5,
+    "y": 0,
+    "z": -9.5,
+    "ry": -75
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 36,
+    "y": 0,
+    "z": 12.5,
+    "ry": 60,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": -27,
+    "y": 0,
+    "z": 15.5,
+    "ry": 80
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": -25.5,
+    "y": 0,
+    "z": 23.5,
+    "ry": -15
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": -16.5,
+    "y": 0,
+    "z": 34,
+    "ry": 85,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 20,
+    "y": 0,
+    "z": 30.5,
+    "ry": -25
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 33,
+    "y": 0,
+    "z": -20,
+    "ry": 25
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": 18,
+    "y": 0,
+    "z": -7.5,
+    "ry": 25
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": -30,
+    "y": 0,
+    "z": 12.5,
+    "ry": -40,
+    "params": {
+      "colorway": "deep-shade"
+    }
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": -10,
+    "y": 0,
+    "z": 30,
+    "ry": 70,
+    "params": {
+      "colorway": "plane-tree"
+    }
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": 5,
+    "y": 0,
+    "z": -27,
+    "ry": -15
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": 33.5,
+    "y": 0,
+    "z": -1,
+    "ry": 50,
+    "params": {
+      "colorway": "plane-tree"
+    }
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": -27.5,
+    "y": 0,
+    "z": -8,
+    "ry": -60
+  },
+  {
+    "part": "raked-leaf-pile",
+    "x": -19.2,
+    "y": 0,
+    "z": -7.6,
+    "ry": 15,
+    "s": [
+      1.2,
+      1.2,
+      1.2
+    ]
+  },
+  {
+    "part": "raked-leaf-pile",
+    "x": -18.1,
+    "y": 0,
+    "z": -8.6,
+    "ry": -50,
+    "params": {
+      "state": "kicked"
+    },
+    "s": [
+      0.8,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "part": "cobra-head-street-light",
+    "x": -30,
+    "y": 0.05,
+    "z": -0.57,
+    "ry": 0
+  },
+  {
+    "part": "cobra-head-street-light",
+    "x": -8,
+    "y": 0.05,
+    "z": -0.57,
+    "ry": 0
+  },
+  {
+    "part": "cobra-head-street-light",
+    "x": 16,
+    "y": 0.05,
+    "z": -0.57,
+    "ry": 0
+  },
+  {
+    "part": "cobra-head-street-light",
+    "x": 34,
+    "y": 0.05,
+    "z": -0.57,
+    "ry": 0
+  },
+  {
+    "part": "timber-utility-pole",
+    "x": -32,
+    "y": 0,
+    "z": -6.5,
+    "ry": 90
+  },
+  {
+    "part": "timber-utility-pole",
+    "x": -24,
+    "y": 0,
+    "z": -6.5,
+    "ry": 90
+  },
+  {
+    "part": "timber-utility-pole",
+    "x": -16,
+    "y": 0,
+    "z": -6.5,
+    "ry": 90
+  },
+  {
+    "part": "timber-utility-pole",
+    "x": -8,
+    "y": 0,
+    "z": -6.5,
+    "ry": 90
+  },
+  {
+    "part": "timber-utility-pole",
+    "x": 0,
+    "y": 0,
+    "z": -6.5,
+    "ry": 90,
+    "params": {
+      "piece": "end",
+      "gear": "transformer"
+    }
+  },
+  {
+    "part": "street-sign-post",
+    "x": 3.4,
+    "y": 0.05,
+    "z": -1.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "street-sign-post",
+    "x": -10.8,
+    "y": 0,
+    "z": 5.5,
+    "ry": -90,
+    "params": {
+      "face": "children"
+    }
+  },
+  {
+    "part": "street-sign-post",
+    "x": 9.2,
+    "y": 0,
+    "z": 5.4,
+    "ry": -20,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "face": "streetName",
+      "twinBlade": true
+    }
+  },
+  {
+    "part": "family-crossover-suv",
+    "x": -12,
+    "y": 0.05,
+    "z": -9,
+    "ry": 0,
+    "params": {
+      "colorway": "forest-green"
+    }
+  },
+  {
+    "part": "suburban-pickup-truck",
+    "x": 28,
+    "y": 0.05,
+    "z": -8.2,
+    "ry": 0,
+    "params": {
+      "load": "mulch",
+      "colorway": "clay-red",
+      "dirt": 0.4
+    }
+  },
+  {
+    "part": "family-minivan",
+    "x": 20,
+    "y": 0.07,
+    "z": 1.6,
+    "ry": 90,
+    "params": {
+      "slider": "open",
+      "colorway": "pearl-grey"
+    }
+  },
+  {
+    "part": "family-crossover-suv",
+    "x": 6.6,
+    "y": 0.07,
+    "z": 14,
+    "ry": 0,
+    "params": {
+      "roofBox": true,
+      "colorway": "sand-beige"
+    }
+  },
+  {
+    "part": "yellow-school-bus",
+    "x": -14,
+    "y": 0.07,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "door": "open",
+      "stopArm": "out"
+    }
+  },
+  {
+    "part": "suburban-resident",
+    "x": -3.4,
+    "y": 0,
+    "z": -6.2,
+    "ry": -20,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "figure": "masculine",
+      "expression": "warm"
+    }
+  },
+  {
+    "part": "suburban-resident",
+    "x": 2,
+    "y": 0.07,
+    "z": 2.4,
+    "ry": -10,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "suburban-resident",
+    "x": -23.5,
+    "y": 0,
+    "z": 19,
+    "ry": -55
+  },
+  {
+    "part": "suburban-resident",
+    "x": 27.9,
+    "y": 0.05,
+    "z": -6.5,
+    "ry": -75,
+    "params": {
+      "figure": "masculine",
+      "age": "teen",
+      "expression": "alert"
+    }
+  },
+  {
+    "part": "neighborhood-child",
+    "x": -12.8,
+    "y": 0.05,
+    "z": 5.6,
+    "ry": 15
+  },
+  {
+    "part": "neighborhood-child",
+    "x": -13.6,
+    "y": 0,
+    "z": 14.6,
+    "ry": 30
+  },
+  {
+    "part": "neighborhood-child",
+    "x": 8.6,
+    "y": 0.05,
+    "z": -3.2,
+    "ry": -85,
+    "rx": 180,
+    "rz": 180
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": 11.442,
+    "y": 0.194,
+    "z": 44.934,
+    "ry": 0
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 4.44,
+    "y": 0.04,
+    "z": -37.309,
+    "ry": 47
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 14.924,
+    "y": 0.04,
+    "z": -39.495,
+    "ry": 86,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": 2.577,
+    "y": 0.04,
+    "z": -40.823,
+    "ry": 39,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 5.491,
+    "y": 0.067,
+    "z": 44.495,
+    "ry": -8,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 38.37,
+    "y": 0.04,
+    "z": -14.527,
+    "ry": -55,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": -12.436,
+    "y": 0.04,
+    "z": -39.771,
+    "ry": -78
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 14.537,
+    "y": 0.17,
+    "z": 44.091,
+    "ry": -31
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 22.444,
+    "y": 0.187,
+    "z": 41.602,
+    "ry": 16
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": 17.223,
+    "y": 0.105,
+    "z": 42.543,
+    "ry": 63
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": 0.229,
+    "y": 0.106,
+    "z": 42.893,
+    "ry": 70,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 3.586,
+    "y": 0.039,
+    "z": -44.486,
+    "ry": 23,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "broad-canopy-shade-tree",
+    "x": 16.943,
+    "y": 0.04,
+    "z": -36.015,
+    "ry": -24,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "ornamental-front-yard-tree",
+    "x": -7.144,
+    "y": 0.04,
+    "z": -40.984,
+    "ry": -71,
+    "rx": 180,
+    "rz": 180
+  },
+  {
+    "part": "columnar-evergreen-shrub",
+    "x": 17.014,
+    "y": 0.04,
+    "z": 39.762,
+    "ry": -62
+  }
+]

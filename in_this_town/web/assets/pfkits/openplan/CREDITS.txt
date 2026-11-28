@@ -1,0 +1,67 @@
+Credit lines for CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+If you share or re-host one of these mesh files under CC BY, keep its line with it
+(the same line covers that model's .fbx, .usdz, .usda and .obj). Under the Polyfork
+licence no credit is needed. LICENSE.txt has both.
+
+alcove-bookcase.glb  Alcove Bookcase by Polyfork (https://polyfork.dev/asset/alcove-bookcase-83894d), CC BY 4.0
+area-rug.glb  Area Rug by Polyfork (https://polyfork.dev/asset/area-rug-5c56e2), CC BY 4.0
+bar-stool.glb  Bar Stool by Polyfork (https://polyfork.dev/asset/bar-stool-0de3c8), CC BY 4.0
+base-cabinet-run.glb  Base Cabinet Run by Polyfork (https://polyfork.dev/asset/base-cabinet-run-71d050), CC BY 4.0
+bath.glb  Bath by Polyfork (https://polyfork.dev/asset/bath-fad968), CC BY 4.0
+bed.glb  Bed by Polyfork (https://polyfork.dev/asset/bed-6e10e8), CC BY 4.0
+bedside-table.glb  Bedside Table by Polyfork (https://polyfork.dev/asset/bedside-table-740c6b), CC BY 4.0
+ceiling-panel.glb  Plaster Ceiling Panel by Polyfork (https://polyfork.dev/asset/plaster-ceiling-panel-c4727a), CC BY 4.0
+ceramic-floor-tile.glb  Ceramic Floor Tile by Polyfork (https://polyfork.dev/asset/ceramic-floor-tile-ecf05f), CC BY 4.0
+chest-of-drawers.glb  Chest of Drawers by Polyfork (https://polyfork.dev/asset/chest-of-drawers-cbe3e7), CC BY 4.0
+coffee-table.glb  Coffee Table by Polyfork (https://polyfork.dev/asset/coffee-table-acc698), CC BY 4.0
+column-radiator.glb  Column Radiator by Polyfork (https://polyfork.dev/asset/column-radiator-18af7e), CC BY 4.0
+cornice-run.glb  Ceiling Cornice Run by Polyfork (https://polyfork.dev/asset/ceiling-cornice-run-d70ecd), CC BY 4.0
+crockery-stack.glb  Crockery Set by Polyfork (https://polyfork.dev/asset/crockery-set-43bd4b), CC BY 4.0
+curtain-panel.glb  Curtain Panel by Polyfork (https://polyfork.dev/asset/curtain-panel-ee2ed9), CC BY 4.0
+cushion.glb  Cushion by Polyfork (https://polyfork.dev/asset/cushion-121479), CC BY 4.0
+desk-monitor.glb  Desk Monitor by Polyfork (https://polyfork.dev/asset/desk-monitor-32cfce), CC BY 4.0
+dining-chair.glb  Dining Chair by Polyfork (https://polyfork.dev/asset/dining-chair-530532), CC BY 4.0
+dining-table.glb  Dining Table by Polyfork (https://polyfork.dev/asset/dining-table-7af83a), CC BY 4.0
+dishwasher.glb  Dishwasher by Polyfork (https://polyfork.dev/asset/dishwasher-977d65), CC BY 4.0
+dressing-mirror.glb  Dressing Mirror by Polyfork (https://polyfork.dev/asset/dressing-mirror-7c0871), CC BY 4.0
+extractor-hood.glb  Extractor Hood by Polyfork (https://polyfork.dev/asset/extractor-hood-04a9b8), CC BY 4.0
+filing-cabinet.glb  Filing Cabinet by Polyfork (https://polyfork.dev/asset/filing-cabinet-f8a251), CC BY 4.0
+floor-houseplant.glb  Floor Houseplant by Polyfork (https://polyfork.dev/asset/floor-houseplant-8fad17), CC BY 4.0
+floor-lamp.glb  Arc Floor Lamp by Polyfork (https://polyfork.dev/asset/arc-floor-lamp-fa0b5f), CC BY 4.0
+framed-art.glb  Framed Wall Art by Polyfork (https://polyfork.dev/asset/framed-wall-art-d2c8a2), CC BY 4.0
+fridge-freezer.glb  Fridge Freezer by Polyfork (https://polyfork.dev/asset/fridge-freezer-fb9b5a), CC BY 4.0
+interior-door-leaf.glb  Interior Door Leaf by Polyfork (https://polyfork.dev/asset/interior-door-leaf-a02f28), CC BY 4.0
+kitchen-bin.glb  Kitchen Bin by Polyfork (https://polyfork.dev/asset/kitchen-bin-ac6752), CC BY 4.0
+kitchen-hob.glb  Hob by Polyfork (https://polyfork.dev/asset/hob-01fe88), CC BY 4.0
+kitchen-island.glb  Kitchen Island by Polyfork (https://polyfork.dev/asset/kitchen-island-47f4c8), CC BY 4.0
+kitchen-sink.glb  Kitchen Sink by Polyfork (https://polyfork.dev/asset/kitchen-sink-7ea438), CC BY 4.0
+landing-rail.glb  Landing Balustrade Run by Polyfork (https://polyfork.dev/asset/landing-balustrade-run-d4c498), CC BY 4.0
+laundry-basket.glb  Laundry Basket by Polyfork (https://polyfork.dev/asset/laundry-basket-16ed8e), CC BY 4.0
+living-sofa.glb  Sofa by Polyfork (https://polyfork.dev/asset/sofa-9c0e7e), CC BY 4.0
+lounge-armchair.glb  Lounge Armchair by Polyfork (https://polyfork.dev/asset/lounge-armchair-5a72ca), CC BY 4.0
+media-unit.glb  Low Media Unit by Polyfork (https://polyfork.dev/asset/low-media-unit-645e61), CC BY 4.0
+mirror-cabinet.glb  Mirror Cabinet by Polyfork (https://polyfork.dev/asset/mirror-cabinet-3cb9fd), CC BY 4.0
+oak-plank-floor-tile.glb  Oak Plank Floor Tile by Polyfork (https://polyfork.dev/asset/oak-plank-floor-tile-70ee12), CC BY 4.0
+office-chair.glb  Office Chair by Polyfork (https://polyfork.dev/asset/office-chair-7c9874), CC BY 4.0
+office-desk.glb  Office Desk by Polyfork (https://polyfork.dev/asset/office-desk-021eb3), CC BY 4.0
+open-kitchen-shelf.glb  Open Kitchen Shelf by Polyfork (https://polyfork.dev/asset/open-kitchen-shelf-f751de), CC BY 4.0
+oven-tower.glb  Built-In Oven Housing by Polyfork (https://polyfork.dev/asset/built-in-oven-housing-d292c6), CC BY 4.0
+pendant-light.glb  Ceiling Pendant by Polyfork (https://polyfork.dev/asset/ceiling-pendant-d21307), CC BY 4.0
+shower-enclosure.glb  Shower Enclosure by Polyfork (https://polyfork.dev/asset/shower-enclosure-a50c16), CC BY 4.0
+side-table.glb  Side Table by Polyfork (https://polyfork.dev/asset/side-table-2ea5c0), CC BY 4.0
+sideboard.glb  Sideboard by Polyfork (https://polyfork.dev/asset/sideboard-dd343b), CC BY 4.0
+skirting-run.glb  Skirting Board Run by Polyfork (https://polyfork.dev/asset/skirting-board-run-6f012b), CC BY 4.0
+staircase-flight.glb  Straight Stair Flight by Polyfork (https://polyfork.dev/asset/straight-stair-flight-236ae7), CC BY 4.0
+storage-basket.glb  Woven Storage Basket by Polyfork (https://polyfork.dev/asset/woven-storage-basket-983d80), CC BY 4.0
+table-lamp.glb  Table Lamp by Polyfork (https://polyfork.dev/asset/table-lamp-e25998), CC BY 4.0
+television.glb  Flat Screen Television by Polyfork (https://polyfork.dev/asset/flat-screen-television-97b1f3), CC BY 4.0
+throw-blanket.glb  Throw Blanket by Polyfork (https://polyfork.dev/asset/throw-blanket-f1ab26), CC BY 4.0
+toilet.glb  Toilet by Polyfork (https://polyfork.dev/asset/toilet-2edbd9), CC BY 4.0
+towel-rail.glb  Towel Rail by Polyfork (https://polyfork.dev/asset/towel-rail-81254f), CC BY 4.0
+vanity-basin.glb  Vanity Basin Unit by Polyfork (https://polyfork.dev/asset/vanity-basin-unit-3becd9), CC BY 4.0
+wall-cabinet-run.glb  Wall Cabinet Run by Polyfork (https://polyfork.dev/asset/wall-cabinet-run-cc0425), CC BY 4.0
+wall-segment-plain.glb  Plain Wall Segment by Polyfork (https://polyfork.dev/asset/plain-wall-segment-143b6d), CC BY 4.0
+wardrobe.glb  Wardrobe by Polyfork (https://polyfork.dev/asset/wardrobe-f3b2f2), CC BY 4.0
+wool-rug.glb  Wool Rug by Polyfork (https://polyfork.dev/asset/wool-rug-ab2bd1), CC BY 4.0
+worktop-run.glb  Worktop Run by Polyfork (https://polyfork.dev/asset/worktop-run-643552), CC BY 4.0

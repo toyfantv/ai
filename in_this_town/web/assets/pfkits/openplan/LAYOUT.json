@@ -1,0 +1,3518 @@
+[
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "face": "plain",
+      "width": 2,
+      "piece": "corner"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -4.5,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -3.5,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -2.5,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "opening": "casement",
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -1.5,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "opening": "kitchen-light",
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 0,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "face": "plain",
+      "width": 2,
+      "opening": "picture"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "face": "plain",
+      "width": 2,
+      "piece": "tee"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 3.5,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "opening": "casement",
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 4.5,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 5.5,
+    "y": 0,
+    "z": -5,
+    "ry": 0,
+    "params": {
+      "opening": "casement",
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": -3.5,
+    "ry": 90,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": -2.5,
+    "ry": 90,
+    "params": {
+      "opening": "casement",
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": -1,
+    "ry": 90,
+    "params": {
+      "face": "picture-rail",
+      "width": 2,
+      "piece": "tee"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": 0.5,
+    "ry": 90,
+    "params": {
+      "opening": "casement",
+      "face": "picture-rail"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": 2,
+    "ry": 90,
+    "params": {
+      "face": "picture-rail",
+      "width": 2,
+      "opening": "picture"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": 3.5,
+    "ry": 90,
+    "params": {
+      "face": "picture-rail"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -6,
+    "y": 0,
+    "z": 4.5,
+    "ry": 90,
+    "params": {
+      "opening": "casement",
+      "face": "picture-rail"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -4.5,
+    "y": 0,
+    "z": -1,
+    "ry": 0,
+    "params": {
+      "face": "picture-rail"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -3,
+    "y": 0,
+    "z": -1,
+    "ry": 0,
+    "params": {
+      "face": "picture-rail",
+      "width": 2,
+      "piece": "end"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": -3.5,
+    "ry": 90,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": -2.5,
+    "ry": 90,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": -1.5,
+    "ry": 90,
+    "params": {
+      "opening": "doorway",
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": -0.5,
+    "ry": 90,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": 0.5,
+    "ry": 90,
+    "params": {
+      "opening": "doorway",
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": 1.5,
+    "ry": 90,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2,
+    "y": 0,
+    "z": 3,
+    "ry": -90,
+    "params": {
+      "face": "plain",
+      "width": 2,
+      "piece": "corner"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 2.5,
+    "y": 0,
+    "z": 0,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 3.5,
+    "y": 0,
+    "z": 0,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 4.5,
+    "y": 0,
+    "z": 0,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 5.5,
+    "y": 0,
+    "z": 0,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 3.5,
+    "y": 0,
+    "z": 3,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 4.5,
+    "y": 0,
+    "z": 3,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": 5.5,
+    "y": 0,
+    "z": 3,
+    "ry": 0,
+    "params": {
+      "face": "plain"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -1,
+    "y": 0,
+    "z": 1,
+    "ry": 90,
+    "params": {
+      "face": "panelled",
+      "width": 2,
+      "piece": "end"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -1,
+    "y": 0,
+    "z": 2.5,
+    "ry": 90,
+    "params": {
+      "face": "panelled"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -1,
+    "y": 0,
+    "z": 3.5,
+    "ry": 90,
+    "params": {
+      "face": "panelled"
+    }
+  },
+  {
+    "part": "wall-segment-plain",
+    "x": -1,
+    "y": 0,
+    "z": 4.5,
+    "ry": 90,
+    "params": {
+      "face": "panelled"
+    }
+  },
+  {
+    "part": "interior-door-leaf",
+    "x": 2,
+    "y": 0,
+    "z": -1.5,
+    "ry": 90,
+    "params": {
+      "swing": "open",
+      "style": "four-panel"
+    }
+  },
+  {
+    "part": "interior-door-leaf",
+    "x": 2,
+    "y": 0,
+    "z": 0.5,
+    "ry": 90,
+    "params": {
+      "swing": "open",
+      "colorway": "chalk-white",
+      "style": "four-panel"
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": -90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.25,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.15,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.55
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": -90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.3,
+      "lived_in": 0.1,
+      "accentTile": true
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.05,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": -90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.25,
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.05,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.05,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.25,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.15,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": -90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.3,
+      "lived_in": 0.1,
+      "accentTile": true
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.3,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": -90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": -90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.25,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.05,
+      "accentTile": true
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.15,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.3,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 90,
+    "params": {
+      "colorway": "bone",
+      "pattern": "square",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.15,
+      "accentTile": true
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.25,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -5.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.25,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -4.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -3.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -2.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.25,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -1.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": -90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": -90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.15,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.25,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.05,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -0.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.05,
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.15,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": -90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": -90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.1,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 0.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": -90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.2,
+      "lived_in": 0.6
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.2,
+      "lived_in": 0.6
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.05,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.25,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.1,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 90,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 1.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "herringbone",
+      "tone": 0.15,
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.25,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.05,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.25,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": -4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": -3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": -2.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": -1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": -0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "honey-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.05,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.3,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": 0.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.3,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "ceramic-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": 2.5,
+    "ry": 0,
+    "params": {
+      "colorway": "sage",
+      "pattern": "hex",
+      "grid": 3,
+      "tone": 0.2,
+      "lived_in": 0.1
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 2.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.55
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.05
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 3.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.15,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.25,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 4.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": 3.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 5.5,
+    "y": -0.05,
+    "z": 4.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.2,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "base-cabinet-run",
+    "x": -5.45,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "bay": "drawers",
+      "handles": "bar",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "base-cabinet-run",
+    "x": -4.45,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "base-cabinet-run",
+    "x": -3.45,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "handles": "bar",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "base-cabinet-run",
+    "x": -2.45,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "worktop-run",
+    "x": -5.45,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-stone",
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "worktop-run",
+    "x": -4.45,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-stone",
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "worktop-run",
+    "x": -3.45,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-stone",
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "kitchen-hob",
+    "x": -4.45,
+    "y": 0.003,
+    "z": -4.67,
+    "ry": 0,
+    "params": {
+      "burners": "gas",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "extractor-hood",
+    "x": -4.45,
+    "y": 0,
+    "z": -4.675,
+    "ry": 0,
+    "params": {
+      "canopy": "chimney",
+      "colorway": "chalk-white",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "kitchen-sink",
+    "x": -2.45,
+    "y": 0.64,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.6
+    }
+  },
+  {
+    "part": "dishwasher",
+    "x": -1.65,
+    "y": 0,
+    "z": -4.65,
+    "ry": 0,
+    "params": {
+      "colorway": "plaster-oak",
+      "front_style": "integrated",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "wall-cabinet-run",
+    "x": -5.45,
+    "y": 0,
+    "z": -4.775,
+    "ry": 0,
+    "params": {
+      "bay": "glazed",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "wall-cabinet-run",
+    "x": -3.45,
+    "y": 0,
+    "z": -4.775,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "kitchen-bin",
+    "x": -1.15,
+    "y": 0,
+    "z": -4.766,
+    "ry": 0,
+    "params": {
+      "lid": "closed",
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "fridge-freezer",
+    "x": -5.625,
+    "y": 0,
+    "z": -4,
+    "ry": 90,
+    "params": {
+      "colorway": "butter-retro",
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "oven-tower",
+    "x": -5.65,
+    "y": 0,
+    "z": -3.4,
+    "ry": 90,
+    "params": {
+      "appliances": "oven-microwave",
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "column-radiator",
+    "x": -5.905,
+    "y": 0,
+    "z": -2.5,
+    "ry": 90,
+    "params": {
+      "colorway": "plaster-white",
+      "width": 0.75
+    }
+  },
+  {
+    "part": "open-kitchen-shelf",
+    "x": -5.95,
+    "y": 0,
+    "z": -1.55,
+    "ry": 90,
+    "params": {
+      "fill": "full",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "kitchen-island",
+    "x": -3.3,
+    "y": 0,
+    "z": -2.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "length": 1.5,
+      "ends": "one-end",
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "bar-stool",
+    "x": -3.7,
+    "y": 0,
+    "z": -1.75,
+    "ry": -3.4,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "back": "low",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "bar-stool",
+    "x": -2.9,
+    "y": 0,
+    "z": -1.7,
+    "ry": 6.9,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "back": "low",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "crockery-stack",
+    "x": -3.6,
+    "y": 0.9,
+    "z": -2.7,
+    "ry": 5.7,
+    "params": {
+      "set": "mixed",
+      "colorway": "cream-teal",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "area-rug",
+    "x": -0.15,
+    "y": 0,
+    "z": -2.8,
+    "ry": 0,
+    "params": {
+      "colorway": "walnut-ochre",
+      "size": "large",
+      "pattern": "plain",
+      "pile": 0.15,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "dining-table",
+    "x": -0.15,
+    "y": 0,
+    "z": -2.8,
+    "ry": 0,
+    "params": {
+      "seats": 6,
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "dining-chair",
+    "x": -0.6,
+    "y": 0,
+    "z": -3.68,
+    "ry": 2.3,
+    "params": {
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "dining-chair",
+    "x": 0.3,
+    "y": 0,
+    "z": -3.7,
+    "ry": -1.7,
+    "params": {
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "dining-chair",
+    "x": -0.6,
+    "y": 0,
+    "z": -1.91,
+    "ry": 2.9,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "dining-chair",
+    "x": 0.3,
+    "y": 0,
+    "z": -1.88,
+    "ry": -2.3,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "crockery-stack",
+    "x": 0.05,
+    "y": 0.75,
+    "z": -2.8,
+    "ry": 0,
+    "params": {
+      "colorway": "plain-stone",
+      "set": "stack",
+      "plates": 5,
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "sideboard",
+    "x": 0,
+    "y": 0,
+    "z": -4.7,
+    "ry": 0,
+    "params": {
+      "bays": 3,
+      "fronts": "two-tone",
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "table-lamp",
+    "x": -0.45,
+    "y": 0.85,
+    "z": -4.68,
+    "ry": 17.2,
+    "params": {
+      "colorway": "walnut-cream"
+    }
+  },
+  {
+    "part": "crockery-stack",
+    "x": 0.35,
+    "y": 0.85,
+    "z": -4.7,
+    "ry": 0,
+    "params": {
+      "colorway": "ochre-band",
+      "set": "row",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "floor-houseplant",
+    "x": 1.5,
+    "y": 0,
+    "z": -4.5,
+    "ry": 0,
+    "params": {
+      "colorway": "terracotta",
+      "species": "palm",
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -5.7,
+    "y": 0,
+    "z": -0.7,
+    "ry": 0,
+    "params": {
+      "profile": "ogee",
+      "piece": "internal"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -5.933,
+    "y": 0,
+    "z": 0.05,
+    "ry": 90,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -5.933,
+    "y": 0,
+    "z": 1.05,
+    "ry": 90,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -5.933,
+    "y": 0,
+    "z": 2.05,
+    "ry": 90,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -5.933,
+    "y": 0,
+    "z": 3.05,
+    "ry": 90,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -5.933,
+    "y": 0,
+    "z": 4.05,
+    "ry": 90,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -4.95,
+    "y": 0,
+    "z": -0.933,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": -3.95,
+    "y": 0,
+    "z": -0.933,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "alcove-bookcase",
+    "x": -5.415,
+    "y": 0,
+    "z": -0.765,
+    "ry": 0,
+    "params": {
+      "shelves": 5,
+      "fill": 0.85,
+      "doors": true,
+      "doorOpen": 0.6,
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "media-unit",
+    "x": -3.85,
+    "y": 0,
+    "z": -0.665,
+    "ry": 0,
+    "params": {
+      "width": 1.75,
+      "doors": "solid",
+      "base": "legs",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "television",
+    "x": -3.85,
+    "y": 0.45,
+    "z": -0.665,
+    "ry": 0,
+    "params": {
+      "width": 1.1,
+      "mount": "plate"
+    }
+  },
+  {
+    "part": "wool-rug",
+    "x": -3.7,
+    "y": 0,
+    "z": 2.1,
+    "ry": 90,
+    "params": {
+      "colorway": "oat-terracotta",
+      "pattern": "bordered",
+      "pile": 0.2,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "coffee-table",
+    "x": -3.7,
+    "y": 0,
+    "z": 1.9,
+    "ry": 0,
+    "params": {
+      "length": 1.2,
+      "legStyle": "timber",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "living-sofa",
+    "x": -3.65,
+    "y": 0,
+    "z": 3.55,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "seats": 3,
+      "scatter": 0,
+      "lived_in": 0.55
+    }
+  },
+  {
+    "part": "cushion",
+    "x": -4.55,
+    "y": 0.44,
+    "z": 3.8,
+    "ry": -8.6,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "clay-accent",
+      "pose": "leaning"
+    }
+  },
+  {
+    "part": "cushion",
+    "x": -2.75,
+    "y": 0.44,
+    "z": 3.8,
+    "ry": 11.5,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "oat-wool",
+      "pose": "leaning",
+      "shape": "lumbar"
+    }
+  },
+  {
+    "part": "throw-blanket",
+    "x": -3.6,
+    "y": 0.44,
+    "z": 3.45,
+    "ry": -11.5,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "clay-accent",
+      "state": "slumped",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "sideboard",
+    "x": -3.65,
+    "y": 0,
+    "z": 4.36,
+    "ry": 0,
+    "params": {
+      "bays": 3,
+      "fronts": "slatted",
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "table-lamp",
+    "x": -4.15,
+    "y": 0.85,
+    "z": 4.38,
+    "ry": 34.4,
+    "params": {
+      "colorway": "walnut-cream",
+      "lit": true
+    }
+  },
+  {
+    "part": "lounge-armchair",
+    "x": -5.53,
+    "y": 0,
+    "z": 1.9,
+    "ry": 90,
+    "params": {
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "cushion",
+    "x": -5.45,
+    "y": 0.4,
+    "z": 1.9,
+    "ry": 90,
+    "params": {
+      "pose": "upright",
+      "shape": "lumbar",
+      "colorway": "sand-linen",
+      "size": 0.4
+    }
+  },
+  {
+    "part": "lounge-armchair",
+    "x": -2.05,
+    "y": 0,
+    "z": 1.95,
+    "ry": -83.1,
+    "params": {
+      "colorway": "oak-sage",
+      "backLine": "wing",
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "side-table",
+    "x": -5.345,
+    "y": 0,
+    "z": 3.55,
+    "ry": 22.9,
+    "params": {
+      "colorway": "ink-terracotta",
+      "shape": "round"
+    }
+  },
+  {
+    "part": "table-lamp",
+    "x": -5.345,
+    "y": 0.51,
+    "z": 3.55,
+    "ry": 63,
+    "params": {
+      "colorway": "warm-clay"
+    }
+  },
+  {
+    "part": "floor-lamp",
+    "x": -2.28,
+    "y": 0,
+    "z": 3.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "stem": "arc",
+      "reach": 0.7,
+      "colorway": "brushed-brass"
+    }
+  },
+  {
+    "part": "floor-houseplant",
+    "x": -1.5,
+    "y": 0,
+    "z": 4.35,
+    "ry": 0,
+    "params": {
+      "colorway": "sand-fig",
+      "species": "fig"
+    }
+  },
+  {
+    "part": "storage-basket",
+    "x": -5.64,
+    "y": 0,
+    "z": 1.25,
+    "ry": 28.6,
+    "params": {
+      "fill": "folded-throw",
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "curtain-panel",
+    "x": -5.795,
+    "y": 0,
+    "z": 3.45,
+    "ry": 90,
+    "params": {
+      "colorway": "warm-oat",
+      "gather": 0.85
+    }
+  },
+  {
+    "part": "column-radiator",
+    "x": -5.87,
+    "y": 0,
+    "z": 0.5,
+    "ry": 90,
+    "params": {
+      "width": 0.75
+    }
+  },
+  {
+    "part": "column-radiator",
+    "x": -5.87,
+    "y": 0,
+    "z": 4.55,
+    "ry": 90,
+    "params": {
+      "width": 0.5
+    }
+  },
+  {
+    "part": "staircase-flight",
+    "x": -0.45,
+    "y": 0,
+    "z": 3.5,
+    "ry": 0,
+    "params": {
+      "handrail": "right",
+      "lived_in": 0.35
+    }
+  },
+  {
+    "part": "ceiling-panel",
+    "x": -0.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "border": "none",
+      "fitting": "downlight"
+    }
+  },
+  {
+    "part": "ceiling-panel",
+    "x": 0.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "border": "none",
+      "fitting": "outlet"
+    }
+  },
+  {
+    "part": "ceiling-panel",
+    "x": 1.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "border": "none",
+      "fitting": "outlet"
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": -0.5,
+    "y": 2.6,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.15
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 0.5,
+    "y": 2.6,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "oak-plank-floor-tile",
+    "x": 1.5,
+    "y": 2.6,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "pattern": "plank",
+      "tone": 0.1,
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "landing-rail",
+    "x": -0.5,
+    "y": 2.65,
+    "z": 1.055,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "landing-rail",
+    "x": 0.5,
+    "y": 2.65,
+    "z": 1.055,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "landing-rail",
+    "x": 1.5,
+    "y": 2.65,
+    "z": 1.055,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "landing-rail",
+    "x": 0.5,
+    "y": 2.65,
+    "z": 1.945,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "landing-rail",
+    "x": 1.5,
+    "y": 2.65,
+    "z": 1.945,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "cornice-run",
+    "x": -0.899,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 90,
+    "params": {
+      "profile": "stepped"
+    }
+  },
+  {
+    "part": "cornice-run",
+    "x": 1.899,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": -90,
+    "params": {
+      "profile": "stepped"
+    }
+  },
+  {
+    "part": "pendant-light",
+    "x": 0.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "drop": 0.4,
+      "shadeShape": "globe"
+    }
+  },
+  {
+    "part": "pendant-light",
+    "x": 1.5,
+    "y": -0.05,
+    "z": 1.5,
+    "ry": 0,
+    "params": {
+      "colorway": "chalk-ceramic",
+      "drop": 0.5,
+      "shadeShape": "dome"
+    }
+  },
+  {
+    "part": "sideboard",
+    "x": -0.7,
+    "y": 0,
+    "z": 1.5,
+    "ry": 90,
+    "params": {
+      "colorway": "pale-oak",
+      "bays": 2,
+      "fronts": "slatted",
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "framed-art",
+    "x": -0.92,
+    "y": 0,
+    "z": 1.5,
+    "ry": 90,
+    "params": {
+      "format": "portrait",
+      "artwork": "blocks"
+    }
+  },
+  {
+    "part": "storage-basket",
+    "x": -0.65,
+    "y": 0.85,
+    "z": 1.75,
+    "ry": 11.5,
+    "params": {
+      "lidded": true,
+      "height": 0.22
+    }
+  },
+  {
+    "part": "wool-rug",
+    "x": 1,
+    "y": 0,
+    "z": 3.35,
+    "ry": 0,
+    "params": {
+      "size": "runner",
+      "colorway": "linen-clay",
+      "pattern": "plain",
+      "fringed": true,
+      "pile": 0.15,
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "storage-basket",
+    "x": 0.33,
+    "y": 0,
+    "z": 4.7,
+    "ry": 20.1,
+    "params": {
+      "colorway": "walnut-willow",
+      "fill": "empty",
+      "height": 0.24,
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 2.3,
+    "y": 0,
+    "z": -4.7,
+    "ry": 0,
+    "params": {
+      "profile": "ogee",
+      "piece": "internal"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 3.05,
+    "y": 0,
+    "z": -4.933,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 4.05,
+    "y": 0,
+    "z": -4.933,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 5.05,
+    "y": 0,
+    "z": -4.933,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 2.067,
+    "y": 0,
+    "z": -3.95,
+    "ry": 90,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 2.067,
+    "y": 0,
+    "z": -2.95,
+    "ry": 90,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "bed",
+    "x": 4.5,
+    "y": 0,
+    "z": -3.79,
+    "ry": 0,
+    "params": {
+      "colorway": "sage-linen",
+      "size": "double",
+      "lived_in": 0.6
+    }
+  },
+  {
+    "part": "bedside-table",
+    "x": 3.27,
+    "y": 0,
+    "z": -4.715,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "bedside-table",
+    "x": 5.73,
+    "y": 0,
+    "z": -4.715,
+    "ry": 0,
+    "params": {
+      "bay": "open",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "table-lamp",
+    "x": 3.27,
+    "y": 0.55,
+    "z": -4.705,
+    "ry": 17.2,
+    "params": {
+      "colorway": "sage-accent",
+      "lit": true
+    }
+  },
+  {
+    "part": "table-lamp",
+    "x": 5.73,
+    "y": 0.55,
+    "z": -4.705,
+    "ry": -22.9,
+    "params": {
+      "colorway": "sage-accent"
+    }
+  },
+  {
+    "part": "framed-art",
+    "x": 4.5,
+    "y": 0,
+    "z": -4.925,
+    "ry": 0,
+    "params": {
+      "format": "landscape",
+      "frame": "oak",
+      "artwork": "arch",
+      "colorway": "oak-sage"
+    }
+  },
+  {
+    "part": "wardrobe",
+    "x": 2.385,
+    "y": 0,
+    "z": -3.55,
+    "ry": 90,
+    "params": {
+      "front": "open",
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "chest-of-drawers",
+    "x": 2.335,
+    "y": 0,
+    "z": -2.5,
+    "ry": 90,
+    "params": {
+      "drawers": 4,
+      "lived_in": 0.7
+    }
+  },
+  {
+    "part": "area-rug",
+    "x": 4.5,
+    "y": 0,
+    "z": -2.4,
+    "ry": 0,
+    "params": {
+      "size": "small",
+      "colorway": "linen-sage",
+      "pattern": "bordered",
+      "border": "#CFC3B0",
+      "pile": 0.2,
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "storage-basket",
+    "x": 3.88,
+    "y": 0,
+    "z": -2.4,
+    "ry": 17.2,
+    "params": {
+      "fill": "rolled-blanket",
+      "colorway": "bleached-cane"
+    }
+  },
+  {
+    "part": "laundry-basket",
+    "x": 3.15,
+    "y": 0,
+    "z": -2.2,
+    "ry": 34.4,
+    "params": {
+      "state": "spilling",
+      "lived_in": 0.6
+    }
+  },
+  {
+    "part": "dressing-mirror",
+    "x": 2.59,
+    "y": 0,
+    "z": -4.42,
+    "ry": 40,
+    "params": {
+      "frameShape": "oval",
+      "tilt": 10
+    }
+  },
+  {
+    "part": "vanity-basin",
+    "x": 3.6,
+    "y": 0,
+    "z": 0.3,
+    "ry": 0,
+    "params": {
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "mirror-cabinet",
+    "x": 3.6,
+    "y": 0,
+    "z": 0.125,
+    "ry": 0,
+    "params": {
+      "doors": 2
+    }
+  },
+  {
+    "part": "bath",
+    "x": 5.06,
+    "y": 0,
+    "z": 0.425,
+    "ry": 0,
+    "params": {
+      "install": "built-in",
+      "fill": 0,
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "towel-rail",
+    "x": 5.4,
+    "y": 0.12,
+    "z": 0.13,
+    "ry": 0,
+    "params": {
+      "towel": "doubled",
+      "bars": 1
+    }
+  },
+  {
+    "part": "toilet",
+    "x": 2.4,
+    "y": 0,
+    "z": 1.65,
+    "ry": 90,
+    "params": {
+      "colorway": "porcelain-white",
+      "lived_in": 0.2
+    }
+  },
+  {
+    "part": "shower-enclosure",
+    "x": 2.55,
+    "y": 0,
+    "z": 2.45,
+    "ry": 90,
+    "params": {
+      "colorway": "clear-brass",
+      "shape": "square"
+    }
+  },
+  {
+    "part": "framed-art",
+    "x": 2.5,
+    "y": 0,
+    "z": 0.08,
+    "ry": 0,
+    "params": {
+      "colorway": "walnut-ink",
+      "format": "square",
+      "artwork": "blocks"
+    }
+  },
+  {
+    "part": "storage-basket",
+    "x": 5.55,
+    "y": 0,
+    "z": 2.5,
+    "ry": 22.9,
+    "params": {
+      "lidded": true,
+      "colorway": "sage-cord"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 2.183,
+    "y": 0,
+    "z": 2.817,
+    "ry": -90,
+    "params": {
+      "profile": "ogee",
+      "piece": "external"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 3.5,
+    "y": 0,
+    "z": 3.067,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 4.5,
+    "y": 0,
+    "z": 3.067,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "skirting-run",
+    "x": 5.5,
+    "y": 0,
+    "z": 3.067,
+    "ry": 0,
+    "params": {
+      "profile": "ogee"
+    }
+  },
+  {
+    "part": "alcove-bookcase",
+    "x": 2.55,
+    "y": 0,
+    "z": 3.235,
+    "ry": 0,
+    "params": {
+      "colorway": "warm-walnut",
+      "doors": false,
+      "fill": 0.9,
+      "shelves": 5
+    }
+  },
+  {
+    "part": "office-desk",
+    "x": 4,
+    "y": 0,
+    "z": 3.435,
+    "ry": 0,
+    "params": {
+      "under": "drawer",
+      "lived_in": 0.45
+    }
+  },
+  {
+    "part": "desk-monitor",
+    "x": 3.9,
+    "y": 0.75,
+    "z": 3.335,
+    "ry": 0,
+    "params": {
+      "colorway": "pale-oak",
+      "screens": 2,
+      "lived_in": 0.3
+    }
+  },
+  {
+    "part": "table-lamp",
+    "x": 4.53,
+    "y": 0.75,
+    "z": 3.315,
+    "ry": 28.6,
+    "params": {
+      "colorway": "chalk-taupe"
+    }
+  },
+  {
+    "part": "filing-cabinet",
+    "x": 5.05,
+    "y": 0,
+    "z": 3.335,
+    "ry": 0,
+    "params": {
+      "colorway": "teal-front",
+      "drawers": 3,
+      "lived_in": 0.5
+    }
+  },
+  {
+    "part": "area-rug",
+    "x": 4,
+    "y": 0,
+    "z": 4.15,
+    "ry": 0,
+    "params": {
+      "colorway": "slate-teal",
+      "size": "small",
+      "pattern": "geometric",
+      "border": "#F0F2F1",
+      "pile": 0.15,
+      "lived_in": 0.25
+    }
+  },
+  {
+    "part": "office-chair",
+    "x": 4,
+    "y": 0,
+    "z": 4.2,
+    "ry": -14.3,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "arms": true,
+      "lived_in": 0.4
+    }
+  },
+  {
+    "part": "framed-art",
+    "x": 5.05,
+    "y": 0,
+    "z": 3.074,
+    "ry": 0,
+    "params": {
+      "frame": "painted",
+      "artwork": "horizon",
+      "format": "portrait"
+    }
+  }
+]

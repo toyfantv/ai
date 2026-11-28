@@ -1,0 +1,79 @@
+{
+ "id": "ep741",
+ "number": 741,
+ "title": "What To Do If Your Door Ends Up On Your Roof",
+ "output": "DOOR_WhatToDoIfYourDoorEndsUpOnYourRoof.mp4",
+ "tts": "openrouter",
+ "remake_of": "YouTube Short sb9abtWr0H4 (RelatableDZack), re-voiced with the house narrator",
+ "lead_in": 0.12,
+ "tail": 1.3,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If your front door moves to the roof overnight,",
+   "tag": "[matter-of-fact]",
+   "pause": 0.18
+  },
+  {
+   "text": "most people will call a plumber.",
+   "tag": "[matter-of-fact]",
+   "pause": 0.32
+  },
+  {
+   "text": "This is a mistake.",
+   "tag": "[deadpan]",
+   "pause": 0.5
+  },
+  {
+   "text": "Instead, pour a glass of milk on the lawn,",
+   "tag": "[matter-of-fact]",
+   "pause": 0.12
+  },
+  {
+   "text": "and ride a shopping cart to the nearest Eiffel Tower, holding a lamp.",
+   "tag": "[matter-of-fact]",
+   "pause": 0.32
+  },
+  {
+   "text": "If a pilot takes the lamp,",
+   "tag": "[matter-of-fact]",
+   "pause": 0.12
+  },
+  {
+   "text": "you are now the Eiffel Tower.",
+   "tag": "[deadpan]",
+   "pause": 0.55
+  },
+  {
+   "text": "Your first task as the Eiffel Tower",
+   "tag": "[matter-of-fact]",
+   "pause": 0.08
+  },
+  {
+   "text": "is to find out why your neighbor is in your fridge.",
+   "tag": "[matter-of-fact]",
+   "pause": 0.3
+  }
+ ],
+ "samples": {},
+ "fps": 60
+}
