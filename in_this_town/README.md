@@ -195,6 +195,28 @@ the strikes that decide a fight. `web/engine/actionfx.js`: `installActionFX(ctx)
 Impact frames sit in an impact sequence ("Impact sequences" below, Episodes 32 and 33; it replaced Episode 32's film-negative hold).
 No cutaway cameos in story episodes (the user: they broke the flow).
 
+**Colour vs monochrome (2026-11-27, ep731): `web/engine/colormono.js`.** The world drops to black-and-white (or a
+one-colour duotone) while chosen objects keep their colour, and colour can burst back in as a growing circle with a
+bright ring. A post pass with a per-object colour mask; install it **last** (after `installPonlai` and the vfxkit impact
+pass) and set it every frame **before** `frame()`; `set()` is pure (anything left out goes back to its default):
+
+```js
+import { installColorMono } from '../engine/colormono.js';
+const cm = installColorMono(ctx);                 // setup
+cm.keep(car);                                     // these keep their colour (recursive; cm.keep(car, false) undoes it)
+cm.set({ mono: 1, contrast: 1.25, only: [car] }); // per frame: a grey world, only the car in colour
+cm.set({ mono: 1, tint: '#7f9fe6', tintAmt: 0.85, only: [book] });                     // a blue night duotone, the book in colour
+cm.set({ mono: 1, only: [statue], burst: { at: statuePos, r: 1.6 * easeOut(k), ring: 0.9, ringColour: '#ffe9a8' } }); // colour bursts back
+cm.set({ mono: 0 });                              // off (the pass is skipped: no cost)
+```
+
+Uses in ep731: the opening street in B&W with only the getaway car red; a mono freeze-frame with the cheese in colour
+(hold the scene's t, flash + focus lines); a grey city with the green statue, then a gold-ringed colour burst from the
+statue on the payoff, together with the vfxkit shockwave and a two-frame impact frame; a blue night duotone with the
+glowing storybook in colour. The mask costs two extra scene renders a frame while the pass is on (a black depth pass,
+then the kept objects white with LessEqual); sprites, points, lines and see-through materials stay out of the black pass
+so smoke never cuts holes in a kept object. A kept object behind a wall stays hidden. ep721, ep741 and ep751 use it too.
+
 ## Model library
 
 One place for everything an episode can pull in by name: buildings, vehicles, props, accessories, environments and avatars.
