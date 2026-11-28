@@ -893,3 +893,35 @@ Build: `bash tools/ep602/prep.sh` (spec, TTS, captions, `tools/ep602/voicefx.py`
 - A Roblox avatar's hair accessory hides by its texture's src (`acc_` in the file name: the meshes carry no names).
 - Shawl: no flat board over the shoulders (it read as a collar over the face).
 - Score: Lyria (`assets/music/ghost602/score_a.mp3` in video-farm), a `sample` cue cut to end 3 s before the video.
+
+## Animal Crossing villagers (engine/acnh.js, 2026-11-28)
+
+The user's ripped Animal Crossing: New Horizons models (Nintendo's, from The Models Resource) as rigged GLBs with their own clips,
+eye / mouth texture sheets and a jaw. They are made in the video-farm repo (`D:\Claude\crash-sandbox`, Blender):
+
+```bash
+python tools/acvillager.py list                                        # 71 villagers by name (rolf, bob, apollo...), 12 NPCs (blathers...)
+python tools/acvillager.py export rolf bob --clips react_big,cross_punch    # or --clips all (every Mixamo FBX in video-farm)
+python tools/acvillager.py faces bob                                   # the numbered eye / mouth sheet of one villager
+```
+
+`export` writes `web/assets/models/local/acnh/<id>/` (git-ignored: never commit or upload these models; the copyright risk on
+monetised videos is the user's call): `villager.glb` (1 unit tall, facing +Z, one shirt / muzzle, clips `idle`, `walk`, `run`,
+`talk` (a gesturing loop) + the Mixamo ones, and `jaw` when the rig talks with its jaw), `eye_<n>.png` / `mouth_<n>.png`, `villager.json`.
+
+```js
+import { loadVillagers, makeVillager } from '../engine/acnh.js';
+await loadVillagers(['rolf', 'bob']);
+const rolf = makeVillager('rolf', { height: 4 }); scene.add(rolf.root);
+// every frame, pure in t:
+rolf.root.position.copy(p); rolf.root.rotation.y = yaw;
+rolf.body('walk', t);                                            // a looping clip at its local time (travel rolf.walkSpeed a second)
+rolf.body('react_big', t - t0, { loop: false, blend: ['idle', t, 1 - u] });   // crossfade: the other clip, its time, its weight
+rolf.face({ eyes: blinkAt(t, 0.3) ? 'shut' : 'open', talk: visemeAt(text, t0, t1, t) });
+```
+
+Eyes: `open`, `half`, `shut`, `happy`, `wide`, `squint` or the sheet's frame number (sheets differ a little between villagers: check
+`faces`). Talk takes 0-1, a viseme or null: it turns the jaw (tigers, horses, eagles, ostriches, alligators, Blathers, Reese) or swaps
+the mouth sheet (cats, Rover, Redd, Daisy Mae). The materials are matted (the FBX -> glTF trip leaves a metallic sheen that greys the
+fur). Check page: `web/episodes/acnhtest.js` (`node render.js stills acnhtest 1 0.5 1.6 3.0 4.6 5.4`). Villager height next to a
+procedural grown-up: about 0.72 of theirs.
