@@ -95,3 +95,10 @@ re-generated (same Antoni block); transcripts checked with faster-whisper small 
 0.95 s, max 2.0 s), PWtIXobUd9E 10 shots / 20.7 s (mean 2.07 s, max 3.4 s). Held stretches: the two Mum stares (0.5 s
 each, meant), the silent half-second hold before the hit (meant), the lead's POV of the giant dishwasher and Mum's
 fork shot (given slow push-ins after the preview).
+
+## Final (2026-11-29)
+`load_the_dishwasher_396_9x16.mp4` / `_16x9.mp4` (recordings/finals, Drive `Video Farm Finals`, and
+`output/Relatable_Originals/DISH763_LoadTheDishwasher_*`): 61.93 s, 60 fps, -14.0 LUFS, -2.9 dBTP, decodes clean.
+Rendered on the GTX 1060 under the gpu lock in 52 min (24.7 min of it cooling). Moodreel on the final: 59 cuts, mean
+1.05 s, longest 3.07 s (the moon held for "came... clean", meant); four of the cuts are 0.05-0.2 s impact / flash
+frames (10.5, 36.4, 44.0, 49.45). Between the references (WougJ0JXP4U mean 0.95 / max 2.0, PWtIXobUd9E 2.07 / 3.4).
