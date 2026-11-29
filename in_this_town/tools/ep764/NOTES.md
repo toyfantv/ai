@@ -34,6 +34,11 @@ button, the contract not yet out, the clock at 7:00, TUESDAY on the calendar).
   (the ghosting seen on ep761). ep764 patches its own copy of the pass's shader (not the engine file) to a bilateral base:
   each ring sample weighted by exp(-1.1 dl^2), dl its log2 distance from the pixel, so samples across an edge barely
   count. 100% crops before / after: build/ep764/halo_cmp.jpg (`halo=1` brings the old pass back for comparison).
+- **Clarity 0.12** in the env grade (was 0.3: thin pale rims on silhouettes, ep761's finding; `clar=` overrides it;
+  crops build/ep764/clar_cmp.jpg). The single sunrise / dusk plates have no per-plate exposure seams (ep761's fight_sky
+  bands), and no shot looks up past the plate's top edge.
+- The final frames were rendered on the Intel graphics (3 render.js workers, ~30 min): the GTX was held by isle01's
+  Blender renders for most of the evening (77 C at 100 % with nothing of ours running; render_guarded gave up twice).
 
 ## Double-entendres (the user, 2026-11-28; scriptwriter skill section 11b)
 Four narration lines rewritten after the first full render was stopped at 3413/3614 frames, each a different kind, all on
