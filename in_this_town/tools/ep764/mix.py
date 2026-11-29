@@ -400,7 +400,7 @@ put(W, E['ostriches'] - 0.15, babble('ostrich', 3, 5, spread=0.05), -18, 0.3)
 put(W, E['ostriches'] - 0.15, babble('ostrich', 3, 5, spread=0.05), -21, -0.2)
 put(W, E['pillow'] + 0.05, S('cushion'), -18, -0.1, crack=True, dur=0.6, fade=0.2)
 put(W, E['wide'] - 0.12, S('pop'), -17, 0, crack=True)
-put(W, E['awake'] + 0.6, babble('owl', 2, 6), -20, 0)
+put(W, E['reading'] + 0.4, babble('owl', 2, 6), -20, 0)   # an innocent little hoot after "Just reading."
 # the clock shuffles into the witness box: five hops, a little jingle each
 for k in range(5):
     tk = E['l16'] + 0.1 + (k + 0.5) * 1.4 / 5

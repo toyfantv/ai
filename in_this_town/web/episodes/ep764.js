@@ -20,6 +20,13 @@ import { dust } from '../engine/atmos.js';
 import * as K from '../engine/vfxkit/index.js';
 import { loadVillagers, makeVillager, blinkEyes, hopAt, loadProp } from '../engine/acnh.js';
 import * as N764 from '../engine/snooze764.js';
+import { Batch } from '../engine/kit.js';
+// clipping probe (clipchk=1): every Batch.box of the code-built sets is recorded on its group (kit.js itself untouched)
+if (typeof location !== 'undefined' && new URLSearchParams(location.search).get('clipchk')) {
+  const box0 = Batch.prototype.box, done0 = Batch.prototype.done;
+  Batch.prototype.box = function (mat, w, h, d, x = 0, y = 0, z = 0, o = {}) { (this._clip ||= []).push({ w, h, d, x, y, z, ry: o.ry || 0, rx: o.rx || 0, rz: o.rz || 0, r: Math.min(o.r ?? 0.1, w / 2.2, h / 2.2, d / 2.2) }); return box0.call(this, mat, w, h, d, x, y, z, o); };
+  Batch.prototype.done = function (group) { const g = done0.call(this, group); if (this._clip) { g.userData.clipBoxes = (g.userData.clipBoxes || []).concat(this._clip); this._clip = null; } return g; };
+}
 
 const { S, RX, RZ, RH, WATER } = N764;
 let ctx;
@@ -199,8 +206,8 @@ function raftAt(t) {
       const x0 = B0.x, hingeX = RX - 0.2, rampL = RH, ang = W.gateAng;
       const d1 = hingeX - x0;
       if (s < d1) r.position.x = x0 + s;
-      else if (s < d1 + rampL) { const q = s - d1; r.position.set(hingeX + q * Math.cos(ang), -q * Math.sin(ang), B0.z); r.rotation.z = -ang * smooth(0, 1.2, q); }
-      else { const q = s - d1 - rampL; const ex = hingeX + rampL * Math.cos(ang); r.position.set(ex + q, lerp(-rampL * Math.sin(ang), WATER - 0.2, smooth(0, 6, q)), B0.z); r.rotation.z = -ang * (1 - smooth(0, 5, q)) + 0.05 * Math.sin(q * 0.8) * smooth(4, 8, q); }
+      else if (s < d1 + rampL) { const q = s - d1; r.position.set(hingeX + q * Math.cos(ang), -q * Math.sin(ang) + W.rampLift * smooth(0, 0.6, q), B0.z); r.rotation.z = -ang * smooth(0, 1.2, q); }   // lifted: the tilt lags the slide and its edge rode 0.18 into the ramp (clip.sh)
+      else { const q = s - d1 - rampL; const ex = hingeX + rampL * Math.cos(ang); r.position.set(ex + q, lerp(-rampL * Math.sin(ang), WATER - 0.2, smooth(0, 6, q)) + W.rampLift * (1 - smooth(0, 2.5, q)), B0.z); r.rotation.z = -ang * (1 - smooth(0, 5, q)) + 0.05 * Math.sin(q * 0.8) * smooth(4, 8, q); }
       if (s >= d1 + rampL) { const q = s - d1 - rampL; r.position.y += 0.35 * Math.sin(t * 2.1) * smooth(5, 10, q); }
     }
   } else if (loc === 'sea') {
@@ -363,7 +370,8 @@ function poseEagle(t) {
   } else if (sh === 'crew' || sh === 'launchIn' || sh === 'launchOut' || sh === 'slap4' || sh === 'captain' || sh === 'anchor' || sh === 'face745') {
     // the lookout at the headboard (then the bow): on the deck beside the bed's head, a wing to the brow
     const atBow = W.loc === 'sea';
-    const pl = atBow ? v3(B.cx - 3.4, W.deckTop, B.foot + 1.0) : v3(B.cx + 3.6, W.deckTop, B.head + 1.6);
+    const pl = atBow ? v3(B.cx - 3.4, W.deckTop, B.foot + 1.0) : v3(B.cx + W.eagleX, W.deckTop, B.head + 1.6);   // clear of the mattress (3.6 put a wing 0.2 in) and of the ramp under the raft's edge (clip.sh)
+    if (!atBow) pl.y += 0.17 * clamp(-N.raft.rotation.z / W.gateAng);   // on the ramp his toes would dip into it (clip.sh)
     vPlace(v, N.raft, pl, atBow ? 0 : Math.PI * 0.85);
     v.body(sh === 'crew' && t > T.crew - 0.4 ? 'point' : 'idle', t - T.l8); v.fx({ lean: -0.05, turn: 0.1 * Math.sin(t * 0.9) });
     v.face({ eyes: blinkEyes(t, 9) });
@@ -380,7 +388,7 @@ function poseCourt(t) {
   const ringK = t > T.ring ? Math.exp(-(t - T.ring) * 1.6) * smooth(T.ring, T.ring + 0.08, t) : 0;   // the blast
   if (inCourt) {
     // the owl behind the bench on its dais, eyes wide
-    const C = N.court, bp = N.BENCH.clone().add(v3(0, W.daisTop - N.BENCH.y, -2.3));
+    const C = N.court, bp = N.BENCH.clone().add(v3(0, W.daisTop - N.BENCH.y, -2.5));   // -2.5: his belly touched the bench panel at -2.3 (clip.sh)
     vPlace(W.owl, C, bp, 0);
     const bang = t > T.gavel - 0.3 && t < T.gavel + 0.5;
     W.owl.body(bang ? 'point' : 'idle', bang ? t - T.gavel + 0.3 : t); W.owl.fx({ lean: -0.25 * ringK, squash: ringK > 0.01 ? [1 + 0.05 * ringK, 1 - 0.06 * ringK] : null });
@@ -436,11 +444,13 @@ function propsAt(t) {
   } else if (loc === 'court') {
     setParent(ck, N.court); ck.scale.setScalar(W.clockBig); ck.parts.hat.visible = true; ck.parts.hat.rotation.set(0.05, 0, 0.32); ck.parts.hat.position.set(0.25, 2.55, 0);   // askew
     const w = N.WIT, inBox = w.clone().add(v3(0, 0.5, 0));
-    const k = clamp((t - T.l16 - 0.1) / 1.4), from = w.clone().add(v3(-8, 0, 7));
-    // shuffles in: small hops along the path
-    const steps = 5, q = k * steps, i = Math.floor(q), f = q - i;
-    const p = lp3(from, inBox, clamp((i + easeInOut(f)) / steps)); p.y += k < 1 ? Math.sin(Math.PI * f) * 0.6 : 0;
-    if (t < T.l16) p.copy(from);
+    // shuffles in through the box's open back (it went through a side panel before: clip.sh), five hops, the last two
+    // landing on the box's floor (0.5 up), each hop arcing clear of the floor's edge
+    const k = clamp((t - T.l16 - 0.1) / 1.4), wl = (z, y) => N.court.worldToLocal(N.wit.localToWorld(v3(0, y, z)));
+    const steps = 5, q = Math.min(k * steps, steps - 1e-6), i = Math.floor(q), f = q - i, zAt = (j) => -10.5 + 2.1 * j, hAt = (j) => (zAt(j) > -3.0 ? 0.5 : 0);
+    const z = lerp(zAt(i), zAt(i + 1), easeInOut(f)), p = wl(z, 0); p.y = w.y + lerp(hAt(i), hAt(i + 1), easeInOut(f)) + (k < 1 ? Math.sin(Math.PI * f) * 0.8 : 0);
+    if (t < T.l16) { p.copy(wl(zAt(0), 0)); p.y = w.y; }
+    if (k >= 1) p.copy(inBox);
     ck.position.copy(p); ck.rotation.set(0, Math.PI / 2 - 0.4 + 0.55 + (k < 1 ? 0.12 * Math.sin(q * Math.PI) : 0), 0);
     if (t > T.l16e) { draw = smooth(T.l16e + 0.1, T.l16e + 0.75, t) * (t < T.ring ? 1 : 0); }
     if (t >= T.ring && t < T.ring + 1.05) ring = 1;
@@ -521,6 +531,34 @@ function colourAt(t, sh) {
   return cm.set({ mono: 0 });
 }
 
+// the probe: vertices (skinned) of every visible cast member and contact prop inside a recorded box (shrunk by its rounding
+// + 0.05), the mattress (below its top - 0.1) or the nightstand; prints the worst depth per pair: "CLIP t who/box:depth"
+W.eagleX = +(Q.get('eaglex') || 3.95); W.rampLift = +(Q.get('ramplift') || 0.25);
+function clipCheck(t) {
+  const N = W.N, boxes = [], p = v3(), q = v3(), tmp = new THREE.Matrix4();
+  W.scene.traverse((g) => { if (!g.userData.clipBoxes) return; for (let o = g; o; o = o.parent) if (!o.visible) return;
+    g.userData.clipBoxes.forEach((b, i) => { const s = b.r + 0.05; boxes.push({ name: (g.name || [g.parent, g.parent?.parent].map((x) => x && (x.name || (x === W.N.raft ? 'raft' : x === W.N.room ? 'room' : x === W.N.gate ? 'gate' : x === W.N.court ? 'court' : x.type))).join('<')) + '#' + i, g, inv: tmp.clone().compose(v3(b.x, b.y, b.z), new THREE.Quaternion().setFromEuler(new THREE.Euler(b.rx, b.ry, b.rz)), v3(1, 1, 1)).invert(), hx: b.w / 2 - s, hy: b.h / 2 - s, hz: b.d / 2 - s }); }); });
+  const vis = (o) => { for (let x = o; x; x = x.parent) if (!x.visible) return false; return true; };
+  if (vis(N.bed)) { const k = W.bedK; boxes.push({ name: 'mattress', g: N.raft, inv: new THREE.Matrix4(), lo: v3(k.minX + 0.15, 0.4, k.head + 0.4), hi: v3(k.maxX - 0.15, k.top - 0.1, k.foot - 0.15) }); }
+  if (vis(N.ns)) { if (!W.nsLocal) { const inv = N.ns.matrixWorld.clone().invert(), bb = new THREE.Box3(); N.ns.traverse((o) => { if (o.isMesh) { o.geometry.computeBoundingBox(); bb.union(o.geometry.boundingBox.clone().applyMatrix4(inv.clone().multiply(o.matrixWorld))); } }); bb.expandByScalar(-0.06); W.nsLocal = bb; }
+    boxes.push({ name: 'nightstand', g: N.ns, inv: new THREE.Matrix4(), lo: W.nsLocal.min, hi: W.nsLocal.max }); }   // in its own frame (the raft tilts on the ramp)
+  const who = [['lead', W.lead.root], ['boar', W.boar.root], ['eagle', W.eagle.root], ['owl', W.owl.root], ['twinA', W.twinA.root], ['twinB', W.twinB.root], ...W.jury.map((v, i) => ['jury' + i, v.root]), ['pillow', N.pillowL], ['tie', N.tie], ['clock', N.clock]].filter(([, r]) => r && vis(r));
+  const out = [];
+  for (const [id, root] of who) {
+    const worst = {};
+    root.traverse((o) => { if (!o.isMesh || !o.visible || o.userData.noAO) return; const n = o.geometry.attributes.position.count, st = Math.max(1, Math.floor(n / 3000));
+      for (let i = 0; i < n; i += st) { o.getVertexPosition(i, p); p.applyMatrix4(o.matrixWorld);
+        for (const b of boxes) { let dp;
+          if (b.world) { if (!b.world.containsPoint(p)) continue; dp = Math.min(p.x - b.world.min.x, b.world.max.x - p.x, p.y - b.world.min.y, b.world.max.y - p.y, p.z - b.world.min.z, b.world.max.z - p.z); }
+          else { let own = false; for (let x = b.g; x; x = x.parent) if (x === root) own = true; if (own) continue;
+            q.copy(p); b.g.worldToLocal(q); q.applyMatrix4(b.inv);
+            if (b.lo) { if (q.x < b.lo.x || q.x > b.hi.x || q.y < b.lo.y || q.y > b.hi.y || q.z < b.lo.z || q.z > b.hi.z) continue; dp = Math.min(q.x - b.lo.x, b.hi.x - q.x, q.y - b.lo.y, b.hi.y - q.y, q.z - b.lo.z, b.hi.z - q.z); }
+            else { if (Math.abs(q.x) > b.hx || Math.abs(q.y) > b.hy || Math.abs(q.z) > b.hz) continue; dp = Math.min(b.hx - Math.abs(q.x), b.hy - Math.abs(q.y), b.hz - Math.abs(q.z)); } }
+          if (!worst[b.name] || dp > worst[b.name][0]) worst[b.name] = [dp, (o.name || o.parent?.name || '') + '@' + p.toArray().map((x) => x.toFixed(1)).join(',')]; } } });
+    Object.entries(worst).forEach(([b, [dp, mn]]) => { if (dp > 0.02) out.push(`${id}/${b}:${dp.toFixed(2)}(${mn})`); });
+  }
+  console.warn('CLIP', t.toFixed(2), W.shName, boxes.length + 'b', out.length ? out.join(' ') : 'none');
+}
 function renderAt(t) {
   let sh = shotAt(W.shots, t);
   W.shName = sh.name; W.loc = shotLoc(sh.name);
@@ -530,6 +568,7 @@ function renderAt(t) {
   propsAt(t);
   { const hq = Q.get('hide'); if (hq) for (const k of hq.split(',')) { const o = W[k] || W.N[k]; const r = o && (o.root || o); if (r) r.visible = false; } }
   W.scene.updateMatrixWorld(true);
+  if (Q.get('clipchk')) clipCheck(t);
   sh = shotAt(W.shots, t);   // the shots frame the posed cast
   { const oq = Q.get('orbit'); if (oq) { const [deg, k = 1, dy = 0] = oq.split(',').map(Number), d = sh.pos.clone().sub(sh.look).applyAxisAngle(v3(0, 1, 0), THREE.MathUtils.degToRad(deg)).multiplyScalar(k);
     sh = { ...sh, pos: sh.look.clone().add(d).add(v3(0, dy, 0)) }; } }   // debug: the same shot seen from another side (clipping checks)
@@ -699,7 +738,7 @@ export async function setup() {
   W.witP = () => N.court.localToWorld(N.WIT.clone());
   W.juryLocal = [-3.8, 0, 3.8].map((x) => v3(x, 1.2, 0.2));
   // the dais the owl stands on (behind the bench)
-  W.daisTop = N.BENCH.y + 3.6;
+  W.daisTop = N.BENCH.y + 3.6 + 0.14;   // + 0.14: the owl's feet were 0.1 into the dais top (clip.sh)
   // the court chairs: the lead's seat height, his chair x; the pillow on the other chair
   W.seatTop = N764.COURTY + N.SEAT + 0.12; W.leadDX = N.chairs[0].position.x - N.DEF.x;
   W.placePillow = (t) => { const ch = N.chairs[1], p = ch.position.clone(); N.pillowL.position.set(p.x, W.seatTop + 1.3, p.z - 0.15); N.pillowL.rotation.set(-0.12, Math.PI, 0); N.tie.position.set(p.x, W.seatTop + 2.15, p.z - 0.62); N.tie.rotation.set(-0.15, Math.PI, 0); };
@@ -730,9 +769,9 @@ export async function setup() {
   // ---- VFX: the water vortex of the launch, the dome and the rings of the ring ----
   const tex = K.createVfxTextureAtlas(false);
   W.vortex = new THREE.Mesh(K.createPolarRingGeometry(0.3, 1.0, 96, 12, 0.1), K.createGroundVortexMaterial(tex.noise, { flowTex: tex.flowmap, colorOuter: '#0b3d5c', colorMid: '#2aa6c8', colorInner: '#bdf2ff', colorHot: '#ffffff', spinSpeed: 2.4 }));
-  W.vortex.visible = false; scene.add(W.vortex);
-  W.dome = N764.soundDome('#ffcf70'); W.dome.visible = false; scene.add(W.dome);
-  W.rings = [0, 1, 2].map(() => { const r = new THREE.Mesh(K.createPolarRingGeometry(0.86, 1.0, 96, 4, 0), K.createGroundVortexMaterial(tex.noise, { colorOuter: '#7a5a20', colorMid: '#ffd98a', colorInner: '#fff2cc', colorHot: '#ffffff', spinSpeed: 0.6, additive: true })); r.visible = false; scene.add(r); return r; });
+  W.vortex.visible = false; W.vortex.userData.noAO = true; scene.add(W.vortex);
+  W.dome = N764.soundDome('#ffcf70'); W.dome.visible = false; W.dome.userData.noAO = true; scene.add(W.dome);   // transparent shells stay out of GTAO's depth (ep762's black crescent)
+  W.rings = [0, 1, 2].map(() => { const r = new THREE.Mesh(K.createPolarRingGeometry(0.86, 1.0, 96, 4, 0), K.createGroundVortexMaterial(tex.noise, { colorOuter: '#7a5a20', colorMid: '#ffd98a', colorInner: '#fff2cc', colorHot: '#ffffff', spinSpeed: 0.6, additive: true })); r.visible = false; r.userData.noAO = true; scene.add(r); return r; });
   W.smoke = smoke(scene, 300);
   W.dust = dust(scene, { count: 260, size: 2 * RX, height: RH, centre: v3(0, RH / 2, 0), color: '#ffe6c0', amount: 0.4 });
   W.houseLights = () => {};

@@ -64,6 +64,18 @@ TTS cache keeps the rest); whisper transcripts matched word for word.
   plate), three ground rings, sand thrown out and drifting back, the Moai's stone brows lift, the coffee ripples.
 - **Wednesday**: the RGB-glitch impact frame (mode 4) on the cut.
 
+## Clipping probe (ep762's pattern, 2026-11-28)
+`bash tools/ep764/clip.sh <t...>` (`?clipchk=1`): the director records every `Batch.box` of the code-built sets on its
+group (a runtime wrap of kit.js's Batch in this page only), then tests the vertices (skinned) of the lead, every
+villager, the pillow, the tie and the clock against those boxes (shrunk by their rounding + 0.05), the mattress (below
+its top - 0.1) and the nightstand (in its own frame), and prints `CLIP t shot who/box:depth`. Run over 0.1-61.6 s it found
+and I fixed: the eagle's wing 0.2 into the mattress (crew/launch: moved out to 3.95), the raft riding 0.18 into the ramp
+(its tilt lags its slide: lifted 0.25 on the ramp) and the eagle's toes on it (raised with the tilt), the clock walking
+through a witness-box side panel (now hops in through the open back, the last two hops onto its floor), the owl's feet
+in the dais and his belly in the bench top (dais + 0.14, owl 0.2 further back). All other times: none.
+VFX shells (dome, rings, vortex) carry `userData.noAO` (GTAO's depth would paint a black crescent: ep762); no sprites or
+points in this episode, so heightFog has nothing to break.
+
 ## Lessons
 - A camera offset in world space breaks when the raft turns (room yaw 0, sea yaw pi/2): build inserts in raft-local space
   (`bedW`).
