@@ -1,4 +1,5 @@
 """clipsheet.py <out> <t...>: the clipping review sheet, one row of three per time (as shot, +90, -90 degrees) -> build/ep763/<out>.jpg"""
+import os
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -10,7 +11,7 @@ rows = []
 for t in ts:
     f = 't_%.2f.jpg' % float(t)
     ims = []
-    for tag in ('shot', 'a90', 'am90'):
+    for tag in os.environ.get('TAGS', 'shot,a90,am90').split(','):   # TAGS=mshot,m90,mm90 for another review set
         p = ROOT / 'clip' / tag / f
         im = Image.open(p).convert('RGB') if p.exists() else Image.new('RGB', (W, 384), (255, 0, 255))
         ims.append(im.resize((W, int(W * im.height / im.width))))

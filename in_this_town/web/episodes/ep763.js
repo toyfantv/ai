@@ -245,12 +245,14 @@ function poseLead(t, sh) {
     reach(c, 1, lp3(c.root.localToWorld(xs(-0.8, 3.0, 1.5)), b.clone().add(v3(0, 0, 0.25)), pr), v3(-0.5, -1, 0), 1);
     fc = 'focused'; look = b;
   } else if (sh === 'p_run' || /^c_/.test(sh) || sh === 'e_nb') {      // runs across the street and crouches behind the cat
-    const from = Xp(22.5, 0, -0.8), to = W.NS.clone().add(Xp(0.35, 0, 0.45));
+    const from = Xp(22.5, 0, -0.8), to = W.NS.clone().add(Xp(0.43, 0, 0.55));   // behind the cat, clear of him (clip probe)
     if (sh === 'p_run') {
-      const r = walkTo(c, t, T.stand - 0.2, T.nb2 + 0.25, from, to, { stride: 0.7, amp: 0.85 }); void r;
+      // round the cat, not through him (clipping probe: the straight line passed 0.09 m from his centre)
+      const wp = W.NS.clone().add(Xp(0.85, 0, -0.25)), t0 = T.stand - 0.2, t1 = T.nb2 + 0.25, l1 = from.distanceTo(wp), l2 = wp.distanceTo(to), tm = t0 + (t1 - t0) * l1 / (l1 + l2);
+      const r = t < tm ? walkTo(c, t, t0, tm, from, wp, { stride: 0.7, amp: 0.85 }) : walkTo(c, t, tm, t1, wp, to, { stride: 0.7, amp: 0.85 }); void r;
       const cr = smooth(T.nb2 + 0.15, T.nb2 + 0.45, t);
-      if (cr > 0) { c.root.rotation.y = lerp(c.root.rotation.y, W.yawNS + Math.PI, cr); legs(c, 0, 0, 0.75 * cr); c.torso.rotation.x = 0.35 * cr; }
-    } else { place(c, to, W.yawNS + Math.PI); legs(c, 0, 0, 0.75); c.torso.rotation.x = 0.35; }
+      if (cr > 0) { c.root.rotation.y = lerp(c.root.rotation.y, W.yawNS + Math.PI, cr); legs(c, 0, 0, 0.75 * cr); c.torso.rotation.x = 0.35 * cr; c.root.position.y += 0.075 * S * cr; }
+    } else { place(c, to, W.yawNS + Math.PI); legs(c, 0, 0, 0.75); c.torso.rotation.x = 0.35; c.root.position.y += 0.075 * S; }   // the crouch's shins clear of the ground
     armsDown(c); reach(c, 0, c.root.localToWorld(xs(0.9, 1.9, 1.3)), v3(0.4, -1, 0.3), smooth(T.nb2, T.nb2 + 0.4, t)); reach(c, 1, c.root.localToWorld(xs(-0.9, 1.9, 1.3)), v3(-0.4, -1, 0.3), smooth(T.nb2, T.nb2 + 0.4, t));
     fc = /^c_/.test(sh) ? (t < T.hit ? 'nervous' : 'shocked') : 'nervous'; look = DW.world(v3(0, 0.8, 0));
     if (sh === 'e_nb') { fc = 'bored'; look = W.catHead(); }
@@ -266,22 +268,28 @@ function poseLead(t, sh) {
 function poseMum(t, sh) {
   const c = W.mum; rs(c); c.root.visible = false;
   let fc = 'neutral', look = null;
-  const sip = (k) => { const hp = H(c, QM).add(xs(0, -0.55, 0)); const lifted = c.root.localToWorld(xs(-0.55, 4.0 * QM, 1.0)); const mp = lp3(lifted, c.root.localToWorld(xs(-0.15, 4.55 * QM, 0.66)), k); reach(c, 1, mp, v3(-1, -0.4, 0), 1, QM); void hp; return mp; };
+  // the mug: held at a right-angled elbow, raised in front of her chin for the sip beats (a hand at the mouth folds this
+  // blocky arm past ~120 degrees: the forearm floated over an open sleeve; the clipping review)
+  const sip = (k) => { c.root.updateMatrixWorld(true); const q = c.root.getWorldQuaternion(new THREE.Quaternion()), ua = c.J.ua * QM, fa = c.J.fa * QM;
+    const up = v3(0, 1, 0), fw = v3(0, 0, 1).applyQuaternion(q), sd = v3(1, 0, 0).applyQuaternion(q), sh0 = c.arms[1].getWorldPosition(v3());
+    const hold = sh0.clone().addScaledVector(up, -0.92 * ua).addScaledVector(fw, 0.95 * fa).addScaledVector(sd, -0.15 * ua);
+    const lift = sh0.clone().addScaledVector(up, 0.38 * ua).addScaledVector(fw, 1.12 * ua).addScaledVector(sd, -0.45 * ua);
+    const mp = lp3(hold, lift, k); W.mugSd = sd; reach(c, 1, mp, v3(0.45, -1, -0.15).applyQuaternion(q), 1, QM); return mp; };
   if (sh === 'mumIn' || sh === 'mumWhy' || sh === 'stareM' || sh === 'stareP' || sh === 'load') {
     c.root.visible = true;
     const a = Kp(-4.6, 0.05, -0.6), b = Kp(-2.35, 0.05, -0.2);
     walkTo(c, t, T.plate - 0.2, T.endWhy + 0.2, a, b, { stride: 0.5, amp: 0.45 });
     const mp = sip(t > T.she ? smooth(T.she, T.she + 0.3, t) * (1 - smooth(T.why + 0.3, T.why + 0.6, t)) : 0);
-    W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)); W.mumMug.visible = true;
+    W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)).addScaledVector(W.mugSd, 0.1); W.mumMug.visible = true;
     fc = t > T.endWhy ? 'skeptic' : 'neutral'; look = H(W.lead);
   } else if (sh === 'mumQ') {
     c.root.visible = true; { const p = Kp(-2.0, 0.05, -1.3); place(c, p, yawTo(p, Kp(-1.4, 0, -4.2))); } legs(c, 0, 0, 0); armsDown(c);
-    const mp = sip(smooth(T.mum2 + 0.1, T.mum2 + 0.45, t)); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)); W.mumMug.visible = true;
+    const mp = sip(smooth(T.mum2 + 0.1, T.mum2 + 0.45, t)); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)).addScaledVector(W.mugSd, 0.1); W.mumMug.visible = true;
     fc = 'skeptic'; look = W.dw.world(v3(0, 0.85, 0));
   } else if (sh === 'g_mum' || sh === 'g_car2') {
     c.root.visible = true;
     walkTo(c, t, T.s_face - 0.4, T.mum3 + 0.4, Xp(19, 0, 0.5), Xp(25, 0, 0.5), { stride: 0.5, amp: 0.45 });
-    const mp = sip(0); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)); W.mumMug.visible = true;
+    const mp = sip(0); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)).addScaledVector(W.mugSd, 0.1); W.mumMug.visible = true;
     fc = 'neutral'; look = null;
   } else if (/^m_/.test(sh) && sh !== 'm_stare') {          // up the giant door, the fork
     c.root.visible = true;
@@ -289,7 +297,7 @@ function poseMum(t, sh) {
     if (sh === 'm_walk') {
       const r = walkTo(c, t, T.s5 + 0.2, T.fork0 - 0.1, d0, d1, { stride: 0.55, amp: 0.45 });
       c.root.position.y = W.rampY(r.p);
-      const mp = sip(0); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)); W.mumMug.visible = true;
+      const mp = sip(0); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)).addScaledVector(W.mugSd, 0.1); W.mumMug.visible = true;
     } else {
       place(c, d1, yawTo(d1, W.dw.slotWorld()) ); c.root.position.y = W.rampY(d1); legs(c, 0, 0, 0); armsDown(c);
       const sl = W.dw.slotWorld();
@@ -297,7 +305,7 @@ function poseMum(t, sh) {
       const lift = smooth(T.fork0 + 0.3, T.fork0 + 0.55, t) * (1 - smooth(T.click - 0.25, T.click, t));
       const hp = sl.clone().add(v3(0, 0.6 + 1.0 * lift, 0));
       reach(c, 0, lp3(c.root.localToWorld(xs(0.9, 3.0, 1.0)), hp, k), v3(0.6, -1, 0), 1, QM);
-      const mp = sip(0); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)); W.mumMug.visible = true;
+      const mp = sip(0); W.mumMug.position.copy(mp).add(v3(0, -0.3, 0)).addScaledVector(W.mugSd, 0.1); W.mumMug.visible = true;
       // the fork rides in her hand while lifted, turned round in the air (yaw 0 -> PI)
       W.forkFlip = { lift, k, hp, spin: smooth(T.fork0 + 0.55, T.click - 0.3, t) };
       if (t > T.click + 0.3) { const away = smooth(T.click + 0.3, T.click + 1.0, t); c.root.rotation.y += Math.PI * away; }
@@ -611,6 +619,33 @@ function shots() {
 }
 
 function probe(t, sh) { if (!Q.get('probe')) return; const f = (v) => v ? `(${(v.x / S).toFixed(2)},${(v.y / S).toFixed(2)},${(v.z / S).toFixed(2)})` : '-'; console.warn(`probe t=${t} ${sh} mum ${f(W.mum.root.position)} lead ${f(W.lead.root.position)} slot ${f(W.dw.slotWorld())} ramp0 ${f(W.rampAt(0))} ramp1 ${f(W.rampAt(1))} car ${f(W.car.position)} sofa ${f(W.sofa.position)} horse ${f(W.horse.root.position)} cat ${f(W.cat.root.position)} dial ${f(W.dw.dialWorld())} k ${W.dwK} cam ${f(ctx.camera.position)} fork ${W.forkF.visible} ${f(W.forkF.position)} sc ${W.forkF.scale.x.toFixed(2)} ff ${W.forkFlip ? W.forkFlip.k.toFixed(2) + '/' + W.forkFlip.lift.toFixed(2) : '-'} vis car ${W.car.visible} sofa ${W.sofa.visible} horse ${W.horse.root.visible} carBox ${(() => { const bb = new THREE.Box3().setFromObject(W.car); return f(bb.min) + f(bb.max); })()} horseBox ${(() => { const bb = new THREE.Box3().setFromObject(W.horse.root); return f(bb.min) + f(bb.max); })()}`); }
+// clipping probe (?clipchk=1, tools/ep763/clip.sh; the ep762 pattern): every visible character's vertices (skinned)
+// against the solid things they touch: the top-rack mugs, a cat's body (shrunk to its core), the mug at Mum's mouth /
+// the cup in the lead's hand vs their heads, and the floor or the giant door's ramp under their feet. Prints the worst
+// depth (metres) per character and obstacle.
+function clipCheck(t, sh) {
+  const vis = (o) => { for (let q = o; q; q = q.parent) if (!q.visible) return false; return true; };
+  const shrink = (bb, k) => { const c = bb.getCenter(v3()), h = bb.getSize(v3()).multiplyScalar(0.5 * (1 - k)); return new THREE.Box3(c.clone().sub(h), c.clone().add(h)); };
+  const B = [];
+  W.dw.mugs.forEach((m, i) => { if (vis(m)) B.push({ name: 'mug' + i, box: shrink(new THREE.Box3().setFromObject(m), 0.15) }); });
+  if (vis(W.cat.root)) B.push({ name: 'cat', box: shrink(new THREE.Box3().setFromObject(W.cat.root), 0.35), skip: 'cat' });
+  if (vis(W.mumMug)) B.push({ name: 'mumMug', box: shrink(new THREE.Box3().setFromObject(W.mumMug), 0.1), only: 'mum' });
+  if (vis(W.heldCup)) B.push({ name: 'cup', box: shrink(new THREE.Box3().setFromObject(W.heldCup), 0.1), only: 'lead' });
+  const street = W.setOf(sh) === 'street', onRamp = { mum: street && t > T.s5 - 0.5, horse: street && t < T.s11 + 2.5 && t > T.horse1 - 1 };
+  const who = [['lead', W.lead.root], ['mum', W.mum.root], ['cat', W.cat.root], ['horse', W.horse.root]].filter(([, r]) => vis(r));
+  const p = v3(), out = [];
+  for (const [id, root] of who) {
+    const worst = {}, hit = (k, d, at) => { if (!worst[k] || d > worst[k][0]) worst[k] = [d, at]; };
+    root.traverse((o) => { if (!o.isMesh || !vis(o) || o.userData.noAO || o.material.transparent && o.material.depthWrite === false) return;
+      const n = o.geometry.attributes.position.count, st = Math.max(1, Math.floor(n / 3000));
+      for (let i = 0; i < n; i += st) { o.getVertexPosition(i, p); p.applyMatrix4(o.matrixWorld);
+        for (const b of B) { if (b.skip === id || (b.only && b.only !== id)) continue; if (b.box.containsPoint(p)) {
+          const d = Math.min(p.x - b.box.min.x, b.box.max.x - p.x, p.y - b.box.min.y, b.box.max.y - p.y, p.z - b.box.min.z, b.box.max.z - p.z) / S; hit(b.name, d, (o.name || o.parent.name || o.parent.type)); } }
+        const fl = onRamp[id] ? W.rampY(p) : 0, sink = (fl - p.y) / S; if (sink > 0.03) hit(onRamp[id] ? 'ramp' : 'floor', sink, (o.name || o.parent.name || o.parent.type)); } });
+    Object.entries(worst).forEach(([k, [d, mn]]) => out.push(`${id}/${k}:${d.toFixed(2)}(${mn})`));
+  }
+  console.warn('CLIP', t.toFixed(2), sh, out.length ? out.join(' ') : 'none');
+}
 function renderAt(t) {
   let sh0 = shotAt(W.shots, t).name;
   const set = W.setOf(sh0);
@@ -620,7 +655,7 @@ function renderAt(t) {
   poseLead(t, sh0); poseMum(t, sh0); poseCat(t, sh0); poseHorse(t, sh0);
   propsAt(t, sh0);       // again: the fork in Mum's hand needs her pose
   W.scene.updateMatrixWorld(true);
-  probe(t, sh0);
+  probe(t, sh0); if (Q.get('clipchk')) clipCheck(t, sh0);
   let sh = shotAt(W.shots, t);
   { const al = Q.get('alt'); if (al) { const a = (+al) * Math.PI / 180, d = sh.pos.clone().sub(sh.look); const c = Math.cos(a), sn = Math.sin(a); sh = { ...sh, pos: sh.look.clone().add(v3(d.x * c - d.z * sn, d.y + (+(Q.get('altY') || 0)) * S, d.x * sn + d.z * c)), fov: sh.fov + (+(Q.get('altF') || 0)) }; } }   // clipping review: the same shot seen from `alt` degrees round its look point
   { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(',').map(Number); sh = { ...sh, pos: v3(o[0], o[1], o[2]), look: v3(o[3], o[4], o[5]), fov: o[6] || 50 }; } }
@@ -756,6 +791,33 @@ export async function setup() {
   U.skinGlow = 0.12;
   const mk = (av, skin, q) => { const c = makeCharacter({ avatar: av, alti: true, skin, caustic: false, scale: q }); scene.add(c.root); c.root.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.material = o.material.clone(); } }); jointify(c); c.m = measure(c, q); return c; };
   W.lead = mk(LEAD, '#7c563e', QS); W.mum = mk(MUM, '#f2c79a', QM);
+  // Mum's classic shirt / pants shells (UpperTorso3, LowerTorso2: 8-vertex boxes set forward of the body) poke out under
+  // the sweater's hem and show as flat pale slabs at her side once the mug arm leaves it: hidden here (ep763 only), and
+  // the sweater drawn double-sided so its open side under the raised arm reads as knit, not see-through.
+  { const shells = []; W.mum.root.traverse((o) => { if (!o.isMesh) return; const n = o.geometry.attributes.position.count;
+      if (n <= 36 && o.parent === W.mum.torso && !Q.get('mumshells')) { o.visible = false; shells.push(n); }
+      // the plain upper-arm boxes under the sleeves: one edge pokes out of the raised sleeve as a thin plank
+      if (n === 54 && o.parent !== W.mum.torso && o.material.color.getHexString() === 'cda9c1' && !Q.get('mumshells')) { o.visible = false; shells.push(n); }
+      const src = o.material.map && o.material.map.image && (o.material.map.image.src || o.material.map.image.currentSrc || '');
+      if (/Sweater/i.test(src || '')) o.material.side = THREE.DoubleSide; });
+    console.warn('mum shells hidden', shells.length); }
+  // Mum's long knit sleeves are one mesh each; jointify moves whole meshes, so the sleeve stayed on the upper arm and the
+  // bare forearm folded out of it whenever her elbow bent (the mug). Cut each sleeve at the elbow: triangles below the
+  // joint (or straddling it, so no gap opens) also go onto the elbow pivot. ep763 only.
+  if (!Q.get('nosleevecut')) W.mum.arms.forEach((arm, i) => { const j = W.mum.elbow[i], px = -j.children.find((m) => m.isMesh)?.position.x ?? -j.position.x;
+    const jp = j.position, cutY = jp.y;
+    arm.children.filter((m) => m.isMesh && m.geometry.boundingBox && m.geometry.boundingBox.min.y < cutY - 0.15 * (m.geometry.boundingBox.max.y - m.geometry.boundingBox.min.y)).forEach((m) => {
+      const g = m.geometry, P = g.attributes.position, N = g.attributes.normal, UV = g.attributes.uv, up = { p: [], n: [], uv: [] }, lo = { p: [], n: [], uv: [] };
+      for (let v = 0; v + 2 < P.count; v += 3) { const ys = [P.getY(v), P.getY(v + 1), P.getY(v + 2)], hi = Math.max(...ys) > cutY, low = Math.min(...ys) < cutY;
+        for (const [dst, on] of [[up, hi], [lo, low]]) { if (!on) continue; for (let k = 0; k < 3; k++) { dst.p.push(P.getX(v + k), P.getY(v + k), P.getZ(v + k)); if (N) dst.n.push(N.getX(v + k), N.getY(v + k), N.getZ(v + k)); if (UV) dst.uv.push(UV.getX(v + k), UV.getY(v + k)); } } }
+      const mk2 = (d) => { const ng = new THREE.BufferGeometry(); ng.setAttribute('position', new THREE.Float32BufferAttribute(d.p, 3)); if (d.n.length) ng.setAttribute('normal', new THREE.Float32BufferAttribute(d.n, 3)); if (d.uv.length) ng.setAttribute('uv', new THREE.Float32BufferAttribute(d.uv, 2)); ng.computeBoundingBox(); return ng; };
+      if (!lo.p.length) return;
+      const lm = new THREE.Mesh(mk2(lo), m.material); lm.castShadow = m.castShadow; lm.receiveShadow = m.receiveShadow; lm.position.set(-jp.x, -jp.y, -jp.z); j.add(lm);
+      m.geometry = mk2(up); void px; }); });
+  { const hm = (Q.get('mumhide') || '').split(',').filter(Boolean).map(Number); let i = 0; const L = [];   // debug: ?mumhide=i,j hides Mum's meshes by index
+    W.mum.root.traverse((o) => { if (!o.isMesh) return; const bb = new THREE.Box3().setFromBufferAttribute(o.geometry.attributes.position);
+      L.push(`${i}:${o.parent.name || (o.parent === W.mum.torso ? 'torso' : o.parent === W.mum.head ? 'head' : '?')}:${o.geometry.attributes.position.count}:${o.material.color.getHexString()}:${bb.min.x.toFixed(2)},${bb.max.x.toFixed(2)}`); if (hm.includes(i)) o.visible = false; i++; });
+    if (Q.get('mumlist')) console.warn('mum meshes ' + L.join(' ')); }
   U.skinGlow = 0.1;
   { rs(W.lead); W.lead.root.position.set(0, 0, 0); W.lead.root.rotation.y = 0; W.lead.root.updateMatrixWorld(true); W.sx = Math.sign(W.lead.arms[0].getWorldPosition(v3()).x) || 1;
     const b = new THREE.Box3().setFromObject(W.lead.root); W.leadH = b.max.y - b.min.y; console.warn('lead height', W.leadH.toFixed(2)); }
@@ -809,6 +871,7 @@ export async function setup() {
   W.vfx.beams.push(new THREE.Mesh(K.createBeamGeometry(1, 1.4 * S, 2.2 * S, 16, 40), K.createEnergyRibbonMaterial(tex.noise, { colorOuter: '#1a5ea8', colorMid: '#7fd2ff', colorHot: '#ffffff', hdrBoost: 1.2 })));
   W.vfx.beams.forEach((b) => { b.frustumCulled = false; W.vfx.group.add(b); });
   W.vfx.slashes = [0, 1, 2, 3].map((i) => { const m = new THREE.Mesh(K.createArcRibbonGeometry({ radiusStart: (4 + i) * S, radiusEnd: (5.5 + i) * S, width: 1.3 * S, arcAngle: Math.PI * 1.1, yStart: 0, yEnd: 1.2 * S, yArch: 0.8 * S, bankAngle: 0.5 }), K.createEnergyRibbonMaterial(tex.noise, { colorOuter: '#0b3d74', colorMid: '#46bcff', colorHot: '#f2fcff', hdrBoost: 1.2 })); m.frustumCulled = false; W.vfx.group.add(m); return m; });
+  for (const g of [W.vfx.group, W.spark, W.smoke && (W.smoke.group || W.smoke.mesh || W.smoke.points)]) if (g && g.traverse) g.traverse((o) => { o.userData.noAO = true; });   // VFX out of GTAO (ep762)
   // the fork's ribbon trail: a strip through its past positions (pure: sampled at t - k dt)
   { const n = 28, geo = new THREE.BufferGeometry(), pos = new Float32Array(n * 2 * 3), uv = new Float32Array(n * 2 * 2), idx = [];
     for (let i = 0; i < n - 1; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
@@ -832,10 +895,21 @@ export async function setup() {
   scene.traverse((o) => { if (o.isSprite && o.material) o.material.fog = false; });   // the height-fog chunk needs `transformed` (sprites lack it)
   W.hf = heightFog(scene, { colour: '#c99aa6', density: 0.0011, top: 6, falloff: 0.04, far: 2400 }); W.hf.hookAll();
   W.pl = installPonlai(ctx, { key: 0.22, strength: 0.4,
-    localTone: { hinge: 0.18, high: 0.1, low: 0.0, width: 90 },   // gentle: no shadow lift (the ring-sampled base left pale ghosts of dark silhouettes on bright walls, the ep761 note)
+    localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },   // full strength again: the base is edge-aware below (no ghosting)
     // the grade: cool shadows, warm skin and highlights, a touch more colour in the mids (the house story / Blender look)
     lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.07 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
   { const lt = Q.get('lt'); if (lt) { const [high, low, width] = lt.split(',').map(Number); W.pl.set({ localTone: { hinge: 0.18, high, low, width } }); } }   // halo check: ?lt=high,low,width
+  // no ghosting: Ponlai's local-tone base (16 taps on two rings, not edge-aware) drew shifted pale copies of dark
+  // silhouettes onto bright walls and sky (the ep761 halo). ep762's fix in ep763's own pass: 24 taps on three rings,
+  // each weighted by how close its log luminance is to the pixel's (a bilateral, sigma ~0.8 stop). ?oldlt=1 = the old base.
+  { const m = W.pl.hdr.material, re = /float b = 0\.0, w = 0\.0;[\s\S]*?b = b \/ w \* 0\.75 \+ log2\(L\) \* 0\.25;/;
+    if (!re.test(m.fragmentShader)) console.warn('ponlook halo patch: pattern not found');
+    else if (!Q.get('oldlt')) { m.fragmentShader = m.fragmentShader.replace(re, `float lc = log2(L), b = lc, w = 1.0;
+      for (int i = 0; i < 24; i++) { float k = mod(float(i), 3.0); float a = float(i) * 0.2618 + k * 0.37;
+        float r = k < 0.5 ? width : (k < 1.5 ? width * 0.6 : width * 0.3);
+        vec2 o = px * r * vec2(cos(a), sin(a)); float l = log2(max(luma(texture2D(tDiffuse, vUv + o).rgb * ev), 1e-5));
+        float dl = l - lc, wt = exp(-dl * dl * 0.78); b += l * wt; w += wt; }
+      b = b / w * 0.75 + lc * 0.25;`); m.needsUpdate = true; } }
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx);
   W.cm.keep(W.forkC);
