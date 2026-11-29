@@ -39,3 +39,23 @@ Script: crash-sandbox `stories/scripts/UNH-002_homework_eats_your_dog.md`. Brief
 - ponlook.js `installPonlai` on every shot: height fog density 0.0010 / falloff 0.02 / base 0, auto exposure key 0.24,
   strength 0.4, exposure 0.8..1.3, local tone 0.22, and a light LUT (cool shadows +0.012 b, warm highs, sat 1.04/1.05/1.0,
   contrast 0.08, a +0.08 chroma band on skin hues 32 deg).
+
+## Ghosting in final 391 (the user: "ghosting artifacts around the avatars and objects", e.g. 00:45) - cause and fix
+Found by rendering t = 45.5 with one finishing stage off at a time (`?off=hdr,lut,bloom,impact,sky,gtao,clar,sharp`,
+debug switches kept in ep761.js) and diffing against all-off; the raw frame already had it (not the encoder).
+1. **Main cause: ponlook.js local tone** (`installPonlai` -> HDRShader in `web/engine/ponlook.js`, defaults
+   `PONLAI.localTone = { hinge 0.18, high 0.28, low 0.18, width 90 }`). Its "large-scale base" is a sparse 16-tap ring
+   at 90 px and 45 px (x devicePixelRatio), not a blur: every dark silhouette shifts the base of the pixels 45 / 90 px
+   away, so the sky / ground around heads, trees and props gets lifted in displaced copies of the silhouette (pale
+   halos, ghost outlines, streaks). My `local: 0.22` option was not a real key, so the defaults ran. Fix:
+   `installPonlai(ctx, { ..., localTone: { high: 0, low: 0 } })` (the pass then only meters exposure and applies shadow
+   contrast, both per pixel). Note `pl.set({ localTone: {...} })` drops hinge / width (it assigns before merging) and
+   renders black: pass localTone at install instead.
+2. **Pale vertical column in the sky: Ponlai plate seams.** The six fight_sky stills were each auto-exposed, the two with
+   the sun (4, 5) ~2.6x darker than their neighbours; seaSky normalises overlapping plates, so each overlap became a
+   soft light / dark column (it moved with the plate yaw, not with the head). Fix: per-plate gains
+   [1.07, 0.99, 0.99, 0.95, 2.6, 2.53] (least squares over the six overlap bands, linear light).
+3. Low cameras saw the plates' top edge as a hard diagonal (seaSky fades the top 3% into one flat colour): ep761 now
+   uses its own `skyRing` (homework761.js, a seaSky copy) with the top 35% fading into a horizon-to-zenith gradient.
+4. Thin edge halos: look.js grade clarity (12 / 26 px ring) at ENV clarity 0.3 -> 0.12.
+Also: the top hat appears only from its own shot (it was on the horse in the whip pan before "has a hat").
