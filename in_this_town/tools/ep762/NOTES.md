@@ -34,6 +34,15 @@ Script: `D:\Claude\crash-sandbox\stories\scripts\UNH-003_in_the_event_of_a_pop_q
 - `CAB` was first built for a 6-unit avatar: everything read oversized. Measure the avatar first (`measure`).
 - The Polyfork bus's front is +z: rotated pi. The sea sits at y -2 (z-fighting with the lawns at 0).
 - The energy dome must be gone before touchdown (it went dark and read as a black circle at the crystal frame).
+- **GTAO (look.js) draws every mesh into its depth / normal buffer unless `userData.noAO`**, transparent or not: a
+  see-through VFX shell becomes a solid surface for the AO. The dome's shell gave a black crescent along its edge (392,
+  44.3-45.3 s): the dome, vortex and bolts are noAO now. The opposite case: the sea opts out in popquiz762's `sea()`, so
+  GTAO saw the island mesh's submerged rim against empty depth and inked a thin dark arc through the water: ep762 puts
+  the sea back in (`N.sea.userData.noAO = false`). Isolate post artifacts with `?domedbg=` (o all post off, g GTAO, b
+  bloom, n Ponlai HDR, l LUT, i impact; f/b/a/s/w dome sides / additive / solid / wireframe) and `?hide=<W or N keys>`.
+- heightFog's `fog_vertex` reads `transformed`, which three's sprite shader lacks: fogged sprites fail to compile. Sprites
+  get `fog = false`. The smoke puffs never drew in 392 because of it; drawn, the landing ones float inside the cafeteria,
+  so they stay off (`?puffs=1` turns them on).
 - The villager models are local only: never commit or upload them, never name them.
 
 ## Ponlai (required, 2026-11-28)
@@ -64,3 +73,45 @@ Script: `D:\Claude\crash-sandbox\stories\scripts\UNH-003_in_the_event_of_a_pop_q
   PWtIXobUd9E 2.07 s). The preview pass (33 detected shots, several 3-5 s merged stretches) led to nine extra cuts.
 - Finals: crash-sandbox `recordings/finals/in_the_event_of_a_pop_quiz/in_the_event_of_a_pop_quiz_392_{9x16,16x9}.mp4`
   (+ Google Drive `Video Farm Finals`).
+
+## Review fixes -> final 393 (2026-11-28)
+
+The user on 392: "fix the dome's dark crescent and the dodo's thumbs-up ... the dodo clips the bus seat, fix this and
+avoid clipping in the future"; the coordinator added the ghosting check from ep761.
+
+- **Dome crescent**: the cause was GTAO (above), not the shader (it is NaN-safe; a solid red dome still showed the black
+  band until the post passes were off). Proof: `build/ep762/fix_dome.jpg` (44.2 / 44.5 / 44.8 / 45.0 / 45.3 s).
+- **Thumbs-up**: the dodo's stubby wings can't make one, so `thumbGlove()` (ep762.js): a white cartoon glove (fist, four
+  curled fingers, thumb up, nail, cuff) rides the aisle-side wingtip (`Hand_L` / `Hand_R`, whichever has the larger x,
+  the same one every frame), knuckles to the dodoT camera, popping in with the cheer blend. He now turns toward the aisle
+  (yaw 1.75, not 2.35 back over the seat) and dodoT shoots from the aisle (no seat back between). Proof:
+  `build/ep762/thumb3.jpg`, `drv1.jpg` (21.3 / 21.7 s).
+- **Seats** (`sitV`): each villager's seated depth is measured once in the sit pose (`v.sitBack`: tail / back behind the
+  root, 1.1-1.75 units; `?dbgsit=1` prints it per height band) and the root is kept 0.06 in front of the seat back's
+  face (`o.back`, a bench's by default, 0.64 for the driver's tilted back, `null` for the cafeteria's backless slabs),
+  turned by the yaw. In 392 every villager's tail went through the back of their bench, and the dodo's through the
+  driver's seat. The dodo is 3.5 units deep seated, more than the room between the driver's back and the wheel, so the
+  driver's seat moved 0.5 back (`CAB.dBack`) and the wheel went lower, flatter and further forward (`CAB.wheel`
+  (-3.9, 2.55, -17.3), `wheelTilt` -1.22): his beak passes over it, his belly clears it. The lead: 0.42 forward on the
+  bench (calves were in the cushion front), 0.42 - dBack in the driver's seat, and in the cafeteria lifted 0.18,
+  0.32 forward, hands 0.3 above the sheet. The cafeteria villagers sit 0.14 higher (they sank into the slab). pilotD
+  reframed for the dodo's new place.
+- **The probe** (`bash tools/ep762/clip.sh <t...>` = `?clipchk=1`): every bus / cafeteria character's skinned vertices
+  against the seat cushions (0.12 sink allowed), backs, the row-0 barrier, the guard, the driver's seat, the wheel's
+  torus and hub, the cafeteria slabs and tabletops. The sweep every 0.5 s over 0.5-61 s (`build/ep762/clip_sweep.log`)
+  reports nothing but a 0.01 touch of the lead's elbow on the table edge. Two angles of every seated character:
+  `build/ep762/fix_seats.jpg` (side / rear: alfonso, tangy, queenie, rolf, colton, the lead on the bus, the dodo driving,
+  turned, the lead driving, the dodo in her seat). Use it on every seated scene in this renderer.
+- **Ghosting** (the halo seen on ep761): Ponlai's local tone base is 16 taps on two rings (width and width / 2), not
+  edge-aware, so shifted pale copies of dark silhouettes showed in the sky round them (diff map `h_cmp2.jpg`, left).
+  ep762 patches its own HDR pass's shader (ponlook.js is shared): 24 taps on three rings, each weighted by how close
+  its log luminance is to the pixel's (bilateral, sigma 0.8 stop). Proof: `build/ep762/fix_halo_crop.jpg` (100 %, 52 s,
+  old / new). Others using ponlook.js on bright skies want the same change in ponlook.js itself.
+- **Render (393)**: the whole video again (the local tone touches every frame). The `gpu` lock was held by two other
+  sessions' long renders (ep765, then ep764, the GTX at 77 C), so the frames were rendered on the Intel graphics
+  instead, no GTX use: three `node render.js frames ep762 60 <from> <to> 1` processes (`<to>` is exclusive) with
+  `RENDER_FRAMES_DIR=build/ep762/frames RENDER_SAMPLES=4 RENDER_GL_ARGS='["--use-angle=d3d11","--ignore-gpu-blocklist","--enable-gpu"]'`,
+  about 50 frames a minute together, 75 min (the 392 frames are in `build/ep762/frames_392`). Same mix; `finish.py`:
+  -14.0 LUFS, -3.0 dBTP, 3677 frames, 61.28 s, both cuts clean. Contact sheet `build/ep762/final_sheet.jpg`.
+- Finals: `recordings/finals/in_the_event_of_a_pop_quiz/in_the_event_of_a_pop_quiz_393_{9x16,16x9}.mp4` (+ Google Drive);
+  392 moved to `recordings/finals/_old/in_the_event_of_a_pop_quiz/`.
