@@ -378,3 +378,45 @@ export async function hwSets(scene, { U = 4.5 } = {}) {
   };
   return N;
 }
+
+// ---- the sky ring: nightglass.js seaSky, copied for ep761 with two changes. (1) Each plate's top 35% fades out into a
+// vertical gradient (horizon blue -> zenith blue) instead of a 3% edge into one flat colour: a low camera looking up saw
+// the plates' top edge as a hard diagonal line. (2) No sea glitter. Plates as seaSky: { tex, yaw, pitch, fov, aspect, gain }.
+export function skyRing(scene, plates, o = {}) {
+  const MAXP = 6;
+  const basis = (p) => {
+    const y = THREE.MathUtils.degToRad(p.yaw || 0), e = THREE.MathUtils.degToRad(p.pitch || 0);
+    const f = new THREE.Vector3(Math.sin(y) * Math.cos(e), Math.sin(e), -Math.cos(y) * Math.cos(e));
+    const r = new THREE.Vector3(Math.cos(y), 0, Math.sin(y)), u = new THREE.Vector3().crossVectors(r, f);
+    return new THREE.Matrix3().set(r.x, r.y, r.z, u.x, u.y, u.z, f.x, f.y, f.z);
+  };
+  const tans = (p) => { const ty = Math.tan(THREE.MathUtils.degToRad(p.fov) / 2); return new THREE.Vector2(ty * p.aspect, ty); };
+  const blank = new THREE.DataTexture(new Uint8Array([8, 12, 24, 255]), 1, 1); blank.needsUpdate = true;
+  const U = { n: { value: 0 }, tex: { value: [] }, M: { value: [] }, tn: { value: [] }, g: { value: [] }, gain: { value: o.gain ?? 1 },
+    sea: { value: new THREE.Color(o.sea || '#2d649e') }, low: { value: new THREE.Color(o.low || '#6a97cb') }, top: { value: new THREE.Color(o.top || '#3f7fd0') },
+    fadeTop: { value: o.fadeTop ?? 0.35 } };
+  for (let i = 0; i < MAXP; i++) { U.tex.value.push(blank); U.M.value.push(new THREE.Matrix3()); U.tn.value.push(new THREE.Vector2(1, 1)); U.g.value.push(0); }
+  const m = new THREE.ShaderMaterial({ uniforms: U, side: THREE.BackSide, depthWrite: false, depthTest: true, fog: false,
+    vertexShader: `varying vec3 d; void main(){ d = position; vec4 p = projectionMatrix * vec4(mat3(viewMatrix) * position, 1.0); gl_Position = p.xyww; }`,
+    fragmentShader: `varying vec3 d; uniform int n; uniform sampler2D tex[${MAXP}]; uniform mat3 M[${MAXP}]; uniform vec2 tn[${MAXP}]; uniform float g[${MAXP}];
+      uniform float gain, fadeTop; uniform vec3 sea, low, top;
+      vec4 plate(sampler2D t, mat3 m, vec2 tg, float gi, vec3 dir){
+        vec3 q = m * dir; if (q.z <= 0.001 || gi <= 0.0) return vec4(0.0);
+        vec2 uv = vec2(q.x / q.z / tg.x, q.y / q.z / tg.y) * 0.5 + 0.5;
+        float w = smoothstep(0.0, 0.06, min(uv.x, 1.0 - uv.x)) * smoothstep(0.0, 0.03, uv.y) * smoothstep(0.0, fadeTop, 1.0 - uv.y);
+        if (w <= 0.0) return vec4(0.0);
+        return vec4(texture2D(t, clamp(uv, 0.001, 0.999)).rgb * gi, 1.0) * w; }
+      void main(){
+        vec3 dir = normalize(d); vec4 a = vec4(0.0);
+        ${Array.from({ length: MAXP }, (_, i) => `if (n > ${i}) a += plate(tex[${i}], M[${i}], tn[${i}], g[${i}], dir);`).join('\n        ')}
+        vec3 skyc = mix(low, top, smoothstep(0.25, 0.95, dir.y));
+        vec3 far = mix(sea, skyc, smoothstep(-0.02, 0.03, dir.y));
+        vec3 c = a.a > 0.0 ? mix(far, a.rgb / a.a, min(a.a, 1.0)) : far;
+        gl_FragColor = vec4(c * gain, 1.0); }` });
+  const mesh = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 24), m);
+  mesh.frustumCulled = false; mesh.renderOrder = -20; mesh.userData.noAO = true; mesh.castShadow = false;
+  scene.add(mesh);
+  plates.forEach((p, i) => { U.tex.value[i] = p.tex; U.M.value[i] = basis(p); U.tn.value[i] = tans(p); U.g.value[i] = p.gain ?? 1; U.n.value = Math.max(U.n.value, i + 1); });
+  mesh.U = U;
+  return mesh;
+}

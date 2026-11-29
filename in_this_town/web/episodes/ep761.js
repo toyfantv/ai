@@ -17,13 +17,13 @@ import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
 import { installPonlai } from '../engine/ponlook.js';
-import { seaSky, loadPlate } from '../engine/nightglass.js';
+import { loadPlate } from '../engine/nightglass.js';
 import { installColorMono } from '../engine/colormono.js';
 import { smoke } from '../engine/inventcar.js';
 import * as K from '../engine/vfxkit/index.js';
 import { S } from '../engine/shadowtown.js';
 import { loadVillagers, makeVillager, walkBetween, talkEnvelope, blinkEyes, hopAt, sitAt, loadProp } from '../engine/acnh.js';
-import { hwSets, notebook, shades, topHat, flashCard, goldA, rope } from '../engine/homework761.js';
+import { hwSets, notebook, shades, topHat, flashCard, goldA, rope, skyRing } from '../engine/homework761.js';
 
 let ctx;
 const W = {};
@@ -32,7 +32,7 @@ const QS = 0.93;
 const LEAD = 'farm_trend_emo_boy';
 const ENV = { ...DAY, ...P({ top: '#4f8fdc', horizon: '#cfe6f6', haze: '#cfe2ee', sunColor: '#fff0d6', hemiSky: '#d9ecff', hemiGround: '#8a9a62' }),
   sunDir: v3(0.5, 0.75, 0.45), sunI: 3.0, sunDisc: 0, hemiI: 1.05, amb: 0.22, envI: 0.45, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.14, contrast: 1.03,
-  clarity: 0.3, bounce: 0.4, fogNear: 400, fogFar: 2200, stars: 0, moon: 0, win: 0, lamp: 0 };
+  clarity: 0.12, bounce: 0.4, fogNear: 400, fogFar: 2200, stars: 0, moon: 0, win: 0, lamp: 0 };
 const ENVIN = { ...ENV, sunI: 0.0, hemiI: 0.55, amb: 0.16, envI: 0.35 };
 
 // ---- helpers (ep751) ----
@@ -408,7 +408,7 @@ function poseVillagers(t, sh) {
       const k = smooth(T.hatIn, T.hat + 0.05, t);
       vAt(pc, W.horseBP(), W.tigerYaw - 2.4 + 2.5 * k);
       pc.body(k > 0 && k < 1 ? 'walk' : 'idle', t); pc.face({ eyes: t > T.hat ? 'half' : blink(pc, 11) });
-      W.hat.visible = true; onHead(W.hat, pc, v3(0, W.hatY, W.hatZ), new THREE.Quaternion().setFromEuler(new THREE.Euler(-0.12, 0, 0.14)));
+      W.hat.visible = t >= T.hatIn - 0.25; if (W.hat.visible) onHead(W.hat, pc, v3(0, W.hatY, W.hatZ), new THREE.Quaternion().setFromEuler(new THREE.Euler(-0.12, 0, 0.14)));
     }
     // after the topple: the tiger slides down and lands sitting in the tub at the bottom, holding a peach
     if (t >= T.s14 - 0.01 && SETOF[sh] === 'hills' && (sh === 'shove' || sh === 'roll' || sh === 'topple')) {
@@ -593,6 +593,10 @@ function renderAt(t) {
   W.scene.updateMatrixWorld(true);
   let sh = shotAt(W.shots, t);
   { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(',').map(Number); sh = { ...sh, pos: v3(o[0], o[1], o[2]), look: v3(o[3], o[4], o[5]), fov: o[6] || 50 }; } }
+  // debug (?cc=t:name,yawDeg,dist,height;t:...): a close check camera orbiting one character (clipping review)
+  { const ce = (Q.get('cc') || '').split(';').filter(Boolean).map((e) => e.split(':')).find(([et]) => Math.abs(+et - t) < 0.002), cc = ce && ce[1]; if (cc) { const [nm, yd, ds, hh] = cc.split(','); const o = nm === 'lead' ? W.lead.root : nm === 'dog' ? W.dog : nm === 'nb' ? W.nb : W.V[nm].root;
+      const c = new THREE.Box3().setFromObject(o).getCenter(v3()), a = THREE.MathUtils.degToRad(+yd);
+      sh = { ...sh, pos: c.clone().add(v3(Math.sin(a) * +ds, +hh, Math.cos(a) * +ds)), look: c, fov: 40 }; } }
   ctx.camera.position.copy(sh.pos); ctx.camera.fov = sh.fov; ctx.camera.updateProjectionMatrix(); ctx.camera.lookAt(sh.look); ctx.camera.updateMatrixWorld();
   W.lastCam = sh.pos.clone();
   // props that depend on time
@@ -788,18 +792,36 @@ export async function setup() {
   W.shots = shots();
   // the sky everywhere: Ponlai's clear-day ring (fight_sky0..5, six turns of 60 degrees), its sun put where ENV's sun is;
   // the bedroom and classroom windows show crops of the same plates (the island town looks out to sea)
-  { const SKY_OFF = 49, plates = [];
-    for (let i = 0; i < 6; i++) plates.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60 + SKY_OFF, pitch: 10, fov: 54, aspect: 16 / 9, gain: 1 });
-    W.sky = seaSky(scene, plates, { gain: 1.0, twinkle: 0, sea: '#2d649e', sky: '#3c7ccf' });
+  // per-plate gains: each Ponlai still was auto-exposed on its own, so the two with the sun in frame (4, 5) came out ~2.6x
+  // darker than their neighbours, and where plates overlap that step reads as a pale vertical column in the sky. The gains
+  // are a least-squares fit of the six overlap bands (linear luminance), the four sun-free plates kept at ~1.
+  { const SKY_OFF = +(Q.get('skyoff') || 49), plates = [], SKY_GAIN = Q.get('nogain') ? [1, 1, 1, 1, 1, 1] : [1.07, 0.99, 0.99, 0.95, 2.6, 2.53];
+    for (let i = 0; i < 6; i++) plates.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60 + SKY_OFF, pitch: 10, fov: 54, aspect: 16 / 9, gain: SKY_GAIN[i] });
+    W.sky = skyRing(scene, plates, { gain: 1.0, sea: '#2d649e', low: '#6a97cb', top: '#4a86d2', fadeTop: 0.35 });
     if (ctx.sky && ctx.sky.mesh) ctx.sky.mesh.visible = false;
     if (W.N.plate) W.N.plate.visible = false;
     const crop = (t, a, y0) => { const c = t.clone(); const k = a / (16 / 9); c.repeat.set(k, 0.62); c.offset.set((1 - k) / 2, y0); c.needsUpdate = true; return c; };
     if (W.N.winMat) { W.N.winMat.map = crop(plates[2].tex, 1.6 / 1.2, 0.3); W.N.winMat.needsUpdate = true; }
     (W.N.paneMats || []).forEach((m, i) => { m.map = crop(plates[(i + 1) % 6].tex, 1.6 / 1.4, 0.3); m.needsUpdate = true; }); }
-  W.pl = installPonlai(ctx, { fog: { density: 0.0010, falloff: 0.02, base: 0 }, key: 0.24, strength: 0.4, minEx: 0.8, maxEx: 1.3, local: 0.22,
+  W.pl = installPonlai(ctx, { fog: { density: 0.0010, falloff: 0.02, base: 0 }, key: 0.24, strength: 0.4, minEx: 0.8, maxEx: 1.3,
+    // local tone OFF: its base is a sparse 16-tap ring at 90 / 45 px, so every dark silhouette lifts the sky around it
+    // (pale halos and ghost streaks around heads, trees, props: the user's "ghosting", final 391). Exposure, shadow
+    // contrast, height fog and the LUT stay.
+    localTone: { high: 0, low: 0 },
     lut: { white: [1.0, 1.0, 1.0], shadows: { tint: [-0.004, 0.0, 0.012], sat: 1.04 }, mids: { tint: [0.004, 0.002, -0.002], sat: 1.05 }, highs: { tint: [0.008, 0.004, -0.006], sat: 1.0 },
       contrast: 0.08, bands: [{ hue: 32, width: 26, chroma: 0.08, bright: 0.01 }] } });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
+  // debug (?off=lt,ev,lut,bloom,impact,sky,hdr): switch one finishing stage off to find an artifact
+  { const off = (Q.get('off') || '').split(',');
+    if (off.includes('ev')) W.pl.set({ strength: 0 });
+    if (off.includes('hdr')) W.pl.hdr.enabled = false;
+    if (off.includes('lut')) W.pl.lut.enabled = false;
+    if (off.includes('impact')) W.impact.enabled = false;
+    if (off.includes('sky')) W.sky.visible = false;
+    if (off.includes('gtao') && ctx.pro) ctx.pro.gtao.enabled = false;
+    if (off.includes('clar')) { ENV.clarity = 0; ENVIN.clarity = 0; }
+    if (off.includes('sharp') && ctx.pro) ctx.pro.grade.uniforms.sharpen.value = 0;
+    if (off.includes('bloom')) ctx.composer.passes.forEach((p) => { if (p.constructor && p.constructor.name === 'UnrealBloomPass') p.enabled = false; }); }
   W.cm = installColorMono(ctx);
   for (const o of [W.lead.root, W.pearBPivot, W.V.bianca.root, W.V.peaches.root, W.hat, ...W.peaches, W.peachEnd[0]]) W.cm.keep(o);
   console.warn('T ' + JSON.stringify(Object.fromEntries(Object.entries(T).map(([k, v]) => [k, Array.isArray(v) ? v.map((x) => +x.toFixed(2)) : +v.toFixed(2)]))));
