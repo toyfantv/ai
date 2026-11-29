@@ -122,3 +122,16 @@ captions re-synced (`caption_sync.py`), length 61.5 s.
   17% read as footage (the flat inserts: the date card, the flip board), 4% graphics (the impact frame, the colour wash).
   References: WougJ0JXP4U 0.95 s, PWtIXobUd9E 2.07 s: in between, like ep762 (1.42 s). `camera`: of the 32 windows,
   20 still, 12 moving (push-ins, the orbit round the pile, the carry).
+
+## Review fix -> final 399 (2026-11-29)
+- 398's lead read as wearing nothing below the striped top: the avatar's plaid chain skirt is layered clothing the OBJ
+  export (tools/farm_avatars.py) did not carry, and its classic pants texture is only a thin hem, so the upper legs were
+  bare skin from the hips to the leg warmers. `plaidBottoms()` in ep765.js repaints the skin pixels of
+  t_LeftUpperLeg / t_RightUpperLeg / t_LowerTorso as dark plaid (charcoal, grey lines, a thin burgundy line) on a canvas
+  texture, episode-local (the shared avatar files untouched). Texture only, so no new clipping in the bows, the carry
+  or lying as a book.
+- Stills checked: front (shot camera) at 9.6 14.5 24.0 25.5 48.0 50.5 55.5 59.0; side and back (orbit 90 / 180) at
+  9.6 14.5; 3/4 both ways at 48.0 55.5 59.0; full-scale crops at 14.5 24.0 48.0 59.0 22.5 (`build/ep765/skirt_*.jpg`).
+- Whole video re-rendered on the GTX under the gpu lock (normal guard, 84.6 min incl. 39 min cooling), re-muxed:
+  61.5 s, -14.1 LUFS. Final `late_library_book_399_{9x16,16x9}.mp4` (+ Drive); 398 moved to `recordings/finals/_old/`.
+  The 398 frames are in `build/ep765/frames_398/` (1.1 GB, deletable).
