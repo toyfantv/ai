@@ -37,7 +37,7 @@ export async function loadFaces() {
       c.drawImage(img, cx - s / 2, cy - s / 2, s, s, 0, 0, W, H); });
   };
   FACES = { flat: await crop('/web/assets/faces/flicky/flicky_flat.png', [130, 43, 895, 808]),   // eyes ~0.36 down, the mouth ~0.76 (the avatar's face sheet; the R6 plane used [357, 279, 668, 680])
-    emoji: await crop('/web/assets/faces/flicky/flicky_emoji.png', [236, 552, 789, 896]) };
+    emoji: await crop('/web/assets/faces/flicky/flicky_emoji.png', [128, 401, 897, 1047]) };   // the eyes ~72% of the first crop's (the user, 2026-11-29)
   void L; return FACES;
 }
 const furTex = () => tex(256, 256, (c, W, H) => {
@@ -257,7 +257,7 @@ export function tent(o = {}) {
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(Wd, L), new THREE.MeshStandardMaterial({ color: '#5c5440', roughness: 1 })); floor.rotation.x = -Math.PI / 2; floor.position.y = 0.04; floor.receiveShadow = true; g.add(floor);
   // the cot
   const b = new Batch(), frame = paint('#4a4038'), cloth = paint('#6d7458');
-  const cotX = -1.6, cotTop = 2.0;
+  const cotX = o.cotX ?? -1.6, cotTop = o.cotTop ?? 2.0;
   for (const x of [-1, 1]) for (const z of [-1, 1]) b.cyl(frame, 0.12, 0.12, cotTop, cotX + x * 1.5, cotTop / 2, z * 4.2);
   b.box(cloth, 3.3, 0.3, 9.0, cotX, cotTop, 0, { r: 0.1 }); b.box(paint('#cfc8b0'), 2.6, 0.35, 1.6, cotX, cotTop + 0.3, -3.6, { r: 0.15 });
   b.done(g);

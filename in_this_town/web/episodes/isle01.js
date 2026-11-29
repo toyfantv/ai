@@ -117,7 +117,7 @@ function poseLead(t, sh) {
     if (t >= T.s16) { c.neck.rotation.y = 0.35; }
   } else {                                                                      // the night: up the hill, then at the graves
     const H = W.hill;
-    if (t < T.s18) { const u = clamp((t - T.s17) / (T.s18 - T.s17)); const p = H.pathA.clone().lerp(H.pathB, u); p.y = W.ground(p.x, p.z); c.root.position.copy(p); c.root.rotation.set(0, yawTo(H.pathA, H.pathB), 0); walk(c, (t - T.s17) * 5.5, 0.45); }
+    if (t < T.s18) { const u = clamp((t - T.s17) / (T.s18 - T.s17)); const p = H.pathA.clone().lerp(H.pathB, u); p.y = W.groundM(p.x, p.z); c.root.position.copy(p); c.root.rotation.set(0, yawTo(H.pathA, H.pathB), 0); walk(c, (t - T.s17) * 5.5, 0.45); }
     else { const u = t < T.s19 ? smooth(T.s18, T.s18 + 2.6, t) : 1; const p = H.stand0.clone().lerp(H.stand1, u); p.y = W.ground(p.x, p.z); c.root.position.copy(p); c.root.rotation.set(0, H.yawGraves, 0); if (u > 0 && u < 1) walk(c, (t - T.s18) * 5, 0.35 * Math.sin(u * Math.PI));
       if (t > T.s20) { c.neck.rotation.x = -0.35; c.neck.rotation.y = 0.15; }
       if (t > T.s21) { c.neck.rotation.x = 0.35; c.neck.rotation.y = -0.4; } }
@@ -200,6 +200,41 @@ function spray(scene, n = 900) {
   const p = new THREE.Points(g, m); p.frustumCulled = false; p.userData.noAO = true; scene.add(p); return p;
 }
 
+// splash: droplets around the lead in the water (the user, 2026-11-29: "add water splashes"), positions on the CPU (the bake's cache too)
+const SPL = 700;
+function splashPts(scene) {
+  const g = new THREE.BufferGeometry(), pos = new Float32Array(SPL * 3), seed = new Float32Array(SPL);
+  for (let i = 0; i < SPL; i++) { seed[i] = hash(i * 2.31 + 5); pos[i * 3 + 1] = -5000; }
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('seed', new THREE.BufferAttribute(seed, 1));
+  const p = new THREE.Points(g, new THREE.PointsMaterial({ color: '#f4fbff', size: 0.16, transparent: true, opacity: 0.9, depthWrite: false }));
+  p.frustumCulled = false; p.userData.noAO = true; scene.add(p); return p;
+}
+function splashAt(t) {   // -> true when any droplet is out
+  const B = W.beach, pa = W.splash.geometry.attributes.position, sd = W.splash.geometry.attributes.seed, G = 32;
+  const fwd = B.surf.clone().sub(B.leadSit).setY(0).normalize(), side = v3(-fwd.z, 0, fwd.x);
+  let any = false;
+  for (let i = 0; i < SPL; i++) {
+    const s = sd.getX(i), L = 0.45 + 0.4 * hash(i + 11), off = hash(i + 23) * L, k = t - T.s9 + off, cyc = Math.floor(k / L), a = k - cyc * L, tb = t - a;
+    let o = null, amp = 0;
+    const h1 = hash(i * 3.1 + cyc * 17.3), h2 = hash(i * 5.7 + cyc * 7.9), h3 = hash(i * 1.9 + cyc * 3.3);
+    if (tb >= T.s9 && tb < T.s10) {   // wading: round the shins where they meet the water, more as it deepens
+      const u = clamp((tb - T.s9) / (T.s10 - T.s9)), p = B.leadSit.clone().lerp(B.surf, u), depth = -W.ground(p.x, p.z);
+      if (depth > 0.05 && h3 < 0.25 + 0.75 * clamp(depth / 2)) { const ang = (h1 - 0.5) * 2.6, r = 0.7 + 0.6 * h2;
+        o = p.setY(0).addScaledVector(fwd, Math.cos(ang) * r + 0.3).addScaledVector(side, Math.sin(ang) * r * 1.3); amp = 0.55 + 0.45 * clamp(depth / 1.5); }
+    } else if (tb >= T.s10 && tb < T.s11) {   // swimming: the hands slapping in ahead, the feet kicking behind
+      const p = W.swimP.clone(); p.y = 0;
+      if (h3 < 0.55) { const ph = (tb - T.s10) * 5.2, hand = Math.sin(ph) > 0 ? 1 : -1; o = p.addScaledVector(fwd, 2.2 + 1.2 * h1).addScaledVector(side, hand * (1.1 + 0.5 * h2)); amp = 1.0; }
+      else { o = p.addScaledVector(fwd, -2.6 - 1.2 * h1).addScaledVector(side, (h2 - 0.5) * 1.6); amp = 0.6; }
+    }
+    if (!o) { pa.setXYZ(i, 0, -5000, 0); continue; }
+    const vy = (4.5 + 6 * hash(i * 9.1 + cyc)) * amp, vh = (1.2 + 2.8 * h2) * amp, dir = (h1 - 0.5) * 6.28;
+    const y = vy * a - 0.5 * G * a * a;
+    if (y < -0.05) { pa.setXYZ(i, 0, -5000, 0); continue; }
+    pa.setXYZ(i, o.x + Math.cos(dir) * vh * a, Math.max(y, 0), o.z + Math.sin(dir) * vh * a); any = true;
+  }
+  pa.needsUpdate = true; return any;
+}
+
 // ---- the bake's vertex caches: the wave and its spray, evaluated here as their shaders do on the GPU ----
 function bakeCaches() {
   const fr = (x) => x - Math.floor(x), h2 = (x, y) => fr(Math.sin(x * 127.1 + y * 311.7) * 43758.5453);
@@ -223,7 +258,10 @@ function bakeCaches() {
         p.set(sp.getX(i), 9.5 * st.rise + k * (6 + sp.getY(i) * 10) - k * k * 14, 9.5 * st.rise + k * (8 + sp.getZ(i) * 14)).applyMatrix4(W.spray.matrixWorld);
         so[i * 3] = p.x; so[i * 3 + 1] = p.y; so[i * 3 + 2] = p.z; }
       return any ? so : null; } };
-  return [wave, spray];
+  const sgp = W.splash.geometry.attributes.position, ns = sgp.count;
+  const splash = { name: 'splash', kind: 'points', count: ns, index: null, uv: null, meta: { seed: Array.from(W.splash.geometry.attributes.seed.array) },
+    at: () => (W.splashOn ? Float32Array.from(sgp.array) : null) };
+  return [wave, spray, splash];
 }
 
 // ---- shots ----
@@ -259,11 +297,11 @@ function shots() {
   S('s11', () => T.s11, () => T.ink + 0.02, 'dusk', (u, t) => { const R = W.rock; const k = smooth(T.lift + 0.2, T.hit, t); return cam(R.cam, R.top.clone().lerp(W.waveP, 0.4 - 0.36 * k).add(v3(0, 5 - 3.2 * k, 0)), 56 + 4 * k); }, { steady: true });
   S('s12', () => T.ink + 0.02, () => T.wake, 'black', () => cam(W.rock.cam, W.rock.top, 60), { steady: true });
   // S14: the tent, sepia: he jolts upright
-  S('s14', () => T.wake, () => T.s15, 'sepia', (u) => { const tt = W.tentG; return cam(tt.localToWorld(v3(W.tentG.cot.x + 2.3, 3.8, 8.4 - u * 0.6)), tt.localToWorld(v3(W.tentG.cot.x, 3.0, 0.0)), 66 - u * 3); }, { steady: true });
+  S('s14', () => T.wake, () => T.s15, 'sepia', (u) => { const tt = W.tentG; return cam(tt.localToWorld(v3(0.2, 4.7, 5.8 - u * 0.4)), tt.localToWorld(v3(W.tentG.cot.x, 2.7, 0.0)), 70 - u * 3); /* just inside the doorway (the cot moved to the centre line) */ }, { steady: true });
   // S15: the emoji-eyes insert on white
   S('s15', () => T.s15, () => T.s16, 'white', () => { const h = W.white.head; return cam(h.clone().add(v3(0, 0.1, 5.2)), h.clone().add(v3(0, -0.2, 0)), 34); }, { steady: true });
   // S16: Dot at the flap, seen from inside
-  S('s16', () => T.s16, () => T.s17, 'sepia', (u) => { const tt = W.tentG; return cam(tt.localToWorld(v3(2.4, 3.3, -1.5 - u * 0.3)), vHead(W.dot).add(v3(0, -0.6, 0)), 54); }, { steady: true });
+  S('s16', () => T.s16, () => T.s17, 'sepia', (u) => { const tt = W.tentG; return cam(tt.localToWorld(v3(2.6, 2.6, 1.5 - u * 0.3)), vHead(W.dot).add(v3(0, -0.6, 0)), 54); /* beside his knees, looking out at the flap */ }, { steady: true });
   // S17: night, the hill path, the lantern; the plaza far below
   S('s17', () => T.s17, () => T.s18, 'night', (u) => cam(H.pathCam, W.lead.root.position.clone().add(v3(0, 3, 0)), 64));
   // S18: the cemetery from behind him, a slow push in
@@ -328,6 +366,7 @@ function renderAt(t) {
   const rise = smooth(T.s11 - 0.1, T.lift + 0.3, t) * (1 - smooth(T.hit + 0.05, T.hit + 0.6, t));
   W.wave.visible = t > T.s11 - 0.2 && t < T.ink + 0.1; W.wave.u.uRise.value = rise; W.wave.u.uT.value = t;
   W.spray.material.uniforms.uK.value = clamp((t - T.lift) / 0.9); W.spray.material.uniforms.uR.value = rise; W.spray.visible = W.wave.visible;
+  W.splashOn = t >= T.s9 && t < T.s11 + 0.6 && splashAt(t); W.splash.visible = W.splashOn;
   // the blood on the rock: one frame of colour, then the ink
   const bl = smooth(T.hit, T.hit + 0.06, t);
   W.blood.forEach((b, i) => { b.visible = t >= T.hit && t < T.ink + 0.2; b.scale.setScalar(bl * b.userData.s); });
@@ -370,6 +409,7 @@ export async function setup() {
   const { scene } = ctx; W.scene = scene;
   // the island, the sea
   const isl = buildIsland(scene); W.island = isl.I.group; W.seaM = isl.sea; W.ground = isl.ground; W.at = isl.at;
+  { const rc = new THREE.Raycaster(), dn = v3(0, -1, 0); W.groundM = (x, z) => { W.island.updateMatrixWorld(true); rc.set(v3(x, 200, z), dn); const h = rc.intersectObject(W.island, true)[0]; return h ? h.point.y : W.ground(x, z); }; }   // the terrain MESH's height (the analytic one sits up to 0.3 under its facets)
   const aB = Math.PI / 2;
   const B = {}; W.beach = B;
   B.toSea = v3(Math.cos(aB), 0, Math.sin(aB)); B.toLand = B.toSea.clone().negate(); B.side = v3(-B.toSea.z, 0, B.toSea.x);
@@ -439,11 +479,12 @@ export async function setup() {
     R.cam = R.top.clone().addScaledVector(v3(-sea2.z, 0, sea2.x), 24).addScaledVector(sea2, -6).add(v3(0, 5, 0));
     W.wave = makeWave(scene); W.wave.position.copy(W.waveP).addScaledVector(sea2, 10); W.wave.rotation.y = Math.atan2(-sea2.x, -sea2.z); W.wave.position.y = -1;
     W.spray = spray(scene); W.spray.position.copy(W.wave.position); W.spray.rotation.y = W.wave.rotation.y;
+    W.splash = splashPts(scene);
     // toon blood: flat red splats on the rock
     W.blood = []; for (let i = 0; i < 7; i++) { const m = new THREE.Mesh(new THREE.CircleGeometry(1, 12), new THREE.MeshBasicMaterial({ color: '#d0101a', side: THREE.DoubleSide })); const a = hash(i + 90) * 6.28, r = 0.6 + hash(i + 91) * 2.2;
       m.position.copy(R.top).add(v3(Math.cos(a) * r, 0.62 + hash(i) * 0.3, Math.sin(a) * r)); m.lookAt(R.cam); m.userData.s = 0.35 + hash(i + 92) * 0.7; m.scale.set(1, 0.6, 1); scene.add(m); W.blood.push(m); } }
   // his tent (near the plaza), Dot at its flap
-  W.tentG = tent(); const tP = g(W.at(0.62, aP - 0.3)); { let mx = -1e9; for (let i = -6; i <= 6; i++) for (let j = -7; j <= 7; j++) mx = Math.max(mx, W.ground(tP.x + i, tP.z + j)); tP.y = mx + 0.05;
+  W.tentG = tent({ cotX: 0, cotTop: 1.6 }); /* the cot under the ridge: the seated lead clears the sloped canvas (he clipped it at x -1.6) */ const tP = g(W.at(0.62, aP - 0.3)); { let mx = -1e9; for (let i = -6; i <= 6; i++) for (let j = -7; j <= 7; j++) mx = Math.max(mx, W.ground(tP.x + i, tP.z + j)); tP.y = mx + 0.05;
     const deck = new THREE.Mesh(new THREE.BoxGeometry(12, 6, 14), new THREE.MeshStandardMaterial({ color: '#7a5a3a', roughness: 0.9 })); deck.position.copy(tP).add(v3(0, -3.02, 0)); deck.receiveShadow = true; deck.castShadow = true; scene.add(deck); W.deck = deck; }
   W.tentG.position.copy(tP); W.tentYaw = yawOut + 0.4; W.tentG.rotation.y = W.tentYaw; W.deck.rotation.y = W.tentYaw; scene.add(W.tentG); W.tentG.updateMatrixWorld(true);
   W.flapP = W.tentG.localToWorld(v3(0.4, 0, W.tentG.dims.L / 2 + 0.2));
@@ -466,7 +507,7 @@ export async function setup() {
     const m41 = W.cem.markers[41].getWorldPosition(v3());
     H.stand1 = m41.clone().addScaledVector(H.fwd, -4.2).addScaledVector(v3(-H.fwd.z, 0, H.fwd.x), 1.2); H.stand0 = H.stand1.clone().addScaledVector(H.fwd, -4);
     H.yawGraves = Math.atan2(H.fwd.x, H.fwd.z);
-    H.pathB = H.stand0.clone().addScaledVector(H.fwd, -6); H.pathA = g(W.at(0.32, aH));
+    { const side = v3(-H.fwd.z, 0, H.fwd.x); H.pathB = H.stand0.clone().addScaledVector(H.fwd, -1.7).addScaledVector(side, 5); H.pathA = H.pathB.clone().addScaledVector(H.fwd, -11).addScaledVector(side, 9); }   // beside the services tent, not through it
     H.pathCam = H.pathB.clone().addScaledVector(H.fwd, 5).addScaledVector(v3(-H.fwd.z, 0, H.fwd.x), 3); H.pathCam.y = W.ground(H.pathCam.x, H.pathCam.z) + 6.5;
     H.backCam = H.stand0.clone().addScaledVector(H.fwd, -9).add(v3(0, 7, 0)); H.backCam2 = H.stand0.clone().addScaledVector(H.fwd, -5).add(v3(0, 5.5, 0));
     // dark trees behind the graves, the eyes high in them
