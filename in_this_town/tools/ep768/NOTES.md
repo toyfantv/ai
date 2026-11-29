@@ -80,3 +80,17 @@ smile) for the hose and the trim.
   in between (ep762 1.42, ep765 1.41).
 - Contact frames from the final (`build/ep768/chk/contact.jpg`: the hedge, the office seat, the kitchen seat, both on
   the pavement, the dusk lamp): nothing passes through anything.
+
+## Review fix -> final 405 (2026-11-29)
+- The coordinator's check (two sibling videos had a girl avatar reading as unclothed): farm_trend_kawaii_girl's
+  t_LeftUpperLeg / t_RightUpperLeg are ~60% skin (her skirt is layered clothing the OBJ export leaves out), so in 400 her
+  thighs showed bare skin between the frilled hips and the striped stockings (standing at the alpaca, sitting on the
+  pavement). farm_trend_street_boy has no skin on torso, arms or legs (grey hoodie, brown trousers): fine.
+- `pastelSkirt()` in ep768.js repaints the skin pixels of the two upper-leg textures as a lavender pleated skirt matching
+  her hoodie, episode-local (the shared avatar files untouched); it throws unless both legs are painted. Texture only,
+  so no new clipping; seated, her legs stay parallel and together.
+- Stills checked: standing front / both sides / back (`build/ep768/cloth2/stand.jpg`), seated on the pavement from the
+  front and both sides and at the office desk (`cloth2/sit.jpg`), before / after (`chk/before_after.jpg`).
+- Whole video re-rendered on the GTX under the gpu lock (render_guarded.py, 76.1 min incl. 41.6 min cooling), re-muxed:
+  59.99 s, 1080x1920 + 1920x1080, 60 fps, -13.9 LUFS, -2.9 dBTP. Final
+  `your_crush_doesnt_know_youre_his_hedge_405_{9x16,16x9}.mp4` (+ Drive); 400 moved to `recordings/finals/_old/`.
