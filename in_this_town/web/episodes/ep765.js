@@ -30,6 +30,44 @@ const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search)
 const QS = 0.93;
 const LEAD = 'farm_trend_egirl';
 
+// The avatar's plaid skirt is layered clothing that the OBJ export did not carry: the upper legs (and any lower-torso
+// skin) were bare from the hips to the leg warmers. Paint those skin pixels as dark plaid bottoms, matching the plaid hem
+// the textures already have (episode-local; the shared avatar files stay as they are).
+async function plaidBottoms(g) {
+  const done = new Map();
+  const plaid = (x, y) => {
+    const u = ((x % 24) + 24) % 24, v = ((y % 24) + 24) % 24;
+    let c = [40, 38, 46];
+    if (u < 3 || v < 3) c = [74, 72, 84];
+    if ((u >= 11 && u < 12) || (v >= 11 && v < 12)) c = [128, 34, 48];
+    if ((u < 3) && (v < 3)) c = [96, 94, 108];
+    return c;
+  };
+  const paint = async (tex) => {
+    const src = tex.image && (tex.image.currentSrc || tex.image.src) || '';
+    if (!/t_(LeftUpperLeg|RightUpperLeg|LowerTorso)\.jpg/.test(src)) return null;
+    if (done.has(src)) return done.get(src);
+    const img = new Image(); img.src = src; await img.decode();
+    const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
+    const c2 = cv.getContext('2d'); c2.drawImage(img, 0, 0);
+    const d = c2.getImageData(0, 0, cv.width, cv.height), a = d.data;
+    for (let i = 0; i < a.length; i += 4) {
+      const r = a[i], gg = a[i + 1], b = a[i + 2];
+      if (r > 170 && r - b > 40 && r - gg > 15 && gg - b > 10) {   // skin (#e8bea0-ish)
+        const px = (i / 4) % cv.width, py = Math.floor(i / 4 / cv.width), c = plaid(px, py);
+        a[i] = c[0]; a[i + 1] = c[1]; a[i + 2] = c[2];
+      }
+    }
+    c2.putImageData(d, 0, 0);
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.flipY = tex.flipY;
+    t.wrapS = tex.wrapS; t.wrapT = tex.wrapT; t.needsUpdate = true;
+    done.set(src, t); return t;
+  };
+  const meshes = []; g.root.traverse((o) => { if (o.isMesh && o.material && o.material.map) meshes.push(o); });
+  for (const o of meshes) { const t = await paint(o.material.map); if (t) { o.material.map = t; o.material.needsUpdate = true; W.plaid = (W.plaid || 0) + 1; } }
+  console.warn('plaid bottoms on ' + (W.plaid || 0) + ' meshes');
+}
+
 // ---- palettes per set ----
 const ENV_DAY = { ...DAY, ...P({ top: '#4f8fdc', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff0d6', hemiSky: '#d9ecff', hemiGround: '#8a9a62' }),
   sunDir: v3(0.45, 0.8, 0.5), sunI: 3.0, sunDisc: 0, hemiI: 1.0, amb: 0.2, envI: 0.45, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.16, contrast: 1.04,
@@ -584,6 +622,7 @@ export async function setup() {
   U.skinGlow = 0.12;
   const g = makeCharacter({ avatar: LEAD, alti: true, caustic: false, scale: QS }); scene.add(g.root);
   g.root.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.material = o.material.clone(); } });
+  await plaidBottoms(g);
   jointify(g); g.m = measure(g); W.g = g; U.skinGlow = 0.1;
   { rs(g); g.root.position.set(0, 0, 0); g.root.rotation.y = 0; g.root.updateMatrixWorld(true); W.sx = Math.sign(g.arms[0].getWorldPosition(v3()).x) || 1; }
   const gb = bboxOf(g.root); W.leadH = gb.max.y - gb.min.y; console.warn('lead height ' + W.leadH.toFixed(2));
