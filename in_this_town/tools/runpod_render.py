@@ -25,7 +25,8 @@ How the episode gets to the pod (2026-11-27):
   * on the pod the same trace runs again with the GPU backend: a file that loaded here and not there stops the render.
   * Chrome on the pod runs with --disable-gpu-compositing (tools/runpod/run.sh): without it a layer not redrawn between
     frames was clobbered on NVIDIA/ANGLE (ep801's blue haze, 2026-11-28); with it the frames match this PC's.
-Files under web/assets/models/local (licence: this PC only) never leave: such an episode renders locally.
+Files under web/assets/models/local (licence: this PC only) never leave: such an episode renders locally. The exception is
+local/acnh (Animal Crossing exports, allowed on RunPod by the user on 2026-11-28).
 
 The key is the user env RUNPOD_API_KEY (Authorization: Bearer; never printed). If no GPU at or under the cap is
 available, the upload fails, or the pod can't get hardware WebGL, render locally (make_episode.sh does that by itself;
@@ -229,7 +230,9 @@ class Fail(Exception):
 def launch(a, skip=()):
     ep = a.ep
     files, tr = asset_set(ep, not a.no_trace)
-    local_only = [f for f in files if f.startswith("web/assets/models/local")]
+    # web/assets/models/local stays on this PC, except the Animal Crossing exports (local/acnh): the user allowed those on
+    # RunPod on 2026-11-28 ("it's ok to send the job or models to runpod, since this is not a commercial project")
+    local_only = [f for f in files if f.startswith("web/assets/models/local") and not f.startswith("web/assets/models/local/acnh/")]
     if local_only:
         raise Fail(f"LOCAL_ONLY: the episode loads files whose licence keeps them on this PC: {local_only[:3]}")
     asize = sum(os.path.getsize(os.path.join(ROOT, f)) for f in files)

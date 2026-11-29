@@ -13,7 +13,7 @@ const path = require('path');
 const { chromium } = require('playwright');
 
 const ROOT = path.dirname(path.dirname(__dirname));
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.obj': 'text/plain', '.mtl': 'text/plain' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.obj': 'text/plain', '.mtl': 'text/plain' };
 
 const argv = process.argv.slice(2);
 const ep = argv[0];
