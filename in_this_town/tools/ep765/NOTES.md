@@ -40,9 +40,12 @@ Script: crash-sandbox `stories/scripts/UNH-006_how_to_politely_return_a_late_lib
 Plates (all reused Ponlai stills from `web/assets/ponlai/`, drawn with `seaSky` from engine/nightglass.js; the stage's
 gradient sky is hidden):
 - **Street and yard** (`W.skyDay`): the clear-day ring `fight_sky0..5` (six turns 60 degrees apart, pitch 10, fov 54),
-  turned by 49 degrees so its sun sits on ENV_DAY's sun side (as ep761 does).
+  turned by 49 degrees so its sun sits on ENV_DAY's sun side (as ep761 does), drawn with ep761's `skyRing`
+  (engine/homework761.js; fadeTop 0.35 into a `#3f7fd0` gradient, so low cameras see no hard top edge) and ep761's
+  per-plate gains [1.07, 0.99, 0.99, 0.95, 2.6, 2.53] (each Ponlai still was auto-exposed; without them two plates
+  showed as dark bands). Checked at 8.0 / 9.5 / 13.0 / 52.5 / 53.5 (`build/ep765/sky2.jpg`).
 - **Library hall and stacks** (`W.skyZen`, the sky straight up through the glass dome): `fight_sky0/1/3/4` tipped up to
-  pitch 68 at yaws 20/110/200/290, meeting over the zenith (domeUp shows clouds through the cracking glass).
+  pitch 68 at yaws 20/110/200/290, meeting over the zenith (domeUp shows clouds through the cracking glass), with the same gains.
 - **Bedroom window and the horse's house** (`W.skyNight`): the moonlit sea `rule_n0` (yaw -90: out of the bedroom's
   window in the -x wall), `rule_n1` (-156), `rule_n2` (-24), `rule_s0` (90), pitch 5, fov 54, gain 0.95, twinkle 0.5 on the
   moon path. The canvas night backdrop (`L.nightBD`) is hidden. The house has no window, so its plate is never seen.
@@ -96,6 +99,8 @@ captions re-synced (`caption_sync.py`), length 61.5 s.
   cherry stems against the sky at 13.0, the library portico at 52.5; `build/ep765/halo/edge_cmp.png`): the ring base at
   0.22 / 0.14 / 90 drew pale streaks beside the stems and the trunk; the edge-aware base at the same strength is nearly
   clean; the final uses the edge-aware base at 0.08 / 0.06 / 30, clean. `?oldlt=1` brings the ring base back for checks.
+- The grade's clarity is 0.12 (ENV_DAY, so every set; was 0.3): ep761 found 0.3 adds thin edge halos. 100% crops at
+  8.0 (trunk, lamp post) and 13.0 (cherry stems, cornice) after it: clean (`build/ep765/halo/c8.png`, `c13.png`).
 - Every transparent / additive mesh carries `userData.noAO` (the glass dome, its cracks and shards, the beacon domes,
   the light shafts, dust): GTAO otherwise inks see-through shells (ep762's black crescent).
 - `?clipchk=1`: a vertex probe (ep762's pattern) of the lead and the villagers against the set's solids (the bedroom

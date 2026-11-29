@@ -16,6 +16,7 @@ import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/st
 import { jointify } from '../engine/infinitetower.js';
 import { installPonlai, heightFog } from '../engine/ponlook.js';
 import { seaSky, loadPlate } from '../engine/nightglass.js';
+import { skyRing } from '../engine/homework761.js';
 import { installColorMono } from '../engine/colormono.js';
 import { smoke } from '../engine/inventcar.js';
 import { shaft } from '../engine/atmos.js';
@@ -32,7 +33,7 @@ const LEAD = 'farm_trend_egirl';
 // ---- palettes per set ----
 const ENV_DAY = { ...DAY, ...P({ top: '#4f8fdc', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff0d6', hemiSky: '#d9ecff', hemiGround: '#8a9a62' }),
   sunDir: v3(0.45, 0.8, 0.5), sunI: 3.0, sunDisc: 0, hemiI: 1.0, amb: 0.2, envI: 0.45, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.16, contrast: 1.04,
-  clarity: 0.3, bounce: 0.4, fogNear: 300, fogFar: 1700, stars: 0, moon: 0, win: 0, lamp: 0 };
+  clarity: 0.12, bounce: 0.4,   /* 0.12: 0.3 drew thin edge halos (ep761's finding) */ fogNear: 300, fogFar: 1700, stars: 0, moon: 0, win: 0, lamp: 0 };
 const ENV_NIGHT = { ...ENV_DAY, ...P({ top: '#060a1e', horizon: '#1a2448', haze: '#0c1022', sunColor: '#9fb4ff', hemiSky: '#3a4a90', hemiGround: '#1a1420' }),
   sunDir: v3(-0.75, 0.55, 0.15), sunI: 0.55, hemiI: 0.32, amb: 0.06, envI: 0.12, exposure: 1.0, saturation: 1.1, contrast: 1.06, bounce: 0.15, fogNear: 400, fogFar: 2000 };
 const ENV_LIB = { ...ENV_DAY, ...P({ hemiSky: '#ffe9c8', hemiGround: '#7a5a3a', sunColor: '#fff2d8', haze: '#e8dcc4' }),
@@ -694,9 +695,12 @@ export async function setup() {
   // Ponlai: plates at infinity (the clear-day ring for the street, the yard and the sky through the dome; the moonlit sea
   // in the bedroom window), the height fog in every set (HF), and the ponlook finish: metered exposure, local tone, LUT (PL)
   { const SKY_OFF = 49, day = [], night = [];
-    for (let i = 0; i < 6; i++) day.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60 + SKY_OFF, pitch: 10, fov: 54, aspect: 16 / 9, gain: 1 });
+    // each fight_sky plate was auto-exposed on its own (4 and 5 ~2.6x darker): per-plate gains even them (ep761's numbers)
+    const GAIN = [1.07, 0.99, 0.99, 0.95, 2.6, 2.53];
+    for (let i = 0; i < 6; i++) day.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60 + SKY_OFF, pitch: 10, fov: 54, aspect: 16 / 9, gain: GAIN[i] });
     for (const [n, yaw] of [['rule_n0', -90], ['rule_n1', -156], ['rule_n2', -24], ['rule_s0', 90]]) night.push({ tex: await loadPlate(`/web/assets/ponlai/${n}.jpg`), yaw, pitch: 5, fov: 54, aspect: 16 / 9, gain: 1 });
-    W.skyDay = seaSky(scene, day, { gain: 1.0, twinkle: 0, sea: '#2d649e', sky: '#3c7ccf' });
+    // ep761's skyRing: the plates' top 35% fades into a sky gradient (seaSky's hard top edge showed from low cameras)
+    W.skyDay = skyRing(scene, day, { gain: 1.0, sea: '#2d649e', low: '#6a97cb', top: '#3f7fd0', fadeTop: 0.35 });
     W.skyNight = seaSky(scene, night, { gain: 0.95, twinkle: 0.5, sea: '#05080f', sky: '#0c1426' });
     // the sky straight up through the library's dome: the same day plates tipped up around the zenith
     W.skyZen = seaSky(scene, [0, 1, 3, 4].map((i, k) => ({ ...day[i], yaw: k * 90 + 20, pitch: 68 })), { gain: 1.0, twinkle: 0, sea: '#2d649e', sky: '#4a86d4' });
