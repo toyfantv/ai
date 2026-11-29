@@ -1,0 +1,785 @@
+{
+ "id": "ep766",
+ "number": 766,
+ "title": "Your Crush Looks Up in Ten Seconds",
+ "output": "CRUSH766_YourCrushLooksUpInTenSeconds.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Your crush looks up in ten seconds",
+ "tiktok_caption": "Never let your butterflies talk",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "40,000 BUTTERFLIES",
+ "description_question": "What is the most embarrassing thing you've done in the ten seconds before someone looked up?",
+ "reference": "original script UNH-007 (video-farm stories/scripts), RelatableDZack style (assets/youtube/WougJ0JXP4U, PWtIXobUd9E)",
+ "lead_in": 0.15,
+ "tail": 0.6,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your crush looks up in ten seconds.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.367,
+   "at": 0.0,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "crush"
+    ],
+    [
+     "looks"
+    ],
+    [
+     "up"
+    ],
+    [
+     "in"
+    ],
+    [
+     "ten",
+     [
+      [
+       "ten",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "seconds.",
+     [
+      [
+       "seconds.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Most people look away, or at a napkin. This is a mistake.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.242,
+   "at": 2.6,
+   "captions": [
+    [
+     "Most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "look"
+    ],
+    [
+     "away,"
+    ],
+    [
+     "or"
+    ],
+    [
+     "at"
+    ],
+    [
+     "a"
+    ],
+    [
+     "napkin."
+    ],
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Luckily, a crush makes time slow right down.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.22,
+   "at": 6.8,
+   "captions": [
+    [
+     "Luckily,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "crush"
+    ],
+    [
+     "makes"
+    ],
+    [
+     "time"
+    ],
+    [
+     "slow"
+    ],
+    [
+     "right"
+    ],
+    [
+     "down.",
+     [
+      [
+       "down.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "First, lean on something firm.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.997,
+   "at": 9.6,
+   "captions": [
+    [
+     "First,"
+    ],
+    [
+     "lean"
+    ],
+    [
+     "on"
+    ],
+    [
+     "something"
+    ],
+    [
+     "firm.",
+     [
+      [
+       "firm.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Not the umbrella.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 12.6,
+   "captions": [
+    [
+     "Not"
+    ],
+    [
+     "the"
+    ],
+    [
+     "umbrella.",
+     [
+      [
+       "umbrella.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Next, you will feel butterflies.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 13.8,
+   "captions": [
+    [
+     "Next,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "will"
+    ],
+    [
+     "feel"
+    ],
+    [
+     "butterflies.",
+     [
+      [
+       "butterflies.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Don't open your mouth. Too late. That's forty thousand.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 15.8,
+   "captions": [
+    [
+     "Don't"
+    ],
+    [
+     "open"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mouth."
+    ],
+    [
+     "Too"
+    ],
+    [
+     "late."
+    ],
+    [
+     "That's"
+    ],
+    [
+     "forty",
+     [
+      [
+       "forty",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "thousand.",
+     [
+      [
+       "thousand.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Most people would hide them. Instead, give them a job.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 19.0,
+   "captions": [
+    [
+     "Most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "would"
+    ],
+    [
+     "hide"
+    ],
+    [
+     "them."
+    ],
+    [
+     "Instead,"
+    ],
+    [
+     "give"
+    ],
+    [
+     "them"
+    ],
+    [
+     "a"
+    ],
+    [
+     "job.",
+     [
+      [
+       "job.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Butterflies will spell what you're too shy to say.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 22.6,
+   "captions": [
+    [
+     "Butterflies"
+    ],
+    [
+     "will"
+    ],
+    [
+     "spell"
+    ],
+    [
+     "what"
+    ],
+    [
+     "you're"
+    ],
+    [
+     "too"
+    ],
+    [
+     "shy"
+    ],
+    [
+     "to"
+    ],
+    [
+     "say.",
+     [
+      [
+       "say.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "They will not stop there. Butterflies overshare.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 25.8,
+   "captions": [
+    [
+     "They"
+    ],
+    [
+     "will"
+    ],
+    [
+     "not"
+    ],
+    [
+     "stop"
+    ],
+    [
+     "there."
+    ],
+    [
+     "Butterflies"
+    ],
+    [
+     "overshare.",
+     [
+      [
+       "overshare.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Six seconds.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.22,
+   "at": 28.4,
+   "captions": [
+    [
+     "Six",
+     [
+      [
+       "Six",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "seconds.",
+     [
+      [
+       "seconds.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Remember, she is out of your league.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 29.4,
+   "captions": [
+    [
+     "Remember,"
+    ],
+    [
+     "she"
+    ],
+    [
+     "is"
+    ],
+    [
+     "out"
+    ],
+    [
+     "of"
+    ],
+    [
+     "your"
+    ],
+    [
+     "league.",
+     [
+      [
+       "league.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So sign a transfer. You move up one place.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 32.2,
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "sign"
+    ],
+    [
+     "a"
+    ],
+    [
+     "transfer.",
+     [
+      [
+       "transfer.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "move"
+    ],
+    [
+     "up"
+    ],
+    [
+     "one",
+     [
+      [
+       "one",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "place."
+    ]
+   ]
+  },
+  {
+   "text": "The whole sky says marry me. Hide it.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.22,
+   "at": 35.4,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "whole"
+    ],
+    [
+     "sky"
+    ],
+    [
+     "says"
+    ],
+    [
+     "marry",
+     [
+      [
+       "marry",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "me.",
+     [
+      [
+       "me.",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "Hide"
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "Ride your feelings upward and block the words with yourself.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 0.449,
+   "at": 38.4,
+   "captions": [
+    [
+     "Ride"
+    ],
+    [
+     "your"
+    ],
+    [
+     "feelings"
+    ],
+    [
+     "upward"
+    ],
+    [
+     "and"
+    ],
+    [
+     "block"
+    ],
+    [
+     "the"
+    ],
+    [
+     "words"
+    ],
+    [
+     "with"
+    ],
+    [
+     "yourself.",
+     [
+      [
+       "yourself.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Three seconds.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 4.683,
+   "at": 42.0,
+   "captions": [
+    [
+     "Three",
+     [
+      [
+       "Three",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "seconds.",
+     [
+      [
+       "seconds.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "She's warming up to you.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.763,
+   "at": 47.4,
+   "captions": [
+    [
+     "She's"
+    ],
+    [
+     "warming",
+     [
+      [
+       "warming",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "up",
+     [
+      [
+       "up",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "you."
+    ]
+   ]
+  },
+  {
+   "text": "Zero.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.576,
+   "at": 49.4,
+   "captions": [
+    [
+     "Zero.",
+     [
+      [
+       "Zero.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "She looks up. She waves.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.417,
+   "at": 50.4,
+   "captions": [
+    [
+     "She"
+    ],
+    [
+     "looks"
+    ],
+    [
+     "up."
+    ],
+    [
+     "She"
+    ],
+    [
+     "waves.",
+     [
+      [
+       "waves.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Wave back. Not with both hands.",
+   "tag": "[calm, brisk, quietly urgent, like a coach on the touchline]",
+   "pause": 2.671,
+   "at": 52.8,
+   "captions": [
+    [
+     "Wave"
+    ],
+    [
+     "back."
+    ],
+    [
+     "Not"
+    ],
+    [
+     "with"
+    ],
+    [
+     "both",
+     [
+      [
+       "both",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "hands."
+    ]
+   ]
+  },
+  {
+   "text": "She liked the umbrella part.",
+   "tag": "[calm, brisk, matter-of-fact]",
+   "pause": 0.0,
+   "at": 57.6,
+   "captions": [
+    [
+     "She"
+    ],
+    [
+     "liked"
+    ],
+    [
+     "the"
+    ],
+    [
+     "umbrella",
+     [
+      [
+       "umbrella",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "part."
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
