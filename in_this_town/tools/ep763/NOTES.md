@@ -1,7 +1,7 @@
 # ep763: Load the Dishwasher in Five Easy Steps (UNH-004)
 
 Script: `D:\Claude\crash-sandbox\stories\scripts\UNH-004_load_the_dishwasher_in_five_easy_steps.md`;
-brief: `UNH-002-006_PRODUCTION_BRIEF.md` beside it. 9:16, 60 fps, 62.0 s (narration 61.998 s with a 2.45 s tail).
+brief: `UNH-002-006_PRODUCTION_BRIEF.md` beside it. 9:16, 60 fps, 61.93 s (narration 61.927 s with a 2.25 s tail).
 
 ## Files
 - `web/episodes/ep763.js`: the episode (sets, cast poses, shots, VFX, colour vs mono, ponlook finish).
@@ -28,9 +28,13 @@ polite horse (`colton`) sits in the top rack. Villager models stay local (never 
   the kitchen windows (the sunset sea) and on the street's horizon.
 - Finish: `heightFog(scene, { colour '#c99aa6', density 0.0011, top 6, falloff 0.04, far 2400 })` (sprites get
   `fog = false`: the patched chunk needs `transformed`), `installPonlai(ctx, { key 0.22, strength 0.4, localTone
-  { hinge 0.18, high 0.24, low 0.16, width 90 }, lut { shadows tint [-0.012, 0, 0.016] sat 1.0, mids tint
+  { hinge 0.18, high 0.1, low 0.0, width 90 }, lut { shadows tint [-0.012, 0, 0.016] sat 1.0, mids tint
   [0.006, 0.002, -0.006] sat 1.07, highs tint [0.014, 0.007, -0.01] sat 0.97, contrast 0.06 } })` on every shot, then
   the impact pass and colormono.
+- Ghosting (the pale halo seen on ep761): the local tone's 16-tap ring base at radius `width` leaves pale copies of
+  dark silhouettes (hair, the cat's sweater) on bright walls; with high 0.24 / low 0.16 they showed in 100% crops at
+  9.37 / 26.2 / 61.2. high 0.1 / low 0.0 (no shadow lift) is clean, close to local tone off. `?lt=high,low,width`
+  tries other values; `pl.set({ localTone })` must carry `hinge` or the frame goes black (NaN).
 
 ## Clipping review (2026-11-28, before the full render)
 `bash tools/ep763/clipcheck.sh <tag> <alt deg> <t...>` renders each moment as shot and from `alt` degrees round the
@@ -42,6 +46,14 @@ horse rolled out, 55.2, 58.2 / 58.9 Mum on the ramp, 59.9 Mum at the basket, 61.
 30.9 (the horse's nod), 59.3-60.6 (the fork turned round). Fixed: the right top-rack mug (giant racks) moved clear of
 the horse; Mum stood 1.2 m from the basket so the fork floated beside her hand: she now stands within reach, the fork is
 serving-size (2.2x) and the shot is side-on to her hand, the fork and the basket.
+
+## Double-entendres (2026-11-28, scriptwriter skill 11b; marked (DE) in the script)
+- L6 "Step four again. It's too big. It won't fit." (size / fit; over the stock pot alone).
+- L16 "Open the door. A happy ending." (stock phrase; over the gleaming horse rolled out).
+- L17 "Even the neighbour. Even the moon came... clean." (the pause reading; over the moon alone; spoken
+  "came. ... Clean." so the TTS holds the gap, ~1.0 s).
+All on the appliance and the chore; nothing on screen, nothing about the lead or his Mum. Only these three clips
+re-generated (same Antoni block); transcripts checked with faster-whisper small (L6 2.95 wps, L16 2.79 wps).
 
 ## Debug
 - `RENDER_QUERY="probe=1"` prints positions (lead, mum, racks, car, sofa, horse boxes) per still.
