@@ -270,7 +270,7 @@ for i in range(N):
 M *= (1 - g * (1 - db(-8)))[:, None]
 M *= db(-10.5)
 
-OUT = W + V + M
+OUT = W + V   # no music (the user, 2026-11-29: "actually, remove the background music"): world sound and voices only
 pk = np.abs(OUT).max()
 sf.write(f'{D}/mix.wav', OUT.astype(np.float32), SR, subtype='FLOAT')
 print(f'mix.wav {DUR:.2f}s, pre-norm peak {20 * np.log10(pk):.1f} dBFS')

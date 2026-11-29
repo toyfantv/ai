@@ -25,7 +25,11 @@ MAX_TEMPO = 1.15
 
 
 def say_text(l):
-    return l.get("speak", l["text"]).strip('"')
+    """The spoken text. Never an ellipsis (the user, 2026-11-29: TTS reads "..." out as "dot dot dot"): a mid-line "..." is
+    a comma (a pause), a leading / trailing one is dropped. For a longer pause, voice the halves apart and place them."""
+    t = l.get("speak", l["text"]).strip('"').replace("…", "...")
+    t = re.sub(r"^\s*\.{2,}\s*|\s*\.{2,}\s*$", "", t)
+    return re.sub(r"\s*\.{2,}\s*", ", ", t)
 
 
 def dur(p):
