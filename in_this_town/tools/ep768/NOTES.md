@@ -67,3 +67,16 @@ Script: crash-sandbox `stories/scripts/UNH-009_your_crush_doesnt_know_youre_his_
 ## Faces
 Alti Wyre presets; two made in memory as in ep764 (`bliss768` closed arcs + small smile, `glad768` open eyes + small
 smile) for the hose and the trim.
+
+## Final (2026-11-29)
+- Rendered on the Intel graphics (the gpu lock was held by ep766, then ep765): 3 workers of `render.js frames ep768 60`,
+  `RENDER_SAMPLES=4`, 3,600 frames; `finish.py` encoded and mastered it.
+- `output/Relatable_Originals/HEDGE768_YourCrushDoesntKnowYoureHisHedge_{9x16,16x9}.mp4`; crash-sandbox final
+  `recordings/finals/your_crush_doesnt_know_youre_his_hedge/your_crush_doesnt_know_youre_his_hedge_400_{9x16,16x9}.mp4`
+  (+ Google Drive `Video Farm Finals`).
+- Audit: 59.99 s, 1080x1920 (and 1920x1080) at 60 fps, clean decode, -13.9 LUFS, true peak -2.9 dBTP.
+- Moodreel `origin` on the final: 48 shots, mean 1.25 s, median 1.23 s, longest 2.83 s (the dusk lamp); 94% 3D render,
+  6% graphics (the impact frame, the flash and the invoice inserts). References: WougJ0JXP4U 0.95 s, PWtIXobUd9E 2.07 s:
+  in between (ep762 1.42, ep765 1.41).
+- Contact frames from the final (`build/ep768/chk/contact.jpg`: the hedge, the office seat, the kitchen seat, both on
+  the pavement, the dusk lamp): nothing passes through anything.
