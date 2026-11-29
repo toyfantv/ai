@@ -12,23 +12,23 @@ Y, C, R, P = 'yellow', 'cyan', 'red', 'purple'
 # (text, tag, pause after, {word: colour}) -- pauses carry the silent VFX beats (bed out to sea, the ring, the duvet)
 L = [
     ("By pressing snooze, you agree to the following terms.", "[smooth, calm, legal fine print]", 0.3, {'snooze,': Y, 'terms.': C}),
-    ("Nobody reads them.", "[calm, matter-of-fact]", 0.35, {}),
+    ("Nobody reads them.", "[calm, matter-of-fact]", 0.3, {}),
     ("Snooze one: nine more minutes, taken from your Tuesday.", "[smooth, slightly fast legal read]", 0.2, {'Snooze': Y, 'one:': Y, 'Tuesday.': C}),
-    ("A boar will collect them.", "[pleasant, matter-of-fact]", 0.45, {'boar': R}),
+    ("A boar will collect them.", "[pleasant, matter-of-fact]", 0.35, {'boar': R}),
     ("Snooze two: you agree to be watched by an eagle.", "[smooth legal read]", 0.25, {'Snooze': Y, 'two:': Y, 'eagle.': C}),
-    ("The eagle is taking notes. The notes are bad.", "[calm, deadpan]", 0.45, {'notes.': C, 'bad.': R}),
-    ("These terms may change while you sleep.", "[calm, pleasant]", 0.4, {'sleep.': P}),
+    ("The eagle is taking notes. The notes are bad.", "[calm, deadpan]", 0.35, {'notes.': C, 'bad.': R}),
+    ("These terms may change. They keep getting longer.", "[calm, pleasant]", 0.35, {'change.': P, 'longer.': C}),   # (DE) the shape of "that's what she said", over the contract roll growing
     ("Snooze three: your bed is now legally a boat,", "[smooth legal read]", 0.1, {'Snooze': Y, 'three:': Y, 'boat,': C}),
     ("and the eagle is the crew.", "[calm, matter-of-fact]", 2.2, {'crew.': C}),
     ("Snooze four: the alarm clock is now the captain,", "[smooth legal read]", 0.1, {'Snooze': Y, 'four:': Y, 'captain,': C}),
     ("and you are the anchor.", "[calm, pleasant]", 0.35, {'anchor.': R}),
-    ("The anchor may keep sleeping.", "[calm, reassuring]", 0.45, {'sleeping.': P}),
+    ("The captain will go down with the ship.", "[calm, reassuring]", 0.3, {'captain': C, 'ship.': C}),   # (DE) a euphemism taken literally, on the clock-captain
     ("Snooze five: you are taken to court.", "[smooth legal read]", 0.25, {'Snooze': Y, 'five:': Y, 'court.': R}),
     ("The jury is mostly ostriches.", "[calm, matter-of-fact]", 0.25, {'ostriches.': C}),
     ("Your lawyer is your pillow.", "[calm, deadpan]", 0.3, {'pillow.': C}),
-    ("The judge is an owl. The owl is wide awake.", "[calm, deadpan]", 0.25, {'owl.': C, 'wide': R, 'awake.': R}),
-    ("The alarm clock gives evidence.", "[calm, matter-of-fact]", 3.4, {'evidence.': Y}),
-    ("You are found guilty of sleeping, and sentenced to nine more minutes.", "[smooth, pleasant, a verdict]", 1.1, {'sleeping,': P, 'nine': Y, 'more': Y, 'minutes.': Y}),
+    ("The judge is an owl. Up all night. Just reading.", "[calm, deadpan]", 0.25, {'owl.': C, 'reading.': R}),   # (DE) a deadpan, over-specific denial
+    ("The alarm clock gives evidence. It goes off easily.", "[calm, matter-of-fact]", 3.4, {'evidence.': Y, 'easily.': R}),   # (DE) a suggestive line over an innocent picture (the clock shuffling into the witness box)
+    ("You are found guilty of sleeping, and sentenced to nine more minutes.", "[smooth, pleasant, a verdict]", 0.95, {'sleeping,': P, 'nine': Y, 'more': Y, 'minutes.': Y}),
     ("You wake up on Wednesday.", "[calm, pleasant]", 0.5, {'Wednesday.': C}),
     ("Tuesday was lovely.", "[warm, pleasant, a little wistful]", 0.0, {'Tuesday': C, 'lovely.': Y}),
 ]

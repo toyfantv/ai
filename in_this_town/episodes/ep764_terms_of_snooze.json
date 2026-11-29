@@ -82,7 +82,7 @@
   {
    "text": "Nobody reads them.",
    "tag": "[calm, matter-of-fact]",
-   "pause": 0.35,
+   "pause": 0.3,
    "captions": [
     [
      "Nobody"
@@ -151,7 +151,7 @@
   {
    "text": "A boar will collect them.",
    "tag": "[pleasant, matter-of-fact]",
-   "pause": 0.45,
+   "pause": 0.35,
    "captions": [
     [
      "A"
@@ -234,7 +234,7 @@
   {
    "text": "The eagle is taking notes. The notes are bad.",
    "tag": "[calm, deadpan]",
-   "pause": 0.45,
+   "pause": 0.35,
    "captions": [
     [
      "The"
@@ -278,9 +278,9 @@
    ]
   },
   {
-   "text": "These terms may change while you sleep.",
+   "text": "These terms may change. They keep getting longer.",
    "tag": "[calm, pleasant]",
-   "pause": 0.4,
+   "pause": 0.35,
    "captions": [
     [
      "These"
@@ -292,20 +292,29 @@
      "may"
     ],
     [
-     "change"
-    ],
-    [
-     "while"
-    ],
-    [
-     "you"
-    ],
-    [
-     "sleep.",
+     "change.",
      [
       [
-       "sleep.",
+       "change.",
        "purple"
+      ]
+     ]
+    ],
+    [
+     "They"
+    ],
+    [
+     "keep"
+    ],
+    [
+     "getting"
+    ],
+    [
+     "longer.",
+     [
+      [
+       "longer.",
+       "cyan"
       ]
      ]
     ]
@@ -475,28 +484,43 @@
    ]
   },
   {
-   "text": "The anchor may keep sleeping.",
+   "text": "The captain will go down with the ship.",
    "tag": "[calm, reassuring]",
-   "pause": 0.45,
+   "pause": 0.3,
    "captions": [
     [
      "The"
     ],
     [
-     "anchor"
-    ],
-    [
-     "may"
-    ],
-    [
-     "keep"
-    ],
-    [
-     "sleeping.",
+     "captain",
      [
       [
-       "sleeping.",
-       "purple"
+       "captain",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "will"
+    ],
+    [
+     "go"
+    ],
+    [
+     "down"
+    ],
+    [
+     "with"
+    ],
+    [
+     "the"
+    ],
+    [
+     "ship.",
+     [
+      [
+       "ship.",
+       "cyan"
       ]
      ]
     ]
@@ -605,7 +629,7 @@
    ]
   },
   {
-   "text": "The judge is an owl. The owl is wide awake.",
+   "text": "The judge is an owl. Up all night. Just reading.",
    "tag": "[calm, deadpan]",
    "pause": 0.25,
    "captions": [
@@ -631,28 +655,22 @@
      ]
     ],
     [
-     "The"
+     "Up"
     ],
     [
-     "owl"
+     "all"
     ],
     [
-     "is"
+     "night."
     ],
     [
-     "wide",
+     "Just"
+    ],
+    [
+     "reading.",
      [
       [
-       "wide",
-       "red"
-      ]
-     ]
-    ],
-    [
-     "awake.",
-     [
-      [
-       "awake.",
+       "reading.",
        "red"
       ]
      ]
@@ -660,7 +678,7 @@
    ]
   },
   {
-   "text": "The alarm clock gives evidence.",
+   "text": "The alarm clock gives evidence. It goes off easily.",
    "tag": "[calm, matter-of-fact]",
    "pause": 3.4,
    "captions": [
@@ -684,13 +702,31 @@
        "yellow"
       ]
      ]
+    ],
+    [
+     "It"
+    ],
+    [
+     "goes"
+    ],
+    [
+     "off"
+    ],
+    [
+     "easily.",
+     [
+      [
+       "easily.",
+       "red"
+      ]
+     ]
     ]
    ]
   },
   {
    "text": "You are found guilty of sleeping, and sentenced to nine more minutes.",
    "tag": "[smooth, pleasant, a verdict]",
-   "pause": 1.1,
+   "pause": 0.95,
    "captions": [
     [
      "You"

@@ -79,11 +79,11 @@ function timeline() {
   const L = (i) => ctx.TL.lines[i];
   T = {
     nobody: L(1).start, s1: wordT('snooze', 2), boar: wordT('boar'), s2: wordT('snooze', 3), eagle: wordT('eagle', 1), l5: L(5).start, notes2: wordT('notes', 2), bad: wordT('bad'),
-    these: L(6).start, sleep: wordT('sleep'), s3: wordT('snooze', 4), bed: wordT('bed'), boat: wordT('boat'), l8: L(8).start, crew: wordT('crew'), l8e: L(8).end,
+    these: L(6).start, longer: wordT('longer'), s3: wordT('snooze', 4), bed: wordT('bed'), boat: wordT('boat'), l8: L(8).start, crew: wordT('crew'), l8e: L(8).end,
     s4: wordT('snooze', 5), alarm: wordT('alarm', 1), captain: wordT('captain'), l10: L(10).start, anchor: wordT('anchor', 1), l11: L(11).start,
     s5: wordT('snooze', 6), court: wordT('court'), l13: L(13).start, ostriches: wordT('ostriches'), l14: L(14).start, pillow: wordT('pillow'),
-    l15: L(15).start, owl2: wordT('owl', 2), wide: wordT('wide'), awake: wordT('awake'), l16: L(16).start, evidence: wordT('evidence'), l16e: L(16).end,
-    l17: L(17).start, found: wordT('found'), sleeping2: wordT('sleeping', 2), nine2: wordT('nine', 2), minutes2: wordT('minutes', 2), l17e: L(17).end,
+    l15: L(15).start, owl2: wordT('up'), wide: wordT('up'), reading: wordT('reading'), l16: L(16).start, evidence: wordT('evidence'), l16e: L(16).end,
+    l17: L(17).start, found: wordT('found'), sleeping2: wordT('sleeping', 1), nine2: wordT('nine', 2), minutes2: wordT('minutes', 2), l17e: L(17).end,
     wake: L(18).start, wed: wordT('wednesday'), l19: L(19).start, lovely: wordT('lovely'), end: ctx.dur,
   };
   T.slap = [0, T.s1, T.s2, T.s3, T.s4, T.s5].map((x, i) => (i ? x + 0.16 : -1));   // the hand hits the button
@@ -140,8 +140,10 @@ function shots() {
   add('captain', () => T.s4 + 1.0, (u) => { const r = R(); return { pos: bedW(14.5 - u * 2.6, 7.5 - u * 0.6, 5.0 + u * 1.2), look: bedW(-0.4, 5.2, 4.2), fov: 60 }; }, 'sea');
   // S17: wide and tall: the rope over the captain's bell, him hanging above the waves
   add('anchor', () => T.l10, (u) => { const B = W.bedK; return { pos: bedW(B.cx + 20 - u * 1.5, 2.2, B.foot + 13), look: bedW(B.cx + 0.5, 3.6, B.foot + 1.8), fov: 58 }; }, 'sea');
-  // S18: close on his face, tilting down to the loafers and a wave
-  add('anchorClose', () => T.l11, (u) => { const h = N.raft.worldToLocal(H(W.lead)); const k = easeInOut(clamp((u - 0.25) / 0.6)); return { pos: bedW(h.x + 6.4, h.y - 0.6 - 3.0 * k, h.z + 3.6), look: bedW(h.x - 0.4, h.y - 0.9 - 4.0 * k, h.z), fov: 46 + 4 * k }; }, 'sea');
+  // S18: "The captain will go down with the ship.": the clock-captain at the foot of the bed, a low heroic angle, the sea behind
+  add('anchorClose', () => T.l11, (u) => { const c = N.clock.faceWorld(), f = new THREE.Vector3(0, 0, 1).applyQuaternion(N.clock.getWorldQuaternion(new THREE.Quaternion())), sd = new THREE.Vector3().crossVectors(v3(0, 1, 0), f).normalize(), sg = +(Q.get('capside') || -3.2);
+    const lo = +(Q.get('caplook') || -3.7), fv = +(Q.get('capfov') || 28);
+    return { pos: c.clone().addScaledVector(f, 11.5 - u * 1.2).addScaledVector(sd, sg * (5.0 - u * 0.8)).add(v3(0, -2.4, 0)), look: c.clone().add(v3(0, 0.2 + (lo ? 2.2 : 0), 0)).addScaledVector(sd, lo), fov: fv }; }, 'sea');
   // S19: snooze five: the giant clock face flips to 7:45 against the sky
   add('face745', () => T.s5, (u) => { const c = N.clock.faceWorld(), f = new THREE.Vector3(0, 0, 1).applyQuaternion(N.clock.getWorldQuaternion(new THREE.Quaternion())); return { pos: c.clone().addScaledVector(f, 9.5 - u * 1.2).add(v3(0, -1.6, 0)), look: c.clone().add(v3(0, 0.4, 0)), fov: 44 }; }, 'sea');
   // S20: the bed-boat runs up the island's beach; the court on the sand
@@ -741,6 +743,16 @@ export async function setup() {
     localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },
     // the grade: cool shadows, warm skin and highlights, a touch more colour in the mids (the house story / Blender look)
     lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.07 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
+  // no halo round silhouettes: the local tone's base is a plain ring average, so next to an edge it mixes the sky into the
+  // object (and the object into the sky): a pale band brightened round dark shapes on a bright sky (the ghosting seen on
+  // ep761). A bilateral weight (samples more than ~1 stop from the pixel count for little) keeps the base on its own side.
+  if (Q.get('halo') !== '1') {
+    const m = W.pl.hdr.material, src = m.fragmentShader;
+    m.fragmentShader = src.replace('b += log2(l); w += 1.0; }\n      b = b / w * 0.75 + log2(L) * 0.25;',
+      'float dl = log2(l) - log2(L), k = exp(-dl * dl * 1.1); b += log2(l) * k; w += k; }\n      b = (b + log2(L)) / (w + 1.0) * 0.75 + log2(L) * 0.25;');
+    if (m.fragmentShader === src) throw new Error('ep764: local tone patch did not apply');
+    m.needsUpdate = true;
+  }
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx);
   W.cm.keep(W.clipboard);

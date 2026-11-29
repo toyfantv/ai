@@ -1,7 +1,7 @@
 # ep764: UNH-005 "The Terms and Conditions of Snooze"
 
 Script: crash-sandbox `stories/scripts/UNH-005_the_terms_and_conditions_of_snooze.md` (brief:
-`UNH-002-006_PRODUCTION_BRIEF.md`). 9:16, 60 fps, 60.23 s, loops (the last frame is frame 0: the hand on the snooze
+`UNH-002-006_PRODUCTION_BRIEF.md`). 9:16, 60 fps, 61.67 s, loops (the last frame is frame 0: the hand on the snooze
 button, the contract not yet out, the clock at 7:00, TUESDAY on the calendar).
 
 ## Files
@@ -29,6 +29,20 @@ button, the contract not yet out, the clock at 7:00, TUESDAY on the calendar).
 - **ponlook finish** on every shot (`installPonlai`): height fog density 0.0006 / falloff 0.02, auto-exposure key 0.24,
   strength 0.4, exposure 0.8..1.3, local tone hinge 0.18 / high 0.24 / low 0.16 / width 90, and a LUT (cool shadows
   [-0.012, 0, 0.016], mids sat 1.07 with a warm tint, warm highlights sat 0.97, contrast 0.06).
+- **No halo (ghosting)**: ponlook's local tone base is a plain two-ring average (radius 90 px), so beside a silhouette it
+  mixes the sky into the object and the object into the sky: a pale band brightened round dark shapes on a bright sky
+  (the ghosting seen on ep761). ep764 patches its own copy of the pass's shader (not the engine file) to a bilateral base:
+  each ring sample weighted by exp(-1.1 dl^2), dl its log2 distance from the pixel, so samples across an edge barely
+  count. 100% crops before / after: build/ep764/halo_cmp.jpg (`halo=1` brings the old pass back for comparison).
+
+## Double-entendres (the user, 2026-11-28; scriptwriter skill section 11b)
+Four narration lines rewritten after the first full render was stopped at 3413/3614 frames, each a different kind, all on
+the contract, the clock and the adult judge (nothing about the lead, the bed or his body; nothing shown):
+"These terms may change. They keep getting longer." (that's-what-she-said shape, over the contract roll in the hall);
+"The captain will go down with the ship." (euphemism taken literally; the shot is now tight on the clock-captain's hat,
+the lead out of frame); "The judge is an owl. Up all night. Just reading." (deadpan denial); "The alarm clock gives
+evidence. It goes off easily." (suggestive line over an innocent picture). Only those four clips were regenerated (the
+TTS cache keeps the rest); whisper transcripts matched word for word.
 
 ## How the hard parts work
 - **Lying in bed**: the lead is posed lying (root at mattress top + legT), the duvet is an analytic hump (`lieFn`) over
