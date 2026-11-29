@@ -4,8 +4,8 @@ director's events (build/isle01/events.json, written by any render.js run) and t
 
 World sound: ProSoundEffects from Roblox's library (tools/isle01/fetch.py -> build/isle01/sfx) and synthesised pieces (the
 ticket's paper flip, the wave's rising roar, the ink burst's scratch hit and film-burn hum, the mayor's low "hm-hm" chuckle in the dark (the raccoon, 2026-11-28; it was an owl's hoo).
-Music: two Lyria 3 pro beds (crash-sandbox assets/music/isle01/day_bed.mp3, night_bed.mp3; $0.16): the too-cheerful day tune
-on the beach and plaza, out before the wave; heard muffled through the canvas while Dot talks at the flap; the night bed on
+Music: Lyria 3 cues (crash-sandbox assets/music/isle01/: day_bed, night_bed, swim_cue, tent_cue): the too-cheerful day tune
+on the beach and plaza; the swim cue warping into the wave's swell, cut on the rock; a detuned music box in the tent; heard muffled through the canvas while Dot talks at the flap; the night bed on
 the hill. Silence (just the hum) between the hit and the wake. No laugh track, no meme sounds.
 
     python tools/isle01/fetch.py; python tools/isle01/mix.py      -> build/isle01/mix.wav (48 kHz stereo float, pre-loudness)
@@ -240,6 +240,8 @@ for ln in TL['lines']:
 # ------------------------------------------------------------------------------------------- music
 day = load(f'{CS}/assets/music/isle01/day_bed.mp3')
 night = load(f'{CS}/assets/music/isle01/night_bed.mp3')
+swim = load(f'{CS}/assets/music/isle01/swim_cue.mp3')     # the island tune going wrong into the wave's swell (Lyria 3, 11-28)
+tent = load(f'{CS}/assets/music/isle01/tent_cue.mp3')     # a detuned music-box lullaby: the wake in the tent (Lyria 3, 11-28)
 
 
 def seg(m, t0, t1, fi, fo, g=0.0, src=None, filt=None):
@@ -250,7 +252,11 @@ def seg(m, t0, t1, fi, fo, g=0.0, src=None, filt=None):
     put(M, t0, a * env(len(a), fi, fo), g, fade=0)
 
 
-seg(day, 0.0, E['s11'] + 0.1, 0.02, 0.6)                                       # the day tune: beach, plaza, the swim; out under the roar
+# (the user, 2026-11-28: "add the appropriate background music for the scenes": a cue for every scene, the beds louder)
+seg(day, 0.0, E['s9'] + 0.6, 0.02, 0.9, src=11.0)                              # the day tune from its full band: beach, plaza
+SW = E['hit'] - (E['s9'] - 0.3)                                                # the swim: the tune warps into the swell, cut on the rock
+seg(swim, E['s9'] - 0.3, E['hit'] + 0.04, 0.9, 0.04, 1.0, src=24.85 - SW)
+seg(tent, E['wake'] + 0.25, E['s16'] + 0.4, 1.2, 0.9, 0.0, src=0.0)            # the tent: the music box as he wakes
 seg(day, E['s16'] - 0.2, E['s17'] + 0.1, 0.6, 0.5, -6, src=E['s16'] + 20,      # heard through the canvas while Dot talks at the flap
     filt=lambda x: lp(x, 600, 4))
 seg(night, E['s17'], T_end, 1.0, 1.6, 0)                                        # the hill
@@ -261,8 +267,8 @@ a_, r_ = 1 - np.exp(-1 / (0.06 * SR)), 1 - np.exp(-1 / (0.3 * SR))
 g = np.empty(N); y = 0.0
 for i in range(N):
     x = on[i]; y += (a_ if x > y else r_) * (x - y); g[i] = y
-M *= (1 - g * (1 - db(-7)))[:, None]
-M *= db(-14)
+M *= (1 - g * (1 - db(-8)))[:, None]
+M *= db(-10.5)
 
 OUT = W + V + M
 pk = np.abs(OUT).max()
