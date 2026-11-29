@@ -1,0 +1,716 @@
+{
+ "id": "ep768",
+ "number": 768,
+ "title": "Your Crush Doesn't Know You're His Hedge",
+ "output": "HEDGE768_YourCrushDoesntKnowYoureHisHedge.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Your crush doesn't know you're his hedge",
+ "tiktok_caption": "Who is worse: the hedge or the lamp post?",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "I RENTED A HEDGE",
+ "description_question": "Who is worse: the hedge or the lamp post?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-009_your_crush_doesnt_know_youre_his_hedge.md",
+ "reference": "original script UNH-009 (video-farm stories/scripts), RelatableDZack style (assets/youtube/WougJ0JXP4U, PWtIXobUd9E)",
+ "lead_in": 0.15,
+ "tail": 0.9,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your crush doesn't know you're his hedge.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.275,
+   "at": 0.0,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "crush"
+    ],
+    [
+     "doesn't"
+    ],
+    [
+     "know"
+    ],
+    [
+     "you're"
+    ],
+    [
+     "his"
+    ],
+    [
+     "hedge.",
+     [
+      [
+       "hedge.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Most people would just say hello. This is a mistake.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.22,
+   "at": 2.6,
+   "captions": [
+    [
+     "Most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "would"
+    ],
+    [
+     "just"
+    ],
+    [
+     "say"
+    ],
+    [
+     "hello."
+    ],
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Hello is for people with no imagination, or budget.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.22,
+   "at": 6.2,
+   "captions": [
+    [
+     "Hello"
+    ],
+    [
+     "is"
+    ],
+    [
+     "for"
+    ],
+    [
+     "people"
+    ],
+    [
+     "with"
+    ],
+    [
+     "no"
+    ],
+    [
+     "imagination,"
+    ],
+    [
+     "or"
+    ],
+    [
+     "budget.",
+     [
+      [
+       "budget.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step one: rent the hedge outside his house.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.22,
+   "at": 8.8,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "one:"
+    ],
+    [
+     "rent"
+    ],
+    [
+     "the"
+    ],
+    [
+     "hedge",
+     [
+      [
+       "hedge",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "outside"
+    ],
+    [
+     "his"
+    ],
+    [
+     "house."
+    ]
+   ]
+  },
+  {
+   "text": "Hedges are cheap. About nine apples a week.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.22,
+   "at": 11.8,
+   "captions": [
+    [
+     "Hedges"
+    ],
+    [
+     "are"
+    ],
+    [
+     "cheap."
+    ],
+    [
+     "About"
+    ],
+    [
+     "nine",
+     [
+      [
+       "nine",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "apples",
+     [
+      [
+       "apples",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "week."
+    ]
+   ]
+  },
+  {
+   "text": "He waters you every morning, at seven.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.22,
+   "at": 14.8,
+   "captions": [
+    [
+     "He"
+    ],
+    [
+     "waters"
+    ],
+    [
+     "you"
+    ],
+    [
+     "every"
+    ],
+    [
+     "morning,"
+    ],
+    [
+     "at"
+    ],
+    [
+     "seven.",
+     [
+      [
+       "seven.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "He's very good with his hands.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.22,
+   "at": 17.4,
+   "captions": [
+    [
+     "He's"
+    ],
+    [
+     "very"
+    ],
+    [
+     "good"
+    ],
+    [
+     "with"
+    ],
+    [
+     "his"
+    ],
+    [
+     "hands.",
+     [
+      [
+       "hands.",
+       "orange"
+      ]
+     ]
+    ]
+   ],
+   "speak": "He's very good... with his hands."
+  },
+  {
+   "text": "This isn't stalking. It's gardening with feelings.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.22,
+   "at": 19.6,
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "isn't"
+    ],
+    [
+     "stalking."
+    ],
+    [
+     "It's"
+    ],
+    [
+     "gardening"
+    ],
+    [
+     "with"
+    ],
+    [
+     "feelings.",
+     [
+      [
+       "feelings.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step two: hire a seagull as a private eye.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.22,
+   "at": 22.4,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "two:"
+    ],
+    [
+     "hire"
+    ],
+    [
+     "a"
+    ],
+    [
+     "seagull",
+     [
+      [
+       "seagull",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "as"
+    ],
+    [
+     "a"
+    ],
+    [
+     "private"
+    ],
+    [
+     "eye."
+    ]
+   ]
+  },
+  {
+   "text": "He photographs everything. Mostly bread.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.22,
+   "at": 25.8,
+   "captions": [
+    [
+     "He"
+    ],
+    [
+     "photographs"
+    ],
+    [
+     "everything."
+    ],
+    [
+     "Mostly"
+    ],
+    [
+     "bread.",
+     [
+      [
+       "bread.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step three: write his horoscope.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.22,
+   "at": 28.8,
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "three:"
+    ],
+    [
+     "write"
+    ],
+    [
+     "his"
+    ],
+    [
+     "horoscope.",
+     [
+      [
+       "horoscope.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Leo. Today you will notice a hedge. Say hi.",
+   "tag": "[calm, mystical, a horoscope read aloud]",
+   "pause": 1.2,
+   "at": 30.8,
+   "captions": [
+    [
+     "Leo."
+    ],
+    [
+     "Today"
+    ],
+    [
+     "you"
+    ],
+    [
+     "will"
+    ],
+    [
+     "notice"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hedge.",
+     [
+      [
+       "hedge.",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "Say"
+    ],
+    [
+     "hi."
+    ]
+   ]
+  },
+  {
+   "text": "Unfortunately, hedges have a union. Nine hundred members.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.22,
+   "at": 35.4,
+   "captions": [
+    [
+     "Unfortunately,"
+    ],
+    [
+     "hedges"
+    ],
+    [
+     "have"
+    ],
+    [
+     "a"
+    ],
+    [
+     "union.",
+     [
+      [
+       "union.",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "Nine"
+    ],
+    [
+     "hundred"
+    ],
+    [
+     "members."
+    ]
+   ]
+  },
+  {
+   "text": "They do not like being used. Or lived in.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 4.0,
+   "at": 38.4,
+   "captions": [
+    [
+     "They"
+    ],
+    [
+     "do"
+    ],
+    [
+     "not"
+    ],
+    [
+     "like"
+    ],
+    [
+     "being"
+    ],
+    [
+     "used.",
+     [
+      [
+       "used.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Or"
+    ],
+    [
+     "lived"
+    ],
+    [
+     "in."
+    ]
+   ]
+  },
+  {
+   "text": "You are evicted. No refund. Nine apples, gone.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 1.3,
+   "at": 46.0,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "are"
+    ],
+    [
+     "evicted.",
+     [
+      [
+       "evicted.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "No"
+    ],
+    [
+     "refund."
+    ],
+    [
+     "Nine"
+    ],
+    [
+     "apples,"
+    ],
+    [
+     "gone."
+    ]
+   ]
+  },
+  {
+   "text": "He's been that lamp post since March.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.22,
+   "at": 50.4,
+   "captions": [
+    [
+     "He's"
+    ],
+    [
+     "been"
+    ],
+    [
+     "that"
+    ],
+    [
+     "lamp"
+    ],
+    [
+     "post"
+    ],
+    [
+     "since"
+    ],
+    [
+     "March.",
+     [
+      [
+       "March.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The seagull works for him too. Same rates.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.22,
+   "at": 53.0,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "seagull"
+    ],
+    [
+     "works"
+    ],
+    [
+     "for"
+    ],
+    [
+     "him"
+    ],
+    [
+     "too.",
+     [
+      [
+       "too.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Same"
+    ],
+    [
+     "rates."
+    ]
+   ]
+  },
+  {
+   "text": "He sends you both the same bill.",
+   "tag": "[warm, smooth, encouraging, like a proud life coach]",
+   "pause": 0.0,
+   "at": 56.0,
+   "captions": [
+    [
+     "He"
+    ],
+    [
+     "sends"
+    ],
+    [
+     "you"
+    ],
+    [
+     "both",
+     [
+      [
+       "both",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "same"
+    ],
+    [
+     "bill."
+    ]
+   ],
+   "speak": "He sends you both... the same bill."
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
