@@ -3,7 +3,7 @@
 director's events (build/isle01/events.json, written by any render.js run) and the voices (build/isle01/voice).
 
 World sound: ProSoundEffects from Roblox's library (tools/isle01/fetch.py -> build/isle01/sfx) and synthesised pieces (the
-ticket's paper flip, the wave's rising roar, the ink burst's scratch hit and film-burn hum, the owl's "hoo hoo").
+ticket's paper flip, the wave's rising roar, the ink burst's scratch hit and film-burn hum, the mayor's low "hm-hm" chuckle in the dark (the raccoon, 2026-11-28; it was an owl's hoo).
 Music: two Lyria 3 pro beds (crash-sandbox assets/music/isle01/day_bed.mp3, night_bed.mp3; $0.16): the too-cheerful day tune
 on the beach and plaza, out before the wave; heard muffled through the canvas while Dot talks at the flap; the night bed on
 the hill. Silence (just the hum) between the hit and the wake. No laugh track, no meme sounds.
@@ -155,6 +155,19 @@ def burn_hum(d):
     return st(x)
 
 
+def chuckle(f0=105):
+    """a low, closed-mouth 'hm-hm': two short voiced pulses with a nasal formant, the second a touch lower and longer"""
+    out = []
+    for f, d, gap in ((f0, 0.16, 0.09), (f0 * 0.93, 0.24, 0.0)):
+        n = int(d * SR); tt = np.arange(n) / SR
+        ph = 2 * np.pi * np.cumsum(f * (1 - 0.06 * tt / d)) / SR
+        x = sum(np.sin(k * ph) / k ** 1.2 for k in range(1, 14))          # a buzzy glottal source
+        x = bp(x, 180, 420) * 1.6 + lp(x, 300) * 0.8 + 0.04 * bp(rng.standard_normal(n), 300, 2500)   # a nasal 'mm'
+        x *= np.minimum(1, tt / 0.02) * np.exp(-tt / (d * 0.55))
+        out += [x, np.zeros(int(gap * SR))]
+    return st(np.concatenate(out))
+
+
 def hoo(f0=360):
     """an owl's 'hoo... hoo': a breathy low whistle, the second lower"""
     out = []
@@ -216,9 +229,9 @@ t = E['s17'] + 0.3
 for j in range(8):
     put(W, t, S('step'), -22 - (j % 2) * 2, -0.15 + 0.3 * (j % 2), crack=True, fade=0.05)
     t += 0.42
-# the eyes in the trees: the hoo; grave 42's open pit
-put(W, E['s20'] + 0.5, hoo(), -15, 0.35, fade=0.1)
-put(W, E['s21'] + 1.2, hoo(330), -21, 0.5, fade=0.1, filt=lambda x: lp(x, 900))
+# the mayor in the trees: a low chuckle, half wind; grave 42's open pit
+put(W, E['s20'] + 0.6, chuckle(), -16, 0.35, fade=0.1, filt=lambda x: lp(x, 1800))
+put(W, E['s21'] + 1.3, chuckle(98), -23, 0.5, fade=0.1, filt=lambda x: lp(x, 900))
 
 # ------------------------------------------------------------------------------------------- voices (dry, forward)
 for ln in TL['lines']:

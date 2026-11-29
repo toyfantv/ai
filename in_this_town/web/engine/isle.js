@@ -223,6 +223,21 @@ export function feather(len = 1.1) {
   m.castShadow = true; return m;
 }
 
+// ---- the mayor's leaf (the clue that replaced the feather, 2026-11-28): a broad rounded leaf, a pointed tip, a midrib and veins ----
+export function leaf(len = 1.0) {
+  const t = tex(256, 320, (c, W, H) => {
+    c.clearRect(0, 0, W, H);
+    const tip = 16, base = H - 40, cx = W / 2;
+    c.beginPath(); c.moveTo(cx, tip); c.bezierCurveTo(cx + 120, 70, cx + 128, 220, cx, base); c.bezierCurveTo(cx - 128, 220, cx - 120, 70, cx, tip); c.closePath();
+    const g = c.createLinearGradient(0, tip, 0, base); g.addColorStop(0, '#7ccf5e'); g.addColorStop(1, '#3f9a3c'); c.fillStyle = g; c.fill();
+    c.lineWidth = 5; c.strokeStyle = '#2c6e2c'; c.stroke();
+    c.strokeStyle = '#2c6e2c'; c.lineWidth = 4; c.beginPath(); c.moveTo(cx, tip + 14); c.lineTo(cx, H - 6); c.stroke();
+    c.lineWidth = 3; for (let i = 0; i < 5; i++) { const y = 70 + i * 38; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(cx, y + 18); c.quadraticCurveTo(cx + s * 40, y + 4, cx + s * (78 - i * 9), y - 6); c.stroke(); } }
+  });
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(len * 0.8, len), new THREE.MeshStandardMaterial({ map: t, transparent: true, alphaTest: 0.3, side: THREE.DoubleSide, roughness: 0.6 }));
+  m.castShadow = true; return m;
+}
+
 // ---- the lead's tent (A-frame canvas) with a cot inside: the canvas glows with the day outside ----
 export function tent(o = {}) {
   const g = new THREE.Group(), L = o.len ?? 12, Wd = o.w ?? 10, Hh = o.h ?? 8.5;

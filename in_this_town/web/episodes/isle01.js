@@ -4,11 +4,12 @@
 // hours and the island never gets smaller; a wave far too big throws him onto the rocks (the ink death burst is drawn in post by
 // video-farm tools/edit/inkframes.py on this render's mask pass), he wakes in a tent in sepia to the same PA clip, a whispered
 // warning, and at night on the forbidden hill: forty-one graves wearing his hat, 41 still wet, two round eyes in the trees, a
-// feather, and grave 42 already dug.
+// leaf, and grave 42 already dug. The mayor is the raccoon (the user, 2026-11-28; model sp_rco, never named), only his eyes catch the lantern.
 // three.js r187 (index.html loads node_modules/three187 for isle* episodes). Villagers are the local models (engine/acnh.js:
 // never named on screen). Sets: engine/isle.js on engine/isles.js. Ponlai plates (seaSky) + heightFog + the ponlook finish;
 // the vfxkit impact pass on the rock hit. The grade per beat (warm / sepia / night), halation, grain, the ink burst and the
 // burn are post passes (video-farm tools/edit/flicky_grade.py + inkframes.py).
+//   ?bake=1      staged here, rendered in Blender: window.__bake(fps) saves the scene + motion (engine/blendbake.js; node render.js bake isle01 30)
 //   ?mask=1      the character-ID pass for inkframes: the lead white, everything else black, his joints logged (MASK ...)
 import * as THREE from 'three';
 import { clamp, lerp, smooth, easeInOut, easeOut, v3, U } from '../engine/core.js';
@@ -20,13 +21,15 @@ import { palmTime } from '../engine/isles.js';
 import * as K from '../engine/vfxkit/index.js';
 import { loadVillagers, makeVillager, talkEnvelope, blinkEyes, loadProp } from '../engine/acnh.js';
 import { loadAlti } from '../engine/altiface.js';
-import { buildIsland, loadFaces, makeLead, LEAD_AVATARS, strawHat, rest, walk, sitFloor, lei, ticket, paHorn, noticeboard, feather, tent, cemetery, owlEyes, lantern, bridge, ushanka,
+import { bakeEpisode } from '../engine/blendbake.js';
+import { buildIsland, loadFaces, makeLead, LEAD_AVATARS, strawHat, rest, walk, sitFloor, lei, ticket, paHorn, noticeboard, leaf, tent, cemetery, lantern, bridge, ushanka,
   palms, scatter, rockGeo, bushGeo, hash, tex } from '../engine/isle.js';
 
 let ctx;
 const W = {};
 const Q = new URLSearchParams(location.search);
 const MASK = Q.get('mask') === '1';
+const BAKE = Q.get('bake') === '1';
 
 // ---- palettes ----
 const GOLD = { ...DAY, ...P({ top: '#5a86c8', horizon: '#ffd7a0', haze: '#f2cf9e', sunColor: '#ffc27a', hemiSky: '#ffe0b8', hemiGround: '#a07a48' }),
@@ -197,6 +200,32 @@ function spray(scene, n = 900) {
   const p = new THREE.Points(g, m); p.frustumCulled = false; p.userData.noAO = true; scene.add(p); return p;
 }
 
+// ---- the bake's vertex caches: the wave and its spray, evaluated here as their shaders do on the GPU ----
+function bakeCaches() {
+  const fr = (x) => x - Math.floor(x), h2 = (x, y) => fr(Math.sin(x * 127.1 + y * 311.7) * 43758.5453);
+  const vn = (x, y) => { const ix = Math.floor(x), iy = Math.floor(y); let fx = x - ix, fy = y - iy; fx = fx * fx * (3 - 2 * fx); fy = fy * fy * (3 - 2 * fy);
+    return lerp(lerp(h2(ix, iy), h2(ix + 1, iy), fx), lerp(h2(ix, iy + 1), h2(ix + 1, iy + 1), fx), fy); };
+  const sm = (a, b, x) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+  const wg = W.wave.geometry, wp = wg.attributes.position, wu = wg.attributes.uv, n = wp.count, out = new Float32Array(n * 3), p = v3();
+  const wave = { name: 'wave', count: n, index: Uint32Array.from(wg.index.array), uv: Float32Array.from(wu.array), meta: {},
+    at: () => { const st = W.bakeState; if (!W.wave.visible || !st || st.rise <= 0.001) return null; const R0 = st.rise, uT = st.t; W.wave.updateMatrixWorld(true);
+      for (let i = 0; i < n; i++) { const x = wp.getX(i), u = wu.getX(i), v = wu.getY(i), side = 1 - Math.pow(Math.abs(u - 0.5) * 2, 10);
+        const R = 9.5 * R0 * side + 0.5, Th = Math.PI * (0.45 + 0.75 * sm(0.35, 1, R0)) * v;
+        p.set(x, R * Math.sin(Th), R * (1 - Math.cos(Th)) - 9 * (1 - v) * R0);
+        p.y += (vn(x * 0.15, v * 4 + uT * 2) - 0.5) * 1.4 * R0; p.z += (vn(x * 0.1 + 7, uT) - 0.5) * 2 * R0;
+        p.applyMatrix4(W.wave.matrixWorld); out[i * 3] = p.x; out[i * 3 + 1] = p.y; out[i * 3 + 2] = p.z; }
+      return out; } };
+  const sg = W.spray.geometry, sp = sg.attributes.position, ss = sg.attributes.seed, m = sp.count, so = new Float32Array(m * 3);
+  const spray = { name: 'spray', kind: 'points', count: m, index: null, uv: null, meta: { seed: Array.from(ss.array) },
+    at: () => { const st = W.bakeState; if (!W.spray.visible || !st || st.rise <= 0.001) return null; W.spray.updateMatrixWorld(true); let any = false;
+      for (let i = 0; i < m; i++) { const k = clamp(st.uK - ss.getX(i) * 0.25), a = (k > 0 ? 1 : 0) * (1 - k);
+        if (a <= 0.02) { so[i * 3] = 0; so[i * 3 + 1] = -5000; so[i * 3 + 2] = 0; continue; } any = true;
+        p.set(sp.getX(i), 9.5 * st.rise + k * (6 + sp.getY(i) * 10) - k * k * 14, 9.5 * st.rise + k * (8 + sp.getZ(i) * 14)).applyMatrix4(W.spray.matrixWorld);
+        so[i * 3] = p.x; so[i * 3 + 1] = p.y; so[i * 3 + 2] = p.z; }
+      return any ? so : null; } };
+  return [wave, spray];
+}
+
 // ---- shots ----
 const cam = (pos, look, fov) => ({ pos, look, fov });
 function shots() {
@@ -305,7 +334,7 @@ function renderAt(t) {
   // night: lantern on, eyes, feather, fireflies, the torches and the bridge coming apart far below
   const night = set === 'night';
   W.lant.light.intensity = night ? 90 : 0; W.moonKey.intensity = night ? 0.9 : 0;
-  W.eyes.visible = night && t > T.s20 - 0.05; W.eyes.scale.setScalar(1);
+  W.eyes.visible = night && t > T.s20 - 0.05; W.eyes.scale.setScalar(1); W.nook.body('idle', t); W.nook.face({ eyes: blinkEyes(t, 13) });
   { const u = clamp((t - (T.s20 + 0.4)) / 2.2), m41 = W.cem.markers[41]; m41.updateMatrixWorld(true); const land = m41.localToWorld(v3(0.1, 2.25, 0.1)), top = W.eyes.position.clone().add(v3(-1, -1.5, 1.5));
     const p = top.clone().lerp(land, easeOut(u)); p.x += Math.sin(u * 9) * 1.2 * (1 - u); p.z += Math.cos(u * 9) * 1.2 * (1 - u);
     W.feather2.position.copy(p); W.feather2.rotation.set(0.6 + Math.sin(u * 11) * 0.8 * (1 - u), u * 6, Math.cos(u * 8) * 0.7 * (1 - u) + (u >= 1 ? 1.2 : 0)); W.feather2.visible = night && t > T.s20 + 0.4; }
@@ -322,6 +351,8 @@ function renderAt(t) {
   let sh = shotAt(W.shots, t);
   if (Q.get('dbgcam')) { const d = Q.get('dbgcam').split(',').map(Number); sh = { name: sh.name, pos: v3(d[0], d[1], d[2]), look: v3(d[3], d[4], d[5]), fov: d[6] || 60 }; }
   if (Q.get('noroof')) W.tentG.children[0].visible = false;
+  if (BAKE) { ctx.camera.position.copy(sh.pos); ctx.camera.fov = sh.fov; ctx.camera.up.set(0, 1, 0); ctx.camera.updateProjectionMatrix(); ctx.camera.lookAt(sh.look); ctx.camera.updateMatrixWorld(true);
+    W.bakeState = { rise, uK: clamp((t - T.lift) / 0.9), t }; return { shot: sh.name, set, look: sh.look.clone() }; }
   if (MASK) { ctx.camera.position.copy(sh.pos); ctx.camera.fov = sh.fov; ctx.camera.up.set(0, 1, 0); ctx.camera.updateProjectionMatrix(); ctx.camera.lookAt(sh.look); ctx.camera.updateMatrixWorld(true); maskPass(t); ctx.cap.innerHTML = ''; return; }
   frame(ctx, t, sh, { steady: def.steady, shadowSpan: ['s6', 's10a', 's10b', 's17', 's18'].includes(sh.name) ? 140 : 70, black: set === 'black' ? 1 : 0 });
   // Flicky captions: static hand lettering, no pop
@@ -352,14 +383,15 @@ export async function setup() {
   console.warn('beach ' + B.lead.toArray().map((x) => x.toFixed(1)) + ' surf y ' + B.surf.y.toFixed(2));
   // the lead
   const faces = await loadFaces();
-  W.lead = makeLead(faces); scene.add(W.lead.root);
+  W.lead = makeLead(faces); scene.add(W.lead.root); W.lead.root.userData.bakeTag = 'lead';
   W.lei = lei(1.2); scene.add(W.lei);
   W.lant = lantern(); scene.add(W.lant);
   // the villagers (local models)
-  await loadVillagers(['rosie', 'rolf', 'phil', 'queenie']);
+  await loadVillagers(['rosie', 'rolf', 'phil', 'queenie', 'sp_rco']);
   const VU = 0.8 * 5.3;
   W.dot = makeVillager('rosie', { unit: VU }); W.rolf = makeVillager('rolf', { unit: VU }); W.phil = makeVillager('phil', { unit: VU }); W.queenie = makeVillager('queenie', { unit: VU });
   for (const v of [W.dot, W.rolf, W.phil, W.queenie]) scene.add(v.root);
+  W.dot.root.userData.bakeTag = 'villager:dot'; W.rolf.root.userData.bakeTag = 'villager:rolf'; W.phil.root.userData.bakeTag = 'villager:phil'; W.queenie.root.userData.bakeTag = 'villager:queenie';
   // palms along the beach and round the plaza, rocks at the point
   const pl = [];
   for (let i = 0; i < 26; i++) { const a = aB - 0.7 + i * 0.056, u = 0.8 + hash(i) * 0.06; const p = W.at(u, a); pl.push({ x: p.x, y: p.y, z: p.z, s: 1.0 + hash(i + 3) * 0.5, ry: hash(i + 5) * 6 }); }
@@ -371,7 +403,7 @@ export async function setup() {
   const yawOut = Math.atan2(PZ.dir.x, PZ.dir.z);
   W.resTent = await loadProp('resident_service_tent', { height: VU * 2.4 }); W.resTent.position.copy(g(PZ.c.clone().addScaledVector(PZ.dir, -17))); W.resTent.rotation.y = yawOut; scene.add(W.resTent);
   PZ.board = g(PZ.c.clone().addScaledVector(PZ.side, 14).addScaledVector(PZ.dir, 4)); W.board = noticeboard('98,000'); W.board.position.copy(PZ.board); W.board.rotation.y = yawOut - 0.35; scene.add(W.board);
-  W.feather1 = feather(1.0); W.board.add(W.feather1); W.feather1.position.set(-2.1, 3.65, 0.24); W.feather1.rotation.z = 0.6;
+  W.feather1 = leaf(0.9); W.board.add(W.feather1); W.feather1.position.set(-2.1, 3.65, 0.24); W.feather1.rotation.z = 0.6;
   PZ.board = W.board.position.clone();
   // the PA palm
   PZ.palm = g(PZ.c.clone().addScaledVector(PZ.side, -8).addScaledVector(PZ.dir, 2)); palms(scene, [{ x: PZ.palm.x, y: PZ.palm.y, z: PZ.palm.z, s: 1.25, ry: 0.3 }]);
@@ -441,8 +473,11 @@ export async function setup() {
     const trunkM = new THREE.MeshStandardMaterial({ color: '#2a2018', roughness: 0.9 }), leafM = new THREE.MeshStandardMaterial({ color: '#16301e', roughness: 0.9, flatShading: true });
     const tl = [], ll = []; for (let i = 0; i < 16; i++) { const p = H.gravesC.clone().addScaledVector(H.fwd, 18 + hash(i + 200) * 10).addScaledVector(v3(-H.fwd.z, 0, H.fwd.x), (i - 7.5) * 4.2); p.y = W.ground(p.x, p.z); tl.push({ x: p.x, y: p.y + 6, z: p.z, s: 1 }); ll.push({ x: p.x, y: p.y + 13 + hash(i) * 3, z: p.z, s: 3.6 + hash(i + 1) * 1.5, ry: hash(i + 2) * 6 }); }
     scatter(scene, new THREE.CylinderGeometry(0.5, 0.8, 12, 8), trunkM, tl); scatter(scene, bushGeo(), leafM, ll);
-    W.eyes = owlEyes(); W.eyes.position.copy(H.gravesC).addScaledVector(H.fwd, 16.5).add(v3(0.5, 0, 0)); W.eyes.position.y = W.ground(W.eyes.position.x, W.eyes.position.z) + 9.5; W.eyes.lookAt(H.stand1.clone().add(v3(0, 4, 0))); scene.add(W.eyes);
-    W.feather2 = feather(1.2); scene.add(W.feather2); }
+    // the mayor up in the trees: the raccoon on a branch, his eyes at the group's origin (the S20 camera looks at it), facing the lead
+    W.eyes = new THREE.Group(); W.nook = makeVillager('sp_rco', { unit: VU }); W.nook.root.userData.bakeTag = 'villager:mayor'; W.eyes.add(W.nook.root); W.nook.root.position.set(0, -VU * 0.78, 0);
+    { const br = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.5, 9, 8), new THREE.MeshStandardMaterial({ color: '#2a2018', roughness: 0.9 })); br.rotation.z = Math.PI / 2 + 0.12; br.position.set(0.8, -VU * 0.78 - 0.3, 0); br.castShadow = br.receiveShadow = true; W.eyes.add(br); }
+    W.eyes.position.copy(H.gravesC).addScaledVector(H.fwd, 16.5).add(v3(0.5, 0, 0)); W.eyes.position.y = W.ground(W.eyes.position.x, W.eyes.position.z) + 9.5; W.eyes.lookAt(H.stand1.clone().add(v3(0, 4, 0))); scene.add(W.eyes);
+    W.feather2 = leaf(1.1); scene.add(W.feather2); }
   // night lights: the moon key; torches far below on the plaza
   W.moonKey = new THREE.DirectionalLight('#9fb6ff', 0); W.moonKey.position.set(-200, 300, -100); scene.add(W.moonKey);
   W.torches = [0, 1, 2].map(() => { const f = new THREE.Group(); const l = new THREE.PointLight('#ff9a40', 0, 30, 1.6); f.add(l); const fl = new THREE.Mesh(new THREE.SphereGeometry(0.35, 8, 6), new THREE.MeshBasicMaterial({ color: '#ffcc70', toneMapped: false })); f.add(fl); scene.add(f); return f; });
@@ -472,5 +507,7 @@ export async function setup() {
     console.warn('POS rolf ' + f(W.rolf.root.position) + ' phil ' + f(W.phil.root.position) + ' queenie ' + f(W.queenie.root.position) + ' bridge ' + f(W.plaza.bridge) + ' plaza ' + f(W.plaza.c) + ' board ' + f(W.plaza.board) + ' rolfCam ' + f(W.plaza.rolfCam) + ' bridgeCam ' + f(W.plaza.bridgeCam)
       + ' tent ' + f(W.tentG.position) + ' tentYaw ' + W.tentYaw.toFixed(2) + ' rock ' + f(W.rock.top) + ' rockCam ' + f(W.rock.cam) + ' wave ' + f(W.wave.position) + ' swim ' + f(W.swimP)); }
   window.__isle01 = { W, THREE, ctx, T };
+  if (BAKE) window.__bake = (fps) => bakeEpisode({ scene, camera: ctx.camera, fps, dur: ctx.dur, renderAt, caches: bakeCaches(),
+    extra: () => ({ T: Object.fromEntries(Object.entries(T).filter(([, v]) => typeof v === 'number')), captions: ctx.TL.captions, lines: ctx.TL.lines }) });
   return expose(ctx, renderAt, 2, T);
 }

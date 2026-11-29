@@ -2,6 +2,7 @@
 // Deterministic frame renderer.
 //   node render.js stills <ep> <scale> t1 t2 ...        -> build/<ep>/stills/t_<t>.jpg
 //   node render.js frames <ep> <fps> <start> <end> [scale] -> build/<ep>/frames/%05d.jpg for frame indices [start,end)
+//   node render.js bake <ep> <fps>                       -> build/<ep>/bake/ (scene.glb, bake.json...: web/engine/blendbake.js)
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -25,7 +26,7 @@ function serve() {
   });
 }
 
-async function openPage(ep, scale, fps = 30) {
+async function openPage(ep, scale, fps = 30, before = null) {
   const srv = await serve();
   // RENDER_GL_ARGS (JSON array) / RENDER_CHANNEL let a GPU machine pick a hardware GL backend.
   const glArgs = process.env.RENDER_GL_ARGS ? JSON.parse(process.env.RENDER_GL_ARGS)
@@ -38,6 +39,7 @@ async function openPage(ep, scale, fps = 30) {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: scale });
   page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.error('[page]', m.text().slice(0, 400)); });
   page.on('pageerror', (e) => console.error('[pageerror]', e.message));
+  if (before) await before(page);
   // RENDER_LOOK overrides the episode's look; RENDER_SAMPLES = sub-frames per frame (pro look: motion blur, soft shadows)
   const look = process.env.RENDER_LOOK ? `&look=${process.env.RENDER_LOOK}` : '';
   await page.goto(`http://127.0.0.1:${srv.address().port}/?ep=${ep}&fps=${fps}&samples=${process.env.RENDER_SAMPLES || 1}${look}${process.env.RENDER_QUERY ? '&' + process.env.RENDER_QUERY : ''}`);
@@ -73,6 +75,15 @@ async function shoot(page, t, file) {
       console.log('still', t, Date.now() - t0, 'ms');
     }
     await browser.close(); srv.close();
+  } else if (mode === 'bake') {
+    // the episode staged here, rendered in Blender (video-farm tools/blender/three_take.py): no frames drawn, the scene + motion saved
+    const fps = parseFloat(a || '30'), dir = path.join(out, 'bake'); fs.mkdirSync(dir, { recursive: true });
+    process.env.RENDER_QUERY = 'bake=1' + (process.env.RENDER_QUERY ? '&' + process.env.RENDER_QUERY : '');
+    const { srv, browser, page } = await openPage(ep, 1, fps, (pg) => pg.exposeFunction('__bakeSave', (name, b64, append) => {
+      const f = path.join(dir, path.basename(name)); const b = Buffer.from(b64, 'base64'); if (append) fs.appendFileSync(f, b); else fs.writeFileSync(f, b); }));
+    const t0 = Date.now(); const r = await page.evaluate((fps) => window.__bake(fps), fps);
+    console.log('baked', JSON.stringify(r), ((Date.now() - t0) / 1000).toFixed(0), 's ->', dir);
+    await browser.close(); srv.close();
   } else if (mode === 'thumb') {
     const { srv, browser, page } = await openPage(ep, 1);
     await page.evaluate((txt) => window.__thumb(txt), rest.join(' ') || a);
@@ -82,14 +93,20 @@ async function shoot(page, t, file) {
     const fps = parseFloat(a); const [s, e, sc] = rest.map(Number);
     const { srv, browser, page, info } = await openPage(ep, sc || 1, fps);
     fs.writeFileSync(path.join(out, 'events.json'), JSON.stringify(info, null, 1));
-    const dir = path.join(out, 'frames'); fs.mkdirSync(dir, { recursive: true });
+    // RENDER_FRAMES_DIR: write the frames somewhere else (a test pass that must not touch build/<ep>/frames)
+    const dir = process.env.RENDER_FRAMES_DIR || path.join(out, 'frames'); fs.mkdirSync(dir, { recursive: true });
     const last = Math.min(e, Math.ceil(info.duration * fps));
+    // RENDER_PARENT_PID: the guard that started this worker (tools/render_guarded.py); when it is gone the worker stops too,
+    // so a killed guard leaves no unguarded render behind
+    const parent = Number(process.env.RENDER_PARENT_PID || 0);
+    const orphaned = () => { if (!parent) return false; try { process.kill(parent, 0); return false; } catch (err) { return err.code === 'ESRCH'; } };
     const t0 = Date.now();
     for (let i = s; i < last; i++) {
       const f = path.join(dir, `${String(i).padStart(5, '0')}.jpg`);
       if (fs.existsSync(f)) continue;
       // RENDER_PAUSE_FILE: while that file exists the worker waits here with its page loaded (a thermal guard can pause a render without paying the start-up again)
-      while (process.env.RENDER_PAUSE_FILE && fs.existsSync(process.env.RENDER_PAUSE_FILE)) await new Promise((r) => setTimeout(r, 1000));
+      while (process.env.RENDER_PAUSE_FILE && fs.existsSync(process.env.RENDER_PAUSE_FILE) && !orphaned()) await new Promise((r) => setTimeout(r, 1000));
+      if (orphaned()) { console.error(`guard ${parent} is gone: stopping at frame ${i}`); break; }
       await shoot(page, i / fps, f + '.tmp.jpg');
       fs.renameSync(f + '.tmp.jpg', f);
       if (i % 30 === 0) console.log(`frame ${i}/${last} ${((Date.now() - t0) / (i - s + 1)).toFixed(0)}ms/frame`);
