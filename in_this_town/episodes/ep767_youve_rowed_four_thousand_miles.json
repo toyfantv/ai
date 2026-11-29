@@ -1,0 +1,767 @@
+{
+ "id": "ep767",
+ "number": 767,
+ "title": "You've Rowed Four Thousand Miles",
+ "output": "ROW767_YouveRowedFourThousandMiles.mp4",
+ "tts": "openrouter",
+ "youtube_title": "You've rowed four thousand miles. She said no.",
+ "tiktok_caption": "She rejected me with a handmade card",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "MOVE ON, LITERALLY",
+ "reference": "UNH-008 (original script, RelatableDZack style)",
+ "lead_in": 0.15,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "You've rowed four thousand miles. She said no.",
+   "tag": "[warm, supportive, confident storytelling]",
+   "pause": 0.12,
+   "at": 0.0,
+   "captions": [
+    [
+     "You've"
+    ],
+    [
+     "rowed"
+    ],
+    [
+     "four",
+     [
+      [
+       "four",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "thousand",
+     [
+      [
+       "thousand",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "miles."
+    ],
+    [
+     "She"
+    ],
+    [
+     "said"
+    ],
+    [
+     "no.",
+     [
+      [
+       "no.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Three days ago, you asked your crush out.",
+   "tag": "[warm, unhurried storytelling]",
+   "pause": 0.12,
+   "at": 3.0,
+   "captions": [
+    [
+     "Three"
+    ],
+    [
+     "days"
+    ],
+    [
+     "ago,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "asked"
+    ],
+    [
+     "your"
+    ],
+    [
+     "crush",
+     [
+      [
+       "crush",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "out."
+    ]
+   ],
+   "speak": "Three days ago... you asked your crush out."
+  },
+  {
+   "text": "She said no very kindly. She even made a card.",
+   "tag": "[warm, gentle]",
+   "pause": 0.12,
+   "at": 5.8,
+   "captions": [
+    [
+     "She"
+    ],
+    [
+     "said"
+    ],
+    [
+     "no"
+    ],
+    [
+     "very"
+    ],
+    [
+     "kindly.",
+     [
+      [
+       "kindly.",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "She"
+    ],
+    [
+     "even"
+    ],
+    [
+     "made"
+    ],
+    [
+     "a"
+    ],
+    [
+     "card.",
+     [
+      [
+       "card.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "She's seeing someone...",
+   "tag": "[warm, matter-of-fact]",
+   "pause": 1.0,
+   "at": 9.4,
+   "captions": [
+    [
+     "She's"
+    ],
+    [
+     "seeing"
+    ],
+    [
+     "someone..."
+    ]
+   ],
+   "speak": "She's seeing someone."
+  },
+  {
+   "text": "about her hedges.",
+   "tag": "[matter-of-fact]",
+   "pause": 0.574,
+   "at": 11.3,
+   "captions": [
+    [
+     "about"
+    ],
+    [
+     "her"
+    ],
+    [
+     "hedges.",
+     [
+      [
+       "hedges.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "About her hedges."
+  },
+  {
+   "text": "Most people would say okay and move on. This is a mistake.",
+   "tag": "[warm, supportive, confident storytelling]",
+   "pause": 0.145,
+   "at": 13.6,
+   "captions": [
+    [
+     "Most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "would"
+    ],
+    [
+     "say"
+    ],
+    [
+     "okay"
+    ],
+    [
+     "and"
+    ],
+    [
+     "move"
+    ],
+    [
+     "on."
+    ],
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Move on literally. Start small.",
+   "tag": "[confident, instructive]",
+   "pause": 0.12,
+   "at": 17.8,
+   "captions": [
+    [
+     "Move"
+    ],
+    [
+     "on"
+    ],
+    [
+     "literally.",
+     [
+      [
+       "literally.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Start"
+    ],
+    [
+     "small."
+    ]
+   ]
+  },
+  {
+   "text": "One chair isn't enough.",
+   "tag": "[firm, matter-of-fact]",
+   "pause": 0.12,
+   "at": 19.8,
+   "captions": [
+    [
+     "One"
+    ],
+    [
+     "chair"
+    ],
+    [
+     "isn't"
+    ],
+    [
+     "enough.",
+     [
+      [
+       "enough.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Move house. Tigers will carry it.",
+   "tag": "[confident, instructive]",
+   "pause": 0.12,
+   "at": 21.4,
+   "captions": [
+    [
+     "Move"
+    ],
+    [
+     "house.",
+     [
+      [
+       "house.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Tigers"
+    ],
+    [
+     "will"
+    ],
+    [
+     "carry"
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "Move country. Bring snacks.",
+   "tag": "[confident, instructive]",
+   "pause": 0.12,
+   "at": 23.8,
+   "captions": [
+    [
+     "Move"
+    ],
+    [
+     "country.",
+     [
+      [
+       "country.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Bring"
+    ],
+    [
+     "snacks."
+    ]
+   ]
+  },
+  {
+   "text": "The plane only goes halfway. Row the rest.",
+   "tag": "[cheerful, instructive]",
+   "pause": 0.12,
+   "at": 25.6,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "plane"
+    ],
+    [
+     "only"
+    ],
+    [
+     "goes"
+    ],
+    [
+     "halfway."
+    ],
+    [
+     "Row",
+     [
+      [
+       "Row",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "rest."
+    ]
+   ]
+  },
+  {
+   "text": "This is not a rebound. It is a boat.",
+   "tag": "[slow, firm, a little defensive]",
+   "pause": 0.12,
+   "at": 28.6,
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "not"
+    ],
+    [
+     "a"
+    ],
+    [
+     "rebound."
+    ],
+    [
+     "It"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "boat.",
+     [
+      [
+       "boat.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "This is not a rebound. ... It is a boat."
+  },
+  {
+   "text": "Remember, there are plenty more fish in the sea.",
+   "tag": "[warm, wise]",
+   "pause": 0.12,
+   "at": 31.8,
+   "captions": [
+    [
+     "Remember,"
+    ],
+    [
+     "there"
+    ],
+    [
+     "are"
+    ],
+    [
+     "plenty"
+    ],
+    [
+     "more"
+    ],
+    [
+     "fish",
+     [
+      [
+       "fish",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "sea."
+    ]
+   ]
+  },
+  {
+   "text": "Ignore them. They're just fish.",
+   "tag": "[flat, deadpan]",
+   "pause": 0.124,
+   "at": 35.0,
+   "captions": [
+    [
+     "Ignore"
+    ],
+    [
+     "them."
+    ],
+    [
+     "They're"
+    ],
+    [
+     "just"
+    ],
+    [
+     "fish.",
+     [
+      [
+       "fish.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Row until you forget her. But the world is round.",
+   "tag": "[warm, then ominous]",
+   "pause": 0.12,
+   "at": 37.0,
+   "captions": [
+    [
+     "Row"
+    ],
+    [
+     "until"
+    ],
+    [
+     "you"
+    ],
+    [
+     "forget",
+     [
+      [
+       "forget",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "her."
+    ],
+    [
+     "But"
+    ],
+    [
+     "the"
+    ],
+    [
+     "world"
+    ],
+    [
+     "is"
+    ],
+    [
+     "round.",
+     [
+      [
+       "round.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Row until you forget her. ... But the world is round."
+  },
+  {
+   "text": "Do not row in a circle.",
+   "tag": "[slow, firm, serious]",
+   "pause": 3.679,
+   "at": 40.6,
+   "captions": [
+    [
+     "Do"
+    ],
+    [
+     "not"
+    ],
+    [
+     "row"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "circle.",
+     [
+      [
+       "circle.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Do not... row in a circle."
+  },
+  {
+   "text": "Three days later, you've rowed all the way back.",
+   "tag": "[slow, calm, matter-of-fact]",
+   "pause": 1.024,
+   "at": 47.2,
+   "captions": [
+    [
+     "Three"
+    ],
+    [
+     "days"
+    ],
+    [
+     "later,"
+    ],
+    [
+     "you've"
+    ],
+    [
+     "rowed"
+    ],
+    [
+     "all"
+    ],
+    [
+     "the"
+    ],
+    [
+     "way"
+    ],
+    [
+     "back.",
+     [
+      [
+       "back.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Three days later... you've rowed all the way back."
+  },
+  {
+   "text": "She is still kind about it.",
+   "tag": "[slow, warm, gentle]",
+   "pause": 0.12,
+   "at": 51.4,
+   "captions": [
+    [
+     "She"
+    ],
+    [
+     "is"
+    ],
+    [
+     "still"
+    ],
+    [
+     "kind",
+     [
+      [
+       "kind",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "about"
+    ],
+    [
+     "it."
+    ]
+   ],
+   "speak": "She is still... kind about it."
+  },
+  {
+   "text": "The hedge looks amazing, by the way.",
+   "tag": "[slow, warm, impressed]",
+   "pause": 0.12,
+   "at": 53.8,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "hedge"
+    ],
+    [
+     "looks"
+    ],
+    [
+     "amazing,",
+     [
+      [
+       "amazing,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "by"
+    ],
+    [
+     "the"
+    ],
+    [
+     "way."
+    ]
+   ],
+   "speak": "The hedge looks amazing... by the way."
+  },
+  {
+   "text": "Move on. The other way this time.",
+   "tag": "[warm, confident]",
+   "pause": 0.3,
+   "at": 56.2,
+   "captions": [
+    [
+     "Move"
+    ],
+    [
+     "on."
+    ],
+    [
+     "The"
+    ],
+    [
+     "other",
+     [
+      [
+       "other",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "way"
+    ],
+    [
+     "this"
+    ],
+    [
+     "time."
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
