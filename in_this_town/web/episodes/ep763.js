@@ -104,7 +104,7 @@ function timeline() {
     s2: L(2).start, every: wordT('every', 1), plate: wordT('plate'), mum1: wordT('mum', 1), she: wordT('she'), why: wordT('why'), endWhy: L(2).end,
     s3: L(3).start, three: wordT('three'), s4: L(4).start, cups: wordT('cups'), upside1: wordT('upside', 1), not1: wordT('not', 1), that1: wordT('that', 1),
     careful: L(5).start, every2: wordT('every', 2), bigger: wordT('bigger'), mum2: wordT('mum', 2), quieter: wordT('quieter'),
-    s4b: L(6).start, big: wordT('big'), pan: wordT('pan'), fit: wordT('fit'), that2: L(7).start, counts: wordT('counts'),
+    s4b: L(6).start, big: wordT('big'), fit: wordT('fit'), that2: L(7).start, counts: wordT('counts'),
     s11: L(8).start, load: wordT('load'), sofa: wordT('sofa'), car: wordT('car'), polite: wordT('polite'), horse1: wordT('horse', 1),
     hes: L(9).start, before: wordT('before'), s_face: L(10).start, face3: wordT('face', 2), mum3: wordT('mum', 3),
     sB: L(11).start, there3: wordAfter('there', L(11).start), fork1: wordT('fork', 1),
@@ -112,18 +112,19 @@ function timeline() {
     thr: L(13).start, across: wordT('across'), street: wordT('street'),
     choose: L(14).start, not2: wordT('not', 2), one3: L(14).end,
     press: L(15).start, stand: wordT('stand'), behind: wordT('behind'), nb2: wordT('neighbour', 2), climax: L(15).end,
-    open: L(16).start, everything: wordT('everything'), spotless: wordT('spotless'),
+    open: L(16).start, everything: wordT('happy') - 0.2, spotless: wordT('ending'),
     even: L(17).start, nb3: wordT('neighbour', 3), even2: wordT('even', 2), moon: wordT('moon'),
     s5: L(18).start, mum4: wordT('mum', 4), walks: wordT('walks'), s5end: L(18).end, end: ctx.dur,
   };
   T.rack0b = 1.3;
+  T.pan = T.big + 0.3;   // "It's too big. It won't fit." (the pan is never named since the double-entendre pass)
   T.pop1 = T.bigger + 0.06; T.pop2 = T.counts + 0.12;
   T.cupDrop = T.upside1 - 0.05; T.cup2 = T.not1 + 0.25; T.cup3 = T.not1 + 0.62;
   T.throwAt = T.across - 0.35; T.land = T.street + 0.05; T.slam = T.land + 0.28;
   T.bolt = T.not2 - 0.12; T.beep = T.press + 0.3;
   T.hold0 = T.climax + 1.05; T.hold1 = T.hold0 + 0.5; T.hit = T.hold1 + 0.5;
   T.doorOpen = T.open + 0.35;
-  T.fork0 = T.walks + 0.35; T.click = T.fork0 + 1.15; T.stare = T.fork0 + 1.7; T.ding = T.stare + 0.65;
+  T.fork0 = T.walks + 0.3; T.click = T.fork0 + 1.1; T.stare = T.fork0 + 1.6; T.ding = T.stare + 0.6;
 }
 
 // ---- where things are ----
@@ -563,7 +564,7 @@ function shots() {
   add('grow2', () => T.pop1, (u, t) => ({ pos: Kp(0.9, 1.05, 0.0), look: Kp(-1.25, 1.15, -4.0), fov: 64 }));
   add('mumQ', () => T.mum2 - 0.18, (u) => onFace(W.mum, -0.35, 2.0 - 0.15 * u, -0.15, -0.35, QM, 50));
   add('pan0', () => T.s4b, (u) => { const r = Kp(-1.0, 0, -2.2); return { pos: r.clone().add(v3(8.5, 6.0, 11.5 - u)), look: r.clone().add(v3(-0.3, 2.4, -1.0)), fov: 60 }; });
-  add('pan1', () => T.big - 0.05, (u) => { const p = W.potPos(T.pan + 0.3); return { pos: p.clone().add(v3(3.4, 1.4, 3.6)), look: p.clone().add(v3(-0.4, 0.1, -0.5)), fov: 52 }; });
+  add('pan1', () => wordT("it's") - 0.08, (u) => { const p = W.potPos(T.pan + 0.3); return { pos: p.clone().add(v3(3.4, 1.4, 3.6)), look: p.clone().add(v3(-0.4, 0.1, -0.5)), fov: 52 }; });
   add('pop2', () => T.that2, (u, t) => { const k = smooth(T.pop2, T.pop2 + 0.35, t); return { pos: Kp(1.3, 1.0, 0.9), look: Kp(-1.2, 1.0 + 0.9 * k, -3.8), fov: 62 + 4 * k }; });
   // ---- the lawn: garage-sized, door down like a ramp
   add('g_est', () => T.s11, (u) => { const c = Xp(21, 0, -6); return { pos: c.clone().add(Xp(5.5 - u * 1.2, 1.1, 13.5)), look: c.clone().add(Xp(-0.4, 2.8, 0)), fov: 64 }; });
@@ -831,9 +832,10 @@ export async function setup() {
   scene.traverse((o) => { if (o.isSprite && o.material) o.material.fog = false; });   // the height-fog chunk needs `transformed` (sprites lack it)
   W.hf = heightFog(scene, { colour: '#c99aa6', density: 0.0011, top: 6, falloff: 0.04, far: 2400 }); W.hf.hookAll();
   W.pl = installPonlai(ctx, { key: 0.22, strength: 0.4,
-    localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },
+    localTone: { hinge: 0.18, high: 0.1, low: 0.0, width: 90 },   // gentle: no shadow lift (the ring-sampled base left pale ghosts of dark silhouettes on bright walls, the ep761 note)
     // the grade: cool shadows, warm skin and highlights, a touch more colour in the mids (the house story / Blender look)
     lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.07 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
+  { const lt = Q.get('lt'); if (lt) { const [high, low, width] = lt.split(',').map(Number); W.pl.set({ localTone: { hinge: 0.18, high, low, width } }); } }   // halo check: ?lt=high,low,width
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx);
   W.cm.keep(W.forkC);

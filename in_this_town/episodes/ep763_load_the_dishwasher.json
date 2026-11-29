@@ -10,7 +10,7 @@
  "thumbnail_text": "THERE IS ALWAYS ONE FORK",
  "reference": "original script UNH-004 (video-farm stories/scripts), RelatableDZack style",
  "lead_in": 0.12,
- "tail": 2.45,
+ "tail": 2.25,
  "fps": 60,
  "voices": {
   "narrator": {
@@ -116,7 +116,7 @@
   {
    "text": "Step two: every plate must face your mum. She knows why.",
    "tag": "[calm, matter-of-fact]",
-   "pause": 1.05,
+   "pause": 0.75,
    "captions": [
     [
      "Step"
@@ -196,7 +196,7 @@
   {
    "text": "Step four: cups go upside down. Not that upside down.",
    "tag": "[cheerful, then a little firm]",
-   "pause": 0.2,
+   "pause": 0.15,
    "captions": [
     [
      "Step"
@@ -239,7 +239,7 @@
   {
    "text": "Careful. Every mistake makes the dishwasher bigger, and your mum quieter.",
    "tag": "[calm, slightly ominous]",
-   "pause": 0.2,
+   "pause": 0.15,
    "captions": [
     [
      "Careful."
@@ -295,9 +295,9 @@
    ]
   },
   {
-   "text": "Step four again. The big pan doesn't fit.",
+   "text": "Step four again. It's too big. It won't fit.",
    "tag": "[patient, matter-of-fact]",
-   "pause": 0.2,
+   "pause": 0.15,
    "captions": [
     [
      "Step"
@@ -315,16 +315,25 @@
      "again."
     ],
     [
-     "The"
+     "It's"
     ],
     [
-     "big"
+     "too"
     ],
     [
-     "pan"
+     "big.",
+     [
+      [
+       "big.",
+       "red"
+      ]
+     ]
     ],
     [
-     "doesn't"
+     "It"
+    ],
+    [
+     "won't"
     ],
     [
      "fit.",
@@ -340,7 +349,7 @@
   {
    "text": "That counts.",
    "tag": "[flat, deadpan]",
-   "pause": 0.3,
+   "pause": 0.2,
    "captions": [
     [
      "That"
@@ -411,7 +420,7 @@
   {
    "text": "He's done this before.",
    "tag": "[warm, matter-of-fact]",
-   "pause": 0.2,
+   "pause": 0.15,
    "captions": [
     [
      "He's"
@@ -430,7 +439,7 @@
   {
    "text": "The horse must also face your mum.",
    "tag": "[calm, matter-of-fact]",
-   "pause": 0.3,
+   "pause": 0.2,
    "captions": [
     [
      "The"
@@ -505,7 +514,7 @@
   {
    "text": "There is no room for the fork. There never is.",
    "tag": "[quiet, wistful]",
-   "pause": 0.2,
+   "pause": 0.15,
    "captions": [
     [
      "There"
@@ -548,7 +557,7 @@
   {
    "text": "Throw it in from across the street.",
    "tag": "[calm, unhurried, instructive]",
-   "pause": 0.2,
+   "pause": 0.15,
    "captions": [
     [
      "Throw"
@@ -583,7 +592,7 @@
   {
    "text": "Choose a cycle. Not that one.",
    "tag": "[calm, then firm]",
-   "pause": 0.2,
+   "pause": 0.15,
    "captions": [
     [
      "Choose"
@@ -608,7 +617,7 @@
   {
    "text": "Press start. Stand behind the neighbour.",
    "tag": "[calm, a little urgent]",
-   "pause": 4.15,
+   "pause": 3.75,
    "captions": [
     [
      "Press"
@@ -637,8 +646,8 @@
    ]
   },
   {
-   "text": "Open the door. Everything is spotless.",
-   "tag": "[calm, proud]",
+   "text": "Open the door. A happy ending.",
+   "tag": "[calm, proud, satisfied]",
    "pause": 0.15,
    "captions": [
     [
@@ -651,24 +660,24 @@
      "door."
     ],
     [
-     "Everything"
+     "A"
     ],
     [
-     "is"
-    ],
-    [
-     "spotless.",
+     "happy",
      [
       [
-       "spotless.",
+       "happy",
        "cyan"
       ]
      ]
+    ],
+    [
+     "ending."
     ]
    ]
   },
   {
-   "text": "Even the neighbour. Even the moon.",
+   "text": "Even the neighbour. Even the moon came... clean.",
    "tag": "[calm, proud]",
    "pause": 0.25,
    "captions": [
@@ -688,15 +697,28 @@
      "the"
     ],
     [
-     "moon.",
+     "moon",
      [
       [
-       "moon.",
+       "moon",
        "yellow"
       ]
      ]
+    ],
+    [
+     "came..."
+    ],
+    [
+     "clean.",
+     [
+      [
+       "clean.",
+       "cyan"
+      ]
+     ]
     ]
-   ]
+   ],
+   "speak": "Even the neighbour. Even the moon came. ... Clean."
   },
   {
    "text": "Step five: Mum walks in.",

@@ -6,29 +6,29 @@ Pauses carry the script's silent beats (9.9-11.0, the climax 47.6-52.0) and the 
 """
 import json, re
 
-HL = {'one': 'yellow', 'two': 'yellow', 'three': 'yellow', 'four': 'yellow', 'eleven': 'yellow', 'b': 'yellow', 'five': 'yellow',
+HL = {'happy': 'cyan', 'clean': 'cyan', 'big': 'red', 'one': 'yellow', 'two': 'yellow', 'three': 'yellow', 'four': 'yellow', 'eleven': 'yellow', 'b': 'yellow', 'five': 'yellow',
       'mum': 'cyan', 'fork': 'cyan', 'bigger': 'red', 'quieter': 'purple', 'neighbour': 'cyan', 'horse': 'purple', 'moon': 'yellow',
       'spotless': 'cyan', 'rack': 'cyan', 'street': 'cyan', 'counts': 'red', 'fit': 'red', 'that': None}
 # (text, tag, pause after, words to highlight (lower, stripped); None = every word in HL that is a step word or listed)
 L = [
     ("Step one: pull out the bottom rack.", "[calm, cheerful tutorial voice]", 0.12, ['one', 'rack']),
     ("Keep pulling until it reaches the neighbour. Say hello.", "[calm, cheerful tutorial voice]", 0.12, ['neighbour']),
-    ("Step two: every plate must face your mum. She knows why.", "[calm, matter-of-fact]", 1.05, ['two', 'mum']),
+    ("Step two: every plate must face your mum. She knows why.", "[calm, matter-of-fact]", 0.75, ['two', 'mum']),
     ("There is no step three.", "[calm, matter-of-fact]", 0.15, ['three']),
-    ("Step four: cups go upside down. Not that upside down.", "[cheerful, then a little firm]", 0.2, ['four']),
-    ("Careful. Every mistake makes the dishwasher bigger, and your mum quieter.", "[calm, slightly ominous]", 0.2, ['bigger', 'mum', 'quieter']),
-    ("Step four again. The big pan doesn't fit.", "[patient, matter-of-fact]", 0.2, ['four', 'fit']),
-    ("That counts.", "[flat, deadpan]", 0.3, ['counts']),
+    ("Step four: cups go upside down. Not that upside down.", "[cheerful, then a little firm]", 0.15, ['four']),
+    ("Careful. Every mistake makes the dishwasher bigger, and your mum quieter.", "[calm, slightly ominous]", 0.15, ['bigger', 'mum', 'quieter']),
+    ("Step four again. It's too big. It won't fit.", "[patient, matter-of-fact]", 0.15, ['four', 'big', 'fit']),   # (DE) the shape of "that's what she said"
+    ("That counts.", "[flat, deadpan]", 0.2, ['counts']),
     ("Step eleven: load the sofa, the car, and one polite horse.", "[cheerful tutorial voice]", 0.15, ['eleven', 'horse']),
-    ("He's done this before.", "[warm, matter-of-fact]", 0.2, []),
-    ("The horse must also face your mum.", "[calm, matter-of-fact]", 0.3, ['mum']),
+    ("He's done this before.", "[warm, matter-of-fact]", 0.15, []),
+    ("The horse must also face your mum.", "[calm, matter-of-fact]", 0.2, ['mum']),
     ("Step B. There is still one fork.", "[quiet, serious]", 0.45, ['b', 'fork']),
-    ("There is no room for the fork. There never is.", "[quiet, wistful]", 0.2, ['fork']),
-    ("Throw it in from across the street.", "[confident, instructive]", 0.2, ['street']),
-    ("Choose a cycle. Not that one.", "[calm, then firm]", 0.2, []),
-    ("Press start. Stand behind the neighbour.", "[calm, a little urgent]", 4.15, ['neighbour']),
-    ("Open the door. Everything is spotless.", "[calm, proud]", 0.15, ['spotless']),
-    ("Even the neighbour. Even the moon.", "[calm, proud]", 0.25, ['moon']),
+    ("There is no room for the fork. There never is.", "[quiet, wistful]", 0.15, ['fork']),
+    ("Throw it in from across the street.", "[confident, instructive]", 0.15, ['street']),
+    ("Choose a cycle. Not that one.", "[calm, then firm]", 0.15, []),
+    ("Press start. Stand behind the neighbour.", "[calm, a little urgent]", 3.75, ['neighbour']),
+    ("Open the door. A happy ending.", "[calm, proud, satisfied]", 0.15, ['happy']),   # (DE) a euphemism the narrator means literally (the cycle ended well)
+    ("Even the neighbour. Even the moon came... clean.", "[calm, proud]", 0.25, ['moon', 'clean']),   # (DE) a badly placed pause
     ("Step five: Mum walks in.", "[quiet, ominous]", 0.0, ['five', 'mum']),
 ]
 caps_all = []
@@ -45,6 +45,8 @@ for text, tag, pause, hl in L:
     if text.startswith('Throw it'):
         ln['speak'] = 'Throw it in... from across the street.'
         ln['tag'] = '[calm, unhurried, instructive]'
+    if text.startswith('Even the neighbour'):
+        ln['speak'] = 'Even the neighbour. Even the moon came. ... Clean.'
     if 'Step B' in text:
         ln['speak'] = 'Step B. ... There is still one fork.'
     lines.append(ln)
@@ -54,7 +56,7 @@ spec = {
     'tts': 'openrouter', 'youtube_title': 'How to load the dishwasher in five easy steps',
     'tiktok_caption': 'There is always one fork.', 'hashtags': '#Shorts #Relatable #Comedy #Animation',
     'thumbnail_text': 'THERE IS ALWAYS ONE FORK', 'reference': 'original script UNH-004 (video-farm stories/scripts), RelatableDZack style',
-    'lead_in': 0.12, 'tail': 2.45, 'fps': 60, 'voices': ep['voices'], 'highlights': {}, 'lines': lines,
+    'lead_in': 0.12, 'tail': 2.25, 'fps': 60, 'voices': ep['voices'], 'highlights': {}, 'lines': lines,
     'sound': {'key': 50, 'music_gain': 0.0, 'music': [], 'cues': []},
 }
 json.dump(spec, open('episodes/ep763_load_the_dishwasher.json', 'w', encoding='utf8'), indent=1, ensure_ascii=False)
