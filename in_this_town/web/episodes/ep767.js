@@ -827,6 +827,33 @@ function renderAt(t) {
   return sh.name;
 }
 
+// the crush's navy pleated skirt (ep765's plaidBottoms approach): the avatar export leaves out the layered skirt, so the upper
+// legs' texture is skin below a thin navy hem; its skin-coloured pixels are repainted as navy pleats (this episode only)
+async function skirtLegs(g) {
+  const done = new Map();
+  const pleat = (x) => { const u = ((x % 16) + 16) % 16; return u < 1 ? [18, 22, 36] : u < 8 ? [36, 42, 66] : [30, 35, 56]; };
+  const paint = async (tex) => {
+    const src = tex.image && (tex.image.currentSrc || tex.image.src) || '';
+    if (!/t_(LeftUpperLeg|RightUpperLeg)\.jpg/.test(src)) return null;
+    if (done.has(src)) return done.get(src);
+    const img = new Image(); img.src = src; await img.decode();
+    const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
+    const c2 = cv.getContext('2d'); c2.drawImage(img, 0, 0);
+    const d = c2.getImageData(0, 0, cv.width, cv.height), a = d.data;
+    for (let i = 0; i < a.length; i += 4) {
+      const r = a[i], gg = a[i + 1], b = a[i + 2];
+      if (r > 170 && r - b > 30 && r - gg > 12 && gg - b > 8) { const c = pleat((i / 4) % cv.width); a[i] = c[0]; a[i + 1] = c[1]; a[i + 2] = c[2]; }
+    }
+    c2.putImageData(d, 0, 0);
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.flipY = tex.flipY;
+    t.wrapS = tex.wrapS; t.wrapT = tex.wrapT; t.needsUpdate = true;
+    done.set(src, t); return t;
+  };
+  const meshes = []; g.root.traverse((o) => { if (o.isMesh && o.material && o.material.map) meshes.push(o); });
+  let n = 0; for (const o of meshes) { const t = await paint(o.material.map); if (t) { o.material.map = t; o.material.needsUpdate = true; n++; } }
+  console.warn('skirt on ' + n + ' meshes');
+}
+
 // ---- setup ----
 export async function setup() {
   ctx = await initStage('ep767', { look: 'pro', avatars: [LEAD, CRUSH] });
@@ -912,6 +939,8 @@ export async function setup() {
   U.skinGlow = 0.12;
   const mk = (av, skin) => { const c = makeCharacter({ avatar: av, alti: true, skin, caustic: false, scale: QS }); scene.add(c.root); c.root.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.material = o.material.clone(); } }); jointify(c); c.m = measure(c, QS); return c; };
   W.lead = mk(LEAD, '#8a5a3c'); W.girl = mk(CRUSH, '#f0d2b4');
+  await skirtLegs(W.girl);   // her layered pleated skirt is missing from the export: the upper legs read as bare skin
+  if (Q.get('gmesh')) W.girl.root.traverse((o) => { if (o.isMesh) console.warn('GM', o.name, o.material.map ? ((o.material.map.image && (o.material.map.image.currentSrc || o.material.map.image.src)) || 'map').slice(-60) : 'nomap', o.material.color ? o.material.color.getHexString() : '', o.geometry.attributes.position.count); });
   W.skinCol = new THREE.Color('#8a5a3c'); W.burnCol = new THREE.Color('#c0503a');
   W.skinMats = []; W.lead.root.traverse((o) => { if (o.isMesh && o.material.color && !o.material.map && o.material.color.getHexString() === W.skinCol.getHexString()) W.skinMats.push(o.material); });
   console.warn('lead skin mats', W.skinMats.length);
