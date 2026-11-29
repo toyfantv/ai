@@ -81,10 +81,19 @@ thunder, the whirlpool roar, a falling whistle on the drop, grass scrapes as he 
 blips for the horse, the tigers and the pilot. Music ducked -7 dB under the narrator, the bed at -15 dB.
 
 ## Final (2026-11-29)
-`youve_rowed_four_thousand_miles_401_9x16.mp4` / `_16x9.mp4` (recordings/finals, Drive `Video Farm Finals`, and
+`youve_rowed_four_thousand_miles_403_9x16.mp4` / `_16x9.mp4` (403 replaced 401, now in recordings/finals/_old: see the skirt below) (recordings/finals, Drive `Video Farm Finals`, and
 `output/Relatable_Originals/ROW767_YouveRowedFourThousandMiles_*`): 60.275 s, 60 fps, 1080x1920 / 1920x1080 (blurred
 fill), -13.9 LUFS, -3.0 dBTP, decodes clean. Rendered on the GTX 1060 under the gpu lock (owner ep767) in 118 min
 (21.9 min of it cooling, 39 pauses), after waiting for ep766's lock. Transcript (faster-whisper small): every line as
 written (whisper hears "rowed" as "rode", and "forget her" as "forget them" under the music; the clip alone reads "her").
 Moodreel on the final: 45 shots, mean 1.34 s, longest 2.48 s (g_out), shortest 0.03 s (the impact frame at the plunge);
 between the references (WougJ0JXP4U mean 0.95 s, PWtIXobUd9E 2.07 s).
+
+## The crush's skirt (403, 2026-11-29)
+After 401 (the coordinator's check, two sibling videos had a girl reading as unclothed): front / back / side stills of
+`farm_trend_oldmoney_girl` showed her cropped sweater over bare skin-coloured hips and upper legs (only a thin navy hem:
+the layered pleated skirt is missing from the export). `skirtLegs()` in ep767.js (ep765's plaidBottoms approach)
+repaints the skin pixels of her two UpperLeg textures as navy pleats; stills checked standing (front / back / side) and
+seated (her legs parallel, knees together, under the table). The lead (`farm_trend_rich_boy`) is fully clothed (jacket
+and trousers). The garden frames (193-1287, 2830-3616) were re-rendered (22 min, gpu lock), then finish.py and
+finalize.py again: 403, 60.275 s, 60 fps, -13.9 LUFS, -3.0 dBTP.
