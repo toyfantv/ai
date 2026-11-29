@@ -184,7 +184,7 @@ export function fruitSlice(kind) {
 
 // ---------------------------------------------------------------- the bus interior (avatar scale; the front toward -z)
 export const CAB = { x0: -6.6, x1: 6.6, H: 7.6, sill: 2.5, winTop: 6.0, zF: -20, zR: 15, rows: [-9.0, -4.8, -0.6, 3.6, 7.8], benchZ: 11.7, pitch: 4.2,
-  aisle: 1.8, seatW: 4.6, seatD: 1.7, backH: 2.5, seatTop: 0.7, seats: { LW: -5.2, LA: -2.95, RA: 2.95, RW: 5.2 }, driver: v3(-3.9, 0, -14.6), wheel: v3(-3.9, 2.75, -16.5) };
+  aisle: 1.8, seatW: 4.6, seatD: 1.7, backH: 2.5, seatTop: 0.7, seats: { LW: -5.2, LA: -2.95, RA: 2.95, RW: 5.2 }, driver: v3(-3.9, 0, -14.6), wheel: v3(-3.9, 2.55, -17.3), wheelTilt: -1.22, dBack: 0.5 };   // dBack: the driver's seat sits this far behind driver.z (room for a big villager)
 export function busInterior() {
   const g = new THREE.Group(); g.name = 'cabin';
   const b = new Batch();
@@ -248,11 +248,11 @@ export function busInterior() {
   // the back bench across the width
   { const y = CAB.seatTop, z = CAB.benchZ; b.box(seat, x1 - x0 - 0.4, 0.45, CAB.seatD, 0, y - 0.22, z, { r: 0.2 }); b.box(seatDark, x1 - x0 - 0.6, Math.max(0.1, y - 0.45), 0.25, 0, (y - 0.45) / 2, z - 0.3, { r: 0.04 }); b.box(seat, x1 - x0 - 0.4, CAB.backH + 0.5, 0.55, 0, y + CAB.backH / 2, z + CAB.seatD / 2 + 0.2, { r: 0.22 }); }
   // the driver's seat (a bucket on a pedestal) and the big flat wheel
-  { const d = CAB.driver, y = CAB.seatTop + 0.2; b.box(black, 2.2, 0.5, 1.8, d.x, y - 0.25, d.z, { r: 0.2 }); b.box(black, 2.2, 2.9, 0.5, d.x, y + 1.3, d.z + 1.05, { r: 0.22, rx: 0.12 }); b.cyl(steel, 0.25, 0.3, Math.max(0.1, y - 0.5), d.x, Math.max(0.1, y - 0.5) / 2, d.z, { seg: 10 }); }
+  { const d = CAB.driver.clone().add(new THREE.Vector3(0, 0, CAB.dBack)), y = CAB.seatTop + 0.2; b.box(black, 2.2, 0.5, 1.8, d.x, y - 0.25, d.z, { r: 0.2 }); b.box(black, 2.2, 2.9, 0.5, d.x, y + 1.3, d.z + 1.05, { r: 0.22, rx: 0.12 }); b.cyl(steel, 0.25, 0.3, Math.max(0.1, y - 0.5), d.x, Math.max(0.1, y - 0.5) / 2, d.z, { seg: 10 }); }
   const out = b.done(g);
   void out;
   // the wheel: a separate mesh so it can turn (axis toward the driver, tilted)
-  const wh = new THREE.Group(); wh.position.copy(CAB.wheel); wh.rotation.x = -1.05; g.add(wh);
+  const wh = new THREE.Group(); wh.position.copy(CAB.wheel); wh.rotation.x = CAB.wheelTilt; g.add(wh);
   const rim = new THREE.Mesh(new THREE.TorusGeometry(1.05, 0.11, 10, 36), paint('#1d1f24', { roughness: 0.45 })); wh.add(rim);
   for (let i = 0; i < 3; i++) { const sp = new THREE.Mesh(new THREE.BoxGeometry(0.12, 1.0, 0.08), paint('#2a2d33')); sp.rotation.z = -i * 2.094; sp.position.set(Math.sin(i * 2.094) * 0.5, Math.cos(i * 2.094) * 0.5, 0); wh.add(sp); }
   const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, 0.3, 18), paint('#2a2d33')); hub.rotation.x = Math.PI / 2; wh.add(hub);

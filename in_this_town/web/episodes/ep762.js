@@ -207,7 +207,7 @@ function cafeSeat(who) { const N = W.N; const m = { lead: ['LA', 0], alfonso: ['
 // the seated avatar (cabin or cafeteria; facing -z, yaw PI): thighs level on the seat, shins down, hands in the lap
 function sitAv(c, seat, t, o = {}) {
   const front = seat.z - CAB.seatD / 2 - 0.15, hipZ = front + c.m.thigh;
-  place(c, v3(seat.x + (o.dx || 0), 0, hipZ + (o.dz || 0)), Math.PI + (o.yaw || 0));
+  place(c, v3(seat.x + (o.dx || 0), o.dy || 0, hipZ + (o.dz || 0)), Math.PI + (o.yaw || 0));   // dy lifts the whole figure (the legs hang off the root)
   c.hips.position.y = (o.seatY ?? CAB.seatTop) / QS + 0.46;
   c.legs.forEach((l, i) => { l.rotation.x = -1.5 + (i ? 0.04 : -0.04); c.knee[i].rotation.x = 1.5; });
   const br = Math.sin(t * 1.9 + (o.ph || 0)) * 0.012;
@@ -215,8 +215,13 @@ function sitAv(c, seat, t, o = {}) {
   c.arms[0].quaternion.setFromEuler(new THREE.Euler(-0.42, 0, -0.06 * (W.sx ?? 1))); c.arms[1].quaternion.setFromEuler(new THREE.Euler(-0.42, 0, 0.06 * (W.sx ?? 1))); c.elbow[0].rotation.set(-0.75, 0, 0); c.elbow[1].rotation.set(-0.75, 0, 0);
 }
 // a villager seated (facing -z)
+// o.back: the seat back's front face, behind seat.z (a bench's by default; null for a chair): the villager's measured
+// seated depth (sitBack: tail / back behind the root, turned by the yaw) is kept 0.06 in front of it (no clipping)
 function sitV(v, seat, t, o = {}) {
-  v.root.position.set(seat.x, sitAt(v, o.seatY ?? CAB.seatTop) + (o.dy || 0), seat.z + (o.dz ?? 0.25)); v.root.rotation.set(0, Math.PI + (o.yaw || 0), 0);
+  let dz = o.dz ?? 0.25;
+  if (o.back !== null && v.sitBack != null) { const y = o.yaw || 0, eb = v.sitBack * Math.abs(Math.cos(y)) + 0.95 * Math.abs(Math.sin(y));
+    dz = Math.min(dz, (o.back ?? CAB.seatD / 2 + 0.15 - 0.275) - 0.06 - eb); }
+  v.root.position.set(seat.x, sitAt(v, o.seatY ?? CAB.seatTop) + (o.dy || 0), seat.z + dz); v.root.rotation.set(0, Math.PI + (o.yaw || 0), 0);
   v.body('sit', t + (o.ph || 0));
 }
 const bone = (v, n) => v.bones[n] || (v.bones[n] = v.model.getObjectByName(n));
@@ -226,6 +231,18 @@ function armUp(v, side, k, spread = 0.3) {   // a villager raises an arm (side '
   const s = side === 'L' ? 1 : -1, ax = W.armAxis || 'z';
   if (ax === 'z') a.rotation.z += s * k * (W.armUp ?? 1.9); else if (ax === 'x') a.rotation.x += -k * (W.armUp ?? 1.9); else a.rotation.y += s * k * (W.armUp ?? 1.9);
   a.rotation.x += -k * spread;
+}
+// the dodo's thumbs-up: his stubby wings can't make one, so a white cartoon glove (a fist, four curled fingers, the
+// thumb straight up, a cuff) rides on the raised wingtip, knuckles to the camera
+function thumbGlove() {
+  const g = new THREE.Group(), m = new THREE.MeshStandardMaterial({ color: '#fbfaf4', roughness: 0.5 }), cr = new THREE.MeshStandardMaterial({ color: '#c9c6bd', roughness: 0.6 });
+  const fist = new THREE.Mesh(new THREE.SphereGeometry(0.3, 24, 16), m); fist.scale.set(1.0, 0.95, 0.82); g.add(fist);
+  for (let i = 0; i < 4; i++) { const f = new THREE.Mesh(new THREE.CapsuleGeometry(0.082, 0.2, 6, 12), m); f.rotation.z = Math.PI / 2; f.position.set(0.03, 0.15 - i * 0.1, 0.19); g.add(f); }
+  const th = new THREE.Mesh(new THREE.CapsuleGeometry(0.095, 0.28, 6, 12), m); th.position.set(-0.12, 0.38, 0.06); th.rotation.z = 0.15; g.add(th);
+  const nail = new THREE.Mesh(new THREE.SphereGeometry(0.05, 10, 8), cr); nail.scale.set(1, 1.3, 0.5); nail.position.set(-0.15, 0.52, 0.14); g.add(nail);
+  const cuff = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.085, 10, 24), m); cuff.rotation.x = Math.PI / 2; cuff.position.set(0, -0.3, -0.02); g.add(cuff);
+  g.traverse((o) => { if (o.isMesh) o.castShadow = true; });
+  return g;
 }
 function headNod(v, k) { const h = bone(v, 'Head'); if (h) h.rotation.x += k; }
 function headTurn(v, k) { const h = bone(v, 'Head'); if (h) h.rotation.y += k; }
@@ -286,7 +303,7 @@ function poseLead(t) {
       c.root.rotation.y = 0.25 - 0.45 * fr;
       fc = 'neutral'; look = fr > 0.5 ? cw(6, 5, -22) : bk + hs > 0.5 ? cw(0, 5, 16) : cw(-2, 5.5, 8);
     } else {
-      sitAv(c, seat, t, { lean: 0.04 });
+      sitAv(c, seat, t, { lean: 0.04, dz: -0.42 });
       const sheetIn = !(t >= T.s4 && t < T.s5);
       W.leadSheet.visible = sheetIn && t < T.s5 || t >= T.s5;
       // the sheet: on her lap; held up vertically for "upright" (tilted, then straightened)
@@ -328,7 +345,7 @@ function poseLead(t) {
     }
   } else if (t < T.s13) {                                  // the driver now: the cap, hands on the big wheel
     const d = CAB.driver; capOn(c, true);
-    sitAv(c, v3(d.x, 0, d.z + 0.2), t, { seatY: CAB.seatTop + 0.2, lean: -0.02 });
+    sitAv(c, v3(d.x, 0, d.z - 0.42 + CAB.dBack), t, { seatY: CAB.seatTop + 0.2, lean: -0.02 });
     const wh = W.N.cabin.wheel; wh.updateMatrixWorld(true);
     const steer = (t > T.s11 && t < T.loop[1] + 0.2 ? 0.9 * Math.sin((t - T.s11) * 5) : 0) + (t > T.dive - 0.3 && t < T.touch ? 0.25 * Math.sin(t * 9) : 0);
     wh.rotation.z = steer;
@@ -356,9 +373,9 @@ function poseLead(t) {
     fc = t < T.riding - 0.2 ? 'smirk' : 'happy'; look = W.N.island.localToWorld(p.clone().add(v3(4, 5.6, 16)));
   } else {                                                 // the cafeteria: seated; the quiz arrives; masks; she closes her eyes
     capOn(c, true);
-    sitAv(c, cafeSeat('lead'), t, { lean: 0.04 });
+    sitAv(c, cafeSeat('lead'), t, { lean: 0.04, dy: 0.18, dz: -0.32 });   // calves clear of the slab's front edge
     W.leadSheet.visible = true; W.sheetSlide(W.leadSheet, t, 0);
-    const l = W.leadSheet.localToWorld(v3(0.62, -0.55, 0.05)), r = W.leadSheet.localToWorld(v3(-0.62, -0.55, 0.05)); reach(c, 0, l, v3(0.6, -1, 0.2), 1); reach(c, 1, r, v3(-0.6, -1, 0.2), 1);
+    const l = W.leadSheet.localToWorld(v3(0.62, -0.55, 0.3)), r = W.leadSheet.localToWorld(v3(-0.62, -0.55, 0.3));   // hands resting on the sheet, not in the tabletop reach(c, 0, l, v3(0.6, -1, 0.2), 1); reach(c, 1, r, v3(-0.6, -1, 0.2), 1);
     closed = t > T.quiz2 + 0.35; fc = closed ? 'neutral' : 'bored'; look = closed ? null : W.leadSheet.getWorldPosition(v3());
   }
   if (look) lookAtP(c, look, 0.85);
@@ -398,13 +415,23 @@ function poseVillagers(t) {
         const n = Math.floor((t - T.vote + 0.2) / 0.28); v.face({ eyes: 'open', talk: talkEnvelope(t, [[T.vote - 0.1 + n * 0.28, T.vote + 0.08 + n * 0.28]], { seed: 9 + n }) }); }
       else { sitV(v, s, t, { ph: 3.3 }); v.face({ eyes: blinkF(v, 5) }); W.holdSheet(v, 'queenie', t); W.cushionV(v, 'queenie', t); } }
     // the driver: the dodo in a pilot's cap and aviators; he turns round, thumbs up. After the teleport he does her quiz.
-    { const v = V.dodo;
+    { const v = V.dodo; W.glove.visible = false;
       if (t < T.tele) {
-        const d = CAB.driver; sitV(v, v3(d.x, 0, d.z), t, { seatY: CAB.seatTop + 0.2, ph: 0.9, dz: 0.3 });
-        const turn = smooth(T.dodo1 - 0.3, T.dodo1 + 0.35, t) * (1 - smooth(T.s6 - 0.3, T.s6, t));
-        v.root.rotation.y = Math.PI - 2.35 * turn;
+        const d = CAB.driver, turn = smooth(T.dodo1 - 0.3, T.dodo1 + 0.35, t) * (1 - smooth(T.s6 - 0.3, T.s6, t));
+        // he turns toward the aisle (not back over the seat: his beak went through the seat back in 392), sliding to the
+        // aisle edge of the seat and forward, so head, beak and cap stay clear of the back and the wheel
+        sitV(v, v3(d.x + (+(Q.get('dtx') || 0.35)) * turn, 0, d.z + CAB.dBack), t, { seatY: CAB.seatTop + 0.2, dy: 0.26 * turn, ph: 0.9, back: 0.64, yaw: -(+(Q.get('dty') || 1.75)) * turn });
         const th = smooth(T.hat2 - 0.25, T.hat2 + 0.05, t) * (1 - smooth(T.s6 - 0.2, T.s6 + 0.1, t));
         if (th > 0) v.body('sit', t + 0.9, { blend: ['cheer', 0.35 + 0.25 * th, th * 0.65, false] });   // the wing up (the stubby arms only read in a gesture clip)
+        { const gl = W.glove, k = clamp((th - 0.15) / 0.45); gl.visible = k > 0.01;
+          if (gl.visible) { const camL = v3(d.x + 5.2, 4.4, d.z + 1.4), N = W.N;
+            // the wingtip nearer the camera
+            // the wingtip on the aisle side (never behind the seat back), the same one every frame
+            const hs = ['Hand_L', 'Hand_R'].map((n) => N.cabin.worldToLocal(bone(v, n).getWorldPosition(v3())));
+            const h = hs[0].x > hs[1].x ? hs[0] : hs[1];
+            const toC = camL.clone().sub(h).setY(0).normalize();
+            gl.position.copy(h).addScaledVector(toC, +(Q.get('glf') || 0.12)).add(v3(+(Q.get('glx') || 0.3), +(Q.get('gly') || 0.5), 0));
+            gl.lookAt(N.cabin.localToWorld(gl.position.clone().add(toC))); gl.scale.setScalar((+(Q.get('gls') || 1.2)) * easeOut(k)); } }
         if (Q.get('dbgbones')) console.warn('ARM1', t.toFixed(2), th.toFixed(2), JSON.stringify(bone(v, 'Arm_1_R').quaternion.toArray().map((x) => +x.toFixed(3))), bone(v, 'Arm_1_R').uuid);
         v.face({ eyes: th > 0.5 ? 'happy' : blinkF(v, 6), talk: talkEnvelope(t, [[T.hat2 + 0.05, T.hat2 + 0.5]], { seed: 13 }) });
       } else { sitV(v, busSeat('lead'), t, { ph: 0.9 }); headNod(v, 0.35); v.face({ eyes: blinkF(v, 6, 'half') }); W.holdSheet(v, 'dodo', t, true); }
@@ -439,7 +466,7 @@ function poseVillagers(t) {
     } else {
       // the cafeteria: everyone seated in exam rows; sheets slide in
       for (const id of ['alfonso', 'tangy', 'queenie', 'rolf', 'colton', 'raymond', 'ankha', 'sprocket']) {
-        const v = V[id]; sitV(v, cafeSeat(id), t, { ph: R(id.length) * 4, dz: 0.5 });
+        const v = V[id]; sitV(v, cafeSeat(id), t, { ph: R(id.length) * 4, dz: 0.5, dy: 0.14, back: null });
         v.face({ eyes: blinkEyes(t, id.length + 3) });
         if (W.sheets[id]) { W.sheets[id].visible = true; W.sheetSlide(W.sheets[id], t, (id.length % 4) * 0.08, v); }
       }
@@ -447,7 +474,7 @@ function poseVillagers(t) {
       V.dodo.root.visible = false;
     }
     // the crowd in the cafeteria (seen in the landing and at the end)
-    if (t < T.cafe) for (const id of ['raymond', 'ankha', 'sprocket']) { const v = V[id]; sitV(v, cafeSeat(id), t, { ph: id.length, dz: 0.5 }); const sh = smooth(T.touch, T.touch + 0.1, t) * (1 - smooth(T.touch + 1.4, T.touch + 2.0, t)); v.fx({ hop: null, lean: -0.15 * sh }); v.face({ eyes: sh > 0.3 ? 'wide' : blinkEyes(t, id.length + 3) }); }
+    if (t < T.cafe) for (const id of ['raymond', 'ankha', 'sprocket']) { const v = V[id]; sitV(v, cafeSeat(id), t, { ph: id.length, dz: 0.5, dy: 0.14, back: null }); const sh = smooth(T.touch, T.touch + 0.1, t) * (1 - smooth(T.touch + 1.4, T.touch + 2.0, t)); v.fx({ hop: null, lean: -0.15 * sh }); v.face({ eyes: sh > 0.3 ? 'wide' : blinkEyes(t, id.length + 3) }); }
     // the helmsman on the main school's roof
     { const v = V.gulliver, h = W.N.helm; v.root.position.copy(h.position).add(v3(0, 0, 4.2)); v.root.rotation.set(0, Math.PI, 0); v.body('idle', t).fx({});
       const sal = smooth(T.stop - 0.25, T.stop + 0.05, t) * (1 - smooth(T.stop + 0.9, T.stop + 1.2, t)); armUp(v, 'R', sal * 0.9, -0.9);
@@ -491,7 +518,7 @@ function propsAt(t, sh) {
       tr.rotation.set(dz * a, tr.userData.ry ?? (tr.userData.ry = tr.rotation.y), -dx * a); }); }
   // the energy dome round the diving bus (a heat shield)
   { const d = W.dome, k = smooth(T.dive - 0.1, T.dive + 0.35, t) * (1 - smooth(T.fr0 - 0.2, T.fr0 + 0.05, t));
-    d.visible = k > 0.001;
+    d.visible = k > 0.001 && !Q.get('nodome');
     if (d.visible) { const u = d.material.uniforms; if (u.uTime) u.uTime.value = tw(t); if (u.uOpacity) u.uOpacity.value = k; d.position.copy(W.busP).add(v3(0, 7, 0).applyQuaternion(W.busQ)).add(v3(0, 0, -12).applyQuaternion(W.busQ));
       d.quaternion.copy(W.busQ).multiply(new THREE.Quaternion().setFromAxisAngle(v3(1, 0, 0), -Math.PI / 2)); d.scale.setScalar(24); } }
   // the landing light ring chases round the roof (faster on the approach)
@@ -527,7 +554,7 @@ function puffs(t) {
   if (tt > T.touch && tt < T.touch + 3) emit(T.touch, T.touch + 0.6, 30, (t0, k) => ({ t0, pos: iw(CAFE.c.x + (R(k) - 0.5) * 50, CAFE.floor + CAFE.h - 1.2, CAFE.c.z + (R(k + 1) - 0.5) * 34), vel: v3(0, -2, 0), rise: -3, size: 1.2 + R(k + 2), grow: 1.5, dur: 2.2, color: '#efe9de', alpha: 0.35 }));
   // clouds of the storm streaking past the windows
   if (t > T.storm[0] && t < T.storm[1]) emit(T.storm[0], T.storm[1], 14, (t0, k) => { const l = v3((R(k) > 0.5 ? 1 : -1) * (30 + R(k + 1) * 60), -10 + R(k + 2) * 40, -260); return { t0, pos: l.applyQuaternion(W.busQ).add(W.busP), vel: v3(0, 0, 300).applyQuaternion(W.busQ), size: 30 + R(k + 3) * 25, grow: 1.2, dur: 1.6, color: '#8f98a6', alpha: 0.45, rise: 0 }; });
-  W.smoke.set(t, list);
+  if (Q.get('puffs')) W.smoke.set(t, list);   // off: they never drew in 392 (the sprite shader failed) and, drawn, the landing ones float inside the cafeteria
 }
 
 // ---- shots (9:16: the action inside the frame, medium with headroom; flights wide with the bus small in a big sky) ----
@@ -601,10 +628,10 @@ function shots() {
   add('turnTo', () => T.sub1 - 0.1, (u) => { const s = S0(), a = busSeat('alfonso'); return cab(v3(s.x - 1.0, 4.9, s.z + 1.9 - u * 0.2), v3(a.x, 3.0, a.z - 0.3), 48); });
   add('exitsB', () => T.back - 0.05, (u) => cab(v3(2.4, 4.7, -18.2 + u * 0.4), v3(-1.4, 3.0, 4), 50));
   add('dodoA', () => T.s5, (u) => cab(v3(0.5, 4.9, -7.5 - u * 0.6), v3(-3.6, 3.3, -15.5), 50));
-  add('dodoT', () => T.hat2 - 0.2, (u) => { const d = CAB.driver; return cab(v3(d.x + 4.4, 4.5, d.z + 3.8), v3(d.x + 0.2, 3.5, d.z), 46 - u * 2); });
+  add('dodoT', () => T.hat2 - 0.2, (u) => { const d = CAB.driver; return cab(v3(d.x + 5.2 - u * 0.3, 4.4, d.z + 1.4), v3(d.x + 0.7, 3.2, d.z - 0.1), 58 - u * 2); });   // from the aisle: the seat back no longer between
   add('uprightC', () => T.upright - 0.1, (u) => { const s = S0(); return cab(v3(s.x + 3.4, 4.6, s.z - 5.2 + u * 0.2), v3(s.x, 3.3, s.z + 0.4), 44); });
   add('windowC', () => T.window - 0.3, (u) => { const s = S0(); return cab(v3(s.x + 2.6, 4.4, s.z + 3.4), v3(s.x - 0.8, 3.6, s.z - 0.4), 42); });
-  add('pilotD', () => T.driver - 0.15, (u) => { const s = S0(); return cab(v3(s.x + 3.6, 4.6, s.z - 5.4 + u * 0.3), v3(s.x + 0.1, 3.0, s.z + 0.4), 46); });
+  add('pilotD', () => T.driver - 0.15, (u) => { const s = S0(); return cab(v3(s.x + 3.4, 4.5, s.z - 6.2 + u * 0.3), v3(s.x + 0.1, 2.9, s.z - 0.9), 50); });   // the dodo sits forward of the back now
   add('ladderB', () => T.ladder + 1.4, (u) => { const l = W.N.ladderP; return { pos: iw(l.x + 5.5, W.N.cafeFloor + 3.0, l.z + 9.5), look: iw(l.x, W.N.cafeFloor + 8.0, l.z), fov: 54, focus: iw(l.x, W.N.cafeFloor, l.z) }; });
   add('cafeS', () => T.cafe, (u) => { const ci = (x, y, z) => W.N.cafeIn.localToWorld(v3(x, y, z)); const r0 = W.N.cafeRows[0]; return { pos: ci(1.8, 4.5, r0 - 4.8 + u * 0.3), look: ci(-2.4, 2.6, r0 + 0.4), fov: 46, focus: ci(0, 4, 0) }; });
   Sx.sort((a, b) => a.t0() - b.t0());
@@ -612,18 +639,63 @@ function shots() {
 }
 const CABIN_SHOTS = ['turnTo', 'masksIn', 'exitsB', 'dodoA', 'dodoT', 'uprightC', 'windowC', 'pilotD', 'aisle0', 'leadMask', 'gator', 'dead', 'exits', 'horse', 'hug', 'hatC', 'vote', 'dodo', 'upright', 'stormIn', 'window', 'pilot', 'rollIn', 'descent'];
 
+// clipping probe (clipchk=1): every bus character's vertices (skinned) inside the seat volumes, cabin-local. A box is
+// shrunk by its rounding; cushions allow 0.12 of sink. Prints the worst depth per character and volume.
+function clipBoxes() {
+  if (W.clipBoxes) return W.clipBoxes;
+  const B = [], box = (name, w, h, d, x, y, z, sink = 0) => B.push({ name, min: v3(x - w / 2 + 0.1, y - h / 2 + 0.06, z - d / 2 + 0.08), max: v3(x + w / 2 - 0.1, y + h / 2 - 0.06 - sink, z + d / 2 - 0.08) });
+  const y = CAB.seatTop;
+  [-1, 1].forEach((sd) => CAB.rows.forEach((z, r) => { const w = CAB.seatW, x = sd * (CAB.aisle + w / 2), k = sd < 0 ? 'L' : 'R';
+    box(`cush ${k}${r}`, w, 0.45, CAB.seatD, x, y - 0.22, z, 0.12);
+    box(`back ${k}${r}`, w, CAB.backH, 0.55, x, y + CAB.backH / 2 - 0.2, z + CAB.seatD / 2 + 0.15);
+    if (r === 0 && x > 0) box(`barrier ${k}`, w, 1.9, 0.5, x, 0.95, z - CAB.seatD / 2 - 1.5); }));
+  { const wb = CAB.x1 - CAB.x0 - 0.4, z = CAB.benchZ; box('cush bench', wb, 0.45, CAB.seatD, 0, y - 0.22, z, 0.12); box('back bench', wb, CAB.backH, 0.55, 0, y + CAB.backH / 2 - 0.2, z + CAB.seatD / 2 + 0.15); }
+  { const d = CAB.driver.clone().add(v3(0, 0, CAB.dBack)), yd = CAB.seatTop + 0.2; box('cush driver', 2.2, 0.5, 1.8, d.x, yd - 0.25, d.z, 0.12); box('back driver', 2.2, 2.9, 0.5, d.x, yd + 1.3, d.z + 1.05); box('guard', 4.0, 2.4, 0.25, -4.3, 1.2, d.z + 2.2); }
+  return (W.clipBoxes = B);
+}
+function cafeBoxes() {   // the cafeteria: bench slabs (no backs) and the tabletops, cafeIn-local
+  if (W.cafeBoxes) return W.cafeBoxes;
+  const N = W.N, B = [], inv = N.cafeIn.matrixWorld.clone().invert(); N.cafeIn.updateMatrixWorld(true);
+  N.cafeRows.forEach((rz, i) => { for (const x of [-4.4, 4.4, -20, 20]) { if (Math.abs(x) > 10 && i === 3) continue;
+    B.push({ name: `bench ${x}/${i}`, min: v3(x - 3.4, CAB.seatTop - 0.3 + 0.04, rz + 0.5 - 0.7), max: v3(x + 3.4, CAB.seatTop - 0.04 - 0.1, rz + 0.5 + 0.7) }); } });
+  N.tables.forEach((tb, i) => { const bb = new THREE.Box3().setFromObject(tb).applyMatrix4(inv); B.push({ name: 'table' + i, min: v3(bb.min.x + 0.05, bb.max.y - 0.12, bb.min.z + 0.05), max: v3(bb.max.x - 0.05, bb.max.y - 0.02, bb.max.z - 0.05) }); });
+  return (W.cafeBoxes = B);
+}
+function clipCheck(t, cafe = false) {
+  const N = W.N, B = cafe ? cafeBoxes() : clipBoxes(), p = v3(), out = [], SP = cafe ? N.cafeIn : N.cabin;
+  const wh = N.cabin.wheel, inv = new THREE.Matrix4();
+  const inCab = (o) => { for (let q = o; q; q = q.parent) { if (!q.visible) return false; if (q === SP) return true; } return false; };
+  const who = Object.entries(W.V).filter(([, v]) => inCab(v.root)).map(([id, v]) => [id, v.model]);
+  if (inCab(W.lead.root)) who.push(['lead', W.lead.root]);
+  SP.updateMatrixWorld(true); const toCab = SP.matrixWorld.clone().invert(); wh.updateMatrixWorld(true);
+  const toWh = wh.matrixWorld.clone().invert().multiply(SP.matrixWorld);
+  for (const [id, root] of who) {
+    const worst = {};
+    root.traverse((o) => { if (!o.isMesh || !o.visible || o.userData.noAO) return; const n = o.geometry.attributes.position.count, st = Math.max(1, Math.floor(n / 4000));
+      for (let i = 0; i < n; i += st) { o.getVertexPosition(i, p); p.applyMatrix4(o.matrixWorld).applyMatrix4(toCab);
+        for (const b of B) { if (p.x > b.min.x && p.x < b.max.x && p.y > b.min.y && p.y < b.max.y && p.z > b.min.z && p.z < b.max.z) {
+          const dp = Math.min(p.x - b.min.x, b.max.x - p.x, p.y - b.min.y, b.max.y - p.y, p.z - b.min.z, b.max.z - p.z); if (!worst[b.name] || dp > worst[b.name][0]) worst[b.name] = [dp, (o.geometry.boundingBox || o.geometry.computeBoundingBox() || o.geometry.boundingBox).getSize(v3()).toArray().map((x) => x.toFixed(2)).join('x') + ':' + ([].concat(o.material)[0].color ? [].concat(o.material)[0].color.getHexString() : '') + ':' + (o.name || [o.parent, o.parent && o.parent.parent, o.parent && o.parent.parent && o.parent.parent.parent].map((q) => (q && (q.name || q.type)) || '').join('<')) + '@' + p.toArray().map((x) => x.toFixed(2)).join(',')]; } }
+        if (cafe) continue; const q = p.clone().applyMatrix4(toWh), rr = Math.hypot(q.x, q.y);   // the wheel: a torus (1.05, tube 0.11), hub and column
+        const dt = Math.hypot(rr - 1.05, q.z); if (dt < 0.11) { const dp = 0.11 - dt; if (!worst.wheel || dp > worst.wheel[0]) worst.wheel = [dp, o.name + '@' + p.toArray().map((x) => x.toFixed(2)).join(',')]; }
+        if (rr < 0.32 && Math.abs(q.z) < 0.15) { if (!worst.hub) worst.hub = [0.1, o.name]; } } });
+    Object.entries(worst).forEach(([b, [dp, mn]]) => out.push(`${id}/${b}:${dp.toFixed(2)}(${mn})`));
+  }
+  if (who.length) console.warn(cafe ? 'CLIP cafe' : 'CLIP', t.toFixed(2), out.length ? out.join(' ') : 'none');
+}
 function renderAt(t) {
   const N = W.N;
   const storm = smooth(T.storm[0], T.storm[0] + 0.3, t) * (1 - smooth(T.storm[1] - 0.4, T.storm[1], t));
   setWorld(t); W.scene.updateMatrixWorld(true);
+  if (Q.get('hide')) Q.get('hide').split(',').forEach((k) => { const o = W[k] ?? W.N[k]; [].concat(o || []).forEach((x) => { (x.mesh || x).visible = false; }); });   // debug
   // which shot (the shots read the bus's place); the cast poses next (the shots don't frame them by their poses)
   W.alfonsoHead = null;
   poseVillagers(t); poseLead(t);
   W.scene.updateMatrixWorld(true);
   { const h = bone(W.V.alfonso, 'Head'); if (h) W.alfonsoHead = h.getWorldPosition(v3()); }
+  if (Q.get('clipchk')) { clipCheck(t); clipCheck(t, true); }
   masksAt(t);
   let sh = shotAt(W.shots, t);
-  { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(',').map(Number); const w = Q.get('dbgw') === '1'; sh = w ? { ...sh, pos: v3(o[0], o[1], o[2]), look: v3(o[3], o[4], o[5]), fov: o[6] || 50, up: null, focus: v3(o[3], o[4], o[5]) } : { ...sh, pos: cw(o[0], o[1], o[2]), look: cw(o[3], o[4], o[5]), fov: o[6] || 50, up: cup(), focus: cw(0, 4, 0) }; } }
+  { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(',').map(Number); const w = Q.get('dbgw') === '1'; if (Q.get('dbgw') === 'cafe') { const ci = (x, y, z) => W.N.cafeIn.localToWorld(v3(x, y, z)); sh = { ...sh, pos: ci(o[0], o[1], o[2]), look: ci(o[3], o[4], o[5]), fov: o[6] || 50, up: null, focus: ci(o[3], o[4], o[5]) }; } else sh = w ? { ...sh, pos: v3(o[0], o[1], o[2]), look: v3(o[3], o[4], o[5]), fov: o[6] || 50, up: null, focus: v3(o[3], o[4], o[5]) } : { ...sh, pos: cw(o[0], o[1], o[2]), look: cw(o[3], o[4], o[5]), fov: o[6] || 50, up: cup(), focus: cw(0, 4, 0) }; } }
   const inCab = CABIN_SHOTS.includes(sh.name);
   // light: outside, the bright day (stormy in the turbulence); inside, less sky light so the sun through the windows models the faces
   let env = mixP(ENV0, ENV_STORM, storm);
@@ -647,7 +719,7 @@ function renderAt(t) {
   if (sh.name === 'climb') { K.setImpactTargetWorldPos(im, ctx.camera.position.clone().addScaledVector(SUNDIR, 1200), ctx.camera); u.uImpactMode.value = 2; u.uImpactFrame.value = two(T.ecl) ? 1 : 0; const sw = K.remap(t, T.ecl, T.ecl + 0.7); u.uShockwaveProgress.value = sw; u.uShockwaveStrength.value = sw > 0 && sw < 1 ? 0.035 * (1 - sw) : 0; }
   if (sh.name === 'shock') { K.setImpactTargetWorldPos(im, W.ringC, ctx.camera); const sw = K.remap(t, T.shock - 0.1, T.shock + 0.9); u.uShockwaveProgress.value = sw; u.uShockwaveStrength.value = sw > 0 && sw < 1 ? 0.05 * (1 - sw) : 0; }
   if (sh.name === 'pilot') { const k = 1 - smooth(T.tele, T.tele + 0.35, t); u.uColorWash.value = k; u.uFlash.value = 0.5 * (1 - smooth(T.tele, T.tele + 0.12, t)); }
-  if (sh.name === 'dive') u.uHeatHaze.value = 0.5 * smooth(T.dive, T.dive + 0.5, t);
+  if (sh.name === 'dive' && !Q.get('nohaze')) u.uHeatHaze.value = 0.5 * smooth(T.dive, T.dive + 0.5, t);
   if (sh.name === 'land') { K.setImpactTargetWorldPos(im, iw(CAFE.c.x, W.N.roofY + 2, CAFE.c.z), ctx.camera); u.uImpactMode.value = 3; u.uImpactFrame.value = two(T.touch) ? 1 : 0;
     const sw = K.remap(t, T.touch, T.touch + 0.8); u.uShockwaveProgress.value = sw; u.uShockwaveStrength.value = sw > 0 && sw < 1 ? 0.06 * (1 - sw) : 0; }
   const sk = (a, d, s) => (t > a && t < a + d ? s * (1 - (t - a) / d) : 0);
@@ -706,6 +778,11 @@ export async function setup() {
   const pick = (pts, key) => pts.reduce((a, b) => (key(b) > key(a) ? b : a));
   const avg = (pts) => pts.reduce((a, b) => a.add(b), v3()).multiplyScalar(1 / Math.max(1, pts.length));
   const att = (v, bn, obj, world) => { const b = bone(v, bn); v.root.updateMatrixWorld(true); b.add(obj); obj.position.copy(b.worldToLocal(world.clone())); const ws = b.getWorldScale(v3()); obj.scale.multiply(v3(1 / ws.x, 1 / ws.y, 1 / ws.z)); const bq = b.getWorldQuaternion(new THREE.Quaternion()).invert(); obj.quaternion.premultiply(bq); return obj; };
+  // each villager's seated depth (sit pose at the origin facing +z): how far the back / tail reaches behind the root
+  for (const [id, v] of Object.entries(W.V)) { const pts = scan(v, () => true, 3); let z0 = 1e9, z1 = -1e9, x0 = 1e9, x1 = -1e9, y1 = -1e9;
+    for (const q of pts) { z0 = Math.min(z0, q.z); z1 = Math.max(z1, q.z); x0 = Math.min(x0, q.x); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y); }
+    v.sitBack = -z0; v.sitFront = z1; v.sitBand = [0, 1, 2, 3, 4].map((b) => { const q = pts.filter((p) => p.y >= b && p.y < b + 1); return q.length ? [-Math.min(...q.map((p) => p.z)), Math.max(...q.map((p) => p.z))] : [0, 0]; });
+    if (Q.get('dbgsit')) console.warn('sitband', id, v.sitBand.map((b, i) => `y${i}:${b[0].toFixed(2)}/${b[1].toFixed(2)}`).join(' ')); if (Q.get('dbgsit')) console.warn('sitext', id, 'back', (-z0).toFixed(2), 'front', z1.toFixed(2), 'x', x0.toFixed(2), x1.toFixed(2), 'top', y1.toFixed(2)); }
   // the dodo: his own cap off, a pilot's cap on the crown, aviators over the eyes
   { const v = W.V.dodo; const all = scan(v, () => true); const eyes = scan(v, (p, mn) => /eye/i.test(mn), 1);
     const crown = pick(scan(v, (p, mn) => !/cap/i.test(mn)), (p) => p.y), ec = avg(eyes), front = pick(eyes, (p) => p.z);
@@ -809,8 +886,22 @@ export async function setup() {
   const tex = K.createVfxTextureAtlas(false);
   W.vortex = new THREE.Mesh(K.createPolarRingGeometry(0.4, 4.2, 96, 12, 0.15), K.createGroundVortexMaterial(tex.noise, { flowTex: tex.flowmap })); scene.add(W.vortex);
   W.dome = new THREE.Mesh(K.createEnergyDomeGeometry(1), K.createEnergyDomeMaterial(tex.noise)); scene.add(W.dome); W.dome.frustumCulled = false;
+  { const dm = W.dome.material, q = Q.get('domedbg') || '';   // debug: domedbg=f (front faces) / b (back) / a (additive) / s (opaque red)
+    if (q.includes('f')) dm.side = THREE.FrontSide; if (q.includes('b')) dm.side = THREE.BackSide;
+    if (q.includes('a')) dm.blending = THREE.AdditiveBlending; if (q.includes('s')) { dm.transparent = false; dm.fragmentShader = 'void main(){ gl_FragColor = vec4(1.0, 0.0, 0.0, 1.0); }'; } }
   W.ringC = v3(0, 0, Z0 - V0 * T.lift);
   W.smoke = smoke(scene, 420);
+  // sprites keep three's own fog chunk off: heightFog's fog_vertex reads 'transformed', which the sprite shader lacks (the
+  // smoke puffs failed to compile and never drew)
+  if (!Q.get('oldsprite')) scene.traverse((o) => { if (o.isSprite) o.material.fog = false; });
+  W.glove = thumbGlove(); W.N.cabin.add(W.glove); W.glove.visible = false;
+  // the see-through VFX stay out of the GTAO pass (look.js draws every mesh into its depth / normal buffer unless
+  // userData.noAO): the dome's shell went into it as a solid surface in front of the sky and the AO painted a black
+  // crescent along its edge (final 392, 44.3-45.3 s)
+  [W.dome, W.vortex, ...W.bolts.map((b) => b.mesh)].forEach((m) => { m.userData.noAO = true; });
+  // but the sea IN it: popquiz762's sea() opts out, so GTAO saw the island mesh's submerged rim against empty depth and
+  // inked it as a thin dark arc through the water (sail / ladder shots in 392)
+  if (!Q.get('seanoao')) W.N.sea.userData.noAO = false;
   W.shots = shots();
   // the Ponlai finish on every shot: a sea-level height haze (thin above ~100 units, nothing inside the cabin), metered
   // exposure, local tone, shadow contrast and a gentle daylight grade (warm highs, cool shadows, colour kept vivid)
@@ -820,6 +911,23 @@ export async function setup() {
     lut: { white: [1.0, 0.995, 0.985], shadows: { tint: [-0.004, 0.002, 0.012], sat: 0.96 }, mids: { tint: [0.004, 0.002, -0.002], sat: 1.04 }, highs: { tint: [0.01, 0.006, -0.006], sat: 0.97 },
       contrast: 0.08 } });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
+  // no ghosting: Ponlai's local-tone base (16 taps on two rings, not edge-aware) drew shifted pale copies of dark
+  // silhouettes into the sky round them (the halo seen on ep761). Here the base is edge-aware: 24 taps on three rings,
+  // each weighted by how close its log luminance is to the pixel's (a bilateral, sigma 0.8 stop), so the sky never
+  // averages in a character or a roof. ep762 only (ponlook.js is shared).
+  { const m = W.pl.hdr.material, re = /float b = 0\.0, w = 0\.0;[\s\S]*?b = b \/ w \* 0\.75 \+ log2\(L\) \* 0\.25;/;
+    if (!re.test(m.fragmentShader)) console.warn('ponlook halo patch: pattern not found');
+    else if (!Q.get('oldlt')) { m.fragmentShader = m.fragmentShader.replace(re, `float lc = log2(L), b = lc, w = 1.0;
+      for (int i = 0; i < 24; i++) { float k = mod(float(i), 3.0); float a = float(i) * 0.2618 + k * 0.37;
+        float r = k < 0.5 ? width : (k < 1.5 ? width * 0.6 : width * 0.3);
+        vec2 o = px * r * vec2(cos(a), sin(a)); float l = log2(max(luma(texture2D(tDiffuse, vUv + o).rgb * ev), 1e-5));
+        float dl = l - lc, wt = exp(-dl * dl * 0.78); b += l * wt; w += wt; }
+      b = b / w * 0.75 + lc * 0.25;`); m.needsUpdate = true; } }
+  if (Q.get('nolt')) { W.pl.hdr.uniforms.high.value = 0; W.pl.hdr.uniforms.low.value = 0; }   // debug: the local tone off (halo checks)
+  { const q = Q.get('domedbg') || ''; if (q.includes('n')) W.pl.hdr.enabled = false; if (q.includes('i')) W.impact.enabled = false; if (q.includes('l')) W.pl.lut.enabled = false;
+    if (q.includes('o')) ctx.composer.passes.forEach((p) => { const n = p.constructor && p.constructor.name; if (n !== 'RenderPass' && n !== 'OutputPass') p.enabled = false; });
+    ctx.composer.passes.forEach((p) => { const n = p.constructor && p.constructor.name; if ((q.includes('g') && n === 'GTAOPass') || (q.includes('b') && n === 'UnrealBloomPass')) p.enabled = false; });
+    if (q.includes('w')) W.dome.material.wireframe = true; if (q.includes('z')) W.dome.renderOrder = 100; console.warn('passes', ctx.composer.passes.map((p) => (p.constructor && p.constructor.name) + ':' + p.enabled).join(' ')); }
   console.warn('T ' + JSON.stringify(Object.fromEntries(Object.entries(T).map(([k, v]) => [k, Array.isArray(v) ? v.map((x) => +x.toFixed(2)) : +v.toFixed(2)]))));
   console.warn('shots ' + W.shots.map((x) => `${x.name}:${x.t0().toFixed(2)}`).join(' '));
   window.__ep762 = { W, THREE, ctx, T };
