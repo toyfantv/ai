@@ -308,10 +308,59 @@ function poseLead(t) {
   face(c, fc, t, 0.2, { closed, gaze });
 }
 
+// ---- the crush's outfit (ep766 only) ----
+// Her coquette outfit is layered clothing the avatar export leaves out: the body textures carry only a near-white blouse,
+// a faint plaid band and bare skin on the arms and thighs, so she read as wearing nothing. Repaint her body textures here
+// (shared avatar files untouched): a soft pink cardigan over a cream camisole (upper torso, upper arms), a rose plaid
+// skirt (lower torso, thighs) and white knee socks (the bare shins). ep765's plaidBottoms() is the same idea.
+async function coquetteOutfit(g) {
+  const done = new Map();
+  const plaid = (x, y) => {
+    const u = ((x % 28) + 28) % 28, v = ((y % 28) + 28) % 28;
+    let c = [226, 96, 140];
+    if (u < 4 || v < 4) c = [242, 150, 182];
+    if (u === 14 || v === 14) c = [255, 226, 236];
+    if (u < 4 && v < 4) c = [250, 182, 206];
+    return c;
+  };
+  const paint = async (tex) => {
+    const src = tex.image && (tex.image.currentSrc || tex.image.src) || '';
+    if (!/coquette/.test(src)) return null;
+    const m = src.match(/t_(UpperTorso|LeftUpperArm|RightUpperArm|LowerTorso|LeftUpperLeg|RightUpperLeg|LeftLowerLeg|RightLowerLeg)\.jpg/); if (!m) return null;
+    if (done.has(src)) return done.get(src);
+    const part = m[1], skirt = /LowerTorso|UpperLeg/.test(part);
+    const img = new Image(); img.src = src; await img.decode();
+    const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
+    const c2 = cv.getContext('2d'); c2.drawImage(img, 0, 0);
+    const d = c2.getImageData(0, 0, cv.width, cv.height), a = d.data;
+    for (let i = 0; i < a.length; i += 4) {
+      const r = a[i], gg = a[i + 1], b = a[i + 2], L = (r + gg + b) / 3;
+      if (L < 60) continue;                                            // unused (black) texture area
+      const px = (i / 4) % cv.width, py = Math.floor(i / 4 / cv.width), sh = Math.min(1.06, Math.max(0.72, L / 222));
+      const skin = r - b > 38 && r - gg > 12;
+      let c;
+      if (/LowerLeg/.test(part)) { if (!skin) continue; c = [252, 246, 242]; }    // white knee socks over the bare shins
+      else if (skirt) c = plaid(px, py);
+      else if (part === 'UpperTorso' && skin) c = [255, 240, 226];      // the heart neckline: a cream camisole
+      else c = skin ? [240, 150, 182] : [246, 168, 196];               // the cardigan (its ruffle detail kept as shading)
+      a[i] = Math.min(255, c[0] * sh); a[i + 1] = Math.min(255, c[1] * sh); a[i + 2] = Math.min(255, c[2] * sh);
+    }
+    c2.putImageData(d, 0, 0);
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.flipY = tex.flipY;
+    t.wrapS = tex.wrapS; t.wrapT = tex.wrapT; t.needsUpdate = true;
+    done.set(src, t); return t;
+  };
+  const meshes = []; g.root.traverse((o) => { if (o.isMesh && o.material && o.material.map) meshes.push(o); });
+  let n = 0; for (const o of meshes) { const t = await paint(o.material.map); if (t) { o.material.map = t; o.material.needsUpdate = true; n++; } }
+  console.warn('coquette outfit on ' + n + ' meshes');
+}
+
 // ---- the crush ----
 function poseCrush(t) {
   const g = W.crush; rs(g);
   sitAv(g, PL.GC, PL.yawG, PL.seatG, t, { lean: 0.1, ph: 1.2 });
+  { const kn = +(Q.get('kn') ?? 0.03); g.legs.forEach((l) => { l.rotation.order = 'YXZ'; l.rotation.y = -Math.sign(l.position.x) * kn; }); }   // knees together
+  if (Q.get('notable') && W.tables) W.tables.crush.visible = false;   // debug: see her legs from the front
   const f = fwdY(PL.yawG), hd = H(g);
   let fc = 'neutral', look = null, gaze = 'down';
   // the book: held open in both hands, then down on the table at "She looks up", open on the table at the end
@@ -734,6 +783,7 @@ function renderAt(t) {
   applyEnv(ctx, ENV);
   W.focus = sh.focus || null;
   ctx.camera.position.copy(sh.pos); ctx.camera.fov = sh.fov; ctx.camera.updateProjectionMatrix(); ctx.camera.lookAt(sh.look); ctx.camera.updateMatrixWorld();
+  if (Q.get('vis')) { W.crush.root.updateMatrixWorld(true); const fr = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(ctx.camera.projectionMatrix, ctx.camera.matrixWorldInverse)); console.warn('VIS ' + t.toFixed(4) + ' ' + (W.crush.root.visible && fr.intersectsBox(new THREE.Box3().setFromObject(W.crush.root)) ? 1 : 0)); }   // debug: is the crush in the frame
   W.fill.intensity = sh.fill ? 60 : 0; if (sh.fill) W.fill.position.copy(sh.pos).add(v3(0, 2, 0));
   butterfliesAt(t);
   if (Q.get('clipchk')) clipCheck(t);
@@ -784,6 +834,7 @@ export async function setup() {
   c.root.traverse((o) => { if (o.isMesh) o.castShadow = true; }); jointify(c); c.m = measure(c); W.lead = c;
   const g = makeCharacter({ avatar: CRUSH, alti: true, skin: '#f5d6be', caustic: false, scale: QS }); scene.add(g.root);
   g.root.traverse((o) => { if (o.isMesh) o.castShadow = true; }); jointify(g); g.m = measure(g); W.crush = g;
+  await coquetteOutfit(g);
   U.skinGlow = 0.1;
   { rs(c); c.root.position.set(0, 0, 0); c.root.updateMatrixWorld(true); W.sx = Math.sign(c.arms[0].getWorldPosition(v3()).x) || 1; }
   W.leftArm = W.sx > 0 ? 0 : 1; W.leftArmG = W.leftArm;

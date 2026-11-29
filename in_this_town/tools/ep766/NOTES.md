@@ -66,3 +66,25 @@ frame-0 camera.
   caption carries them). Report `build/ep766/origin/ORIGIN.md`.
 - **Finals**: `recordings/finals/your_crush_looks_up_in_ten_seconds/your_crush_looks_up_in_ten_seconds_402_{9x16,16x9}.mp4`
   (+ Google Drive, Video Farm Finals).
+
+## The crush's outfit: final 404 (402 superseded)
+- **402 had her reading as wearing nothing**: farm_trend_coquette_girl's outfit is layered clothing that the avatar export
+  leaves out, and what is left in her body textures is a near-white blouse, a faint plaid band and bare skin on the arms,
+  thighs and shins, almost the colour of her skin. `coquetteOutfit()` in ep766.js repaints her body textures in the episode
+  only (shared avatar files untouched; ep765's `plaidBottoms()` is the same idea): a soft pink cardigan (upper torso, upper
+  arms; the blouse's ruffle detail kept as shading) over a cream camisole (the heart neckline), a rose plaid skirt (lower torso
+  and thighs) and white knee socks over the bare shins. Her forearms and hands stay skin.
+- **Knees together**: her thighs already sit at hip width (knee centres 1.18 apart, legs ~1.15-1.2 wide: `?kndbg=1`), so
+  the knees touch at rest; turning the thighs inward more than ~0.03 rad pushes them into each other (0.12 = a fifth of a leg).
+  `kn` (default 0.03, YXZ order, about the vertical) closes the bevel gap. Checked with the table hidden (`?notable=1`).
+- **Re-render**: only the frames she is in. `?vis=1` logs a frustum test of her bounding box per frame (stills at scale 0.05,
+  RENDER_SAMPLES=1, ~3.5 frame times a second): 1426 frames, 1480 with a 3-frame margin, in 10 ranges
+  (`build/ep766/outfit_ranges.txt`). Rendered on the Intel graphics (the gpu lock held by ep767) with
+  `tools/ep766/outfit_render.sh` into build/ep766/outfit_frames, then swapped in (the 402 frames in build/ep766/frames_402).
+- The lead (farm_trend_tech_boy) has no bare patches: black jacket with grey sleeves, black trousers, sneakers; only face
+  and hands are skin (checked front, back, both sides and the both-hands wave).
+- Gotcha: `stills` always writes to build/ep766/stills (RENDER_FRAMES_DIR does not apply), so two stills runs at once
+  overwrite each other's files of the same time.
+- **Final 404**: the same mix (events unchanged); `finish.py`: -13.9 LUFS, -2.9 dBTP, 3583 frames, 59.72 s, both cuts clean.
+  `recordings/finals/your_crush_looks_up_in_ten_seconds/your_crush_looks_up_in_ten_seconds_404_{9x16,16x9}.mp4` (+ Google
+  Drive); 402 moved to `recordings/finals/_old/your_crush_looks_up_in_ten_seconds/`.
