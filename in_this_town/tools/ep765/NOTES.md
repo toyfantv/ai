@@ -62,7 +62,7 @@ ponlook (engine/ponlook.js), on every shot:
   slope 0.1 }; LUT { white [1, 0.995, 0.985], cool shadows (-0.004, 0, 0.012) sat 1.04, warm mids sat 1.05, warm highs,
   contrast 0.08, a skin band at hue 32 }. (The earlier `local: 0.22` option was a no-op and there was no LUT.)
 - The first full render (2,731 of 3,606 frames, no plates / fog / LUT) was stopped once the change proved global
-  (fog and LUT touch every shot); kept in `build/ep765/frames_v1_noponlai/` until the new render is checked.
+  (fog and LUT touch every shot); it and a second partial render (before the halo fixes) were deleted.
 
 - ponlook's `pl.set({ localTone: {...} })` drops the keys it is not given (the merge happens after Object.assign has
   replaced the object), so a partial localTone leaves `hinge` undefined and the frame black: always pass all four.
@@ -111,3 +111,14 @@ captions re-synced (`caption_sync.py`), length 61.5 s.
   everywhere. Known limits: the tent's world box includes the air under its awning (the fox "inside" it is a false
   hit; checked by eye from two angles), and the villagers' skinned vertices come out wrong in this probe (the horse's
   hits are spread over 30 units), so the horse and the owl were checked by eye (top views) instead.
+
+## Final (2026-11-29)
+- Rendered on the Intel graphics (`render_guarded.py --no-lock`, RENDER_GL_ARGS d3d11, 3 workers): the gpu lock was held
+  by isle01 / ep763 and the GTX was throttled; 3690 frames in 124.5 min. `mix.py`, then `finish.py`: 61.5 s, 1080x1920
+  60 fps (+ 16:9 blurred fill), -14.1 LUFS, true peak -2.5 dBTP. Contact sheets `build/ep765/final_sheet{,2,3}.jpg`.
+- `output/Relatable_Originals/LIB765_LateLibraryBook_{9x16,16x9}.mp4`; crash-sandbox final
+  `recordings/finals/late_library_book/late_library_book_398_{9x16,16x9}.mp4` (+ Google Drive `Video Farm Finals`).
+- Moodreel `origin` on the final: 43 shots, mean 1.41 s, median 1.39 s, longest 3.15 s (the cherry reveal); 79% 3D render,
+  17% read as footage (the flat inserts: the date card, the flip board), 4% graphics (the impact frame, the colour wash).
+  References: WougJ0JXP4U 0.95 s, PWtIXobUd9E 2.07 s: in between, like ep762 (1.42 s). `camera`: of the 32 windows,
+  20 still, 12 moving (push-ins, the orbit round the pile, the carry).
