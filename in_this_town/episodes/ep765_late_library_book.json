@@ -1,0 +1,822 @@
+{
+ "id": "ep765",
+ "number": 765,
+ "title": "How to Politely Return a Late Library Book",
+ "output": "LIB765_LateLibraryBook.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How to politely return a late library book",
+ "tiktok_caption": "Every apology doubles the fine.",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "MY FINE IS 4,096 APPLES",
+ "reference": "UNH-006 (original script, RelatableDZack style)",
+ "lead_in": 0.15,
+ "tail": 3.887,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your library book is nine years late.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.171,
+   "at": 0.0,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "library"
+    ],
+    [
+     "book"
+    ],
+    [
+     "is"
+    ],
+    [
+     "nine",
+     [
+      [
+       "nine",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "years",
+     [
+      [
+       "years",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "late."
+    ]
+   ]
+  },
+  {
+   "text": "To return it politely, first, apologise to the book.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 1.055,
+   "at": 2.6,
+   "captions": [
+    [
+     "To"
+    ],
+    [
+     "return"
+    ],
+    [
+     "it"
+    ],
+    [
+     "politely,"
+    ],
+    [
+     "first,"
+    ],
+    [
+     "apologise",
+     [
+      [
+       "apologise",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "book.",
+     [
+      [
+       "book.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then carry it to the library like a baby, humming.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.155,
+   "at": 7.0,
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "carry"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "library"
+    ],
+    [
+     "like"
+    ],
+    [
+     "a"
+    ],
+    [
+     "baby,",
+     [
+      [
+       "baby,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "humming."
+    ]
+   ]
+  },
+  {
+   "text": "Do not run. Running is for criminals.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.14,
+   "at": 10.4,
+   "captions": [
+    [
+     "Do"
+    ],
+    [
+     "not"
+    ],
+    [
+     "run."
+    ],
+    [
+     "Running"
+    ],
+    [
+     "is"
+    ],
+    [
+     "for"
+    ],
+    [
+     "criminals.",
+     [
+      [
+       "criminals.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Bring a small gift. Size doesn't matter.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.144,
+   "at": 12.95,
+   "captions": [
+    [
+     "Bring"
+    ],
+    [
+     "a"
+    ],
+    [
+     "small"
+    ],
+    [
+     "gift.",
+     [
+      [
+       "gift.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Size"
+    ],
+    [
+     "doesn't"
+    ],
+    [
+     "matter.",
+     [
+      [
+       "matter.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Bring a small... gift. Size doesn't matter."
+  },
+  {
+   "text": "At the front desk, the owl will check the date.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 16.1,
+   "captions": [
+    [
+     "At"
+    ],
+    [
+     "the"
+    ],
+    [
+     "front"
+    ],
+    [
+     "desk,"
+    ],
+    [
+     "the"
+    ],
+    [
+     "owl",
+     [
+      [
+       "owl",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "will"
+    ],
+    [
+     "check"
+    ],
+    [
+     "the"
+    ],
+    [
+     "date."
+    ]
+   ],
+   "speak": "At the front desk... the owl will check the date."
+  },
+  {
+   "text": "Do not blink first.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.249,
+   "at": 19.15,
+   "captions": [
+    [
+     "Do"
+    ],
+    [
+     "not"
+    ],
+    [
+     "blink"
+    ],
+    [
+     "first.",
+     [
+      [
+       "first.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Apologise.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 20.75,
+   "captions": [
+    [
+     "Apologise.",
+     [
+      [
+       "Apologise.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Every apology doubles the fine.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.126,
+   "at": 21.76,
+   "captions": [
+    [
+     "Every"
+    ],
+    [
+     "apology"
+    ],
+    [
+     "doubles",
+     [
+      [
+       "doubles",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "fine."
+    ]
+   ]
+  },
+  {
+   "text": "Apologise for that. Apologise for the cherry. Apologise for apologising.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 23.65,
+   "captions": [
+    [
+     "Apologise"
+    ],
+    [
+     "for"
+    ],
+    [
+     "that."
+    ],
+    [
+     "Apologise"
+    ],
+    [
+     "for"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cherry.",
+     [
+      [
+       "cherry.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Apologise"
+    ],
+    [
+     "for"
+    ],
+    [
+     "apologising.",
+     [
+      [
+       "apologising.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The fine is now four thousand and ninety-six apples.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.121,
+   "at": 27.9,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "fine"
+    ],
+    [
+     "is"
+    ],
+    [
+     "now"
+    ],
+    [
+     "four",
+     [
+      [
+       "four",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "thousand",
+     [
+      [
+       "thousand",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and",
+     [
+      [
+       "and",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "ninety-six",
+     [
+      [
+       "ninety-six",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "apples."
+    ]
+   ]
+  },
+  {
+   "text": "Do not panic. A fox behind the library sells apples,",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 30.96,
+   "captions": [
+    [
+     "Do"
+    ],
+    [
+     "not"
+    ],
+    [
+     "panic."
+    ],
+    [
+     "A"
+    ],
+    [
+     "fox",
+     [
+      [
+       "fox",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "behind"
+    ],
+    [
+     "the"
+    ],
+    [
+     "library"
+    ],
+    [
+     "sells"
+    ],
+    [
+     "apples,"
+    ]
+   ]
+  },
+  {
+   "text": "at a very fair price.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 34.47,
+   "captions": [
+    [
+     "at"
+    ],
+    [
+     "a"
+    ],
+    [
+     "very"
+    ],
+    [
+     "fair",
+     [
+      [
+       "fair",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "price."
+    ]
+   ],
+   "speak": "at a very... fair price."
+  },
+  {
+   "text": "Order all of them. Make it fit.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 4.014,
+   "at": 36.62,
+   "captions": [
+    [
+     "Order"
+    ],
+    [
+     "all",
+     [
+      [
+       "all",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "them."
+    ],
+    [
+     "Make"
+    ],
+    [
+     "it"
+    ],
+    [
+     "fit.",
+     [
+      [
+       "fit.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The owl is fully satisfied.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.124,
+   "at": 42.92,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "owl",
+     [
+      [
+       "owl",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "fully"
+    ],
+    [
+     "satisfied.",
+     [
+      [
+       "satisfied.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The owl stamps your book, and then stamps you.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 44.82,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "owl"
+    ],
+    [
+     "stamps"
+    ],
+    [
+     "your"
+    ],
+    [
+     "book,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "then"
+    ],
+    [
+     "stamps"
+    ],
+    [
+     "you.",
+     [
+      [
+       "you.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You are now a library book.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.182,
+   "at": 47.82,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now"
+    ],
+    [
+     "a"
+    ],
+    [
+     "library",
+     [
+      [
+       "library",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "book.",
+     [
+      [
+       "book.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A horse borrows you immediately.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 50.02,
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "horse",
+     [
+      [
+       "horse",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "borrows"
+    ],
+    [
+     "you"
+    ],
+    [
+     "immediately."
+    ]
+   ]
+  },
+  {
+   "text": "You are due back in two weeks.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.12,
+   "at": 52.0,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "are"
+    ],
+    [
+     "due"
+    ],
+    [
+     "back"
+    ],
+    [
+     "in"
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "weeks.",
+     [
+      [
+       "weeks.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "You are due back... in two weeks."
+  },
+  {
+   "text": "The horse has never returned anything. Not once.",
+   "tag": "[soft, courteous, hushed, storytelling]",
+   "pause": 0.3,
+   "at": 54.6,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "horse",
+     [
+      [
+       "horse",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "has"
+    ],
+    [
+     "never"
+    ],
+    [
+     "returned"
+    ],
+    [
+     "anything.",
+     [
+      [
+       "anything.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Not"
+    ],
+    [
+     "once."
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
