@@ -26,6 +26,38 @@ const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search)
 const CLAR = +(Q.get('clar') || 0.12);       // the grade's clarity (0.3 drew pale rims on silhouettes: ep761)
 const QS = 0.93;
 const LEAD = 'farm_trend_kawaii_girl', CRUSH = 'farm_trend_street_boy';
+// The kawaii girl's skirt is layered clothing the avatar export leaves out: her upper-leg textures are bare skin between
+// the frilled hips and the striped stockings (the coordinator's check, 2026-11-29). Repaint those skin pixels as a
+// lavender pleated skirt matching her hoodie, episode-local (as ep765's plaidBottoms; the shared avatar files untouched).
+async function pastelSkirt(g) {
+  const done = new Map(); let n = 0;
+  const pleat = (x, y) => { const u = ((x % 18) + 18) % 18;
+    return u < 2 ? [150, 134, 176] : u < 4 ? [172, 156, 198] : [198, 184, 222]; };
+  const paint = async (tex) => {
+    const src = tex.image && (tex.image.currentSrc || tex.image.src) || '';
+    if (!/t_(LeftUpperLeg|RightUpperLeg)\.jpg/.test(src)) return null;
+    if (done.has(src)) return done.get(src);
+    const img = new Image(); img.src = src; await img.decode();
+    const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
+    const c2 = cv.getContext('2d'); c2.drawImage(img, 0, 0);
+    const d = c2.getImageData(0, 0, cv.width, cv.height), a = d.data;
+    for (let i = 0; i < a.length; i += 4) {
+      const r = a[i], gg = a[i + 1], b = a[i + 2];
+      if (r > 150 && r - b > 35 && r - gg > 12 && gg - b > 8) {   // skin (#f2c8a8-ish)
+        const px = (i / 4) % cv.width, py = Math.floor(i / 4 / cv.width), c = pleat(px, py);
+        a[i] = c[0]; a[i + 1] = c[1]; a[i + 2] = c[2];
+      }
+    }
+    c2.putImageData(d, 0, 0);
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.flipY = tex.flipY;
+    t.wrapS = tex.wrapS; t.wrapT = tex.wrapT; t.needsUpdate = true;
+    done.set(src, t); return t;
+  };
+  const meshes = []; g.root.traverse((o) => { if (o.isMesh && o.material && o.material.map) meshes.push(o); });
+  for (const o of meshes) { const t = await paint(o.material.map); if (t) { o.material.map = t; o.material.needsUpdate = true; n++; } }
+  if (n < 2) throw new Error('pastelSkirt: painted ' + n + ' meshes (expected the two upper legs)');
+  console.warn('pastel skirt on ' + n + ' meshes');
+}
 const HEDGE_H = 1.6;                          // the kit hedge's height: its flat top just over her hair; the bunny ears poke out
 const KX = M(-300, 0, 0);                     // the newspaper office, far west of the street
 
@@ -658,6 +690,7 @@ export async function setup() {
   U.skinGlow = 0.12;
   const mk = (av) => { const c = makeCharacter({ avatar: av, alti: true, caustic: false, scale: QS }); scene.add(c.root); c.root.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); jointify(c); return c; };
   W.lead = mk(LEAD); W.crush = mk(CRUSH); U.skinGlow = 0.1;
+  await pastelSkirt(W.lead);
   W.mL = measure(W.lead); W.mC = measure(W.crush);
   { rs(W.lead); W.lead.root.position.set(0, 0, 0); W.lead.root.updateMatrixWorld(true); W.sx = Math.sign(W.lead.arms[0].getWorldPosition(v3()).x) || 1; }
   W.leftSide = W.sx > 0 ? 0 : 1; W.rightSide = 1 - W.leftSide;   // arms[0] is on +x (the avatar's left when facing +z) when sx > 0
