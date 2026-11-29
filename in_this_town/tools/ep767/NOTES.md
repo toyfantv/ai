@@ -73,3 +73,18 @@ hand covered his mouth (now at the jacket's side).
 ## Debug
 - `RENDER_QUERY="probe=1"` positions per still; `clipchk=1`; `alt=&altY=&altF=`; `dbgcam=x,y,z,lx,ly,lz,fov`; `vis=1`
   lists visible scene children near the camera (or huge); `oldlt=1`; `clar=`; `seagain=`; `meet=`.
+
+## Sound
+`tools/ep767/mix.py`: ProSoundEffects clips reused from the sibling caches (sea lap, harbour gulls, wind, birds, splash,
+thud, creaks, latch, crumple, clothes, scrape...) plus synthesised oar strokes, pen scribble, the seaplane's prop drone,
+thunder, the whirlpool roar, a falling whistle on the drop, grass scrapes as he rows across the lawn, drips. Wordless
+blips for the horse, the tigers and the pilot. Music ducked -7 dB under the narrator, the bed at -15 dB.
+
+## Final (2026-11-29)
+`youve_rowed_four_thousand_miles_401_9x16.mp4` / `_16x9.mp4` (recordings/finals, Drive `Video Farm Finals`, and
+`output/Relatable_Originals/ROW767_YouveRowedFourThousandMiles_*`): 60.275 s, 60 fps, 1080x1920 / 1920x1080 (blurred
+fill), -13.9 LUFS, -3.0 dBTP, decodes clean. Rendered on the GTX 1060 under the gpu lock (owner ep767) in 118 min
+(21.9 min of it cooling, 39 pauses), after waiting for ep766's lock. Transcript (faster-whisper small): every line as
+written (whisper hears "rowed" as "rode", and "forget her" as "forget them" under the music; the clip alone reads "her").
+Moodreel on the final: 45 shots, mean 1.34 s, longest 2.48 s (g_out), shortest 0.03 s (the impact frame at the plunge);
+between the references (WougJ0JXP4U mean 0.95 s, PWtIXobUd9E 2.07 s).
