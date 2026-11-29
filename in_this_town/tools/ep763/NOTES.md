@@ -28,13 +28,20 @@ polite horse (`colton`) sits in the top rack. Villager models stay local (never 
   the kitchen windows (the sunset sea) and on the street's horizon.
 - Finish: `heightFog(scene, { colour '#c99aa6', density 0.0011, top 6, falloff 0.04, far 2400 })` (sprites get
   `fog = false`: the patched chunk needs `transformed`), `installPonlai(ctx, { key 0.22, strength 0.4, localTone
-  { hinge 0.18, high 0.1, low 0.0, width 90 }, lut { shadows tint [-0.012, 0, 0.016] sat 1.0, mids tint
+  { hinge 0.18, high 0.24, low 0.16, width 90 }, lut { shadows tint [-0.012, 0, 0.016] sat 1.0, mids tint
   [0.006, 0.002, -0.006] sat 1.07, highs tint [0.014, 0.007, -0.01] sat 0.97, contrast 0.06 } })` on every shot, then
   the impact pass and colormono.
 - Ghosting (the pale halo seen on ep761): the local tone's 16-tap ring base at radius `width` leaves pale copies of
   dark silhouettes (hair, the cat's sweater) on bright walls; with high 0.24 / low 0.16 they showed in 100% crops at
-  9.37 / 26.2 / 61.2. high 0.1 / low 0.0 (no shadow lift) is clean, close to local tone off. `?lt=high,low,width`
-  tries other values; `pl.set({ localTone })` must carry `hinge` or the frame goes black (NaN).
+  9.37 / 26.2 / 61.2. First fix: high 0.1 / low 0.0. Final fix (ep762's, 7a5cd7a): the base made edge-aware in
+  ep763's own HDR pass (the shader text replaced after installPonlai; ponlook.js untouched): 24 taps on three rings,
+  each weighted by log-luminance similarity (sigma ~0.8 stop), so the local tone runs at full strength (0.24 / 0.16)
+  with no ghosts; 100% crops old vs new at 9.37 / 26.2 / 61.2 in `build/ep763/halo2/`. `?oldlt=1` = the old base,
+  `?lt=high,low,width` tries values; `pl.set({ localTone })` must carry `hinge` or the frame goes black (NaN).
+- GTAO: the transparent VFX (vortex, beams, slashes, sparkle points) carry `userData.noAO` (else black bands).
+- The grade's clarity 0.12 (was 0.3: a faint light rim along silhouettes, ep761's finding; 100% crops at 9.37 / 61.2 in
+  `build/ep763/halo2/clar.jpg`); `?clar=` compares. ep761's other halo points don't apply here: one dusk plate for all
+  five positions (no per-plate exposure bands), and `plateBand` already fades each plate's top into the stage sky.
 
 ## Clipping review (2026-11-28, before the full render)
 `bash tools/ep763/clipcheck.sh <tag> <alt deg> <t...>` renders each moment as shot and from `alt` degrees round the
@@ -46,6 +53,19 @@ horse rolled out, 55.2, 58.2 / 58.9 Mum on the ramp, 59.9 Mum at the basket, 61.
 30.9 (the horse's nod), 59.3-60.6 (the fork turned round). Fixed: the right top-rack mug (giant racks) moved clear of
 the horse; Mum stood 1.2 m from the basket so the fork floated beside her hand: she now stands within reach, the fork is
 serving-size (2.2x) and the shot is side-on to her hand, the fork and the basket.
+Second pass (after the halo fix, at 100%): Mum's avatar (`farm_classic_mom`) has classic shirt / pants shells
+(UpperTorso3, LowerTorso2: 8-vertex boxes set forward of the body) and plain upper-arm boxes under the layered
+sweater; with her mug arm raised they showed as pale slabs at her side, slats at the hem and a thin plank. Hidden in
+ep763 (the shared asset untouched), the sweater drawn double-sided, and her long sleeves cut at the elbow (jointify
+moves whole meshes, so the one-piece sleeve stayed on the upper arm and the bare forearm folded out of it). The mug is
+held at a right-angled elbow and raised in front of her chin (a hand at the mouth folds the blocky arm past 120
+degrees); the elbow pole is in her own frame. Three angles again at 1.95, 7.92, 9.37, 20.93, 31.61, 32.6, 58.2, 58.9,
+59.9, 60.6, 61.2 (`build/ep763/clipM1.jpg`, `clipM2.jpg`).
+Geometric probe (ep762's pattern): `bash tools/ep763/clip.sh <t...>` (`?clipchk=1`) prints every visible character's
+worst depth into the top-rack mugs, the cat's core, the mug at Mum's mouth / the cup in the lead's hand and below the
+floor or the giant door's ramp. It found the lead running through the cat (the straight line passed 0.09 m from his
+centre) and his crouch 7 cm into the ground: he now runs round the cat via a waypoint, hides 10 cm further back and is
+lifted by the crouch. All 30 contact moments (0.65 ... 61.2) read "none".
 
 ## Double-entendres (2026-11-28, scriptwriter skill 11b; marked (DE) in the script)
 - L6 "Step four again. It's too big. It won't fit." (size / fit; over the stock pot alone).

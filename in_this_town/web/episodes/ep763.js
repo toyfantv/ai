@@ -37,7 +37,7 @@ const Xp = (x, y, z) => v3(x * S, y * S, z * S);                    // the stree
 const FLOOR = 0.05 * S;                                            // the kitchen's floor tiles' top
 const ENV_OUT = { ...DUSK, ...P({ top: '#24306e', horizon: '#ff9f72', haze: '#c99aa6', sunColor: '#ffbf8a', hemiSky: '#9fa8d8', hemiGround: '#4c4a44' }),
   sunDir: v3(0.75, 0.22, 0.35), sunI: 2.2, sunDisc: 0, sunSize: 1.3, hemiI: 1.05, amb: 0.2, envI: 0.5, exposure: 1.0, bloom: 0.05, vig: 0,
-  saturation: 1.12, contrast: 1.04, clarity: 0.3, bounce: 0.35, fogNear: 260, fogFar: 1400, stars: 0.25, moon: 0, win: 1.2, lamp: 2.4 };
+  saturation: 1.12, contrast: 1.04, clarity: +(new URLSearchParams(location.search).get('clar') ?? 0.12), bounce: 0.35,   /* clarity 0.3 drew thin edge halos (ep761's finding); ?clar= compares */ fogNear: 260, fogFar: 1400, stars: 0.25, moon: 0, win: 1.2, lamp: 2.4 };
 const ENV_IN = { ...ENV_OUT, sunI: 0.0, hemiI: 1.15, amb: 0.28, hemiSky: new THREE.Color('#ffe9cf'), hemiGround: new THREE.Color('#8a6a52'), fogNear: 4000, fogFar: 9000, bounce: 0.45 };
 const ENV_MONO = { ...ENV_IN, hemiI: 0.25, amb: 0.04 };
 
