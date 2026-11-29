@@ -59,3 +59,11 @@ debug switches kept in ep761.js) and diffing against all-off; the raw frame alre
    uses its own `skyRing` (homework761.js, a seaSky copy) with the top 35% fading into a horizon-to-zenith gradient.
 4. Thin edge halos: look.js grade clarity (12 / 26 px ring) at ENV clarity 0.3 -> 0.12.
 Also: the top hat appears only from its own shot (it was on the horse in the whip pan before "has a hat").
+- **Render (394)**: the whole video again. The GTX was held at 77 C / 99 % by another session's Blender job running
+  without the gpu lock (isle01 three_take.py), so render_guarded gave up (exit 2); the frames were rendered on the
+  Intel graphics instead: three `node render.js frames ep761 60 <from> <to> 1` with `RENDER_FRAMES_DIR=build/ep761/frames
+  RENDER_SAMPLES=4 RENDER_GL_ARGS='["--use-angle=d3d11","--ignore-gpu-blocklist","--enable-gpu"]'`, ~45 frames a minute,
+  ~85 min. 391's frames are in build/ep761/frames_391. Same mix; -13.9 LUFS, -2.8 dBTP, 3712 frames, 61.88 s, both cuts
+  clean. Finals 394 (391 moved to recordings/finals/_old/homework_eats_your_dog/).
+- Clipping review (two angles, `?cc=t:name,yaw,dist,h;...`): the street tub sitters, the ride, the eagle with the
+  notebook, the dog on the notebook, the corner tubs, the shove, the reading pose: nothing passes through.
