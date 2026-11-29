@@ -29,7 +29,25 @@ Style: Flicky (crash-sandbox `docs/styles/flicky.md`).
 ## Decisions (made with the user away, 2026-11-28; for review)
 - **three.js r187**: only for `isle*` episodes (and `?three=next`). Every other episode stays on r170, so nothing
   in flight changed. The GTAO hooks work on both versions.
-- **three.js over Blender**: the Flicky beats this episode needs all work here:
+- **Rendered in Blender (the user, 2026-11-28: "actually use blender instead, based on your learnings from the flicky video")**,
+  staged in three.js the way the Flicky test was staged in Studio:
+  - `node render.js bake isle01 30` (web/engine/blendbake.js) writes build/isle01/bake/: scene.glb with every moving node keyed per
+    frame, plus bake.json with the camera, the lights, the face / eye swaps, the wave and spray caches and the captions;
+  - crash-sandbox `tools/blender/three_take.py` rebuilds it in Blender; `tools/blender/three_specs/isle01.py` lights it per set:
+    - a warm low sun as the one key on the beach and plaza;
+    - a flat light from above in the sepia tent;
+    - a moon rim at night, the lantern the only warm light;
+    - an AgX contrast look, a glossy rippled sea, the wave's foam ramp, spray points, dust in the sun, f/2.2;
+  - EEVEE locally, about 3.5 s a frame at 1080x1920, 30 fps. The ripped models never leave this PC;
+  - `tools/isle01/finish_blender.py`: the grade, the ink burst (the ?mask=1 mask at 32.99), the Gochi Hand captions, the
+    master, both cuts and the take folder `isle01_blender`.
+- **The mayor is the raccoon (the user, 2026-11-28: "the mayor should be Tom Nook, not Blathers")**:
+  - the dump's special character `sp_rco` (acvillager), never named on screen;
+  - in ep1 he stands on a branch in the night trees, his body darkened so only his masked eyes read;
+  - the feather became a leaf (`leaf()` in isle.js), on the board and falling onto grave 41;
+  - the owl's "hoo" became a low "hm-hm" chuckle (mix.py `chuckle()`);
+  - the bible's clue ladder and reveal were rewritten for him: the storeroom of hats, the getaway-package display model.
+- (superseded) **three.js over Blender**: the Flicky beats this episode needs all work here:
   - the warm / sepia / night grade, halation and grain are ffmpeg post (flicky_grade.py), the same as the Blender
     test's;
   - the ink burst's character mask comes from the renderer's own ID pass (`?mask=1`), in take_masks.py's format;
