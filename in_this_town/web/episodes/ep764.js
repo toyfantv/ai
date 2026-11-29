@@ -32,19 +32,21 @@ const { S, RX, RZ, RH, WATER } = N764;
 let ctx;
 const W = {};
 const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();
+// the grade's clarity: 0.12 (0.3 drew thin pale rims on silhouettes: ep761's halo finding)
+const CLAR = +(Q.get('clar') || 0.12);
 const QS = 0.93;
 const LEAD = 'farm_trend_soft_boy';
 
 // ---- light: the bedroom at dawn (a warm low sun through the sea-side window), the sea at sunrise (the sun in the plate), the court by day
 const ROOM = { ...DAY, ...P({ top: '#8fb6e6', horizon: '#ffd9b0', haze: '#f3d2b4', sunColor: '#ffcf96', hemiSky: '#ffe6cc', hemiGround: '#6b5240' }),
   sunDir: v3(0.86, 0.34, 0.38), sunI: 3.6, sunDisc: 0, hemiI: 0.42, amb: 0.08, envI: 0.35, exposure: 1.0, bloom: 0.02, vig: 0, saturation: 1.12, contrast: 1.04,
-  clarity: 0.3, bounce: 0.55, fogNear: 400, fogFar: 2600, stars: 0, moon: 0, win: 0, lamp: 0 };
+  clarity: CLAR, bounce: 0.55, fogNear: 400, fogFar: 2600, stars: 0, moon: 0, win: 0, lamp: 0 };
 const SEAE = { ...DAY, ...P({ top: '#6f8fd0', horizon: '#ffc896', haze: '#f6c9a6', sunColor: '#ffc27e', hemiSky: '#ffd6b8', hemiGround: '#3a5a7a' }),
   sunDir: v3(1, 0.16, 0), sunI: 3.4, sunDisc: 0, hemiI: 0.95, amb: 0.16, envI: 0.5, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.16, contrast: 1.04,
-  clarity: 0.3, bounce: 0.45, fogNear: 600, fogFar: 3800, stars: 0, moon: 0, win: 0, lamp: 0 };
+  clarity: CLAR, bounce: 0.45, fogNear: 600, fogFar: 3800, stars: 0, moon: 0, win: 0, lamp: 0 };
 const COURTE = { ...DAY, ...P({ top: '#3f8ae0', horizon: '#cde8fa', haze: '#d4e9f6', sunColor: '#fff1d8', hemiSky: '#d9ecff', hemiGround: '#c9b48a' }),
   sunDir: v3(0.45, 0.78, 0.55), sunI: 3.1, sunDisc: 0, hemiI: 1.0, amb: 0.2, envI: 0.45, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.16, contrast: 1.03,
-  clarity: 0.3, bounce: 0.4, fogNear: 700, fogFar: 4200, stars: 0, moon: 0, win: 0, lamp: 0 };
+  clarity: CLAR, bounce: 0.4, fogNear: 700, fogFar: 4200, stars: 0, moon: 0, win: 0, lamp: 0 };
 
 // ---- helpers (ep751's) ----
 const _m4 = new THREE.Matrix4();
