@@ -340,4 +340,88 @@ export function bridge(o = {}) {
   for (let i = 0; i < n; i++) { const p = new THREE.Mesh(plankGeo, pm); p.position.set(-L / 2 + 0.4 + i * 0.72, 3.62, 0); p.rotation.y = (hash(i) - 0.5) * 0.05; p.castShadow = true; p.receiveShadow = true; g.add(p); g.planks.push(p); }
   return g;
 }
+// ---- the river (ep2): a fine grid laid over the island mesh (its heights from the terrain MESH, so no seam) with a channel
+// carved along `dir` through `c`, and a water ribbon in it. ground(x, z) answers the patch's height inside it, else null.
+export function river(scene, o) {
+  const { c, dir, groundM } = o, len = o.len ?? 70, wid = o.width ?? 8, depth = o.depth ?? 2.6, span = o.span ?? 34, step = o.step ?? 0.5;
+  const side = v3(-dir.z, 0, dir.x), nx = Math.round(span / step), nz = Math.round(len / step);
+  const carve = (s) => { const a = Math.abs(s) / (wid / 2); return a >= 1.6 ? 0 : a <= 0.7 ? 1 : smooth(1.6, 0.7, a); };   // a flat bed, sloped banks
+  const pos = [], cl = [], idx = [], grass = new THREE.Color('#4a9a3a'), grass2 = new THREE.Color('#6ab04a'), mud = new THREE.Color('#6a5236'), bed = new THREE.Color('#4a3c2a'), q = new THREE.Color();
+  const hAt = new Map();
+  for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) {
+    const s = -span / 2 + i * step, l = -len / 2 + j * step, x = c.x + side.x * s + dir.x * l, z = c.z + side.z * s + dir.z * l;
+    const edge = Math.min(1, (span / 2 - Math.abs(s)) / 3, (len / 2 - Math.abs(l)) / 3);   // fades to the terrain at the patch's rim
+    const k = carve(s + Math.sin(l * 0.11) * 1.2) * Math.max(0, edge), base = groundM(x, z);
+    const y = base + 0.04 - depth * k + (hash(i * 31 + j) - 0.5) * 0.06 * k;
+    pos.push(x, y, z);
+    q.copy(grass).lerp(grass2, hash(i * 7 + j * 13) * 0.6).lerp(mud, smooth(0.05, 0.45, k)).lerp(bed, smooth(0.6, 0.95, k)); cl.push(q.r, q.g, q.b);
+    if (i < nx && j < nz) { const A = j * (nx + 1) + i, B = A + 1, C = A + nx + 1, D = C + 1; idx.push(A, C, B, B, C, D); }
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(cl, 3)); g.setIndex(idx); g.computeVertexNormals();
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 })); m.receiveShadow = true; m.castShadow = true; m.userData.bakeTag = 'river_bank'; scene.add(m);
+  // the water: a ribbon following the bed down the slope, depth * 0.4 over it (world-space vertices), wider than the channel
+  // at that height so its edges hide under the banks
+  const wAt = (l) => { const x = c.x + dir.x * l, z = c.z + dir.z * l; return groundM(x, z) + 0.04 - depth + depth * 0.4; };
+  const wg = new THREE.PlaneGeometry(wid * 1.25, len - 4, 8, 60); wg.rotateX(-Math.PI / 2);
+  { const pa = wg.attributes.position, yaw = Math.atan2(dir.x, dir.z), cs = Math.cos(yaw), sn = Math.sin(yaw);
+    for (let i = 0; i < pa.count; i++) { const lx = pa.getX(i), lz = pa.getZ(i), l = lz; // local z runs along dir after the yaw
+      pa.setXYZ(i, c.x + lx * cs + lz * sn, wAt(l), c.z - lx * sn + lz * cs); }
+    wg.computeVertexNormals(); }
+  const water = new THREE.Mesh(wg, new THREE.MeshStandardMaterial({ color: '#2a6a7a', roughness: 0.08, metalness: 0.1, transparent: true, opacity: 0.86 }));
+  water.userData.bakeTag = 'river_water'; water.receiveShadow = true; scene.add(water);
+  const wy = wAt(0);
+  const waterAt = (p) => { const l = (p.x - c.x) * dir.x + (p.z - c.z) * dir.z; return wAt(clamp(l, -len / 2 + 2, len / 2 - 2)); };
+  // the patch's height at (x, z): bilinear on its grid, null outside
+  const ground = (x, z) => { const dx = x - c.x, dz = z - c.z, s = dx * side.x + dz * side.z, l = dx * dir.x + dz * dir.z;
+    const fi = (s + span / 2) / step, fj = (l + len / 2) / step; if (fi < 0 || fj < 0 || fi >= nx || fj >= nz) return null;
+    const i = Math.floor(fi), j = Math.floor(fj), u = fi - i, w = fj - j, P = (a, b) => pos[((b) * (nx + 1) + a) * 3 + 1];
+    return lerp(lerp(P(i, j), P(i + 1, j), u), lerp(P(i, j + 1), P(i + 1, j + 1), u), w); };
+  return { mesh: m, water, ground, waterY: wy, waterAt, side, dir, c, width: wid, depth };
+}
+
+// ---- chalk tallies on a board (ep2: eleven bridges), drawn as a chalk count of fives ----
+export function tallies(n = 11, o = {}) {
+  const t = tex(256, 256, (c, W, H) => {
+    c.fillStyle = o.bg || '#6b4a2e'; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 30; i++) { c.strokeStyle = `rgba(30,18,8,${0.2 + hash(i) * 0.2})`; c.lineWidth = 1 + hash(i + 2) * 2; const x = hash(i + 5) * W; c.beginPath(); c.moveTo(x, 0); c.lineTo(x + 6, H); c.stroke(); }
+    c.strokeStyle = 'rgba(240,236,224,0.92)'; c.lineCap = 'round'; c.lineWidth = 7;
+    let k = 0;
+    for (let i = 0; i < n; i++) { const grp = Math.floor(i / 5), r = i % 5, row = Math.floor(grp / 2), gx = 22 + (grp % 2) * 118, gy = 34 + row * 92;
+      if (r < 4) { const x = gx + r * 22 + (hash(i) - 0.5) * 4; c.beginPath(); c.moveTo(x, gy + (hash(i + 1) - 0.5) * 5); c.lineTo(x + (hash(i + 2) - 0.5) * 6, gy + 70); c.stroke(); }
+      else { c.beginPath(); c.moveTo(gx - 10, gy + 58); c.lineTo(gx + 80, gy + 10); c.stroke(); } k++; }
+    void k;
+  });
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(o.w ?? 1.0, o.h ?? 1.0), new THREE.MeshStandardMaterial({ map: t, roughness: 0.9 }));
+  m.receiveShadow = true; return m;
+}
+
+// ---- the wreckers' tools: a crowbar, a sledgehammer, a claw hammer (origins at the grip) ----
+export function crowbar() {
+  const g = new THREE.Group(), m = new THREE.MeshStandardMaterial({ color: '#3a3e44', metalness: 0.75, roughness: 0.38 });
+  const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 2.6, 8), m); bar.position.y = 0.9; g.add(bar);
+  const hook = new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.07, 6, 12, Math.PI), m); hook.position.set(0.22, 2.2, 0); g.add(hook);
+  const red = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.7, 8), new THREE.MeshStandardMaterial({ color: '#b02a20', roughness: 0.5 })); red.position.y = -0.1; g.add(red);
+  g.traverse((x) => { if (x.isMesh) x.castShadow = true; }); return g;
+}
+export function sledge() {
+  const g = new THREE.Group();
+  const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.08, 3.0, 8), new THREE.MeshStandardMaterial({ color: '#8a6238', roughness: 0.8 })); handle.position.y = 1.1; g.add(handle);
+  const head = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.5, 1.1), new THREE.MeshStandardMaterial({ color: '#4a4f56', metalness: 0.7, roughness: 0.4 })); head.position.y = 2.55; g.add(head);
+  g.head = head; g.traverse((x) => { if (x.isMesh) x.castShadow = true; }); return g;
+}
+export function clawHammer() {
+  const g = new THREE.Group();
+  const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 1.1, 8), new THREE.MeshStandardMaterial({ color: '#7a5532', roughness: 0.8 })); handle.position.y = 0.45; g.add(handle);
+  const head = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.22, 0.7), new THREE.MeshStandardMaterial({ color: '#555b62', metalness: 0.6, roughness: 0.4 })); head.position.y = 1.0; g.add(head);
+  g.traverse((x) => { if (x.isMesh) x.castShadow = true; }); return g;
+}
+// ---- a glass jar of fireflies (the bug catcher's) with its own small light ----
+export function fireflyJar() {
+  const g = new THREE.Group();
+  const glass = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.9, 16, 1, true), new THREE.MeshStandardMaterial({ color: '#cfe8ff', transparent: true, opacity: 0.25, roughness: 0.05, side: THREE.DoubleSide, depthWrite: false })); g.add(glass);
+  const lid = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, 0.12, 16), new THREE.MeshStandardMaterial({ color: '#6a5a40', roughness: 0.7 })); lid.position.y = 0.5; g.add(lid);
+  for (let i = 0; i < 9; i++) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.05, 6, 4), new THREE.MeshBasicMaterial({ color: '#dcff80', toneMapped: false })); f.position.set((hash(i) - 0.5) * 0.5, (hash(i + 3) - 0.5) * 0.6, (hash(i + 7) - 0.5) * 0.5); g.add(f); }
+  const l = new THREE.PointLight('#d8ff90', 0, 9, 1.6); g.add(l); g.light = l;
+  return g;
+}
 export { palms, scatter, rockGeo, bushGeo, tuftGeo, tuftMat, hash };

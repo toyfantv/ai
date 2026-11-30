@@ -1,0 +1,378 @@
+{
+ "id": "isle02",
+ "number": 902,
+ "title": "I've Built This Bridge Eleven Times",
+ "output": "ISLE02_BridgeElevenTimes.mp4",
+ "tts": "openrouter",
+ "reference": "ISLE-002 (The Island That Keeps Me, ep 2; Flicky style)",
+ "lead_in": 0.12,
+ "tail": 1.0,
+ "fps": 60,
+ "thumbnail_text": "BRIDGE #12",
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 0.9
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  },
+  "brindle": {
+   "note": "TikTok en_us_006 (Joey), male; voice_samples/isle02/brindle.wav (tools/isle02/voices.py)"
+  },
+  "mayor": {
+   "note": "TikTok en_uk_001, male: by day through the PA with tape hiss + the res-resident skip; at night live (hum + yes, yes); voice_samples/isle02/"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "i've built this bridge eleven times.",
+   "speak": "I've built this bridge eleven times.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.55,
+   "captions": [
+    [
+     "i've built this bridge"
+    ],
+    [
+     "eleven times."
+    ]
+   ],
+   "audio": "voice_samples/isle02/n00_hook.wav",
+   "note": "OpenRouter take 1 (take 0 said \"guilt\")"
+  },
+  {
+   "text": "every morning, it's gone. just the posts.",
+   "speak": "Every morning, it's gone. Just the posts.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "every morning,"
+    ],
+    [
+     "it's gone."
+    ],
+    [
+     "just the posts."
+    ]
+   ]
+  },
+  {
+   "text": "[bridges don't last here.]",
+   "voice": "brindle",
+   "audio": "voice_samples/isle02/brindle.wav",
+   "pause": 0.35,
+   "captions": [
+    [
+     "[bridges don't last here.]"
+    ]
+   ]
+  },
+  {
+   "text": "he never looks up.",
+   "speak": "He never looks up.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "he never looks up."
+    ]
+   ]
+  },
+  {
+   "text": "[good morning, res-resident. build the bridge.]",
+   "voice": "mayor",
+   "audio": "voice_samples/isle02/mayor_day.wav",
+   "pause": 0.25,
+   "captions": [
+    [
+     "[good morning,"
+    ],
+    [
+     "res-resident."
+    ],
+    [
+     "build the bridge.]"
+    ]
+   ]
+  },
+  {
+   "text": "so i build it again.",
+   "speak": "So I build it again.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "so i build it again."
+    ]
+   ]
+  },
+  {
+   "text": "the debt goes up anyway.",
+   "speak": "The debt goes up anyway.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.5,
+   "captions": [
+    [
+     "the debt goes up"
+    ],
+    [
+     "anyway."
+    ]
+   ]
+  },
+  {
+   "text": "tonight, i stayed out after curfew.",
+   "speak": "Tonight, I stayed out after curfew.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.5,
+   "captions": [
+    [
+     "tonight,"
+    ],
+    [
+     "i stayed out"
+    ],
+    [
+     "after curfew."
+    ]
+   ]
+  },
+  {
+   "text": "in a bush. very brave.",
+   "speak": "In a bush. very brave.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "in a bush."
+    ],
+    [
+     "very brave."
+    ]
+   ]
+  },
+  {
+   "text": "[hm-hm-hm. yes, yes.]",
+   "voice": "mayor",
+   "audio": "voice_samples/isle02/mayor_night.wav",
+   "pause": 0.2,
+   "captions": [
+    [
+     "[hm-hm-hm."
+    ],
+    [
+     "yes, yes.]"
+    ]
+   ]
+  },
+  {
+   "text": "the speaker started humming.",
+   "speak": "The speaker started humming.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "the speaker"
+    ],
+    [
+     "started humming."
+    ]
+   ]
+  },
+  {
+   "text": "then the wreckers came out.",
+   "speak": "Then the wreckers came out.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "then the wreckers"
+    ],
+    [
+     "came out."
+    ]
+   ]
+  },
+  {
+   "text": "half the island. eyes shut. humming along.",
+   "speak": "Half the island. eyes shut. humming along.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "half the island."
+    ],
+    [
+     "eyes shut."
+    ],
+    [
+     "humming along."
+    ]
+   ]
+  },
+  {
+   "text": "they took it apart, plank by plank.",
+   "speak": "They took it apart, plank by plank.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "they took it apart,"
+    ],
+    [
+     "plank by plank."
+    ]
+   ]
+  },
+  {
+   "text": "brindle too.",
+   "speak": "Brindle, too.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "brindle too."
+    ]
+   ]
+  },
+  {
+   "text": "and carried it up the hill.",
+   "speak": "And carried it up the hill.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "and carried it"
+    ],
+    [
+     "up the hill."
+    ]
+   ]
+  },
+  {
+   "text": "i grabbed one to wake it up.",
+   "speak": "I grabbed one to wake it up.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 3.9,
+   "captions": [
+    [
+     "i grabbed one"
+    ],
+    [
+     "to wake it up."
+    ]
+   ]
+  },
+  {
+   "text": "[good morning, res-resident.]",
+   "voice": "mayor",
+   "audio": "voice_samples/isle02/mayor_cut.wav",
+   "pause": 0.1,
+   "captions": [
+    [
+     "[good morning,"
+    ],
+    [
+     "res-resident.]"
+    ]
+   ]
+  },
+  {
+   "text": "new hat. same tent.",
+   "speak": "New hat. same tent.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.55,
+   "captions": [
+    [
+     "new hat."
+    ],
+    [
+     "same tent."
+    ]
+   ]
+  },
+  {
+   "text": "so they're not mean. they're asleep.",
+   "speak": "So they're not mean. they're asleep.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.55,
+   "captions": [
+    [
+     "so they're not mean."
+    ],
+    [
+     "they're asleep."
+    ]
+   ]
+  },
+  {
+   "text": "the bridge was gone again.",
+   "speak": "The bridge was gone again.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "the bridge"
+    ],
+    [
+     "was gone again."
+    ]
+   ]
+  },
+  {
+   "text": "i never touched a plank last night.",
+   "speak": "I never touched a plank last night.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "i never touched"
+    ],
+    [
+     "a plank last night."
+    ]
+   ]
+  },
+  {
+   "text": "and there's a bent nail in my pocket.",
+   "speak": "And there's a bent nail in my pocket.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "and there's a bent nail"
+    ],
+    [
+     "in my pocket."
+    ]
+   ]
+  },
+  {
+   "text": "my hands have splinters from tonight's shift.",
+   "speak": "My hands have splinters from tonight's shift.",
+   "tag": "[quiet, tired, deadpan, first person storytelling]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "my hands have splinters"
+    ],
+    [
+     "from tonight's shift."
+    ]
+   ]
+  }
+ ]
+}
