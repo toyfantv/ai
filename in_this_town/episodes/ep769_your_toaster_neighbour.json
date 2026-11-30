@@ -1,0 +1,1023 @@
+{
+ "id": "ep769",
+ "number": 769,
+ "title": "Your Toaster Moves In With Your Neighbour",
+ "output": "TOAST769_YourToasterMovesInWithYourNeighbour.mp4",
+ "tts": "openrouter",
+ "youtube_title": "What to do if your toaster moves in with your neighbour",
+ "tiktok_caption": "Which one are you: the neighbour or the cow?",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "YOU ARE NOW THE COW",
+ "description_question": "Which one are you: the neighbour or the cow?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-010_your_toaster_moves_in_with_your_neighbour.md",
+ "reference": "original script UNH-010 (video-farm stories/scripts), RelatableDZack style at its pace (assets/youtube/WougJ0JXP4U)",
+ "lead_in": 0.1,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If your toaster moves in with your neighbour, most people will immediately iron a lasagne.",
+   "speak": "If your toaster moves in with your neighbor, most people will immediately iron a lasagna.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_00.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "your"
+    ],
+    [
+     "toaster",
+     [
+      [
+       "toaster",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "moves"
+    ],
+    [
+     "in"
+    ],
+    [
+     "with"
+    ],
+    [
+     "your"
+    ],
+    [
+     "neighbour,",
+     [
+      [
+       "neighbour,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "iron"
+    ],
+    [
+     "a"
+    ],
+    [
+     "lasagne.",
+     [
+      [
+       "lasagne.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "This is a mistake.",
+   "speak": "This is a mistake.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.05,
+   "audio": "build/ep769/narr/line_01.wav",
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Instead, zip a pirate into a sleeping bag and whistle at the first lighthouse you see until it gets its trombone out.",
+   "speak": "Instead, zip a pirate into a sleeping bag and whistle at the first lighthouse you see until it gets its trombone out.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_02.wav",
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "zip"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pirate",
+     [
+      [
+       "pirate",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "sleeping"
+    ],
+    [
+     "bag"
+    ],
+    [
+     "and"
+    ],
+    [
+     "whistle"
+    ],
+    [
+     "at"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first"
+    ],
+    [
+     "lighthouse",
+     [
+      [
+       "lighthouse",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "see"
+    ],
+    [
+     "until"
+    ],
+    [
+     "it"
+    ],
+    [
+     "gets"
+    ],
+    [
+     "its"
+    ],
+    [
+     "trombone",
+     [
+      [
+       "trombone",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "out."
+    ]
+   ]
+  },
+  {
+   "text": "You then play it to the nearest cactus, standing in a canoe.",
+   "speak": "You then play it to the nearest cactus, standing in a canoe.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_03.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "then"
+    ],
+    [
+     "play"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "cactus,",
+     [
+      [
+       "cactus,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "standing"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "canoe.",
+     [
+      [
+       "canoe.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If the cactus claps, you are now the neighbour.",
+   "speak": "If the cactus claps, you are now the neighbor.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_04.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cactus"
+    ],
+    [
+     "claps,",
+     [
+      [
+       "claps,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now",
+     [
+      [
+       "now",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "neighbour.",
+     [
+      [
+       "neighbour.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your first task as the neighbour is to move the cow in your bath.",
+   "speak": "Your first task as the neighbor is to move the cow in your bath.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_05.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "first"
+    ],
+    [
+     "task"
+    ],
+    [
+     "as"
+    ],
+    [
+     "the"
+    ],
+    [
+     "neighbour"
+    ],
+    [
+     "is"
+    ],
+    [
+     "to"
+    ],
+    [
+     "move"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow",
+     [
+      [
+       "cow",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "your"
+    ],
+    [
+     "bath.",
+     [
+      [
+       "bath.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Most people will immediately ask the cow.",
+   "speak": "Most people will immediately ask the cow.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_06.wav",
+   "captions": [
+    [
+     "Most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "ask",
+     [
+      [
+       "ask",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow."
+    ]
+   ]
+  },
+  {
+   "text": "This is a mistake.",
+   "speak": "This is a mistake.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_07.wav",
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Instead, butter the trombone and slide it under the first pyramid you see until a pharaoh hands you a ladder.",
+   "speak": "Instead, butter the trombone and slide it under the first pyramid you see until a pharaoh hands you a ladder.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.12,
+   "audio": "build/ep769/narr/line_08.wav",
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "butter",
+     [
+      [
+       "butter",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "trombone"
+    ],
+    [
+     "and"
+    ],
+    [
+     "slide"
+    ],
+    [
+     "it"
+    ],
+    [
+     "under"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first"
+    ],
+    [
+     "pyramid",
+     [
+      [
+       "pyramid",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "see"
+    ],
+    [
+     "until"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pharaoh",
+     [
+      [
+       "pharaoh",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "hands"
+    ],
+    [
+     "you"
+    ],
+    [
+     "a"
+    ],
+    [
+     "ladder."
+    ]
+   ]
+  },
+  {
+   "text": "Climb it to the nearest cloud and swap it for an astronaut's pineapple.",
+   "speak": "Climb it to the nearest cloud and swap it for an astronaut's pineapple.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_09.wav",
+   "captions": [
+    [
+     "Climb"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "cloud",
+     [
+      [
+       "cloud",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "swap"
+    ],
+    [
+     "it"
+    ],
+    [
+     "for"
+    ],
+    [
+     "an"
+    ],
+    [
+     "astronaut's"
+    ],
+    [
+     "pineapple.",
+     [
+      [
+       "pineapple.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If the astronaut sneezes, you are now the cow.",
+   "speak": "If the astronaut sneezes, you are now the cow.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.1,
+   "audio": "build/ep769/narr/line_10.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "the"
+    ],
+    [
+     "astronaut"
+    ],
+    [
+     "sneezes,",
+     [
+      [
+       "sneezes,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now",
+     [
+      [
+       "now",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow.",
+     [
+      [
+       "cow.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your first task as the cow is to get out of the bath.",
+   "speak": "Your first task as the cow is to get out of the bath.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.1,
+   "audio": "build/ep769/narr/line_11.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "first"
+    ],
+    [
+     "task"
+    ],
+    [
+     "as"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow"
+    ],
+    [
+     "is"
+    ],
+    [
+     "to"
+    ],
+    [
+     "get"
+    ],
+    [
+     "out",
+     [
+      [
+       "out",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bath."
+    ]
+   ]
+  },
+  {
+   "text": "Ride the pineapple down a volcano to the first wedding you see and object, loudly, in a snorkel.",
+   "speak": "Ride the pineapple down a volcano to the first wedding you see and object, loudly, in a snorkel.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_12.wav",
+   "captions": [
+    [
+     "Ride"
+    ],
+    [
+     "the"
+    ],
+    [
+     "pineapple"
+    ],
+    [
+     "down"
+    ],
+    [
+     "a"
+    ],
+    [
+     "volcano",
+     [
+      [
+       "volcano",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first"
+    ],
+    [
+     "wedding",
+     [
+      [
+       "wedding",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "see"
+    ],
+    [
+     "and"
+    ],
+    [
+     "object,",
+     [
+      [
+       "object,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "loudly,"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "snorkel.",
+     [
+      [
+       "snorkel.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The bride will hand you a toaster.",
+   "speak": "The bride will hand you a toaster.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_13.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "bride"
+    ],
+    [
+     "will"
+    ],
+    [
+     "hand"
+    ],
+    [
+     "you"
+    ],
+    [
+     "a"
+    ],
+    [
+     "toaster.",
+     [
+      [
+       "toaster.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Don't put anything in it.",
+   "speak": "Don't put anything in it.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_14.wav",
+   "captions": [
+    [
+     "Don't"
+    ],
+    [
+     "put"
+    ],
+    [
+     "anything"
+    ],
+    [
+     "in",
+     [
+      [
+       "in",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "It is not your toaster.",
+   "speak": "It is not your toaster.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_15.wav",
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "is"
+    ],
+    [
+     "not"
+    ],
+    [
+     "your",
+     [
+      [
+       "your",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "toaster."
+    ]
+   ]
+  },
+  {
+   "text": "Post it to the nearest knight.",
+   "speak": "Post it to the nearest knight.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_16.wav",
+   "captions": [
+    [
+     "Post"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "knight.",
+     [
+      [
+       "knight.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "And just like that, your toaster moves back in.",
+   "speak": "And just like that, your toaster moves back in.",
+   "tag": "[brisk, fast-paced, deadpan, matter-of-fact, no pauses]",
+   "pause": 0.2,
+   "audio": "build/ep769/narr/line_17.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "just"
+    ],
+    [
+     "like"
+    ],
+    [
+     "that,"
+    ],
+    [
+     "your"
+    ],
+    [
+     "toaster"
+    ],
+    [
+     "moves"
+    ],
+    [
+     "back",
+     [
+      [
+       "back",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in."
+    ]
+   ]
+  },
+  {
+   "text": "Your neighbour now lives in the toaster.",
+   "speak": "Your neighbor now lives in the toaster.",
+   "tag": "[calm, deadpan, matter-of-fact]",
+   "pause": 0.0,
+   "audio": "build/ep769/narr/line_18.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "neighbour"
+    ],
+    [
+     "now"
+    ],
+    [
+     "lives"
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "toaster.",
+     [
+      [
+       "toaster.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
