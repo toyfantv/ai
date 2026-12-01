@@ -1,0 +1,610 @@
+{
+ "id": "ep775",
+ "number": 775,
+ "title": "You Need the Toilet During a Maths Test",
+ "output": "TOILET775_YouNeedTheToiletDuringAMathsTest.mp4",
+ "tts": "openrouter",
+ "youtube_title": "What to do if you need the toilet during a maths test",
+ "tiktok_caption": "Would you have just raised your hand?",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "TAKE THE DRAGON",
+ "description_question": "Would you have just raised your hand?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-015_you_need_the_toilet_during_a_maths_test.md",
+ "reference": "original script (video-farm stories/scripts), RelatableDZack style at its pace; revision 2 (2026-11-30)",
+ "lead_in": 0.1,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "TX3LPaxmHKxFdv7VOQHJ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Liam (ElevenLabs library voice, American) on eleven-v4: the UNH-010 / UNH-011 narrator (the user, 2026-11-30); tools/ep769/narr2.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If you need the toilet during a maths test, most people will immediately raise a hand.",
+   "speak": "If you need the toilet during a maths test, most people will immediately raise a hand.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_00.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "you"
+    ],
+    [
+     "need"
+    ],
+    [
+     "the"
+    ],
+    [
+     "toilet",
+     [
+      [
+       "toilet",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "during"
+    ],
+    [
+     "a"
+    ],
+    [
+     "maths",
+     [
+      [
+       "maths",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "test,",
+     [
+      [
+       "test,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "raise"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hand.",
+     [
+      [
+       "hand.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "This is a mistake.",
+   "speak": "This is a mistake.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_01.wav",
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Instead, staple a cloud to the hall monitor and ride the photocopier to the bottom of the sea, where an octopus is running detention.",
+   "speak": "Instead, staple a cloud to the hall monitor and ride the photocopier to the bottom of the sea, where an octopus is running detention.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_02.wav",
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "staple",
+     [
+      [
+       "staple",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "cloud",
+     [
+      [
+       "cloud",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "hall"
+    ],
+    [
+     "monitor",
+     [
+      [
+       "monitor",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "ride"
+    ],
+    [
+     "the"
+    ],
+    [
+     "photocopier",
+     [
+      [
+       "photocopier",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bottom"
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "sea,",
+     [
+      [
+       "sea,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "where"
+    ],
+    [
+     "an"
+    ],
+    [
+     "octopus",
+     [
+      [
+       "octopus",
+       "purple"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "running"
+    ],
+    [
+     "detention.",
+     [
+      [
+       "detention.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Arm-wrestle the octopus eight times.",
+   "speak": "Arm-wrestle the octopus eight times.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_03.wav",
+   "captions": [
+    [
+     "Arm-wrestle",
+     [
+      [
+       "Arm-wrestle",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "octopus"
+    ],
+    [
+     "eight",
+     [
+      [
+       "eight",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "times."
+    ]
+   ]
+  },
+  {
+   "text": "If you lose, you are now a submarine.",
+   "speak": "If you lose, you are now a submarine.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_04.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "you"
+    ],
+    [
+     "lose,",
+     [
+      [
+       "lose,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now",
+     [
+      [
+       "now",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "submarine.",
+     [
+      [
+       "submarine.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your first task as a submarine is to surface inside a medieval joust and challenge the nearest dragon to a pillow fight.",
+   "speak": "Your first task as a submarine is to surface inside a medieval joust and challenge the nearest dragon to a pillow fight.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_05.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "first"
+    ],
+    [
+     "task"
+    ],
+    [
+     "as"
+    ],
+    [
+     "a"
+    ],
+    [
+     "submarine"
+    ],
+    [
+     "is"
+    ],
+    [
+     "to"
+    ],
+    [
+     "surface",
+     [
+      [
+       "surface",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "inside"
+    ],
+    [
+     "a"
+    ],
+    [
+     "medieval"
+    ],
+    [
+     "joust",
+     [
+      [
+       "joust",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "challenge"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "dragon",
+     [
+      [
+       "dragon",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pillow",
+     [
+      [
+       "pillow",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "fight.",
+     [
+      [
+       "fight.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The dragon will hand you a hall pass.",
+   "speak": "The dragon will hand you a hall pass.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_06.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "dragon",
+     [
+      [
+       "dragon",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "will"
+    ],
+    [
+     "hand"
+    ],
+    [
+     "you"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hall"
+    ],
+    [
+     "pass.",
+     [
+      [
+       "pass.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "And just like that, you may go to the toilet.",
+   "speak": "And just like that, you may go to the toilet.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_07.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "just"
+    ],
+    [
+     "like"
+    ],
+    [
+     "that,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "may"
+    ],
+    [
+     "go",
+     [
+      [
+       "go",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "toilet.",
+     [
+      [
+       "toilet.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "It is on the moon.",
+   "speak": "It is on the moon.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep775/narr/line_08.wav",
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "is"
+    ],
+    [
+     "on"
+    ],
+    [
+     "the"
+    ],
+    [
+     "moon.",
+     [
+      [
+       "moon.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Take the dragon.",
+   "speak": "Take the dragon.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.0,
+   "audio": "build/ep775/narr/line_09.wav",
+   "captions": [
+    [
+     "Take"
+    ],
+    [
+     "the"
+    ],
+    [
+     "dragon.",
+     [
+      [
+       "dragon.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

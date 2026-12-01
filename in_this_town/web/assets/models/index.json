@@ -3663,5 +3663,93 @@
     "title": "Rainbow Trout - Redband",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/442ab10476d0486e8eb689941bc4ad6e"
+  },
+  "sf775_dragon": {
+    "author": "k13473117",
+    "desc": "a small blue cartoon dragon standing upright with yellow horns (ep775: the joust dragon, pillow fight, hall pass, the moon walk)",
+    "file": "model.glb",
+    "kind": "animal",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "cartoon dragon",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/cartoon-dragon-78336cb86f4e45788d2f65ed0fd389c5"
+  },
+  "sf775_earth": {
+    "author": "JanesBT",
+    "desc": "the Earth with clouds (ep775: behind the moon cubicle door)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "Planet Earth",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/planet-earth-babd284930204736a938915ceb0a6535"
+  },
+  "sf775_helmet": {
+    "author": "ethyl0ne",
+    "desc": "a copper standard diving helmet with portholes (ep775: pupils on the sea floor, the lead and the dragon on the moon)",
+    "file": "model.glb",
+    "kind": "accessory",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "Diving Helmet",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/diving-helmet-fd1b57054a2e414787aac04284e46fee"
+  },
+  "sf775_lance": {
+    "author": "Rio.Puntar",
+    "desc": "a jousting lance with a vamplate, low and high poly copies (ep775: the knights)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "Lance/Joust Weapon",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/lancejoust-weapon-0ec7373fe51441b9b91f712d6924af6c"
+  },
+  "sf775_octopus": {
+    "author": "TadenStar",
+    "desc": "a purple cartoon octopus, skinned with a swim loop (ep775: the detention teacher in a tie, the arm-wrestle)",
+    "file": "model.glb",
+    "kind": "animal",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "Cute octopus",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/cute-octopus-9b99d900f8004fbe88bb5c3f08ded4de"
+  },
+  "sf775_pillow": {
+    "author": "3DMish",
+    "desc": "a plump white pillow (ep775: the pillow fight)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "Pillow",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/pillow-28cf19822d954753a9173ebc09f77cf3"
+  },
+  "sf775_stapler": {
+    "author": "Lillya",
+    "desc": "a desk stapler, rigged (ep775: stapling the cloud to the hall monitor)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "Paper Stapler",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/paper-stapler-5cb3f923e112407bbe7c261bbfb062b7"
+  },
+  "sf775_sub": {
+    "author": "Natali_Voitova",
+    "desc": "a round gold cartoon submarine with blue portholes and a periscope (ep775: the lead as a submarine)",
+    "file": "model.glb",
+    "kind": "vehicle",
+    "licence": "cc-by",
+    "source": "sketchfab",
+    "title": "Submarine Low-poly",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/submarine-low-poly-245af7dde0cd4add9f7e11db3bbbccba"
   }
 }
