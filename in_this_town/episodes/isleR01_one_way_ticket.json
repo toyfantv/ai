@@ -1,0 +1,353 @@
+{
+ "id": "isleR01",
+ "number": 1201,
+ "title": "I Won a One-Way Ticket to Paradise",
+ "output": "ISLER01_OneWayTicket.mp4",
+ "tts": "openrouter",
+ "reference": "ISLE-R01 (The Island That Keeps Me, the reboot, ep 1 of 6): crash-sandbox stories/scripts/ISLE-R01_i_won_a_one_way_ticket_to_paradise.md",
+ "lead_in": 0.15,
+ "tail": 0.6,
+ "fps": 60,
+ "thumbnail_text": "ONE WAY",
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     3.25
+    ],
+    "min_tempo": 1.0
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Lucas, the narrator: Antoni (American), the In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12; Lucas never speaks on screen"
+  },
+  "pilot": {
+   "note": "TikTok en_us_009, m (tools/isleR01/voices.py)"
+  },
+  "celeste": {
+   "note": "TikTok en_au_001, f"
+  },
+  "milo": {
+   "note": "TikTok en_us_006 (Joey), m"
+  },
+  "noa": {
+   "note": "TikTok en_us_001 (Jessie), f"
+  },
+  "mayor": {
+   "note": "TikTok en_uk_001, m, through the palm PA: the rising chime, tape hiss, the res-resident skip"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "i won a fresh start. one way.",
+   "speak": "I won a fresh start. One way.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "i won a fresh start."
+    ],
+    [
+     "one way."
+    ]
+   ]
+  },
+  {
+   "text": "nobody reads the small type when they win.",
+   "speak": "Nobody reads the small type when they win.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "nobody reads the small type"
+    ],
+    [
+     "when they win."
+    ]
+   ]
+  },
+  {
+   "text": "[welcome to paradise! no returns!]",
+   "voice": "pilot",
+   "audio": "voice_samples/isleR01/pilot.wav",
+   "pause": 0.4,
+   "captions": [
+    [
+     "[welcome to paradise!"
+    ],
+    [
+     "no returns!]"
+    ]
+   ]
+  },
+  {
+   "text": "[welcome. you'll want sunscreen.]",
+   "voice": "celeste",
+   "audio": "voice_samples/isleR01/celeste.wav",
+   "pause": 0.45,
+   "captions": [
+    [
+     "[welcome."
+    ],
+    [
+     "you'll want sunscreen.]"
+    ]
+   ]
+  },
+  {
+   "text": "the staff even gave me a hat.",
+   "speak": "The staff even gave me a hat.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "the staff even gave me"
+    ],
+    [
+     "a hat."
+    ]
+   ]
+  },
+  {
+   "text": "[neighbours! you're gonna love it.]",
+   "voice": "milo",
+   "audio": "voice_samples/isleR01/milo1.wav",
+   "pause": 0.45,
+   "captions": [
+    [
+     "[neighbours!"
+    ],
+    [
+     "you're gonna love it.]"
+    ]
+   ]
+  },
+  {
+   "text": "a house of my own. cot, lamp, window.",
+   "speak": "A house of my own. Cot, lamp, window.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 2.0,
+   "captions": [
+    [
+     "a house of my own."
+    ],
+    [
+     "cot, lamp, window."
+    ]
+   ]
+  },
+  {
+   "text": "[good morning, res-resident. welcome home.]",
+   "voice": "mayor",
+   "audio": "voice_samples/isleR01/mayor_tape.wav",
+   "pause": 0.3,
+   "captions": [
+    [
+     "[good morning,"
+    ],
+    [
+     "res-resident."
+    ],
+    [
+     "welcome home.]"
+    ]
+   ],
+   "note": "the rising chime plays in the 1.6 s before it (the mix: chime_up.wav), the heads turn on its first note"
+  },
+  {
+   "text": "that was the mayor. milo said he was busy.",
+   "speak": "That was the mayor. Milo said he was busy.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "that was the mayor."
+    ],
+    [
+     "milo said he was busy."
+    ]
+   ]
+  },
+  {
+   "text": "i owed ninety-eight thousand bells. a move-in balance.",
+   "speak": "I owed ninety-eight thousand bells. A move-in balance.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "i owed ninety-eight"
+    ],
+    [
+     "thousand bells."
+    ],
+    [
+     "a move-in balance."
+    ]
+   ]
+  },
+  {
+   "text": "[everyone owes. it's basically rent.]",
+   "voice": "milo",
+   "audio": "voice_samples/isleR01/milo2.wav",
+   "pause": 0.5,
+   "captions": [
+    [
+     "[everyone owes."
+    ],
+    [
+     "it's basically rent.]"
+    ]
+   ]
+  },
+  {
+   "text": "at sunset, i found the palm on the point.",
+   "speak": "At sunset, I found the palm on the point.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.85,
+   "captions": [
+    [
+     "at sunset,"
+    ],
+    [
+     "i found the palm on the point."
+    ]
+   ]
+  },
+  {
+   "text": "[you're new.]",
+   "voice": "noa",
+   "audio": "voice_samples/isleR01/noa1.wav",
+   "pause": 0.6,
+   "captions": [
+    [
+     "[you're new.]"
+    ]
+   ]
+  },
+  {
+   "text": "[you're new?]",
+   "voice": "noa",
+   "audio": "voice_samples/isleR01/noa2.wav",
+   "pause": 0.5,
+   "captions": [
+    [
+     "[you're new?]"
+    ]
+   ]
+  },
+  {
+   "text": "her name was noa. she showed me the view.",
+   "speak": "Her name was Noa. She showed me the view.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "her name was noa."
+    ],
+    [
+     "she showed me the view."
+    ]
+   ]
+  },
+  {
+   "text": "[best one on the island.]",
+   "voice": "noa",
+   "audio": "voice_samples/isleR01/noa3.wav",
+   "pause": 0.4,
+   "captions": [
+    [
+     "[best one on the island.]"
+    ]
+   ]
+  },
+  {
+   "text": "i'd known her ten minutes. i didn't want to leave.",
+   "speak": "I'd known her ten minutes. I didn't want to leave.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 1.7,
+   "captions": [
+    [
+     "i'd known her ten minutes."
+    ],
+    [
+     "i didn't want to leave."
+    ]
+   ],
+   "note": "the falling chime fills this pause"
+  },
+  {
+   "text": "[lights out at eight.]",
+   "voice": "noa",
+   "audio": "voice_samples/isleR01/noa4.wav",
+   "pause": 0.3,
+   "captions": [
+    [
+     "[lights out at eight.]"
+    ]
+   ]
+  },
+  {
+   "text": "[don't be late.]",
+   "voice": "noa",
+   "audio": "voice_samples/isleR01/noa5.wav",
+   "pause": 0.4,
+   "captions": [
+    [
+     "[don't be late.]"
+    ]
+   ]
+  },
+  {
+   "text": "everyone went inside at once.",
+   "speak": "Everyone went inside at once.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.8,
+   "captions": [
+    [
+     "everyone went inside"
+    ],
+    [
+     "at once."
+    ]
+   ]
+  },
+  {
+   "text": "my bag wouldn't fit under the cot.",
+   "speak": "My bag wouldn't fit under the cot.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 3.0,
+   "captions": [
+    [
+     "my bag wouldn't fit"
+    ],
+    [
+     "under the cot."
+    ]
+   ]
+  },
+  {
+   "text": "my name's lucas. i hadn't told anyone my initial.",
+   "speak": "My name's Lucas. I hadn't told anyone my initial.",
+   "tag": "[warm, easy, first person storytelling, remembering a happy day]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "my name's lucas."
+    ],
+    [
+     "i hadn't told anyone"
+    ],
+    [
+     "my initial."
+    ]
+   ]
+  }
+ ]
+}
