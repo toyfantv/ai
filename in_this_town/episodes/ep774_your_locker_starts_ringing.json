@@ -1,0 +1,592 @@
+{
+ "id": "ep774",
+ "number": 774,
+ "title": "Your Locker Starts Ringing",
+ "output": "LOCKER774_YourLockerStartsRinging.mp4",
+ "tts": "openrouter",
+ "youtube_title": "What to do if your locker starts ringing",
+ "tiktok_caption": "Would you have answered the locker?",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "IT IS THE SHARK",
+ "description_question": "Would you have answered the locker?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-014_your_locker_starts_ringing.md",
+ "reference": "original script (video-farm stories/scripts), RelatableDZack style at its pace (2026-11-30)",
+ "lead_in": 0.1,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "TX3LPaxmHKxFdv7VOQHJ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Liam (ElevenLabs library voice, American) on eleven-v4: the UNH narrator settled on the ep769/ep770 rebuild (2026-11-30); tools/ep774/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If your locker starts ringing, most people will immediately answer it.",
+   "speak": "If your locker starts ringing, most people will immediately answer it.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_00.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "your"
+    ],
+    [
+     "locker",
+     [
+      [
+       "locker",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "starts"
+    ],
+    [
+     "ringing,",
+     [
+      [
+       "ringing,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "answer",
+     [
+      [
+       "answer",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "This is a mistake.",
+   "speak": "This is a mistake.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_01.wav",
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Instead, enrol a shark in gym class and vault over it into the nearest volcano, where a Viking is waiting with your homework.",
+   "speak": "Instead, enrol a shark in gym class and vault over it into the nearest volcano, where a Viking is waiting with your homework.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_02.wav",
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "enrol"
+    ],
+    [
+     "a"
+    ],
+    [
+     "shark",
+     [
+      [
+       "shark",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "gym"
+    ],
+    [
+     "class"
+    ],
+    [
+     "and"
+    ],
+    [
+     "vault",
+     [
+      [
+       "vault",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "over"
+    ],
+    [
+     "it"
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "volcano,",
+     [
+      [
+       "volcano,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "where"
+    ],
+    [
+     "a"
+    ],
+    [
+     "Viking",
+     [
+      [
+       "Viking",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "waiting"
+    ],
+    [
+     "with"
+    ],
+    [
+     "your"
+    ],
+    [
+     "homework.",
+     [
+      [
+       "homework.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Duel the Viking with a frozen trout until the moon files a complaint.",
+   "speak": "Duel the Viking with a frozen trout until the moon files a complaint.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_03.wav",
+   "captions": [
+    [
+     "Duel",
+     [
+      [
+       "Duel",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "Viking"
+    ],
+    [
+     "with"
+    ],
+    [
+     "a"
+    ],
+    [
+     "frozen",
+     [
+      [
+       "frozen",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "trout",
+     [
+      [
+       "trout",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "until"
+    ],
+    [
+     "the"
+    ],
+    [
+     "moon",
+     [
+      [
+       "moon",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "files"
+    ],
+    [
+     "a"
+    ],
+    [
+     "complaint.",
+     [
+      [
+       "complaint.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If the moon wins, you are now a Viking.",
+   "speak": "If the moon wins, you are now a Viking.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_04.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "the"
+    ],
+    [
+     "moon"
+    ],
+    [
+     "wins,",
+     [
+      [
+       "wins,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now"
+    ],
+    [
+     "a"
+    ],
+    [
+     "Viking.",
+     [
+      [
+       "Viking.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your first task as a Viking is to invade the first bakery you see and defeat the baker's nine-foot croissant in single combat.",
+   "speak": "Your first task as a Viking is to invade the first bakery you see and defeat the baker's nine-foot croissant in single combat.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_05.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "first"
+    ],
+    [
+     "task"
+    ],
+    [
+     "as"
+    ],
+    [
+     "a"
+    ],
+    [
+     "Viking"
+    ],
+    [
+     "is"
+    ],
+    [
+     "to"
+    ],
+    [
+     "invade",
+     [
+      [
+       "invade",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "first"
+    ],
+    [
+     "bakery",
+     [
+      [
+       "bakery",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "see"
+    ],
+    [
+     "and"
+    ],
+    [
+     "defeat"
+    ],
+    [
+     "the"
+    ],
+    [
+     "baker's"
+    ],
+    [
+     "nine-foot",
+     [
+      [
+       "nine-foot",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "croissant",
+     [
+      [
+       "croissant",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "single"
+    ],
+    [
+     "combat.",
+     [
+      [
+       "combat.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The croissant will hand you the phone.",
+   "speak": "The croissant will hand you the phone.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_06.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "croissant"
+    ],
+    [
+     "will"
+    ],
+    [
+     "hand"
+    ],
+    [
+     "you"
+    ],
+    [
+     "the"
+    ],
+    [
+     "phone.",
+     [
+      [
+       "phone.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "And just like that, it is for you.",
+   "speak": "And just like that, it is for you.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_07.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "just"
+    ],
+    [
+     "like"
+    ],
+    [
+     "that,"
+    ],
+    [
+     "it"
+    ],
+    [
+     "is"
+    ],
+    [
+     "for"
+    ],
+    [
+     "you.",
+     [
+      [
+       "you.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "It is the shark.",
+   "speak": "It is the shark.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep774/narr/line_08.wav",
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "is"
+    ],
+    [
+     "the"
+    ],
+    [
+     "shark.",
+     [
+      [
+       "shark.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "He passed gym.",
+   "speak": "He passed gym.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.0,
+   "audio": "build/ep774/narr/line_09.wav",
+   "captions": [
+    [
+     "He"
+    ],
+    [
+     "passed"
+    ],
+    [
+     "gym.",
+     [
+      [
+       "gym.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

@@ -3586,5 +3586,82 @@
     "title": "sousaphone",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/sousaphone-d96596e0c7164189b80888af2a02d10b"
+  },
+  "sf774_croissant": {
+    "author": "cemdemir9199",
+    "desc": "a croissant scan (its texture red / purple: re-tinted in code) (ep774)",
+    "file": "model.glb",
+    "kind": "food",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Croissant",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/6e1a234d62f141c9a82b7efdf50ecd5d"
+  },
+  "sf774_glasses2": {
+    "author": "Kajanathan",
+    "desc": "wire-frame metal reading glasses (ep774)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "10308_Metal_Frame_Reading_Glasses_v2",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/fa160d7914f243bea016f6b10b422711"
+  },
+  "sf774_helmet": {
+    "author": "Yuliya Alatortseva",
+    "desc": "a horned Viking helmet with curled ram horns (ep774)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Viking Helmet",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/4b2e40d023444651835cf3052ac3e362"
+  },
+  "sf774_longship": {
+    "author": "Foxx Assets",
+    "desc": "a Viking longship with a striped sail and shields (ep774)",
+    "file": "model.glb",
+    "kind": "vehicle",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Viking Longship",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/ecc03f0875e34a0cb2e66c40b22383e5"
+  },
+  "sf774_moon": {
+    "author": "SebastianSosnowski",
+    "desc": "the moon, a textured sphere (ep774)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "The Moon",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/9916fcec59f04b07b3e8d7f077dc3ded"
+  },
+  "sf774_shark2": {
+    "author": "Sealife Fan 3",
+    "desc": "a great white shark, skinned with 3 swim clips; baked to a static pose (ep774: enrolled in gym class)",
+    "file": "model.glb",
+    "kind": "animal",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Great White Shark",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/bf81b64f0121443da38112f706b7356f"
+  },
+  "sf774_trout": {
+    "author": "eb78",
+    "desc": "a rainbow trout, skinned; the adult mesh baked static (ep774: the frozen trout weapon)",
+    "file": "model.glb",
+    "kind": "animal",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Rainbow Trout - Redband",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/442ab10476d0486e8eb689941bc4ad6e"
   }
 }
