@@ -1,0 +1,29 @@
+{
+ "key": "farm_caveman_ug",
+ "source": {
+  "derived_from": "farm_isle_castaway",
+  "route": "tools/ep796/caveman.py (hide tunic repaint)"
+ },
+ "obj": "model.obj",
+ "mtl": "model.mtl",
+ "yaw": 0,
+ "fetched": "2026-11-28",
+ "groups": [
+  "Head",
+  "LeftFoot",
+  "LeftHand",
+  "LeftLowerArm",
+  "LeftLowerLeg",
+  "LeftUpperArm",
+  "LeftUpperLeg",
+  "LowerTorso",
+  "RightFoot",
+  "RightHand",
+  "RightLowerArm",
+  "RightLowerLeg",
+  "RightUpperArm",
+  "RightUpperLeg",
+  "UpperTorso",
+  "acc_Accessory_Hair_03_Brown"
+ ]
+}
