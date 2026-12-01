@@ -1,0 +1,77 @@
+Credit lines for CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+If you share or re-host one of these mesh files under CC BY, keep its line with it
+(the same line covers that model's .fbx, .usdz, .usda and .obj). Under the Polyfork
+licence no credit is needed. LICENSE.txt has both.
+
+advertising-hoarding-run.glb  Advertising Hoarding Run by Polyfork (https://polyfork.dev/asset/advertising-hoarding-run-efe4bc), CC BY 4.0
+agility-bag-set.glb  Agility Bag Set by Polyfork (https://polyfork.dev/asset/agility-bag-set-e25fcd), CC BY 4.0
+agility-ladder.glb  Agility Ladder by Polyfork (https://polyfork.dev/asset/agility-ladder-2a8267), CC BY 4.0
+athletics-hurdle.glb  Athletics Hurdle by Polyfork (https://polyfork.dev/asset/athletics-hurdle-164f6f), CC BY 4.0
+ball-cart.glb  Ball Cart by Polyfork (https://polyfork.dev/asset/ball-cart-8274fd), CC BY 4.0
+blocking-sled.glb  Blocking Sled by Polyfork (https://polyfork.dev/asset/blocking-sled-d83edd), CC BY 4.0
+chain-crew-set.glb  Chain Crew Set by Polyfork (https://polyfork.dev/asset/chain-crew-set-f2efdc), CC BY 4.0
+cheerleader.glb  Cheerleader by Polyfork (https://polyfork.dev/asset/cheerleader-90875e), CC BY 4.0
+clubhouse.glb  Clubhouse by Polyfork (https://polyfork.dev/asset/clubhouse-8570d2), CC BY 4.0
+concourse-paving-tile.glb  Concourse Paving Tile by Polyfork (https://polyfork.dev/asset/concourse-paving-tile-93ce9c), CC BY 4.0
+corner-flag.glb  Corner Flag by Polyfork (https://polyfork.dev/asset/corner-flag-0b43b0), CC BY 4.0
+discus-cage.glb  Discus Cage by Polyfork (https://polyfork.dev/asset/discus-cage-2e0e7b), CC BY 4.0
+first-aid-bag.glb  First Aid Bag by Polyfork (https://polyfork.dev/asset/first-aid-bag-8a7f09), CC BY 4.0
+first-aid-room-module.glb  First Aid Room Module by Polyfork (https://polyfork.dev/asset/first-aid-room-module-56b78b), CC BY 4.0
+flag-pole.glb  Flag Pole by Polyfork (https://polyfork.dev/asset/flag-pole-015e53), CC BY 4.0
+floodlight-mast.glb  Floodlight Mast by Polyfork (https://polyfork.dev/asset/floodlight-mast-4482be), CC BY 4.0
+football-equipment-rack.glb  Equipment Rack by Polyfork (https://polyfork.dev/asset/equipment-rack-3b617e), CC BY 4.0
+goal-net-trolley.glb  Goal Net Trolley by Polyfork (https://polyfork.dev/asset/goal-net-trolley-f5bd28), CC BY 4.0
+goalkeeper.glb  Goalkeeper by Polyfork (https://polyfork.dev/asset/goalkeeper-10017a), CC BY 4.0
+grandstand-seating-run.glb  Grandstand Seating Run by Polyfork (https://polyfork.dev/asset/grandstand-seating-run-fc9023), CC BY 4.0
+gravel-car-park-tile.glb  Gravel Car Park Tile by Polyfork (https://polyfork.dev/asset/gravel-car-park-tile-3959ab), CC BY 4.0
+gridiron-player.glb  Gridiron Player by Polyfork (https://polyfork.dev/asset/gridiron-player-9d4168), CC BY 4.0
+ground-litter-bin.glb  Ground Litter Bin by Polyfork (https://polyfork.dev/asset/ground-litter-bin-aaaba0), CC BY 4.0
+groundskeeper.glb  Groundskeeper by Polyfork (https://polyfork.dev/asset/groundskeeper-71be56), CC BY 4.0
+groundsmans-store-shed.glb  Groundsman's Store Shed by Polyfork (https://polyfork.dev/asset/groundsman-s-store-shed-5b6996), CC BY 4.0
+high-jump-apparatus.glb  High Jump Apparatus by Polyfork (https://polyfork.dev/asset/high-jump-apparatus-84ac1d), CC BY 4.0
+inflatable-team-tunnel.glb  Inflatable Team Tunnel by Polyfork (https://polyfork.dev/asset/inflatable-team-tunnel-c71c5c), CC BY 4.0
+kit-bag.glb  Kit Bag by Polyfork (https://polyfork.dev/asset/kit-bag-7d617f), CC BY 4.0
+line-marking-cart.glb  Line Marking Cart by Polyfork (https://polyfork.dev/asset/line-marking-cart-2f7b12), CC BY 4.0
+long-jump-pit.glb  Long Jump Pit by Polyfork (https://polyfork.dev/asset/long-jump-pit-9d28e4), CC BY 4.0
+main-entrance-gate.glb  Main Entrance Gate by Polyfork (https://polyfork.dev/asset/main-entrance-gate-bb6357), CC BY 4.0
+manager.glb  Touchline Manager by Polyfork (https://polyfork.dev/asset/touchline-manager-13a94b), CC BY 4.0
+marker-cone-set.glb  Marker Cone Set by Polyfork (https://polyfork.dev/asset/marker-cone-set-8fab80), CC BY 4.0
+match-ball.glb  Match Ball by Polyfork (https://polyfork.dev/asset/match-ball-0e675d), CC BY 4.0
+match-goal.glb  Match Goal by Polyfork (https://polyfork.dev/asset/match-goal-a98b60), CC BY 4.0
+match-scoreboard.glb  Match Scoreboard by Polyfork (https://polyfork.dev/asset/match-scoreboard-58f51e), CC BY 4.0
+mesh-perimeter-fence-run.glb  Mesh Perimeter Fence Run by Polyfork (https://polyfork.dev/asset/mesh-perimeter-fence-run-ffce82), CC BY 4.0
+outfield-player.glb  Outfield Player by Polyfork (https://polyfork.dev/asset/outfield-player-2b742a), CC BY 4.0
+pa-horn-post.glb  PA Horn Post by Polyfork (https://polyfork.dev/asset/pa-horn-post-212ec8), CC BY 4.0
+perimeter-wall-run.glb  Perimeter Wall Run by Polyfork (https://polyfork.dev/asset/perimeter-wall-run-adc811), CC BY 4.0
+pitch-roller.glb  Pitch Roller by Polyfork (https://polyfork.dev/asset/pitch-roller-21c373), CC BY 4.0
+players-tunnel.glb  Players' Tunnel by Polyfork (https://polyfork.dev/asset/players-tunnel-4a210b), CC BY 4.0
+press-box.glb  Press Box by Polyfork (https://polyfork.dev/asset/press-box-55553b), CC BY 4.0
+referee.glb  Referee by Polyfork (https://polyfork.dev/asset/referee-9e9e73), CC BY 4.0
+refreshment-kiosk.glb  Refreshment Kiosk by Polyfork (https://polyfork.dev/asset/refreshment-kiosk-406f65), CC BY 4.0
+rolled-tarpaulin.glb  Rolled Pitch Tarpaulin by Polyfork (https://polyfork.dev/asset/rolled-pitch-tarpaulin-c8a93f), CC BY 4.0
+running-track-tile.glb  Running Track Tile by Polyfork (https://polyfork.dev/asset/a-running-track-tile-daf991), CC BY 4.0
+scaffold-camera-platform.glb  Scaffold Camera Platform by Polyfork (https://polyfork.dev/asset/scaffold-camera-platform-b6702c), CC BY 4.0
+shot-put-circle.glb  Shot Put Circle by Polyfork (https://polyfork.dev/asset/shot-put-circle-a12cb9), CC BY 4.0
+sideline-medical-tent.glb  Sideline Medical Tent by Polyfork (https://polyfork.dev/asset/sideline-medical-tent-ce1649), CC BY 4.0
+sideline-yard-marker.glb  Sideline Yard Marker by Polyfork (https://polyfork.dev/asset/sideline-yard-marker-029dcc), CC BY 4.0
+spectator.glb  Spectator by Polyfork (https://polyfork.dev/asset/spectator-d086fe), CC BY 4.0
+stadium-clock-post.glb  Stadium Clock Post by Polyfork (https://polyfork.dev/asset/stadium-clock-post-4d1ce8), CC BY 4.0
+stand-gable-end.glb  Stand Gable End by Polyfork (https://polyfork.dev/asset/stand-gable-end-53847a), CC BY 4.0
+stand-roof-run.glb  Stand Roof Run by Polyfork (https://polyfork.dev/asset/stand-roof-run-cfd457), CC BY 4.0
+starting-blocks.glb  Starting Blocks by Polyfork (https://polyfork.dev/asset/starting-blocks-9d8848), CC BY 4.0
+substitutes-bench.glb  Substitutes' Bench by Polyfork (https://polyfork.dev/asset/substitutes-bench-ea0ef7), CC BY 4.0
+tackle-dummy.glb  Tackle Dummy by Polyfork (https://polyfork.dev/asset/tackle-dummy-06aba2), CC BY 4.0
+tactics-board.glb  Tactics Board by Polyfork (https://polyfork.dev/asset/tactics-board-21cfd2), CC BY 4.0
+team-dugout.glb  Team Dugout by Polyfork (https://polyfork.dev/asset/team-dugout-ddb70c), CC BY 4.0
+team-mascot.glb  Team Mascot by Polyfork (https://polyfork.dev/asset/team-mascot-abf426), CC BY 4.0
+team-minibus.glb  Team Minibus by Polyfork (https://polyfork.dev/asset/team-minibus-f14295), CC BY 4.0
+terrace-step-run.glb  Terrace Step Run by Polyfork (https://polyfork.dev/asset/terrace-step-run-b631a9), CC BY 4.0
+terrain.glb  Stadium Terrain by Polyfork (https://polyfork.dev/asset/stadium-terrain-a09f73), CC BY 4.0
+ticket-booth.glb  Ticket Booth by Polyfork (https://polyfork.dev/asset/ticket-booth-d127f8), CC BY 4.0
+toilet-block.glb  Toilet Block by Polyfork (https://polyfork.dev/asset/toilet-block-da51a4), CC BY 4.0
+touchline-stretcher.glb  Touchline Stretcher by Polyfork (https://polyfork.dev/asset/touchline-stretcher-f08e97), CC BY 4.0
+training-goal.glb  Training Goal by Polyfork (https://polyfork.dev/asset/training-goal-50f1ca), CC BY 4.0
+turf-pitch-tile.glb  Turf Pitch Tile by Polyfork (https://polyfork.dev/asset/turf-pitch-tile-aca1ef), CC BY 4.0
+turnstile-bank.glb  Turnstile Bank by Polyfork (https://polyfork.dev/asset/turnstile-bank-9294b4), CC BY 4.0
+water-bottle-crate.glb  Water Bottle Crate by Polyfork (https://polyfork.dev/asset/water-bottle-crate-78c8db), CC BY 4.0

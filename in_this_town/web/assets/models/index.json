@@ -3476,5 +3476,115 @@
     "title": "Early 1930s Carbon Microphones Type D",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/early-1930s-carbon-microphones-type-d-20768a5d9ed745d0917d63457532d607"
+  },
+  "sf_vending_machine": {
+    "author": "¡Jacques",
+    "desc": "retro vending machine with glass front and keypad (ep772 corridor)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Vending Machine",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/vending-machine-f537e142a592428d85ca7a940be221d3"
+  },
+  "sf_fish_bowl": {
+    "author": "StripeStar128",
+    "desc": "round goldfish bowl with water (ep772)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Fish and Bowl",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/fish-and-bowl-62eec6f911bd4b95be69ef582f9c7c9b"
+  },
+  "sf_goldfish": {
+    "author": "SleepyPineapple",
+    "desc": "orange goldfish (ep772 bowl)",
+    "file": "model.glb",
+    "kind": "animal",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Goldfish",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/goldfish-65515ed051e943e9bf988bf3318171c9"
+  },
+  "sf_disco_ball": {
+    "author": "GrafilArtwork",
+    "desc": "mirror ball on a chain (ep772 prom)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Animated Disco Ball - Low Poly",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/animated-disco-ball-low-poly-714f0b588bf64c0daf83ea48588ca082"
+  },
+  "sf_wizard_staff": {
+    "author": "Gw1p",
+    "desc": "wooden wizard staff with a crystal (ep772 wizard)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Wizard Staff",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/wizard-staff-58f829b40e2a4054a1b5bcaa1b12add3"
+  },
+  "sf_wizard_hat": {
+    "author": "Enkarra",
+    "desc": "pointed blue wizard hat with stars (ep772 wizard)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Stylized wizard hat",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/stylized-wizard-hat-f59021d602334367987bcd7657cec722"
+  },
+  "sf_crown": {
+    "author": "Pieter Ferreira",
+    "desc": "gold crown with jewels (ep772 prom king)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Golden crown",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/golden-crown-5689a9525a2c425d93f7d483b93d8cfa"
+  },
+  "sf_corn_dog": {
+    "author": "kropaman",
+    "desc": "corn dog on a stick (ep772 baton / lunch)",
+    "file": "model.glb",
+    "kind": "food",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Corn Dog",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/corn-dog-f8adf147d5a94cecb6022d65c7638f9f"
+  },
+  "sf_trumpet2": {
+    "author": "Kagelok",
+    "desc": "brass trumpet (ep772 marching band)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Trumpet",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/trumpet-1dc9efd37bf14d1b9d1e3de0ca90435c"
+  },
+  "sf_sousaphone": {
+    "author": "bmordue",
+    "desc": "brass sousaphone (ep772 marching band)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "sousaphone",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/sousaphone-d96596e0c7164189b80888af2a02d10b"
   }
 }

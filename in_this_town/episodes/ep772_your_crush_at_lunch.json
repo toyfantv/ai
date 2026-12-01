@@ -1,0 +1,550 @@
+{
+ "id": "ep772",
+ "number": 772,
+ "title": "Your Crush Sits Next to You at Lunch",
+ "output": "CRUSH772_YourCrushSitsNextToYouAtLunch.mp4",
+ "tts": "openrouter",
+ "youtube_title": "What to do if your crush sits next to you at lunch",
+ "tiktok_caption": "Would you have just said hello?",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "YOU ARE NOW THE MASCOT",
+ "description_question": "Would you have just said hello?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-013_your_crush_sits_next_to_you_at_lunch.md",
+ "reference": "original script (video-farm stories/scripts), RelatableDZack style at its pace; revision 2 (2026-11-30)",
+ "lead_in": 0.1,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "TX3LPaxmHKxFdv7VOQHJ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Liam (ElevenLabs library voice, American) on eleven-v4: the UNH-010 / UNH-011 narrator (the user, 2026-11-30); tools/ep769/narr2.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If your crush sits next to you at lunch, most people will immediately say hello.",
+   "speak": "If your crush sits next to you at lunch, most people will immediately say hello.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep772/narr/line_00.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "your"
+    ],
+    [
+     "crush",
+     [
+      [
+       "crush",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "sits"
+    ],
+    [
+     "next"
+    ],
+    [
+     "to"
+    ],
+    [
+     "you"
+    ],
+    [
+     "at"
+    ],
+    [
+     "lunch,",
+     [
+      [
+       "lunch,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "say"
+    ],
+    [
+     "hello.",
+     [
+      [
+       "hello.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "This is a mistake.",
+   "speak": "This is a mistake.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep772/narr/line_01.wav",
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Instead, climb inside the vending machine and wait until a wizard buys you.",
+   "speak": "Instead, climb inside the vending machine and wait until a wizard buys you.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep772/narr/line_02.wav",
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "climb"
+    ],
+    [
+     "inside"
+    ],
+    [
+     "the"
+    ],
+    [
+     "vending",
+     [
+      [
+       "vending",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "machine",
+     [
+      [
+       "machine",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "wait"
+    ],
+    [
+     "until"
+    ],
+    [
+     "a"
+    ],
+    [
+     "wizard",
+     [
+      [
+       "wizard",
+       "purple"
+      ]
+     ]
+    ],
+    [
+     "buys"
+    ],
+    [
+     "you."
+    ]
+   ]
+  },
+  {
+   "text": "Ask the wizard for the nearest marching band and conduct it with a corn dog.",
+   "speak": "Ask the wizard for the nearest marching band and conduct it with a corn dog.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep772/narr/line_03.wav",
+   "captions": [
+    [
+     "Ask"
+    ],
+    [
+     "the"
+    ],
+    [
+     "wizard"
+    ],
+    [
+     "for"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "marching",
+     [
+      [
+       "marching",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "band",
+     [
+      [
+       "band",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "conduct"
+    ],
+    [
+     "it"
+    ],
+    [
+     "with"
+    ],
+    [
+     "a"
+    ],
+    [
+     "corn",
+     [
+      [
+       "corn",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "dog.",
+     [
+      [
+       "dog.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If the mascot faints, you are now the mascot.",
+   "speak": "If the mascot faints, you are now the mascot.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep772/narr/line_04.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "the"
+    ],
+    [
+     "mascot"
+    ],
+    [
+     "faints,",
+     [
+      [
+       "faints,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now",
+     [
+      [
+       "now",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "mascot.",
+     [
+      [
+       "mascot.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your first task as the mascot is to ride a floor polisher through the first prom you see, holding a goldfish.",
+   "speak": "Your first task as the mascot is to ride a floor polisher through the first prom you see, holding a goldfish.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep772/narr/line_05.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "first"
+    ],
+    [
+     "task"
+    ],
+    [
+     "as"
+    ],
+    [
+     "the"
+    ],
+    [
+     "mascot"
+    ],
+    [
+     "is"
+    ],
+    [
+     "to"
+    ],
+    [
+     "ride"
+    ],
+    [
+     "a"
+    ],
+    [
+     "floor",
+     [
+      [
+       "floor",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "polisher",
+     [
+      [
+       "polisher",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first"
+    ],
+    [
+     "prom",
+     [
+      [
+       "prom",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "see,"
+    ],
+    [
+     "holding"
+    ],
+    [
+     "a"
+    ],
+    [
+     "goldfish.",
+     [
+      [
+       "goldfish.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your crush will hand you a crown.",
+   "speak": "Your crush will hand you a crown.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep772/narr/line_06.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "crush"
+    ],
+    [
+     "will"
+    ],
+    [
+     "hand"
+    ],
+    [
+     "you"
+    ],
+    [
+     "a"
+    ],
+    [
+     "crown.",
+     [
+      [
+       "crown.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "And just like that, you are prom king, and your crush is at lunch, sitting next to the wizard.",
+   "speak": "And just like that, you are prom king, and your crush is at lunch, sitting next to the wizard.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.0,
+   "audio": "build/ep772/narr/line_07.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "just"
+    ],
+    [
+     "like"
+    ],
+    [
+     "that,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "prom",
+     [
+      [
+       "prom",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "king,",
+     [
+      [
+       "king,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "your"
+    ],
+    [
+     "crush"
+    ],
+    [
+     "is"
+    ],
+    [
+     "at"
+    ],
+    [
+     "lunch,"
+    ],
+    [
+     "sitting"
+    ],
+    [
+     "next"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "wizard.",
+     [
+      [
+       "wizard.",
+       "purple"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

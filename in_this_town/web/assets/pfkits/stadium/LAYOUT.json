@@ -1,0 +1,5718 @@
+[
+  {
+    "part": "_terrain",
+    "module": "terrain.mjs",
+    "params": {
+      "colorway": "saturday-green",
+      "edges": "island",
+      "res": 1,
+      "span": 2,
+      "relief": 1,
+      "pitch": 1,
+      "banks": 1,
+      "carpark": 1,
+      "boundary": 1,
+      "rises": 1,
+      "terrace": 0,
+      "pad": 0,
+      "flatten": 0,
+      "erosion": 0,
+      "turf": "#4e8038",
+      "sward": "#2e5730",
+      "rough": "#6b8f46",
+      "soil": "#7a6444",
+      "gravel": "#8f8d83",
+      "cx": 7,
+      "cz": 2,
+      "seed": 1,
+      "pads": [
+        {
+          "x": 512.1755,
+          "z": 192.1547,
+          "w": 28,
+          "d": 44,
+          "y": 11.15
+        },
+        {
+          "x": 547,
+          "z": 203,
+          "w": 13,
+          "d": 50,
+          "y": 11.5
+        },
+        {
+          "x": 516,
+          "z": 232.75,
+          "w": 40,
+          "d": 24.5,
+          "y": 12.9
+        },
+        {
+          "x": 550.998,
+          "z": 217,
+          "w": 4,
+          "d": 10,
+          "y": 10.5
+        },
+        {
+          "x": 548.899,
+          "z": 217,
+          "w": 0.198,
+          "d": 16,
+          "y": 11.5
+        },
+        {
+          "x": 554.5,
+          "z": 217,
+          "w": 3,
+          "d": 16,
+          "y": 11.5
+        },
+        {
+          "x": 544.815,
+          "z": 202.085,
+          "w": 2,
+          "d": 38,
+          "y": 10.5
+        }
+      ]
+    },
+    "x": -512,
+    "y": -11.5,
+    "z": -192,
+    "ry": 0
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": -15.845,
+    "ry": 0,
+    "params": {
+      "marking": "corner-arc",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": -11.845,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": -7.845,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": -3.845,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": 0.155,
+    "ry": 0,
+    "params": {
+      "marking": "goal-area",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": 4.155,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": 8.155,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": 12.155,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": 16.155,
+    "ry": 90,
+    "params": {
+      "marking": "corner-arc",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": -15.845,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": -11.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": -7.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": -3.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": 0.155,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": 4.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": 8.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": 12.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": 16.155,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": -15.845,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1,
+      "wear": 0.5
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": -11.845,
+    "ry": 0,
+    "params": {
+      "marking": "penalty-spot",
+      "matchday": 1,
+      "wear": 0.2
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": -7.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": -3.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": 0.155,
+    "ry": 90,
+    "params": {
+      "marking": "halfway-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": 4.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": 8.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": 12.155,
+    "ry": 0,
+    "params": {
+      "marking": "penalty-spot",
+      "matchday": 1,
+      "wear": 0.2
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": 16.155,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1,
+      "wear": 0.5
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": -15.845,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": -11.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": -7.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": -3.845,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": 0.155,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": 4.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": 8.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": 12.155,
+    "ry": 0,
+    "params": {
+      "marking": "plain",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": 16.155,
+    "ry": 90,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": -15.845,
+    "ry": -90,
+    "params": {
+      "marking": "corner-arc",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": -11.845,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": -7.845,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": -3.845,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": 0.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "marking": "goal-area",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": 4.155,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": 8.155,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": 12.155,
+    "ry": 0,
+    "params": {
+      "marking": "side-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": 16.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "marking": "corner-arc",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-goal",
+    "x": 0.175,
+    "y": 0.05,
+    "z": -16.595,
+    "ry": 0,
+    "params": {
+      "size": "five-a-side",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-goal",
+    "x": 0.175,
+    "y": 0.05,
+    "z": 16.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "size": "five-a-side",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "corner-flag",
+    "x": -7.825,
+    "y": 0.05,
+    "z": -15.845,
+    "ry": -45,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "corner-flag",
+    "x": 8.175,
+    "y": 0.05,
+    "z": -15.845,
+    "ry": -45,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "corner-flag",
+    "x": 8.175,
+    "y": 0.05,
+    "z": 16.155,
+    "ry": 45,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "corner-flag",
+    "x": -7.825,
+    "y": 0.05,
+    "z": 16.155,
+    "ry": 45,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": -15.845,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": -15.845,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": -11.845,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "startLine": true
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": -11.845,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": -7.845,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": -7.845,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": -3.845,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": -3.845,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": 0.155,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": 0.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": 4.155,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": 4.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": 8.155,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": 8.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": 12.155,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": 12.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": 16.155,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": 16.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "wear": 0.3
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": -19.845,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -7.825,
+    "y": 0,
+    "z": 20.155,
+    "ry": -90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": -19.845,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -3.825,
+    "y": 0,
+    "z": 20.155,
+    "ry": -90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": -19.845,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 0.175,
+    "y": 0,
+    "z": 20.155,
+    "ry": -90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": -19.845,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 4.175,
+    "y": 0,
+    "z": 20.155,
+    "ry": -90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": -19.845,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 8.175,
+    "y": 0,
+    "z": 20.155,
+    "ry": -90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": -19.845,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "piece": "bend"
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": -19.845,
+    "ry": 0,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "piece": "bend"
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 12.175,
+    "y": 0,
+    "z": 20.155,
+    "ry": -90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "piece": "bend"
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -11.825,
+    "y": 0,
+    "z": 20.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "piece": "bend"
+    }
+  },
+  {
+    "part": "starting-blocks",
+    "x": 11.125,
+    "y": 0.05,
+    "z": -12.465,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "starting-blocks",
+    "x": 12.345,
+    "y": 0.05,
+    "z": -12.465,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "start": "bunched"
+    }
+  },
+  {
+    "part": "athletics-hurdle",
+    "x": 12.345,
+    "y": 0.05,
+    "z": -1.845,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "athletics-hurdle",
+    "x": 12.345,
+    "y": 0.05,
+    "z": 6.655,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "athletics-hurdle",
+    "x": 13.566,
+    "y": 0.05,
+    "z": -1.845,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "height": "0.762"
+    }
+  },
+  {
+    "part": "athletics-hurdle",
+    "x": 13.566,
+    "y": 0.05,
+    "z": 6.655,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "height": "0.762"
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -13.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -12.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -11.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -10.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -9.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -8.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -7.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -6.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -5.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -4.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -3.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": -2.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 2.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 3.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 4.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 5.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 6.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 7.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 8.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 9.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 10.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 11.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 12.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "grandstand-seating-run",
+    "x": -18,
+    "y": 0,
+    "z": 13.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "players-tunnel",
+    "x": -17,
+    "y": 0,
+    "z": 0.155,
+    "ry": 90,
+    "params": {
+      "length": 6,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-gable-end",
+    "x": -18,
+    "y": 0,
+    "z": 14.655,
+    "ry": 0,
+    "params": {
+      "rows": 7,
+      "side": "right",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-gable-end",
+    "x": -18,
+    "y": 0,
+    "z": -14.345,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "rows": 7,
+      "side": "left",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -13.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -12.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -11.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -10.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -9.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -8.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -7.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -6.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -5.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -4.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -3.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -2.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -1.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": -0.345,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 0.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 1.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 2.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 3.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 4.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 5.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 6.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 7.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 8.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 9.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 10.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 11.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 12.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stand-roof-run",
+    "x": -18,
+    "y": 0,
+    "z": 13.655,
+    "ry": 90,
+    "params": {
+      "rows": 7,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "press-box",
+    "x": -19,
+    "y": 7.839,
+    "z": 0.155,
+    "ry": 90,
+    "params": {
+      "width": 6,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "scaffold-camera-platform",
+    "x": -24.825,
+    "y": 3.6,
+    "z": 16.755,
+    "ry": 90,
+    "params": {
+      "matchday": 1,
+      "sheeting": "rear"
+    }
+  },
+  {
+    "part": "inflatable-team-tunnel",
+    "x": -11,
+    "y": 0.05,
+    "z": 0.405,
+    "ry": 90,
+    "params": {
+      "colorway": "club-red",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "team-dugout",
+    "x": -9.12,
+    "y": 0.05,
+    "z": -8.845,
+    "ry": 90,
+    "params": {
+      "seats": 5,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "team-dugout",
+    "x": -9.12,
+    "y": 0.05,
+    "z": 9.155,
+    "ry": 90,
+    "params": {
+      "seats": 5,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "substitutes-bench",
+    "x": -9.4,
+    "y": 0.05,
+    "z": -14.045,
+    "ry": 90,
+    "params": {
+      "seats": 4,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "substitutes-bench",
+    "x": -9.4,
+    "y": 0.05,
+    "z": 14.355,
+    "ry": 90,
+    "params": {
+      "seats": 4,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "tactics-board",
+    "x": -9.25,
+    "y": 0.05,
+    "z": 12.205,
+    "ry": 90,
+    "params": {
+      "matchday": 1,
+      "squad": "five-a-side"
+    }
+  },
+  {
+    "part": "water-bottle-crate",
+    "x": -8.5,
+    "y": 0.05,
+    "z": 6.355,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "kit-bag",
+    "x": -9.3,
+    "y": 0.05,
+    "z": 6.455,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "touchline-stretcher",
+    "x": -9.05,
+    "y": 0.05,
+    "z": -5.145,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "first-aid-bag",
+    "x": -8.45,
+    "y": 0.05,
+    "z": -6.245,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "kit-bag",
+    "x": -9.2,
+    "y": 0.05,
+    "z": -12.195,
+    "ry": 90,
+    "params": {
+      "colorway": "away-claret",
+      "matchday": 1,
+      "seed": 6
+    }
+  },
+  {
+    "part": "marker-cone-set",
+    "x": 2.376,
+    "y": 0.05,
+    "z": 9.155,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "count": 8
+    }
+  },
+  {
+    "part": "agility-ladder",
+    "x": 4.175,
+    "y": 0.05,
+    "z": 8.155,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "ball-cart",
+    "x": 9.476,
+    "y": 0.05,
+    "z": 4.655,
+    "ry": -90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "training-goal",
+    "x": 9.575,
+    "y": 0.05,
+    "z": -6.345,
+    "ry": -90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "line-marking-cart",
+    "x": 6.175,
+    "y": 0.05,
+    "z": 0.155,
+    "ry": -90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-ball",
+    "x": -2.325,
+    "y": 0.05,
+    "z": 9.805,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-ball",
+    "x": -2.825,
+    "y": 0.07,
+    "z": -8.495,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-ball",
+    "x": -0.325,
+    "y": 0.05,
+    "z": -14.445,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-ball",
+    "x": 8.875,
+    "y": 0.07,
+    "z": -4.445,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-ball",
+    "x": 6.575,
+    "y": 0.05,
+    "z": -8.845,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "match-ball",
+    "x": 1.375,
+    "y": 0.05,
+    "z": 4.155,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -19.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -18.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -17.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -16.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -15.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -14.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -13.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -12.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -11.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -10.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "steps",
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -9.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -8.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -7.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -6.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -5.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -4.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -3.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -2.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -1.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": -0.345,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "steps",
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 0.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 1.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 2.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 3.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 4.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 5.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 6.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 7.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 8.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 9.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "steps",
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 10.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 11.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 12.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 13.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 14.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 15.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 6
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 16.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "straight",
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "terrace-step-run",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 17.655,
+    "ry": -90,
+    "params": {
+      "rows": 4,
+      "piece": "end",
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "pa-horn-post",
+    "x": 23.175,
+    "y": 2.6,
+    "z": 19.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -3.325,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -3.325,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -4.325,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -4.325,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -5.325,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -5.325,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -6.325,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -6.325,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -7.325,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": -7.325,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "end"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 3.675,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "colorway": "sponsor-yellow",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 3.675,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 4.675,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "colorway": "sponsor-yellow",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 4.675,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 5.675,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "colorway": "sponsor-yellow",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 5.675,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 6.675,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "colorway": "sponsor-yellow",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 6.675,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 7.675,
+    "y": 0.05,
+    "z": -17.595,
+    "ry": 0,
+    "params": {
+      "colorway": "sponsor-yellow",
+      "matchday": 1,
+      "piece": "end"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 7.675,
+    "y": 0.05,
+    "z": 17.905,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "colorway": "municipal-slate",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": -3.845,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": -2.845,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": -1.845,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": -0.845,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": 0.155,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": 1.155,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": 2.155,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "advertising-hoarding-run",
+    "x": 10.025,
+    "y": 0.05,
+    "z": 3.155,
+    "ry": -90,
+    "params": {
+      "colorway": "oxide-red",
+      "matchday": 1,
+      "piece": "end"
+    }
+  },
+  {
+    "part": "floodlight-mast",
+    "x": -24.825,
+    "y": 3.61,
+    "z": -19.845,
+    "ry": 0,
+    "params": {
+      "height": "16",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "floodlight-mast",
+    "x": -24.825,
+    "y": 3.61,
+    "z": 20.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "height": "16",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "floodlight-mast",
+    "x": 23.175,
+    "y": 2.61,
+    "z": -22.045,
+    "ry": 0,
+    "params": {
+      "height": "16",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "floodlight-mast",
+    "x": 23.175,
+    "y": 2.61,
+    "z": 22.355,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "height": "16",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 1.18,
+    "y": -1.5,
+    "z": -33.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 1.18,
+    "y": -1.5,
+    "z": -37.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 5.18,
+    "y": -1.5,
+    "z": -33.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 5.18,
+    "y": -1.5,
+    "z": -37.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 9.18,
+    "y": -1.5,
+    "z": -33.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 9.18,
+    "y": -1.5,
+    "z": -37.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 13.18,
+    "y": -1.5,
+    "z": -33.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 13.18,
+    "y": -1.5,
+    "z": -37.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": -10.82,
+    "y": -1.5,
+    "z": -29.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 0
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": -6.82,
+    "y": -1.5,
+    "z": -29.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": -2.82,
+    "y": -1.5,
+    "z": -29.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 1.18,
+    "y": -1.5,
+    "z": -29.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 5.18,
+    "y": -1.5,
+    "z": -29.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 4,
+      "drainGully": true
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 9.18,
+    "y": -1.5,
+    "z": -29.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 13.18,
+    "y": -1.5,
+    "z": -29.85,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 0
+    }
+  },
+  {
+    "part": "clubhouse",
+    "x": -10.825,
+    "y": -1.5,
+    "z": -35.85,
+    "ry": 0,
+    "params": {
+      "storeys": 2,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "first-aid-room-module",
+    "x": -3.3,
+    "y": -1.5,
+    "z": -35,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "team-minibus",
+    "x": 9.18,
+    "y": -1.45,
+    "z": -35,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "team-minibus",
+    "x": 13.4,
+    "y": -1.45,
+    "z": -35.6,
+    "ry": 0,
+    "params": {
+      "colorway": "council-white",
+      "matchday": 1,
+      "bays": 2
+    }
+  },
+  {
+    "part": "match-scoreboard",
+    "x": 7.175,
+    "y": -1.45,
+    "z": -28.4,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "ground-litter-bin",
+    "x": -0.4,
+    "y": -1.45,
+    "z": -28.6,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "flag-pole",
+    "x": -15.6,
+    "y": -1.51,
+    "z": -28.9,
+    "ry": 0,
+    "params": {
+      "colorway": "club-red",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": -11,
+    "ry": 90,
+    "params": {
+      "matchday": 1,
+      "piece": "corner"
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 33.9,
+    "y": 0,
+    "z": -12,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 31.9,
+    "y": 0,
+    "z": -12,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 29.9,
+    "y": 0,
+    "z": -12,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "piece": "end"
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": -9,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": -7,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": -3,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": -1,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 1,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 3,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 5,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 7,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 9,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 11,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 13,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 15,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 17,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 19,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 36.9,
+    "y": 0,
+    "z": 21,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turnstile-bank",
+    "x": 36.9,
+    "y": 0.033,
+    "z": 23.5,
+    "ry": 90,
+    "params": {
+      "matchday": 1,
+      "gates": 2
+    }
+  },
+  {
+    "part": "main-entrance-gate",
+    "x": 36.9,
+    "y": 0,
+    "z": 28,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 35.9,
+    "y": 0,
+    "z": 33,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "piece": "corner"
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 33.9,
+    "y": 0,
+    "z": 33,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 31.9,
+    "y": 0,
+    "z": 33,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "perimeter-wall-run",
+    "x": 29.9,
+    "y": 0,
+    "z": 33,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "piece": "end"
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 38.998,
+    "y": 0,
+    "z": 19,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "piece": "plain",
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 38.998,
+    "y": 0,
+    "z": 23,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "piece": "plain",
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 38.998,
+    "y": 0,
+    "z": 27,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "piece": "plain",
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "gravel-car-park-tile",
+    "x": 38.998,
+    "y": 0,
+    "z": 31,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "piece": "plain",
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "ticket-booth",
+    "x": 38,
+    "y": 0.05,
+    "z": 19,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "sideWindows": "right"
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": -9.915,
+    "ry": 0,
+    "params": {
+      "matchday": 0,
+      "arrangement": 0
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": -9.915,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": -5.915,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": -5.915,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": -1.915,
+    "ry": 0,
+    "params": {
+      "matchday": 0,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": -1.915,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 0
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 2.085,
+    "ry": 0,
+    "params": {
+      "matchday": 0,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 2.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 6.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 6.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 4,
+      "drainGully": true
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 10.085,
+    "ry": 0,
+    "params": {
+      "matchday": 0,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 10.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 14.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 0
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 14.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 18.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 5,
+      "drainGully": true
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 18.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 1
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 22.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 22.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 0,
+      "drainGully": true
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 26.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 3,
+      "drainGully": true
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 26.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 5
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 30.815,
+    "y": 0,
+    "z": 30.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "concourse-paving-tile",
+    "x": 34.815,
+    "y": 0,
+    "z": 30.085,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "refreshment-kiosk",
+    "x": 31,
+    "y": 0.05,
+    "z": 10.5,
+    "ry": 90,
+    "params": {
+      "matchday": 1,
+      "sign": "teas"
+    }
+  },
+  {
+    "part": "toilet-block",
+    "x": 31,
+    "y": 0.05,
+    "z": 1,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "stadium-clock-post",
+    "x": 34.6,
+    "y": 0.05,
+    "z": 16.5,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "ground-litter-bin",
+    "x": 33.4,
+    "y": 0.05,
+    "z": 5.4,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "ground-litter-bin",
+    "x": 33.4,
+    "y": 0.05,
+    "z": 13.2,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 2
+    }
+  },
+  {
+    "part": "groundsmans-store-shed",
+    "x": 31,
+    "y": 0.05,
+    "z": -8.3,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "pitch-roller",
+    "x": 34.6,
+    "y": 0.05,
+    "z": -8.5,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "rolled-tarpaulin",
+    "x": 34.8,
+    "y": 0.05,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "goal-net-trolley",
+    "x": 33,
+    "y": 0.05,
+    "z": -3.3,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "discus-cage",
+    "x": -9,
+    "y": 1.38,
+    "z": 40,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "shot-put-circle",
+    "x": -2.8,
+    "y": 1.38,
+    "z": 35.8,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "high-jump-apparatus",
+    "x": -2.2,
+    "y": 1.38,
+    "z": 42,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "long-jump-pit",
+    "x": -9,
+    "y": 1.4,
+    "z": 30.9,
+    "ry": 90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": -3.25,
+    "y": 1.4,
+    "z": 30.9,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "piece": "apron"
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 0.75,
+    "y": 1.4,
+    "z": 30.9,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "piece": "apron"
+    }
+  },
+  {
+    "part": "running-track-tile",
+    "x": 4.75,
+    "y": 1.4,
+    "z": 30.9,
+    "ry": 90,
+    "params": {
+      "lanes": 3,
+      "matchday": 1,
+      "piece": "apron"
+    }
+  },
+  {
+    "part": "agility-bag-set",
+    "x": 2.6,
+    "y": 1.38,
+    "z": 38,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "count": 4
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 6,
+    "y": 1.4,
+    "z": 36,
+    "ry": 0,
+    "params": {
+      "marking": "hash-yard-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 6,
+    "y": 1.4,
+    "z": 40,
+    "ry": 0,
+    "params": {
+      "marking": "yard-number",
+      "matchday": 1,
+      "number": 10
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 10,
+    "y": 1.4,
+    "z": 36,
+    "ry": 0,
+    "params": {
+      "marking": "hash-yard-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 10,
+    "y": 1.4,
+    "z": 40,
+    "ry": 0,
+    "params": {
+      "marking": "yard-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 14,
+    "y": 1.4,
+    "z": 36,
+    "ry": 0,
+    "params": {
+      "marking": "hash-yard-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 14,
+    "y": 1.4,
+    "z": 40,
+    "ry": 0,
+    "params": {
+      "marking": "yard-number",
+      "matchday": 1,
+      "number": 20
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 18,
+    "y": 1.4,
+    "z": 36,
+    "ry": 0,
+    "params": {
+      "marking": "hash-yard-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "turf-pitch-tile",
+    "x": 18,
+    "y": 1.4,
+    "z": 40,
+    "ry": 0,
+    "params": {
+      "marking": "yard-line",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "blocking-sled",
+    "x": 10,
+    "y": 1.45,
+    "z": 37.4,
+    "ry": 0,
+    "params": {
+      "cover": false,
+      "matchday": 1
+    }
+  },
+  {
+    "part": "tackle-dummy",
+    "x": 15,
+    "y": 1.45,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "tackle-dummy",
+    "x": 16.6,
+    "y": 1.45,
+    "z": 38.3,
+    "ry": 0,
+    "params": {
+      "colorway": "training-orange",
+      "matchday": 1
+    }
+  },
+  {
+    "part": "chain-crew-set",
+    "x": 12,
+    "y": 1.4,
+    "z": 42.8,
+    "ry": 0,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "sideline-yard-marker",
+    "x": 8,
+    "y": 1.4,
+    "z": 33.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "number": 20
+    }
+  },
+  {
+    "part": "sideline-yard-marker",
+    "x": 16,
+    "y": 1.4,
+    "z": 33.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1,
+      "number": 30
+    }
+  },
+  {
+    "part": "football-equipment-rack",
+    "x": 21.5,
+    "y": 1.4,
+    "z": 37,
+    "ry": -90,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "water-bottle-crate",
+    "x": 21.4,
+    "y": 1.4,
+    "z": 40.4,
+    "ry": -90,
+    "params": {
+      "matchday": 1,
+      "sport": "american-football"
+    }
+  },
+  {
+    "part": "sideline-medical-tent",
+    "x": 19.5,
+    "y": 1.4,
+    "z": 31,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "matchday": 1
+    }
+  },
+  {
+    "part": "ground-litter-bin",
+    "x": 2,
+    "y": 1.4,
+    "z": 33.6,
+    "ry": 0,
+    "params": {
+      "matchday": 1,
+      "arrangement": 3
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 29,
+    "ry": 90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "end",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 30,
+    "ry": -90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0.3
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 31,
+    "ry": -90,
+    "params": {
+      "matchday": 1,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 32,
+    "ry": -90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0.6
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 33,
+    "ry": -90,
+    "params": {
+      "matchday": 0.4,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 34,
+    "ry": -90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 35,
+    "ry": -90,
+    "params": {
+      "matchday": 1,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 1
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 36,
+    "ry": -90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0.3
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 37,
+    "ry": -90,
+    "params": {
+      "matchday": 0.4,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 38.5,
+    "ry": -90,
+    "params": {
+      "matchday": 1,
+      "gate": "pedestrian",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 40,
+    "ry": -90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0.6
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 41,
+    "ry": -90,
+    "params": {
+      "matchday": 0.4,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 42,
+    "ry": -90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 43,
+    "ry": -90,
+    "params": {
+      "matchday": 1,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 1
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 44,
+    "ry": -90,
+    "params": {
+      "matchday": 0.2,
+      "gate": "none",
+      "piece": "straight",
+      "damage": 0.3
+    }
+  },
+  {
+    "part": "mesh-perimeter-fence-run",
+    "x": 23,
+    "y": 1.4,
+    "z": 45,
+    "ry": -90,
+    "params": {
+      "matchday": 0.4,
+      "gate": "none",
+      "piece": "end",
+      "damage": 0
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": 3.175,
+    "y": 0.07,
+    "z": 7.155,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Jog",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.82,
+      "shirt": "#c0372f",
+      "denim": "#f4f6f3",
+      "hose": "#c0372f",
+      "coat": "#8e3f2e",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#1d2024",
+      "skin": "#b57a52",
+      "hair": "#7c4e33"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": 3.175,
+    "y": 0.05,
+    "z": 10.355,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Jog",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.94,
+      "shirt": "#c0372f",
+      "denim": "#f4f6f3",
+      "hose": "#c0372f",
+      "coat": "#8e3f2e",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#1d2024",
+      "skin": "#9c5a2e",
+      "hair": "#e8c23a"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": -2.325,
+    "y": 0.05,
+    "z": 9.155,
+    "ry": 0,
+    "anim": "Kick",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.86,
+      "shirt": "#c0372f",
+      "denim": "#f4f6f3",
+      "hose": "#c0372f",
+      "coat": "#8e3f2e",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#1d2024",
+      "skin": "#8b5e37",
+      "hair": "#9c5a2e"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": 6.775,
+    "y": 0.07,
+    "z": 12.755,
+    "ry": -90,
+    "anim": "Agree",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "teen",
+      "build": 1,
+      "shirt": "#c0372f",
+      "denim": "#f4f6f3",
+      "hose": "#c0372f",
+      "coat": "#8e3f2e",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#1d2024",
+      "skin": "#e3b595",
+      "hair": "#1d2024"
+    }
+  },
+  {
+    "part": "goalkeeper",
+    "x": 0.475,
+    "y": 0.05,
+    "z": 15.355,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Crouch",
+    "params": {
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1.02,
+      "expression": "alert",
+      "shirt": "#e8c23a",
+      "denim": "#1d2024",
+      "hose": "#e8c23a",
+      "pad": "#33383c",
+      "cuff": "#1d2024",
+      "waistband": "#1d2024",
+      "stripe": "#1d2024",
+      "sockBand": "#1d2024",
+      "boot": "#1d2024",
+      "sole": "#33383c",
+      "glove": "#f4f6f3",
+      "gloveCuff": "#1d2024",
+      "glovePalm": "#d8c79a",
+      "gloveRim": "#1d2024",
+      "cap": "#1d2024",
+      "capTrim": "#e8c23a",
+      "skin": "#e3b595",
+      "hair": "#9c5a2e",
+      "brow": "#9c5a2e",
+      "eye": "#2a2019",
+      "mouth": "#b0503a",
+      "briefs": "#33383c",
+      "bra": "#33383c"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": -2.825,
+    "y": 0.05,
+    "z": -7.845,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Kick",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.9,
+      "shirt": "#1a5fb4",
+      "denim": "#13488c",
+      "hose": "#f4f6f3",
+      "coat": "#13488c",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#33383c",
+      "skin": "#7c4e33",
+      "hair": "#33383c"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": 2.776,
+    "y": 0.05,
+    "z": -5.445,
+    "ry": -90,
+    "anim": "Idle",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1.04,
+      "shirt": "#1a5fb4",
+      "denim": "#13488c",
+      "hose": "#f4f6f3",
+      "coat": "#13488c",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#33383c",
+      "skin": "#b57a52",
+      "hair": "#8b5e37"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": -4.825,
+    "y": 0.05,
+    "z": -3.445,
+    "ry": 30,
+    "anim": "Jog",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.94,
+      "shirt": "#1a5fb4",
+      "denim": "#13488c",
+      "hose": "#f4f6f3",
+      "coat": "#13488c",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#33383c",
+      "skin": "#9c5a2e",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": 5.175,
+    "y": 0.07,
+    "z": -10.645,
+    "ry": 60,
+    "anim": "Talking",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "teen",
+      "build": 0.84,
+      "shirt": "#1a5fb4",
+      "denim": "#13488c",
+      "hose": "#f4f6f3",
+      "coat": "#13488c",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#33383c",
+      "skin": "#8b5e37",
+      "hair": "#d8c79a"
+    }
+  },
+  {
+    "part": "goalkeeper",
+    "x": -0.325,
+    "y": 0.05,
+    "z": -14.845,
+    "ry": 0,
+    "anim": "Pick up",
+    "params": {
+      "figure": "masculine",
+      "age": "adult",
+      "build": 1.1,
+      "expression": "stern",
+      "shirt": "#66757f",
+      "denim": "#33383c",
+      "hose": "#66757f",
+      "pad": "#33383c",
+      "cuff": "#33383c",
+      "waistband": "#33383c",
+      "stripe": "#f4f6f3",
+      "sockBand": "#f4f6f3",
+      "boot": "#33383c",
+      "sole": "#1d2024",
+      "glove": "#e8c23a",
+      "gloveCuff": "#33383c",
+      "glovePalm": "#d8c79a",
+      "gloveRim": "#1d2024",
+      "cap": "#33383c",
+      "capTrim": "#f4f6f3",
+      "skin": "#7c4e33",
+      "hair": "#1d2024",
+      "brow": "#1d2024",
+      "eye": "#2a2019",
+      "mouth": "#7c4e33",
+      "briefs": "#33383c",
+      "bra": "#33383c"
+    }
+  },
+  {
+    "part": "referee",
+    "x": 4.376,
+    "y": 0.05,
+    "z": 1.755,
+    "ry": -90,
+    "anim": "Walk",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.88,
+      "coat": "#1d2024",
+      "coatTrim": "#4a5760",
+      "cuff": "#4a5760",
+      "denim": "#1d2024",
+      "hose": "#1d2024",
+      "sockBand": "#f4f6f3",
+      "boot": "#1d2024",
+      "pad": "#e8c23a",
+      "skin": "#b57a52",
+      "hair": "#33383c"
+    }
+  },
+  {
+    "part": "groundskeeper",
+    "x": 7.126,
+    "y": 0.05,
+    "z": 0.155,
+    "ry": -90,
+    "anim": "Pushing",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "old",
+      "build": 1.08,
+      "coat": "#2e5730",
+      "coatTrim": "#3d6b30",
+      "cuff": "#2e5730",
+      "shirt": "#cfcbc2",
+      "denim": "#3d6b30",
+      "rag": "#d8c79a",
+      "boot": "#2a2019",
+      "cap": "#4a5760",
+      "hair": "#c6c9c1",
+      "beard": "#a8ada6",
+      "skin": "#e3b595"
+    }
+  },
+  {
+    "part": "manager",
+    "x": -8.25,
+    "y": 0.05,
+    "z": 12.155,
+    "ry": 90,
+    "anim": "Arms folded",
+    "params": {
+      "matchday": 1,
+      "sport": "soccer",
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1.12,
+      "coat": "#33383c",
+      "shirt": "#c0372f",
+      "denim": "#33383c",
+      "chino": "#d8c79a",
+      "boot": "#1d2024",
+      "skin": "#e3b595",
+      "hair": "#a8ada6"
+    }
+  },
+  {
+    "part": "manager",
+    "x": -8.3,
+    "y": 0.05,
+    "z": -12.145,
+    "ry": 70,
+    "anim": "Talking",
+    "params": {
+      "matchday": 1,
+      "sport": "soccer",
+      "figure": "masculine",
+      "age": "old",
+      "build": 1,
+      "coat": "#13488c",
+      "shirt": "#f4f6f3",
+      "denim": "#4a5760",
+      "chino": "#7c868c",
+      "boot": "#2a2019",
+      "skin": "#8b5e37",
+      "hair": "#c6c9c1"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": -9.11,
+    "y": 0.05,
+    "z": 13.755,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 1,
+      "shirt": "#c0372f",
+      "denim": "#f4f6f3",
+      "hose": "#c0372f",
+      "coat": "#8e3f2e",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#1d2024",
+      "skin": "#e3b595",
+      "hair": "#7c4e33"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": -9.11,
+    "y": 0.05,
+    "z": 14.955,
+    "ry": 90,
+    "anim": "Sitting talking",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 0.88,
+      "shirt": "#c0372f",
+      "denim": "#f4f6f3",
+      "hose": "#c0372f",
+      "coat": "#8e3f2e",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#1d2024",
+      "skin": "#7c4e33",
+      "hair": "#e8c23a"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": -9.11,
+    "y": 0.05,
+    "z": -14.345,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.9,
+      "shirt": "#1a5fb4",
+      "denim": "#13488c",
+      "hose": "#f4f6f3",
+      "coat": "#13488c",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#33383c",
+      "skin": "#b57a52",
+      "hair": "#9c5a2e"
+    }
+  },
+  {
+    "part": "team-mascot",
+    "x": -7,
+    "y": 0.07,
+    "z": 0.755,
+    "ry": 90,
+    "anim": "Dance",
+    "params": {
+      "matchday": 1,
+      "animal": "wildcat",
+      "figure": "masculine",
+      "age": "adult",
+      "build": 1.05,
+      "shirt": "#c0372f",
+      "shirtHalf": "#f4f6f3",
+      "cuff": "#f4f6f3",
+      "badgePatch": "#33383c",
+      "fur": "#f2a71b",
+      "furDark": "#9c5a2e",
+      "mascotEye": "#1d2024",
+      "mascotBeak": "#f2a71b",
+      "mascotCrest": "#f4f6f3",
+      "skin": "#b57a52",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "cheerleader",
+    "x": -8.7,
+    "y": 0.05,
+    "z": -3.545,
+    "ry": 80,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Dance",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "shirt": "#c0372f",
+      "chevron": "#f4f6f3",
+      "skirtFold": "#8e3f2e",
+      "denim": "#c0372f",
+      "boot": "#f4f6f3",
+      "hose": "#f4f6f3",
+      "coat": "#c0372f",
+      "ribbon": "#f4f6f3",
+      "build": 0.88,
+      "skin": "#e3b595",
+      "hair": "#e8c23a"
+    }
+  },
+  {
+    "part": "cheerleader",
+    "x": -8.7,
+    "y": 0.05,
+    "z": 4.055,
+    "ry": 80,
+    "anim": "Dance",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "shirt": "#c0372f",
+      "chevron": "#f4f6f3",
+      "skirtFold": "#8e3f2e",
+      "denim": "#c0372f",
+      "boot": "#f4f6f3",
+      "hose": "#f4f6f3",
+      "coat": "#c0372f",
+      "ribbon": "#f4f6f3",
+      "build": 0.92,
+      "skin": "#7c4e33",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -16.25,
+    "y": 1.35,
+    "z": 3.405,
+    "ry": 90,
+    "anim": "Sitting talking",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 1.08,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#7c4e33",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#33383c",
+      "trainer": "#a8ada6",
+      "skin": "#8b5e37",
+      "hair": "#7c4e33"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -16.25,
+    "y": 1.35,
+    "z": 3.905,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "old",
+      "build": 0.9,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#8e3f2e",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#4a5760",
+      "trainer": "#cfcbc2",
+      "skin": "#9c5a2e",
+      "hair": "#d8c79a"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -18.25,
+    "y": 2.25,
+    "z": 6.405,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#3d6b30",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#66757f",
+      "trainer": "#f4f6f3",
+      "skin": "#b57a52",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -17.25,
+    "y": 1.8,
+    "z": 9.905,
+    "ry": 90,
+    "anim": "Sitting talking",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "teen",
+      "build": 0.82,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#13488c",
+      "denim": "#33383c",
+      "boot": "#7c4e33",
+      "jeans": "#2a2019",
+      "trainer": "#33383c",
+      "skin": "#7c4e33",
+      "hair": "#8b5e37"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -17.25,
+    "y": 1.8,
+    "z": 9.405,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.92,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#66757f",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#7c868c",
+      "trainer": "#a8ada6",
+      "skin": "#e3b595",
+      "hair": "#33383c"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -20.25,
+    "y": 3.15,
+    "z": 12.405,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "teen",
+      "build": 1.02,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#1d2024",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#13488c",
+      "trainer": "#cfcbc2",
+      "skin": "#8b5e37",
+      "hair": "#1d2024"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -17.25,
+    "y": 1.8,
+    "z": -4.095,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.84,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#2e5730",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#33383c",
+      "trainer": "#f4f6f3",
+      "skin": "#9c5a2e",
+      "hair": "#9c5a2e"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -17.25,
+    "y": 1.8,
+    "z": -4.595,
+    "ry": 90,
+    "anim": "Sitting talking",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "old",
+      "build": 0.94,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#33383c",
+      "denim": "#33383c",
+      "boot": "#7c4e33",
+      "jeans": "#4a5760",
+      "trainer": "#33383c",
+      "skin": "#b57a52",
+      "hair": "#e8c23a"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -19.25,
+    "y": 2.7,
+    "z": -8.595,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1.04,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#7a6444",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#66757f",
+      "trainer": "#a8ada6",
+      "skin": "#7c4e33",
+      "hair": "#7c4e33"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -16.25,
+    "y": 1.35,
+    "z": -11.095,
+    "ry": 90,
+    "anim": "Sitting talking",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.86,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#4a5760",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#2a2019",
+      "trainer": "#cfcbc2",
+      "skin": "#e3b595",
+      "hair": "#d8c79a"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": -16.25,
+    "y": 1.35,
+    "z": -11.595,
+    "ry": 90,
+    "anim": "Sitting",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "teen",
+      "build": 0.96,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#7c4e33",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#7c868c",
+      "trainer": "#f4f6f3",
+      "skin": "#8b5e37",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 22.726,
+    "y": 3.4,
+    "z": -15.345,
+    "ry": -90,
+    "anim": "Talking",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1.06,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#8e3f2e",
+      "denim": "#33383c",
+      "boot": "#7c4e33",
+      "jeans": "#13488c",
+      "trainer": "#33383c",
+      "skin": "#9c5a2e",
+      "hair": "#8b5e37"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 22.726,
+    "y": 3.4,
+    "z": -14.345,
+    "ry": -90,
+    "anim": "Laughing",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "old",
+      "build": 0.88,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#3d6b30",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#33383c",
+      "trainer": "#a8ada6",
+      "skin": "#b57a52",
+      "hair": "#33383c"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 24.625,
+    "y": 4.2,
+    "z": -6.345,
+    "ry": -90,
+    "anim": "Arms folded",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.98,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#13488c",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#4a5760",
+      "trainer": "#cfcbc2",
+      "skin": "#7c4e33",
+      "hair": "#1d2024"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 22.726,
+    "y": 3.4,
+    "z": 1.655,
+    "ry": -90,
+    "anim": "Idle",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1.08,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#66757f",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#66757f",
+      "trainer": "#f4f6f3",
+      "skin": "#e3b595",
+      "hair": "#9c5a2e"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 22.726,
+    "y": 3.4,
+    "z": 2.655,
+    "ry": -90,
+    "anim": "Talking",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "teen",
+      "build": 0.9,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#1d2024",
+      "denim": "#33383c",
+      "boot": "#7c4e33",
+      "jeans": "#2a2019",
+      "trainer": "#33383c",
+      "skin": "#8b5e37",
+      "hair": "#e8c23a"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 24.625,
+    "y": 4.2,
+    "z": 6.655,
+    "ry": -90,
+    "anim": "Agree",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 1,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#2e5730",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#7c868c",
+      "trainer": "#a8ada6",
+      "skin": "#9c5a2e",
+      "hair": "#7c4e33"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 22.726,
+    "y": 3.4,
+    "z": 13.655,
+    "ry": -90,
+    "anim": "Idle",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "old",
+      "build": 0.82,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#33383c",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#13488c",
+      "trainer": "#cfcbc2",
+      "skin": "#b57a52",
+      "hair": "#d8c79a"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 24.625,
+    "y": 4.2,
+    "z": 14.655,
+    "ry": -90,
+    "anim": "Arms folded",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.92,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#7a6444",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#33383c",
+      "trainer": "#f4f6f3",
+      "skin": "#7c4e33",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 33.2,
+    "y": 0.05,
+    "z": 10.5,
+    "ry": -90,
+    "anim": "Interact",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 1.02,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#4a5760",
+      "denim": "#33383c",
+      "boot": "#7c4e33",
+      "jeans": "#4a5760",
+      "trainer": "#33383c",
+      "skin": "#e3b595",
+      "hair": "#8b5e37"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 34.3,
+    "y": 0.05,
+    "z": 8.3,
+    "ry": -60,
+    "anim": "Drinking",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "old",
+      "build": 0.84,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#7c4e33",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#66757f",
+      "trainer": "#a8ada6",
+      "skin": "#8b5e37",
+      "hair": "#33383c"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 34.6,
+    "y": 0.05,
+    "z": 12.2,
+    "ry": -60,
+    "rx": 180,
+    "rz": 180,
+    "anim": "Eating",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.94,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#8e3f2e",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#2a2019",
+      "trainer": "#cfcbc2",
+      "skin": "#9c5a2e",
+      "hair": "#1d2024"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 35.3,
+    "y": 0.05,
+    "z": 27.3,
+    "ry": -80,
+    "rx": 180,
+    "rz": 180,
+    "anim": "Walk",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "kid",
+      "build": 1.04,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#3d6b30",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#7c868c",
+      "trainer": "#f4f6f3",
+      "skin": "#b57a52",
+      "hair": "#9c5a2e"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 35.7,
+    "y": 0.05,
+    "z": 28.7,
+    "ry": -85,
+    "rx": 180,
+    "rz": 180,
+    "anim": "Walk",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 0.86,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#13488c",
+      "denim": "#33383c",
+      "boot": "#7c4e33",
+      "jeans": "#13488c",
+      "trainer": "#33383c",
+      "skin": "#7c4e33",
+      "hair": "#e8c23a"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 37.75,
+    "y": 0.05,
+    "z": 20.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Interact",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 0.96,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#66757f",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#33383c",
+      "trainer": "#a8ada6",
+      "skin": "#e3b595",
+      "hair": "#7c4e33"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 38.5,
+    "y": 0.05,
+    "z": 22.6,
+    "ry": -90,
+    "anim": "Idle",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "old",
+      "build": 1.06,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#1d2024",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#4a5760",
+      "trainer": "#cfcbc2",
+      "skin": "#8b5e37",
+      "hair": "#d8c79a"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 39.6,
+    "y": 0.05,
+    "z": 23.2,
+    "ry": -90,
+    "anim": "Phone call",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "teen",
+      "build": 0.88,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#2e5730",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#66757f",
+      "trainer": "#f4f6f3",
+      "skin": "#9c5a2e",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "groundskeeper",
+    "x": 33,
+    "y": 0.05,
+    "z": -8.6,
+    "ry": -90,
+    "anim": "Fixing",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 0.94,
+      "coat": "#4e8038",
+      "coatTrim": "#3d6b30",
+      "cuff": "#4e8038",
+      "shirt": "#f4f6f3",
+      "denim": "#2e5730",
+      "rag": "#c6c9c1",
+      "boot": "#33383c",
+      "cap": "#2e5730",
+      "hair": "#7c4e33",
+      "beard": "#7c4e33",
+      "skin": "#b57a52"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": 6.2,
+    "y": -1.45,
+    "z": -31,
+    "ry": -80,
+    "anim": "Walk",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "build": 0.86,
+      "shirt": "#1a5fb4",
+      "denim": "#13488c",
+      "hose": "#f4f6f3",
+      "coat": "#13488c",
+      "cuff": "#f4f6f3",
+      "stripe": "#f4f6f3",
+      "boot": "#33383c",
+      "skin": "#e3b595",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 11.3,
+    "y": -1.45,
+    "z": -33.4,
+    "ry": 60,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Phone call",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "old",
+      "build": 1.08,
+      "scarf": "#c0372f",
+      "scarfB": "#f4f6f3",
+      "coat": "#7a6444",
+      "denim": "#8b5e37",
+      "boot": "#33383c",
+      "jeans": "#7c868c",
+      "trainer": "#a8ada6",
+      "skin": "#7c4e33",
+      "hair": "#33383c"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 14.9,
+    "y": -1.45,
+    "z": -30.7,
+    "ry": 75,
+    "anim": "Walk",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 0.9,
+      "scarf": "#1a5fb4",
+      "scarfB": "#f4f6f3",
+      "coat": "#4a5760",
+      "denim": "#7c4e33",
+      "boot": "#2a2019",
+      "jeans": "#13488c",
+      "trainer": "#cfcbc2",
+      "skin": "#e3b595",
+      "hair": "#1d2024"
+    }
+  },
+  {
+    "part": "spectator",
+    "x": 14.6,
+    "y": -1.45,
+    "z": -29.6,
+    "ry": 80,
+    "anim": "Walk",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "kid",
+      "build": 1,
+      "scarf": "#1a5fb4",
+      "scarfB": "#f4f6f3",
+      "coat": "#7c4e33",
+      "denim": "#2a2019",
+      "boot": "#1d2024",
+      "jeans": "#33383c",
+      "trainer": "#f4f6f3",
+      "skin": "#8b5e37",
+      "hair": "#9c5a2e"
+    }
+  },
+  {
+    "part": "outfield-player",
+    "x": 12.806,
+    "y": 0.05,
+    "z": -12.745,
+    "ry": -90,
+    "anim": "Crouch",
+    "params": {
+      "matchday": 1,
+      "figure": "feminine",
+      "age": "adult",
+      "build": 0.84,
+      "shirt": "#f2a71b",
+      "denim": "#1d2024",
+      "hose": "#f4f6f3",
+      "coat": "#1d2024",
+      "cuff": "#1d2024",
+      "stripe": "#1d2024",
+      "boot": "#33383c",
+      "skin": "#8b5e37",
+      "hair": "#9c5a2e"
+    }
+  },
+  {
+    "part": "gridiron-player",
+    "x": 9.45,
+    "y": 1.45,
+    "z": 38.55,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Pushing",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "helmet": "#13488c",
+      "helmetStripe": "#f4f6f3",
+      "facemask": "#c6c9c1",
+      "shirt": "#13488c",
+      "numeral": "#f4f6f3",
+      "denim": "#c6c9c1",
+      "hose": "#f4f6f3",
+      "boot": "#1d2024",
+      "bib": "#e8c23a",
+      "glove": "#33383c",
+      "position": "lineman",
+      "number": 72,
+      "skin": "#7c4e33",
+      "hair": "#1d2024"
+    }
+  },
+  {
+    "part": "gridiron-player",
+    "x": 10.55,
+    "y": 1.45,
+    "z": 38.55,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Pushing",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "helmet": "#13488c",
+      "helmetStripe": "#f4f6f3",
+      "facemask": "#c6c9c1",
+      "shirt": "#13488c",
+      "numeral": "#f4f6f3",
+      "denim": "#c6c9c1",
+      "hose": "#f4f6f3",
+      "boot": "#1d2024",
+      "bib": "#e8c23a",
+      "glove": "#33383c",
+      "position": "lineman",
+      "number": 65,
+      "skin": "#e3b595",
+      "hair": "#8b5e37"
+    }
+  },
+  {
+    "part": "gridiron-player",
+    "x": 14,
+    "y": 1.45,
+    "z": 39.6,
+    "ry": -20,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Crouch",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "helmet": "#13488c",
+      "helmetStripe": "#f4f6f3",
+      "facemask": "#c6c9c1",
+      "shirt": "#13488c",
+      "numeral": "#f4f6f3",
+      "denim": "#c6c9c1",
+      "hose": "#f4f6f3",
+      "boot": "#1d2024",
+      "bib": "#e8c23a",
+      "glove": "#33383c",
+      "position": "skill",
+      "number": 11,
+      "skin": "#b57a52",
+      "hair": "#2a2019"
+    }
+  },
+  {
+    "part": "gridiron-player",
+    "x": 6.6,
+    "y": 1.45,
+    "z": 39.8,
+    "ry": 60,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Idle",
+    "params": {
+      "matchday": 1,
+      "figure": "masculine",
+      "age": "adult",
+      "helmet": "#13488c",
+      "helmetStripe": "#f4f6f3",
+      "facemask": "#c6c9c1",
+      "shirt": "#13488c",
+      "numeral": "#f4f6f3",
+      "denim": "#c6c9c1",
+      "hose": "#f4f6f3",
+      "boot": "#1d2024",
+      "bib": "#e8c23a",
+      "glove": "#33383c",
+      "position": "quarterback",
+      "number": 7,
+      "skin": "#e3b595",
+      "hair": "#d8c79a"
+    }
+  },
+  {
+    "part": "manager",
+    "x": 12.2,
+    "y": 1.4,
+    "z": 34.6,
+    "ry": 0,
+    "anim": "Calling from rail",
+    "params": {
+      "matchday": 1,
+      "sport": "american-football",
+      "figure": "masculine",
+      "age": "adult",
+      "build": 1.16,
+      "coat": "#13488c",
+      "shirt": "#c6c9c1",
+      "denim": "#33383c",
+      "chino": "#a8ada6",
+      "boot": "#1d2024",
+      "skin": "#9c5a2e",
+      "hair": "#1d2024"
+    }
+  }
+]
