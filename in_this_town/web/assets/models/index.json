@@ -3400,6 +3400,116 @@
     "type": "file",
     "url": "https://sketchfab.com/3d-models/small-swan-b856c4f123694de3814645223fa3147a"
   },
+  "sf776_catapult": {
+    "author": "DigitalBirb",
+    "desc": "a wheeled medieval catapult, its throwing arm swung in code (ep776: the vice-principal launched)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Medieval Catapult",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/medieval-catapult-9b41be30f9fe4a48818201660704d1d0"
+  },
+  "sf776_katana": {
+    "author": "Superior",
+    "desc": "a katana with its scabbard (ep776: the samurai)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Katana",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/katana-aec45be9d79d4c0885c2ec7fb106fd4b"
+  },
+  "sf776_kabuto": {
+    "author": "Jan Discart",
+    "desc": "a samurai kabuto helmet and mask on a display stand, the stand hidden (ep776: the samurai)",
+    "file": "model.glb",
+    "kind": "accessory",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "PBR Kabuto Helmet",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/pbr-kabuto-helmet-435650514f6b425dba4e5d5bab59c1f7"
+  },
+  "sf776_skeleton": {
+    "author": "Thomas Nalevaiko",
+    "desc": "a pirate skeleton, its base hidden (ep776: the ghost ship crew)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Skeleton Pirate",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/skeleton-pirate-8b5759a8a83a4b93b39bccee9085ce30"
+  },
+  "sf776_camera": {
+    "author": "3dcerino",
+    "desc": "a wooden plate camera on a tripod (ep776: school photo day)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "VintageCamera_Test",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/vintagecamera-test-a7b8c6dd86024e0d83ca0431e3a69eff"
+  },
+  "sf776_softbox": {
+    "author": "Glowbox 3D",
+    "desc": "a photo studio umbrella light on a stand (ep776: school photo day)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Studio Umbrella Light",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/studio-umbrella-light-e3b19f2709084e22a628235fa0037556"
+  },
+  "sf776_comb": {
+    "author": "Microsoft",
+    "desc": "a hair comb (ep776: the penguin captain combs the T-rex)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Comb",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/comb-eaf361f1bc4a4c6fb6bee8170b26b599"
+  },
+  "sf776_cannon": {
+    "author": "Gustavo Ribeiro",
+    "desc": "a stylized pirate cannon on a carriage (ep776: the giant snowball)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Stylized Pirate Cannon",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/stylized-pirate-cannon-90e0e8cb529e40f68ab0659815cdf862"
+  },
+  "sf776_gong": {
+    "author": "Twilby",
+    "desc": "a gong on its stand (ep776: the T-rex raffle)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Gong",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/gong-30641a548633462187e889682361484b"
+  },
+  "sf776_frame": {
+    "author": "Olivia Bultinck",
+    "desc": "an oval gilt picture frame (ep776: the school photo that blinks)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Victorian Inspired Picture Frame",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/victorian-inspired-picture-frame-261bebcbb21a48999864173868def62b"
+  },
   "sf771_tuba": {
     "author": "Microsoft",
     "desc": "tuba lying horizontal, bell toward +x, very saturated yellow (re-material as brass) (ep771)",
