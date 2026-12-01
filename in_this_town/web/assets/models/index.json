@@ -3311,5 +3311,82 @@
     "title": "Chinese Banyan (Ficus Microcarpa)",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/chinese-banyan-ficus-microcarpa-2a0dbcdf8f5d48f5ad79987c7a8170ce"
+  },
+  "sf_astro_helmet": {
+    "author": "Medhatelo",
+    "desc": "astronaut helmet with a visor (ep770 astronaut)",
+    "file": "model.glb",
+    "kind": "accessory",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Astronaut Helmet",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/astronaut-helmet-315605194a474c7b95cd2a9083985d22"
+  },
+  "sf_bathtub": {
+    "author": "RenderArteStudio",
+    "desc": "white clawfoot bathtub with gold feet (ep770)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Classic Bathtub",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/classic-bathtub-7427e2c0c32c44b89deb058f6583742a"
+  },
+  "sf_castle_gate": {
+    "author": "JJTale",
+    "desc": "stone castle gatehouse with a portcullis, towers and a bridge (ep769 knight)",
+    "file": "model.glb",
+    "kind": "building",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Simple Castle Gate",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/simple-castle-gate-0e2fa827aa034f718a35f6094fd097a7"
+  },
+  "sf_knight_helmet": {
+    "author": "wallstreetgoat",
+    "desc": "close helm with a red plume (ep769 knight)",
+    "file": "model.glb",
+    "kind": "accessory",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Knight Helmet / Medieval Helm - Low Poly",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/knight-helmet-medieval-helm-low-poly-18d1d92942944989b470f6b870f4331c"
+  },
+  "sf_lounger": {
+    "author": "Mickey-SaN",
+    "desc": "wooden beach sun lounger (ep770 beach)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Wooden Lounge Chair Beach Sun Lounger",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/wooden-lounge-chair-beach-sun-lounger-f52ef3528230465cb28c640b1ee28de0"
+  },
+  "sf_palms": {
+    "author": "Parelaxel",
+    "desc": "stylized palm tree set (ep770 beach)",
+    "file": "model.glb",
+    "kind": "environment",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Stylized Palm tree set",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/stylized-palm-tree-set-b84b734847344cb6a81b9102a64ac63b"
+  },
+  "sf_pirate_ship": {
+    "author": "Maksim Batyrev",
+    "desc": "stylized pirate ship, black sails (ep769 ship)",
+    "file": "model.glb",
+    "kind": "vehicle",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Stylized Pirate Ship",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/stylized-pirate-ship-1c62191534174bf7a67470fb02b97db1"
   }
 }

@@ -1,4 +1,49 @@
-# ep769: UNH-010 "Your Toaster Moves In With Your Neighbour"
+# ep769 / ep770: UNH-010 "Your Toaster Moves In With Your Neighbour" and UNH-011 "There's a Cow in Your Bath"
+
+## Revision 2 (2026-11-30): one 60 s video split into two standalone ones
+The user's review of final 416: fix the pirate, astronaut, knight and tall-bath shots, split it into two videos, a new
+narrator nearer RelatableDZack / OddTilt on a premium ElevenLabs model, too bright at 0:02 and 0:19, better models
+(Sketchfab first, Polyfork on an equal footing), Ponlai-grade water / vegetation / light, AAA VFX.
+- ep769 = UNH-010 revision 2 (93 words, 28.0 s, 1682 frames); ep770 = UNH-011 (113 words, 33.5 s, 2013 frames).
+  `web/episodes/ep770.js` re-exports ep769.js; the director picks the episode from `?ep=` (`isA` / `isB`): its own
+  timeline keys, shot list, cast (loads only that episode's avatars, villagers and models) and sets.
+- Narrator: ElevenLabs library voice Liam on eleven-v4 at native speed (`tools/ep769/narr2.py`; auditions in
+  `tools/ep769/voice_auditions/`, measured with `voice_measure.py`). Scripts: `episodes/ep769_your_toaster_neighbour.json`,
+  `episodes/ep770_cow_in_your_bath.json`.
+- New engine file `web/engine/unh770.js`: `loadModel/fitModel` (library glTF), `windify` (height-weighted sway in the
+  vertex shader, instancing-safe), `grassField`, `seaWater` (Gerstner-style swell, fresnel sky, sun glints, whitecaps,
+  foam ellipses at hulls and rocks, a shoreline), `makePop` (5-beat role-swap pop: glints in, rings + sigil + shards,
+  smoke), `makeGlints`, `makeSpray`, `makeEmbers`, `mummyBag` (quilted shell, zip teeth + pull, hood), `armour`
+  (plate fitted to the avatar's own limbs), `astroSuit`, cocktails, the JUST MARRIED ring, towels, parasol.
+- Sketchfab models (CC BY 4.0, LICENCE.md beside each in `web/assets/models/sf_*`): the pirate ship, the castle gate,
+  the knight's helm (cut at a plane: the front slice rides a hinge = the visor), the astronaut helmet (gold visor +
+  condensation shader), the clawfoot bath (and the tall bath: its walls drawn up in model space), the lounger, the palms.
+  Downloaded but not used: sf_volcano (renders black), sf_trombone (emissive toy look). Polyfork additions for the
+  beach: lounge drum table, beach ball, beach bucket.
+- Light: interiors got ceilings, darker walls, a shadowed spot key, exposure 0.5 and a lower meter key (the ponlook meter
+  clamps highlights at key x 4, so a bright white room sat at its -0.7 EV floor: the light itself had to come down);
+  a rim light placed behind the subject each frame; one sun key outdoors.
+- Gotchas found: (1) a BufferGeometry without normals on a lit material (the bag's zip opening) makes NaN pixels and the
+  exposure meter turns the whole frame black: `computeVertexNormals()`. (2) The stage's sky dome (`ctx.sky.mesh`, a
+  529 m sphere at the origin) must be hidden every frame (`applyEnv` shows it again): sets more than 529 m from the
+  origin saw it from outside as a blue disc. `ctx.sky.visible` is a plain object property, it does nothing. (3) Clipping
+  planes do not apply to the shadow pass unless `material.clipShadows = true`: the cow's body under the bath water cast
+  its shadow through the tub's side. (4) Geometry edited in place keeps the cloned bounding box: recompute it.
+  (5) This PC's C:\Python311 numpy went to 2.4 (another session) and the Manim scipy breaks: the mix ran with numpy
+  1.26.4 on a private PYTHONPATH (pip --target into the scratchpad).
+- Tools now take the episode: `st.sh <ep> <scale> <t...>`, `sheet.py [--ep ep770] <out> <cols> t...`,
+  `render_intel.sh <ep>`, `rerender.sh <ep> <a> <b>`, `mix.py <ep>`, `finish.py <ep>`, `narr_check.py <ep> [wav|mp4]`,
+  `bright.py <imgs>` / `--video <file> <t...>` (mean luma, % over 235, p99, L*). Debug query: `nan=1[,water,ship,fx,sky,
+  cow,foam]` (lists NaN matrices and meshes over 25 m, hides layers), `lineup=<deg>&lineupDress=1`, the knobs `qn()`.
+- Results: ep769 = final your_toaster_moves_in_with_your_neighbour_420 (28.033 s, 1682 frames, -13.8 LUFS, -2.9 dBTP,
+  93/93 words, 3.61 words/s spoken); ep770 = final theres_a_cow_in_your_bath_421 (33.538 s, 2013 frames, -13.9 LUFS,
+  -2.9 dBTP, 113/113 words, 3.63 words/s spoken). Brightness (bright.py on the 9:16, L*): rev 1 was 78.7 at 0:02 and 88.1
+  at 0:19 (the bath); now A runs 39-55 and B 36-62 (B's opening bath 61). Impact frames: A two (the pop, the toaster pop),
+  B one (the pop). Weak: the castle path still a bit glossy, the ship / lighthouse skies overcast sea plates, the dry
+  shot's towel reads as a striped tube, the cow sits upright on the lounger, a small dark wedge at the cow's chest in
+  the bath.
+
+# Revision 1 (2026-11-29)
 
 Script: crash-sandbox `stories/scripts/UNH-010_your_toaster_moves_in_with_your_neighbour.md` (the faster RelatableDZack
 spec: 199 words, 29 pictures, three rounds, two role swaps). 9:16, 60 fps, 59.9 s (3595 frames), plus a 16:9 with a

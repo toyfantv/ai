@@ -1,0 +1,577 @@
+{
+ "id": "ep770",
+ "number": 770,
+ "title": "There's a Cow in Your Bath",
+ "output": "COW770_TheresACowInYourBath.mp4",
+ "tts": "openrouter",
+ "youtube_title": "What to do if there is a cow in your bath",
+ "tiktok_caption": "Would you ask the cow?",
+ "hashtags": "#Shorts #Relatable #Comedy #Animation",
+ "thumbnail_text": "YOU ARE NOW THE COW",
+ "description_question": "Would you ask the cow?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-011_theres_a_cow_in_your_bath.md",
+ "reference": "original script (video-farm stories/scripts), RelatableDZack style at its pace; revision 2 (2026-11-30)",
+ "lead_in": 0.1,
+ "tail": 0.75,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "TX3LPaxmHKxFdv7VOQHJ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Liam (ElevenLabs library voice, American) on eleven-v4: the UNH-010 / UNH-011 narrator (the user, 2026-11-30); tools/ep769/narr2.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "If there is a cow in your bath, most people will immediately ask the cow.",
+   "speak": "If there is a cow in your bath, most people will immediately ask the cow.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_00.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "there"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "cow",
+     [
+      [
+       "cow",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "your"
+    ],
+    [
+     "bath,",
+     [
+      [
+       "bath,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "most"
+    ],
+    [
+     "people"
+    ],
+    [
+     "will"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "ask",
+     [
+      [
+       "ask",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow."
+    ]
+   ]
+  },
+  {
+   "text": "This is a mistake.",
+   "speak": "This is a mistake.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_01.wav",
+   "captions": [
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mistake.",
+     [
+      [
+       "mistake.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Instead, butter a trombone and slide it under the first pyramid you see until a pharaoh hands you a ladder.",
+   "speak": "Instead, butter a trombone and slide it under the first pyramid you see until a pharaoh hands you a ladder.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_02.wav",
+   "captions": [
+    [
+     "Instead,"
+    ],
+    [
+     "butter",
+     [
+      [
+       "butter",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "trombone"
+    ],
+    [
+     "and"
+    ],
+    [
+     "slide"
+    ],
+    [
+     "it"
+    ],
+    [
+     "under"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first"
+    ],
+    [
+     "pyramid",
+     [
+      [
+       "pyramid",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "see"
+    ],
+    [
+     "until"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pharaoh",
+     [
+      [
+       "pharaoh",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "hands"
+    ],
+    [
+     "you"
+    ],
+    [
+     "a"
+    ],
+    [
+     "ladder."
+    ]
+   ]
+  },
+  {
+   "text": "Climb it to the nearest cloud and swap it for an astronaut's pineapple.",
+   "speak": "Climb it to the nearest cloud and swap it for an astronaut's pineapple.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_03.wav",
+   "captions": [
+    [
+     "Climb"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "nearest"
+    ],
+    [
+     "cloud",
+     [
+      [
+       "cloud",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "swap"
+    ],
+    [
+     "it"
+    ],
+    [
+     "for"
+    ],
+    [
+     "an"
+    ],
+    [
+     "astronaut's"
+    ],
+    [
+     "pineapple.",
+     [
+      [
+       "pineapple.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "If the astronaut sneezes, you are now the cow.",
+   "speak": "If the astronaut sneezes, you are now the cow.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_04.wav",
+   "captions": [
+    [
+     "If"
+    ],
+    [
+     "the"
+    ],
+    [
+     "astronaut"
+    ],
+    [
+     "sneezes,",
+     [
+      [
+       "sneezes,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "now",
+     [
+      [
+       "now",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow.",
+     [
+      [
+       "cow.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your first task as the cow is to get out of the bath.",
+   "speak": "Your first task as the cow is to get out of the bath.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_05.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "first"
+    ],
+    [
+     "task"
+    ],
+    [
+     "as"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow"
+    ],
+    [
+     "is"
+    ],
+    [
+     "to"
+    ],
+    [
+     "get"
+    ],
+    [
+     "out",
+     [
+      [
+       "out",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bath."
+    ]
+   ]
+  },
+  {
+   "text": "Ride the pineapple down a volcano to the first wedding you see and object, loudly, in a snorkel.",
+   "speak": "Ride the pineapple down a volcano to the first wedding you see and object, loudly, in a snorkel.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_06.wav",
+   "captions": [
+    [
+     "Ride"
+    ],
+    [
+     "the"
+    ],
+    [
+     "pineapple"
+    ],
+    [
+     "down"
+    ],
+    [
+     "a"
+    ],
+    [
+     "volcano",
+     [
+      [
+       "volcano",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first"
+    ],
+    [
+     "wedding",
+     [
+      [
+       "wedding",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "see"
+    ],
+    [
+     "and"
+    ],
+    [
+     "object,",
+     [
+      [
+       "object,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "loudly,"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "snorkel.",
+     [
+      [
+       "snorkel.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The bride will hand you a towel.",
+   "speak": "The bride will hand you a towel.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep770/narr/line_07.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "bride"
+    ],
+    [
+     "will"
+    ],
+    [
+     "hand"
+    ],
+    [
+     "you"
+    ],
+    [
+     "a"
+    ],
+    [
+     "towel.",
+     [
+      [
+       "towel.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "And just like that, you are dry, and the cow is on your honeymoon.",
+   "speak": "And just like that, you are dry, and the cow is on your honeymoon.",
+   "tag": "[deadpan, confident, matter-of-fact, brisk]",
+   "pause": 0.0,
+   "audio": "build/ep770/narr/line_08.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "just"
+    ],
+    [
+     "like"
+    ],
+    [
+     "that,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "are"
+    ],
+    [
+     "dry,",
+     [
+      [
+       "dry,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow"
+    ],
+    [
+     "is"
+    ],
+    [
+     "on"
+    ],
+    [
+     "your"
+    ],
+    [
+     "honeymoon.",
+     [
+      [
+       "honeymoon.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

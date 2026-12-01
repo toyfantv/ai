@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""ep769 (UNH-010 "Your Toaster Moves In With Your Neighbour"): frames -> the 9:16 main cut and a 16:9 (the 9:16 picture at
+"""ep769 (UNH-010 "Your Toaster Moves In With Your Neighbour") / ep770 (UNH-011 "There's a Cow in Your Bath"): frames -> the 9:16 main cut and a 16:9 (the 9:16 picture at
 full height over a blurred, darkened fill of itself) with the mastered mix, a QC audit and a take folder for
 crash-sandbox's finalize.py (a copy of ep751's finish).
 
-    python tools/ep769/mix.py
-    python tools/ep769/finish.py
+    python tools/ep769/mix.py <ep>
+    python tools/ep769/finish.py <ep>
     (crash-sandbox) python tools/finalize.py your_toaster_moves_in_with_your_neighbour --take recordings/your_toaster_moves_in_with_your_neighbour/ep769 --recipe toaster --cuts 9x16,16x9
+    (crash-sandbox) python tools/finalize.py theres_a_cow_in_your_bath --take recordings/theres_a_cow_in_your_bath/ep770 --recipe cow --cuts 9x16,16x9
 """
 import json
 import os
@@ -14,11 +15,13 @@ import shutil
 import subprocess
 import sys
 
-EP = 'ep769'; D = f'build/{EP}'; OUT = 'output/Relatable_Originals'; STEM = 'TOAST769_YourToasterMovesInWithYourNeighbour'
+EP = sys.argv[1] if len(sys.argv) > 1 else 'ep769'; D = f'build/{EP}'; OUT = 'output/Relatable_Originals'
+STEM, STORY, RECIPE = {'ep769': ('TOAST769_YourToasterMovesInWithYourNeighbour', 'your_toaster_moves_in_with_your_neighbour', 'toaster'),
+                       'ep770': ('COW770_TheresACowInYourBath', 'theres_a_cow_in_your_bath', 'cow')}[EP]
 FPS = 60
 DUR = json.load(open(f'{D}/timeline.json', encoding='utf8'))['duration']
 NF = int(-(-DUR * FPS // 1))
-TAKE = 'D:/Claude/crash-sandbox/recordings/your_toaster_moves_in_with_your_neighbour/ep769'
+TAKE = f'D:/Claude/crash-sandbox/recordings/{STORY}/{EP}'
 os.makedirs(OUT, exist_ok=True)
 
 
@@ -71,5 +74,5 @@ print(json.dumps(A, indent=1))
 ff('-i', files['9x16'], '-vf', 'fps=1.5,scale=216:-1,tile=9x4', '-frames:v', '1', f'{D}/final_sheet.jpg')
 os.makedirs(TAKE, exist_ok=True)
 for c, o in files.items():
-    shutil.copy2(o, f'{TAKE}/toaster_{c}.mp4')
+    shutil.copy2(o, f'{TAKE}/{RECIPE}_{c}.mp4')
 print('take folder', TAKE)

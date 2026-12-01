@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
-# render_intel.sh: the final frames on the Intel graphics (the GTX held by another session's render): three render.js workers,
-# 60 fps, 4 sub-frames, existing frames skipped -> build/ep769/frames
+# render_intel.sh <ep769|ep770>: the final frames on the Intel graphics (no gpu lock): three render.js workers, 60 fps,
+# 4 sub-frames, existing frames skipped -> build/<ep>/frames. The frame count comes from the episode's timeline.
 cd "$(dirname "$0")/../.."
+EP=${1:-ep769}
 export RENDER_GL_ARGS='["--use-angle=d3d11","--ignore-gpu-blocklist","--enable-gpu"]' RENDER_SAMPLES=4
-N=3595; P=$(( (N + 2) / 3 ))
-for k in 0 1 2; do node render.js frames ep769 60 $((k * P)) $(((k + 1) * P)) 1 > build/ep769/render_intel_$k.log 2>&1 & done
+N=$(python -c "import json,math; print(math.ceil(json.load(open('build/$EP/timeline.json'))['duration'] * 60))")
+P=$(( (N + 2) / 3 ))
+for k in 0 1 2; do node render.js frames $EP 60 $((k * P)) $(((k + 1) * P)) 1 > build/$EP/render_intel_$k.log 2>&1 & done
 wait
-ls build/ep769/frames | grep -c '^[0-9]*\.jpg$'
+ls build/$EP/frames | grep -c '^[0-9]*\.jpg$'

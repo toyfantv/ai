@@ -1,32 +1,34 @@
 #!/usr/bin/env python3
-"""ep769 (UNH-010 "Your Toaster Moves In With Your Neighbour"): the sound and the mix on the output timeline, from the
-director's events (build/ep769/events.json) and the narration (build/ep769/timeline.json).
+"""ep769 (UNH-010 "Your Toaster Moves In With Your Neighbour") and ep770 (UNH-011 "There's a Cow in Your Bath"): the sound
+and the mix on the output timeline, from the director's events (build/<ep>/events.json) and the narration (build/<ep>/timeline.json).
 
-Music: one bouncy Lyria 3 Pro bed (crash-sandbox assets/music/your_toaster_moves_in/bed_a.mp3, 124 bpm), played from 48.0 s
-so the video starts in full swing; its one break (106.5-108 s in the file) is skipped by a one-bar jump (1.935 s, a 60 ms
-crossfade) so the bed never drops out. Ducked 6 dB under the narrator.
+Music: one bouncy Lyria 3 Pro bed (crash-sandbox assets/music/your_toaster_moves_in/bed_a.mp3, 124 bpm): ep769 plays it
+from 48.0 s (the first section, in full swing), ep770 from 108.135 s (the section after the break, a different part), so
+each video has one continuous bed. Ducked 6 dB under the narrator.
 Effects: one short effect per picture (none longer than 1.5 s): ProSoundEffects clips from Roblox's licensed library reused
 from the sibling caches (build/ep76x/sfx -> build/ep769/sfx) plus synthesised ones (the iron's hiss, the zip, the whistle,
 the trombone's notes, the cactus's claps, the sneeze, the snorkel honk). A sting (pop + sparkle) on each "you are now the".
 No canned laughter, no meme sounds, no voice but the narrator's.
 
-    python tools/ep769/mix.py   -> build/ep769/mix.wav
+    python tools/ep769/mix.py [ep769|ep770]   -> build/<ep>/mix.wav
 """
 import json
 import pathlib
 import subprocess
+import sys
 
 import numpy as np
 import soundfile as sf
 from scipy.signal import butter, sosfilt
 
 SR = 48000
-D = pathlib.Path('build/ep769'); C = D / 'sfx'
+EP = sys.argv[1] if len(sys.argv) > 1 else 'ep769'
+D = pathlib.Path(f'build/{EP}'); C = pathlib.Path('build/ep769/sfx')
 EV = json.load(open(D / 'events.json'))['events']; CUT = EV['cuts']
 TL = json.load(open(D / 'timeline.json', encoding='utf8'))
 DUR = TL['duration']
 N = int(np.ceil(DUR * SR))
-rng = np.random.default_rng(769)
+rng = np.random.default_rng(int(EP[2:]))
 BED = 'D:/Claude/crash-sandbox/assets/music/your_toaster_moves_in/bed_a.mp3'
 
 
@@ -159,53 +161,62 @@ def rumble(d=1.4):
 
 E = EV
 # ------------------------------------------------------------------ one effect per picture
-put(W, CUT['f0'] + 0.0, S('cart', 1.3), -20, -0.3, dur=1.5, fade=0.3, name='roll')                 # the toaster's wheels on the path
-put(W, E['most1'] + 0.15, hiss(), -16, 0.1, name='hiss')                                             # the iron
-put(W, E['l1'] + 0.95, S('thud', 1.4), -18, 0.3, crack=True, dur=0.5, name='lasagne lands')          # the lasagne lands
-put(W, E['l2'] + 0.18, zip_(1.25), -15, 0.1, name='zip')                                             # the zip
-put(W, E['whistle'] - 0.05, whistle(), -15, 0.0, name='whistle')                                     # the whistle
-put(W, E['until1'] + 0.02, S('creak_s', 1.1), -16, -0.2, dur=1.2, fade=0.3, name='hatch')            # the lamp-room hatch
-put(W, E['l3'] + 0.12, brass(233, 1.25, slide=2), -15, 0.0, name='trombone')                        # he plays to the cactus
-put(W, E['standing'] + 0.1, wahwah(), -17, 0.0, name='wahwah')                                      # in a canoe
-for a in (E['claps'] + 0.11, E['claps'] + 0.46):
-    put(W, a, clap(), -12, 0.0, name='clap')                                                         # clap-clap
-for a in (E['you4'], E['you10']):                                                                    # the pops: "you are now the ..."
-    put(W, a - 0.01, S('pop', 0.9), -10, 0.0, crack=True, dur=0.4, name='pop')
-    put(W, a + 0.02, S('sparkle', 1.0), -19, 0.2, dur=1.2, fade=0.5, name='sting')
-put(W, E['l5'] + 0.15, S('bubbles', 1.0), -20, 0.0, dur=1.4, fin=0.1, fade=0.5, name='bubbles')      # the bubble bath
-put(W, E['ask'] + 0.0, S('crumple', 1.3), -18, 0.2, crack=True, dur=0.5, name='page')               # the page turn
-put(W, E['l7'] + 0.35, S('thud', 1.8), -24, -0.2, crack=True, dur=0.3, name='mic droop')             # the microphone droops
-put(W, E['butter'] + 0.0, S('scrape', 1.4), -20, 0.1, dur=1.0, fade=0.3, name='knife')              # the knife along the trombone
-put(W, E['and8'] + 0.25, S('scrape', 0.6), -15, -0.1, dur=1.4, fade=0.4, name='stone')             # the trombone under the stone
-put(W, E['until2'] + 0.0, S('creak', 0.9), -17, 0.2, dur=1.2, fade=0.4, name='door')                # the pyramid's door
-for k in range(3):
-    put(W, E['climb'] + 0.25 + k * 0.32, S('step', 1.25), -20 - 2 * k, 0.0, crack=True, dur=0.25, name='rung')   # on the rungs
-put(W, E['swap'] + 0.05, S('swish', 1.2), -18, -0.3, dur=0.6, fade=0.2, name='swap')                # the swap on the cloud
-put(W, E['sneezes'] - 0.78, sneeze(), -12, 0.1, name='sneeze')                                      # the sneeze (its burst on the visor fog)
-put(W, E['out'] + 0.55, S('splash', 1.5), -18, 0.0, crack=True, dur=0.8, fade=0.3, name='pineapple drop')   # the pineapple lands
-put(W, E['l12'] + 0.05, S('swish', 0.55), -13, 0.0, dur=1.45, fade=0.4, name='whoosh')             # the sledge run
-put(W, E['l12'] + 0.1, rumble(1.4), -14, 0.0, name='rumble')
-put(W, E['to12'] + 0.0, S('scrape', 1.1), -16, 0.2, dur=1.1, fade=0.4, name='skid')                 # the skid into the aisle
-put(W, E['object'] - 0.02, honk(), -13, 0.0, name='honk')                                            # the snorkel honk
-put(W, E['object'] + 0.75, S('clink', 1.3), -18, 0.25, crack=True, dur=0.5, name='ring')            # the ring drops
-put(W, E['l14'] + 0.15, S('ding', 1.0), -17, 0.0, crack=True, dur=1.3, fade=0.6, name='ding')        # the toaster's ding
-put(W, E['l16'] + 0.08, S('latch', 1.2), -17, 0.0, crack=True, dur=0.4, name='visor up')            # the visor up
-put(W, E['l16'] + 1.08, S('clink', 0.8), -13, 0.0, crack=True, dur=0.6, name='visor clank')         # and shut
-put(W, CUT['home'] + 0.0, S('cart', 1.3), -20, 0.3, dur=1.5, fade=0.3, name='roll home')
-put(W, E['l18'] + 0.74, S('pop', 0.75), -9, 0.0, crack=True, dur=0.45, name='toaster pop')         # the last toaster pop
-put(W, E['l18'] + 0.76, S('ding', 1.25), -20, 0.0, crack=True, dur=0.9, fade=0.5, name='pop ding')
+if EP == 'ep769':
+    put(W, CUT['f0'] + 0.0, S('cart', 1.3), -20, -0.3, dur=1.5, fade=0.3, name='roll')                 # the toaster's wheels on the path
+    put(W, E['most1'] + 0.15, hiss(), -16, 0.1, name='hiss')                                             # the iron
+    put(W, E['l1'] + 0.95, S('thud', 1.4), -18, 0.3, crack=True, dur=0.5, name='lasagne lands')          # the lasagne lands
+    put(W, CUT['ship'], S('wind', 1.0), -26, -0.2, dur=1.5, fin=0.2, fade=0.5, name='sea air')          # the sea under the ship
+    put(W, E['l2'] + 0.18, zip_(1.25), -15, 0.1, name='zip')                                             # the zip
+    put(W, E['whistle'] - 0.05, whistle(), -15, 0.0, name='whistle')                                     # the whistle
+    put(W, E['until1'] + 0.02, S('creak_s', 1.1), -16, -0.2, dur=1.2, fade=0.3, name='hatch')            # the lamp-room hatch
+    put(W, E['l3'] + 0.12, brass(233, 1.25, slide=2), -15, 0.0, name='trombone')                        # he plays to the cactus
+    put(W, E['standing'] + 0.1, wahwah(), -17, 0.0, name='wahwah')                                      # in a canoe
+    for a in (E['claps'] + 0.11, E['claps'] + 0.46):
+        put(W, a, clap(), -12, 0.0, name='clap')                                                         # clap-clap
+    put(W, E['you4'] - 0.4, S('riser', 1.0), -22, 0.0, dur=0.42, fin=0.3, fade=0.05, name='riser')      # the pop's anticipation
+    put(W, E['you4'] - 0.01, S('pop', 0.9), -10, 0.0, crack=True, dur=0.4, name='pop')                 # "you are now the neighbour"
+    put(W, E['you4'] + 0.02, S('sparkle', 1.0), -19, 0.2, dur=1.2, fade=0.5, name='sting')
+    for k in range(4):
+        put(W, E['l5'] + 0.2 + k * 0.36, S('step', 1.1), -22 - k, 0.0, crack=True, dur=0.25, name='step')   # up the causeway
+    put(W, E['post'] + 0.08, S('latch', 1.2), -17, 0.0, crack=True, dur=0.4, name='visor up')           # the visor up
+    put(W, E['post'] + 1.08, S('clink', 0.8), -13, 0.0, crack=True, dur=0.6, name='visor clank')        # and shut
+    put(W, CUT['home'] + 0.0, S('cart', 1.3), -20, 0.3, dur=1.5, fade=0.3, name='roll home')
+    put(W, E['l7'] + 0.74, S('pop', 0.75), -9, 0.0, crack=True, dur=0.45, name='toaster pop')          # the last toaster pop
+    put(W, E['l7'] + 0.76, S('ding', 1.25), -20, 0.0, crack=True, dur=0.9, fade=0.5, name='pop ding')
+else:
+    put(W, 0.1, S('bubbles', 1.0), -21, 0.0, dur=1.4, fin=0.1, fade=0.5, name='bubbles')               # the bubble bath
+    put(W, E['ask'] + 0.0, S('crumple', 1.3), -18, 0.2, crack=True, dur=0.5, name='page')               # the page turn
+    put(W, E['l1'] + 0.35, S('thud', 1.8), -24, -0.2, crack=True, dur=0.3, name='mic droop')             # the microphone droops
+    put(W, E['butter'] + 0.0, S('scrape', 1.4), -20, 0.1, dur=1.0, fade=0.3, name='knife')              # the knife along the trombone
+    put(W, E['and2'] + 0.25, S('scrape', 0.6), -15, -0.1, dur=1.4, fade=0.4, name='stone')             # the trombone under the pyramid
+    put(W, E['until2'] + 0.0, S('creak', 0.9), -17, 0.2, dur=1.2, fade=0.4, name='door')                # the pyramid's door
+    for k in range(3):
+        put(W, E['climb'] + 0.25 + k * 0.32, S('step', 1.25), -20 - 2 * k, 0.0, crack=True, dur=0.25, name='rung')   # on the rungs
+    put(W, E['swap'] + 0.05, S('swish', 1.2), -18, -0.3, dur=0.6, fade=0.2, name='swap')                # the swap on the cloud
+    put(W, E['sneezes'] - 0.82, sneeze(), -12, 0.1, name='sneeze')                                      # the sneeze (its burst on the visor fog)
+    put(W, E['you4'] - 0.4, S('riser', 1.0), -22, 0.0, dur=0.42, fin=0.3, fade=0.05, name='riser')
+    put(W, E['you4'] - 0.01, S('pop', 0.9), -10, 0.0, crack=True, dur=0.4, name='pop')                 # "you are now the cow"
+    put(W, E['you4'] + 0.02, S('sparkle', 1.0), -19, 0.2, dur=1.2, fade=0.5, name='sting')
+    put(W, E['out'] + 0.6, S('splash', 1.5), -18, 0.0, crack=True, dur=0.8, fade=0.3, name='pineapple drop')   # the pineapple lands
+    put(W, E['l6'] + 0.05, S('swish', 0.55), -13, 0.0, dur=1.45, fade=0.4, name='whoosh')             # the run down the volcano
+    put(W, E['l6'] + 0.1, rumble(1.4), -14, 0.0, name='rumble')
+    put(W, E['to6'] + 0.0, S('scrape', 1.1), -16, 0.2, dur=1.1, fade=0.4, name='skid')                 # the skid into the aisle
+    put(W, E['object'] - 0.02, honk(), -13, 0.0, name='honk')                                            # the snorkel honk
+    put(W, E['object'] + 0.75, S('clink', 1.3), -18, 0.25, crack=True, dur=0.5, name='ring')            # the ring drops
+    put(W, E['towel'] - 0.2, S('swish', 1.6), -22, -0.2, dur=0.4, fade=0.15, name='towel')              # the towel handed over
+    put(W, E['dry'] - 0.2, S('sparkle', 1.1), -18, 0.1, dur=1.2, fade=0.5, name='dry sparkle')          # dry
+    put(W, CUT['beach'], S('wind', 0.8), -27, 0.0, dur=1.5, fin=0.3, fade=0.6, name='surf')             # the beach
+    put(W, DUR - 0.75, S('ding', 1.5), -23, 0.1, crack=True, dur=0.7, fade=0.4, name='glint')           # the sunglasses' glint
 
 # ------------------------------------------------------------------ narration (dry)
 for ln in TL['lines']:
     put(V, ln['start'], load(ln['file'].replace('\\', '/')), 0, 0, dur=None, fade=0.03)
 
-# ------------------------------------------------------------------ music: the bed from 48.0 s, the break skipped by one bar
+# ------------------------------------------------------------------ music: one continuous section of the bed per video
 bed = load(BED)
-B0, JUMP_AT, BAR = 48.0, 106.2, 4 * 60 / 124
-a = bed[int(B0 * SR):int(JUMP_AT * SR)]
-b = bed[int((JUMP_AT + BAR) * SR):int((JUMP_AT + BAR) * SR) + int((DUR - (JUMP_AT - B0) + 1) * SR)]
-xf = int(0.06 * SR)
-mus = np.concatenate([a[:-xf], a[-xf:] * np.linspace(1, 0, xf)[:, None] + b[:xf] * np.linspace(0, 1, xf)[:, None], b[xf:]])[:N]
+B0 = 48.0 if EP == 'ep769' else 108.135
+assert B0 + DUR < 106.2 or B0 > 107.5, 'the bed section crosses the break'
+mus = bed[int(B0 * SR):int(B0 * SR) + N]
 M[:len(mus)] += mus
 k = int(0.5 * SR); M[N - k:] *= np.linspace(1, 0, k)[:, None]
 k = int(0.02 * SR); M[:k] *= np.linspace(0, 1, k)[:, None]
