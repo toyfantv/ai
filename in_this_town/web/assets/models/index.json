@@ -3388,5 +3388,93 @@
     "title": "Stylized Pirate Ship",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/stylized-pirate-ship-1c62191534174bf7a67470fb02b97db1"
+  },
+  "sf771_swan": {
+    "author": "darwinmuseum.ru",
+    "desc": "a real white swan, photogrammetry scan of a museum mount, wings folded; a black stand disc to cut away (ep771)",
+    "file": "model.glb",
+    "kind": "animal",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Small swan",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/small-swan-b856c4f123694de3814645223fa3147a"
+  },
+  "sf771_tuba": {
+    "author": "Microsoft",
+    "desc": "tuba lying horizontal, bell toward +x, very saturated yellow (re-material as brass) (ep771)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Tuba",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/tuba-b46edac910164056bae92921b350fc36"
+  },
+  "sf771_baguette": {
+    "author": "Rainbow",
+    "desc": "French baguette, long axis diagonal in x-z (align by PCA) (ep771)",
+    "file": "model.glb",
+    "kind": "food",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "French baguette",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/french-baguette-b6c483995db04698bf5041c9cef369c0"
+  },
+  "sf771_lockers": {
+    "author": "bralunit",
+    "desc": "three school lockers, red / blue / yellow, three meshes, 1.8 m (ep771)",
+    "file": "model.glb",
+    "kind": "furniture",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Colared School Lockers | Game Ready | 4K",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/colared-school-lockers-game-ready-4k-228b9047173c4d4ca8333366e674bfbf"
+  },
+  "sf771_lockers2": {
+    "author": "Zixel",
+    "desc": "one blue metal locker body + its door swung 90 degrees, two meshes (ep771)",
+    "file": "model.glb",
+    "kind": "furniture",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Metal School Lockers",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/metal-school-lockers-7f1460adacd346a4a68c3e5f7a5d0d43"
+  },
+  "sf771_desk": {
+    "author": "T I A N",
+    "desc": "pupil desk with attached chair (nodes MESA / SILLA, seat ASIENTO1); the pupil faces local +x (ep771)",
+    "file": "model.glb",
+    "kind": "furniture",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "School Desk and Chair",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/school-desk-and-chair-004b95391e4e48a797ee8d0cf612b5cf"
+  },
+  "sf771_pencil": {
+    "author": "Blender3D",
+    "desc": "yellow pencil, long along x; spec-gloss converted to metal-rough (ep771)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Simple Pencil",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/simple-pencil-9f82b214bc6d4f6eadb1d6d91cf7d983"
+  },
+  "sf771_mic": {
+    "author": "Mad_Lobster_Workshop",
+    "desc": "three 1930s carbon desk microphones in one model (ep771)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Early 1930s Carbon Microphones Type D",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/early-1930s-carbon-microphones-type-d-20768a5d9ed745d0917d63457532d607"
   }
 }
