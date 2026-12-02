@@ -1,0 +1,937 @@
+{
+ "id": "ep805",
+ "number": 805,
+ "title": "How You Invented the Treehouse",
+ "output": "INV805_HowYouInventedTheTreehouse.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How you invented the treehouse",
+ "tiktok_caption": "At which step should he have stopped?",
+ "hashtags": "#Shorts #Animation #Comedy #HowYouInvented",
+ "thumbnail_text": "SHE SAID IT WAS TOO SMALL",
+ "description_question": "At which step should he have stopped?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-014_treehouse.md",
+ "reference": "original script (video-farm INV-014), OddTilt 'How you invented' style (2026-12-01)",
+ "lead_in": 0.1,
+ "tail": 0.9,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, x1.10 (the user's choice for INV-014); tools/ep805/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your girlfriend says yours is too small.",
+   "speak": "Your girlfriend says yours is too small.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep805/narr/line_00.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "girlfriend"
+    ],
+    [
+     "says"
+    ],
+    [
+     "yours"
+    ],
+    [
+     "is"
+    ],
+    [
+     "too",
+     [
+      [
+       "too",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "small.",
+     [
+      [
+       "small.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The treehouse. Her legs are hanging out the door.",
+   "speak": "The treehouse. Her legs are hanging out the door.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep805/narr/line_01.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "treehouse.",
+     [
+      [
+       "treehouse.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Her"
+    ],
+    [
+     "legs",
+     [
+      [
+       "legs",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "are"
+    ],
+    [
+     "hanging"
+    ],
+    [
+     "out"
+    ],
+    [
+     "the"
+    ],
+    [
+     "door."
+    ]
+   ]
+  },
+  {
+   "text": "So you bolt a bigger platform to the trunk, with triangle braces so it can't sag.",
+   "speak": "So you bolt a bigger platform to the trunk, with triangle braces so it can't sag.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.15,
+   "audio": "build/ep805/narr/line_02.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "bolt"
+    ],
+    [
+     "a"
+    ],
+    [
+     "bigger",
+     [
+      [
+       "bigger",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "platform",
+     [
+      [
+       "platform",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "trunk,"
+    ],
+    [
+     "with"
+    ],
+    [
+     "triangle",
+     [
+      [
+       "triangle",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "braces",
+     [
+      [
+       "braces",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "it"
+    ],
+    [
+     "can't"
+    ],
+    [
+     "sag."
+    ]
+   ]
+  },
+  {
+   "text": "Clever!",
+   "speak": "Clever!",
+   "tag": "[excited, delighted]",
+   "pause": 0.45,
+   "audio": "build/ep805/narr/line_03.wav",
+   "captions": [
+    [
+     "Clever!",
+     [
+      [
+       "Clever!",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "One giant bolt, not a hundred nails, so the tree grows around it.",
+   "speak": "One giant bolt, not a hundred nails, so the tree grows around it.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.15,
+   "audio": "build/ep805/narr/line_04.wav",
+   "captions": [
+    [
+     "One"
+    ],
+    [
+     "giant",
+     [
+      [
+       "giant",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "bolt,",
+     [
+      [
+       "bolt,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "not"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hundred"
+    ],
+    [
+     "nails,"
+    ],
+    [
+     "so"
+    ],
+    [
+     "the"
+    ],
+    [
+     "tree"
+    ],
+    [
+     "grows",
+     [
+      [
+       "grows",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "around"
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "She says it's cute.",
+   "speak": "She says it's cute.",
+   "tag": "[deadpan, flat, dry]",
+   "pause": 0.35,
+   "audio": "build/ep805/narr/line_05.wav",
+   "captions": [
+    [
+     "She"
+    ],
+    [
+     "says"
+    ],
+    [
+     "it's"
+    ],
+    [
+     "cute.",
+     [
+      [
+       "cute.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So your buddy grafts a redwood onto the oak and dumps a truck of fertilizer on it.",
+   "speak": "So your buddy grafts a redwood onto the oak and dumps a truck of fertilizer on it.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.15,
+   "audio": "build/ep805/narr/line_06.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "your"
+    ],
+    [
+     "buddy"
+    ],
+    [
+     "grafts"
+    ],
+    [
+     "a"
+    ],
+    [
+     "redwood",
+     [
+      [
+       "redwood",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "the"
+    ],
+    [
+     "oak"
+    ],
+    [
+     "and"
+    ],
+    [
+     "dumps"
+    ],
+    [
+     "a"
+    ],
+    [
+     "truck",
+     [
+      [
+       "truck",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "fertilizer",
+     [
+      [
+       "fertilizer",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "on"
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "Genius!",
+   "speak": "Genius!",
+   "tag": "[excited, delighted]",
+   "pause": 0.35,
+   "audio": "build/ep805/narr/line_07.wav",
+   "captions": [
+    [
+     "Genius!",
+     [
+      [
+       "Genius!",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Holy sh*t.",
+   "speak": "Holy shit.",
+   "tag": "[deadpan, flat, dry]",
+   "pause": 0.55,
+   "audio": "build/ep805/narr/line_08.wav",
+   "captions": [
+    [
+     "Holy"
+    ],
+    [
+     "sh*t.",
+     [
+      [
+       "sh*t.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Now it's a mansion. Three floors, a pool, a helipad.",
+   "speak": "Now it's a mansion. Three floors, a pool, a helipad.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.15,
+   "audio": "build/ep805/narr/line_09.wav",
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "it's"
+    ],
+    [
+     "a"
+    ],
+    [
+     "mansion.",
+     [
+      [
+       "mansion.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Three"
+    ],
+    [
+     "floors,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pool,",
+     [
+      [
+       "pool,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "helipad.",
+     [
+      [
+       "helipad.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then your neighbour's has two helipads. H*ll no.",
+   "speak": "Then your neighbor's has two helipads. Hell no.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.3,
+   "audio": "build/ep805/narr/line_10.wav",
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "your"
+    ],
+    [
+     "neighbour's"
+    ],
+    [
+     "has"
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "helipads.",
+     [
+      [
+       "helipads.",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "H*ll",
+     [
+      [
+       "H*ll",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "no."
+    ]
+   ]
+  },
+  {
+   "text": "So your buddy plants a giant sequoia. Under your house.",
+   "speak": "So your buddy plants a giant sequoia. Under your house.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.15,
+   "audio": "build/ep805/narr/line_11.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "your"
+    ],
+    [
+     "buddy"
+    ],
+    [
+     "plants"
+    ],
+    [
+     "a"
+    ],
+    [
+     "giant",
+     [
+      [
+       "giant",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "sequoia.",
+     [
+      [
+       "sequoia.",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "Under",
+     [
+      [
+       "Under",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "house."
+    ]
+   ]
+  },
+  {
+   "text": "It punches through the clouds. The roots lift the whole d*mn town.",
+   "speak": "It punches through the clouds. The roots lift the whole damn town.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.45,
+   "audio": "build/ep805/narr/line_12.wav",
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "punches"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "clouds.",
+     [
+      [
+       "clouds.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "roots"
+    ],
+    [
+     "lift"
+    ],
+    [
+     "the"
+    ],
+    [
+     "whole",
+     [
+      [
+       "whole",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "d*mn",
+     [
+      [
+       "d*mn",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "town.",
+     [
+      [
+       "town.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Your top floor is now in orbit.",
+   "speak": "Your top floor is now in orbit.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.15,
+   "audio": "build/ep805/narr/line_13.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "top"
+    ],
+    [
+     "floor"
+    ],
+    [
+     "is"
+    ],
+    [
+     "now"
+    ],
+    [
+     "in"
+    ],
+    [
+     "orbit.",
+     [
+      [
+       "orbit.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Now she says it's too big. You can't f*cking win.",
+   "speak": "Now she says it's too big. You can't fucking win.",
+   "tag": "[deadpan, flat, dry]",
+   "pause": 0.25,
+   "audio": "build/ep805/narr/line_14.wav",
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "she"
+    ],
+    [
+     "says"
+    ],
+    [
+     "it's"
+    ],
+    [
+     "too",
+     [
+      [
+       "too",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "big.",
+     [
+      [
+       "big.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "can't"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "win."
+    ]
+   ]
+  },
+  {
+   "text": "Then your neighbour floats up in his. Still bigger.",
+   "speak": "Then your neighbor floats up in his. Still bigger.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.15,
+   "audio": "build/ep805/narr/line_15.wav",
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "your"
+    ],
+    [
+     "neighbour"
+    ],
+    [
+     "floats",
+     [
+      [
+       "floats",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "up"
+    ],
+    [
+     "in"
+    ],
+    [
+     "his."
+    ],
+    [
+     "Still",
+     [
+      [
+       "Still",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "bigger.",
+     [
+      [
+       "bigger.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you give him a housewarming basket. Of dynamite.",
+   "speak": "So you give him a housewarming basket. Of dynamite.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 1.1,
+   "audio": "build/ep805/narr/line_16.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "give"
+    ],
+    [
+     "him"
+    ],
+    [
+     "a"
+    ],
+    [
+     "housewarming",
+     [
+      [
+       "housewarming",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "basket.",
+     [
+      [
+       "basket.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Of"
+    ],
+    [
+     "dynamite.",
+     [
+      [
+       "dynamite.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Now yours is the biggest.",
+   "speak": "Now yours is the biggest.",
+   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "pause": 0.2,
+   "audio": "build/ep805/narr/line_17.wav",
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "yours"
+    ],
+    [
+     "is"
+    ],
+    [
+     "the"
+    ],
+    [
+     "biggest.",
+     [
+      [
+       "biggest.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Congratulations! You've invented the treehouse!",
+   "speak": "Congratulations! You've invented the treehouse!",
+   "tag": "[excited, delighted]",
+   "pause": 0.0,
+   "audio": "build/ep805/narr/line_18.wav",
+   "captions": [
+    [
+     "Congratulations!",
+     [
+      [
+       "Congratulations!",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "You've"
+    ],
+    [
+     "invented"
+    ],
+    [
+     "the"
+    ],
+    [
+     "treehouse!",
+     [
+      [
+       "treehouse!",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

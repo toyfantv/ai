@@ -3861,5 +3861,27 @@
     "title": "Submarine Low-poly",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/submarine-low-poly-245af7dde0cd4add9f7e11db3bbbccba"
+  },
+  "sf805_oaks": {
+    "author": "Jagobo",
+    "desc": "the backyard oak (one tree of the set; leaves clipped below the deck in code) (ep805: the treehouse)",
+    "file": "model.glb",
+    "kind": "tree",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Mighty Oak Trees",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/mighty-oak-trees-4f6ab5594a8a415aba3f958682b9ced5"
+  },
+  "sf805_witchhouse": {
+    "author": "Arthaxan",
+    "desc": "the treehouse mansion on top of the redwood / sequoia / in orbit, and the neighbour's (ep805: the treehouse)",
+    "file": "model.glb",
+    "kind": "building",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Witch Treehouse",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/witch-treehouse-306e5b56f2fa458c822813a07dd62e84"
   }
 }
