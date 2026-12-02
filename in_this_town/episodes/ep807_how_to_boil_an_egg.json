@@ -1,0 +1,694 @@
+{
+ "id": "ep807",
+ "number": 807,
+ "title": "How to Boil an Egg",
+ "output": "UNH807_HowToBoilAnEgg.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How to boil an egg (do not)",
+ "tiktok_caption": "Which step did you fail first?",
+ "hashtags": "#Shorts #Animation #Comedy #Cooking",
+ "thumbnail_text": "HE DECLARED WAR ON BREAKFAST",
+ "description_question": "Which step did you fail first?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-018_how_to_boil_an_egg.md",
+ "reference": "original script (video-farm UNH-018), free-form shouted cooking tutorial (2026-12-01)",
+ "lead_in": 0.1,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, a furious shouting TV chef (UNH narrator since 12-01); two takes a line, the loudest clean one kept, atempo to 3.25 w/s at most x1.10; tools/ep807/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "How to boil an egg.",
+   "speak": "How to boil an egg.",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_00.wav",
+   "captions": [
+    [
+     "How"
+    ],
+    [
+     "to"
+    ],
+    [
+     "boil"
+    ],
+    [
+     "an"
+    ],
+    [
+     "egg.",
+     [
+      [
+       "egg.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step one: water. In a POT.",
+   "speak": "Step one: water. In a POT.",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.1,
+   "audio": "build/ep807/narr/line_01.wav",
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "one:"
+    ],
+    [
+     "water.",
+     [
+      [
+       "water.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "In"
+    ],
+    [
+     "a"
+    ],
+    [
+     "POT.",
+     [
+      [
+       "POT.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Not the bath, not the sea, a POT, you absolute walnut.",
+   "speak": "Not the bath, not the sea, a POT, you absolute walnut!",
+   "tag": "[screaming, furious, shouting at the top of his lungs]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_02.wav",
+   "captions": [
+    [
+     "Not"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bath,",
+     [
+      [
+       "bath,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "not"
+    ],
+    [
+     "the"
+    ],
+    [
+     "sea,",
+     [
+      [
+       "sea,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "POT,",
+     [
+      [
+       "POT,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "absolute"
+    ],
+    [
+     "walnut.",
+     [
+      [
+       "walnut.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step two: heat. I said HEAT, not a dragon.",
+   "speak": "Step two: heat. I said HEAT, not a DRAGON!",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_03.wav",
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "two:"
+    ],
+    [
+     "heat.",
+     [
+      [
+       "heat.",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "I"
+    ],
+    [
+     "said"
+    ],
+    [
+     "HEAT,",
+     [
+      [
+       "HEAT,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "not"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dragon.",
+     [
+      [
+       "dragon.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Who let a dragon in?",
+   "speak": "Who let a dragon IN?",
+   "tag": "[screaming, furious, shouting at the top of his lungs]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_04.wav",
+   "captions": [
+    [
+     "Who"
+    ],
+    [
+     "let"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dragon",
+     [
+      [
+       "dragon",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "in?",
+     [
+      [
+       "in?",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Fine.",
+   "speak": "Fine.",
+   "tag": "[exasperated, annoyed, flat, quick]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_05.wav",
+   "captions": [
+    [
+     "Fine."
+    ]
+   ]
+  },
+  {
+   "text": "Step three: put the egg in. GENTLY.",
+   "speak": "Step three: put the egg in. GENTLY!",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_06.wav",
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "three:"
+    ],
+    [
+     "put"
+    ],
+    [
+     "the"
+    ],
+    [
+     "egg",
+     [
+      [
+       "egg",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in."
+    ],
+    [
+     "GENTLY.",
+     [
+      [
+       "GENTLY.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You've cracked it.",
+   "speak": "You've CRACKED it.",
+   "tag": "[screaming, furious, shouting at the top of his lungs]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_07.wav",
+   "captions": [
+    [
+     "You've"
+    ],
+    [
+     "cracked",
+     [
+      [
+       "cracked",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "Now a tiny general is climbing out, and he's declared war on breakfast.",
+   "speak": "Now a tiny general is climbing out, and he's declared war on breakfast.",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_08.wav",
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "a"
+    ],
+    [
+     "tiny",
+     [
+      [
+       "tiny",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "general",
+     [
+      [
+       "general",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "climbing"
+    ],
+    [
+     "out,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "he's"
+    ],
+    [
+     "declared"
+    ],
+    [
+     "war",
+     [
+      [
+       "war",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "on"
+    ],
+    [
+     "breakfast.",
+     [
+      [
+       "breakfast.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Brilliant.",
+   "speak": "Brilliant.",
+   "tag": "[sarcastic, disgusted, dry]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_09.wav",
+   "captions": [
+    [
+     "Brilliant.",
+     [
+      [
+       "Brilliant.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step four: grab a spatula and defend the toaster.",
+   "speak": "Step four: grab a spatula and defend the toaster.",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.1,
+   "audio": "build/ep807/narr/line_10.wav",
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "four:"
+    ],
+    [
+     "grab"
+    ],
+    [
+     "a"
+    ],
+    [
+     "spatula",
+     [
+      [
+       "spatula",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "defend"
+    ],
+    [
+     "the"
+    ],
+    [
+     "toaster.",
+     [
+      [
+       "toaster.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The bacon has switched sides.",
+   "speak": "The bacon has switched sides.",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.05,
+   "audio": "build/ep807/narr/line_11.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "bacon",
+     [
+      [
+       "bacon",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "has"
+    ],
+    [
+     "switched",
+     [
+      [
+       "switched",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "sides."
+    ]
+   ]
+  },
+  {
+   "text": "The sausages are coming in hard from behind.",
+   "speak": "The sausages are coming in hard from behind.",
+   "tag": "[shouting, furious TV chef, angry, loud, fast-paced]",
+   "pause": 0.1,
+   "audio": "build/ep807/narr/line_12.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "sausages",
+     [
+      [
+       "sausages",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "are"
+    ],
+    [
+     "coming"
+    ],
+    [
+     "in"
+    ],
+    [
+     "hard",
+     [
+      [
+       "hard",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "from"
+    ],
+    [
+     "behind.",
+     [
+      [
+       "behind.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "HOLD THE LINE.",
+   "speak": "HOLD THE LINE!",
+   "tag": "[screaming, furious, shouting at the top of his lungs]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_13.wav",
+   "captions": [
+    [
+     "HOLD"
+    ],
+    [
+     "THE"
+    ],
+    [
+     "LINE.",
+     [
+      [
+       "LINE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Step five: surrender. You work for the egg now.",
+   "speak": "Step five: surrender. You work for the egg now.",
+   "tag": "[exasperated, annoyed, flat, quick]",
+   "pause": 0.12,
+   "audio": "build/ep807/narr/line_14.wav",
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "five:"
+    ],
+    [
+     "surrender.",
+     [
+      [
+       "surrender.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "work"
+    ],
+    [
+     "for"
+    ],
+    [
+     "the"
+    ],
+    [
+     "egg",
+     [
+      [
+       "egg",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "now."
+    ]
+   ]
+  },
+  {
+   "text": "Step six: he wants a bath. Boil the d*mn water.",
+   "speak": "Step six: he wants a bath. Boil the DAMN water!",
+   "tag": "[screaming, furious, shouting at the top of his lungs]",
+   "pause": 0.0,
+   "audio": "build/ep807/narr/line_15.wav",
+   "captions": [
+    [
+     "Step"
+    ],
+    [
+     "six:"
+    ],
+    [
+     "he"
+    ],
+    [
+     "wants"
+    ],
+    [
+     "a"
+    ],
+    [
+     "bath.",
+     [
+      [
+       "bath.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Boil"
+    ],
+    [
+     "the"
+    ],
+    [
+     "d*mn",
+     [
+      [
+       "d*mn",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "water.",
+     [
+      [
+       "water.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
