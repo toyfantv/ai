@@ -159,7 +159,7 @@ put(A, T['orbit'][0], norm(amb_sp), -36, dur=None, fade=1.0, fin=0.4, name='spac
 b0 = T['build'][0]
 for k in range(5):                                                          # the deck parts drop in
     put(W, b0 + 0.25 + k * 0.62 + 0.15, S('knock', 1.0 + 0.06 * k), -19, 0.15 * (k % 2 * 2 - 1), crack=True, dur=0.35, name='deck')
-put(W, b0 + 2.3, drill(0.45), -21, 0.2, name='drill'); put(W, 7.95, drill(0.6), -19, 0.1, name='drill')
+put(W, b0 + 2.3, drill(0.45), -21, 0.2, name='drill'); put(W, T['braces'], drill(0.6), -19, 0.1, name='drill')
 put(W, T['clever'][0] - 0.05, S('ding', 1.2), -17, 0.0, crack=True, dur=0.9, fade=0.4, name='clever ding')
 put(W, T['clever'][0], S('riser', 2.0), -26, 0, dur=0.3, fade=0.1, name='freeze')
 put(W, T['bolt'][0] + 0.05, drill(1.3), -18, 0.0, name='bolt drive')

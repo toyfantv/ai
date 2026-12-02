@@ -2,9 +2,12 @@
 """ep805 INV-014 "How You Invented the Treehouse" (video-farm stories/oddtilt-originals/INV-014_treehouse.md): the narration.
 
 The narrator is ElevenLabs' Brady J (eVbXsk380msCd98VvvmQ) on eleven-v4 through OpenRouter, the user's choice for this video
-(it overrides the house storyteller), spoken 10 % faster than native: every take is time-stretched x1.10 with rubberband
-(pitch kept). Pauses inside a line over 0.3 s are cut to 0.16 s. Up to three takes a line; each is transcribed and an
-off-script take is skipped. Caption text censors the swears with * (the voice says them); "..." never reaches the TTS.
+(it overrides the house storyteller), spoken about 10 % faster than his native pace. v2 (2026-12-01, the user: the voice
+had "a slight echo or distortion"): the v1 x1.10 rubberband stretch (a phase vocoder) smeared the consonants into an echo. Now
+the speed comes from the delivery tags (fast-paced) and only the remainder up to the target pace (WPS, at most x1.10) is
+taken off with ffmpeg's atempo (waveform-splicing, no phasiness); short exclamations are left native. Pauses inside a line
+over 0.3 s are cut to 0.16 s. Up to three takes a line; each is transcribed and an off-script take is skipped. The source is
+OpenRouter's 128 kbps 44.1 kHz mp3 (its only other format is 24 kHz pcm; it ignores a speed setting). Caption text censors the swears with * (the voice says them); "..." never reaches the TTS.
     python tools/ep805/narr.py
     python tools/tts.py episodes/ep805_how_you_invented_the_treehouse.json && python tools/caption_sync.py episodes/ep805_how_you_invented_the_treehouse.json
 """
@@ -16,10 +19,11 @@ from tts import OpenRouterTTS, trim, openrouter_key
 
 SR = 44100
 MODEL, VOICE, TEMPO = 'elevenlabs/eleven-v4', 'eVbXsk380msCd98VvvmQ', 1.10
+WPS = 3.05          # the v1 pace (2.78 native x 1.10): the target words a second for lines of 4+ words
 JSON = 'episodes/ep805_how_you_invented_the_treehouse.json'
-TAG = '[upbeat, playful storyteller, confident, brisk]'
-BRIGHT = '[excited, delighted]'
-FLAT = '[deadpan, flat, dry]'
+TAG = '[upbeat, playful storyteller, confident, fast-paced, quick delivery]'
+BRIGHT = '[excited, delighted, quick]'
+FLAT = '[deadpan, flat, dry, quick]'
 R, Y, G, CY, O_, PK = 'red', 'yellow', 'green', 'cyan', 'orange', 'pink'
 # (caption text, spoken text or None, highlights {caption word: colour}, tag or None, pause after)
 L = [
@@ -77,8 +81,9 @@ def squeeze(a, keep=0.16, longer=0.3, thr_db=-40):
 
 
 def stretch(a, tempo):
+    if tempo <= 1.005: return a
     tmp = 'build/ep805/_n805tmp.wav'; sf.write(tmp, a, SR)
-    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', tmp, '-af', f'rubberband=tempo={tempo:.5f}:transients=crisp:detector=compound',
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', tmp, '-af', f'atempo={tempo:.5f}',
                           '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32).copy()
 
@@ -101,7 +106,7 @@ def said_ok(a, text):
 def main():
     out = 'build/ep805/narr'; os.makedirs(out, exist_ok=True)
     nar = {"openrouter": {"model": MODEL, "voice": VOICE, "pitch": 1.0, "tempo": 1.0}, "note":
-           "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, x1.10 (the user's choice for INV-014); tools/ep805/narr.py"}
+           "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.05 w/s, at most x1.10 (the user's choice for INV-014); tools/ep805/narr.py v2"}
     tts = OpenRouterTTS(); u0 = usage(); print(f'openrouter usage before {u0:.4f}')
     lines, tw, td = [], 0, 0.0
     for i, (text, speak, hl, tag, pause) in enumerate(L):
@@ -109,14 +114,15 @@ def main():
         tag = tag or TAG; words = len(text.split())
         for take in range(3):
             a = squeeze(trim(dec(tts.raw(nar['openrouter'], tag + ' ' + say, take)), pad=0.02))
-            o = stretch(a, TEMPO)
+            nw = len(say.split()); tempo = 1.0 if nw < 4 else min(TEMPO, max(1.0, (len(a) / SR) * WPS / nw))
+            o = stretch(a, tempo)
             if said_ok(o, say): break
             print(f'    take {take} off-script, next')
         else:
             sys.exit(f'no take of line {i} says the script')
         p = f'{out}/line_{i:02d}.wav'; sf.write(p, o, SR)
         d = len(o) / SR; tw += words; td += d
-        print(f'{i:2d} take {take} -> {d:5.2f}s {words / d:4.2f} w/s  {say}')
+        print(f'{i:2d} take {take} x{tempo:.3f} -> {d:5.2f}s {words / d:4.2f} w/s  {say}')
         caps = [[w, [[w, hl[w]]]] if w in hl else [w] for w in text.split()]
         lines.append({"text": text, "speak": say, "tag": tag, "pause": pause, "audio": p, "captions": caps})
     tot = 0.1 + td + sum(x['pause'] for x in lines) + 0.9

@@ -35,7 +35,7 @@ let ctx;
 const W = {};
 const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();
 const QS = 0.93;
-const YOU = 'farm_bacon_hair', PAL = 'farm_noob', GF = 'farm_claire', NB = 'farm_ep28_tophat';
+const YOU = 'farm_bacon_hair', PAL = 'farm_noob', GF = 'farm_trend_y2k_girl', NB = 'farm_ep28_tophat';
 const PFIDS = ['articulated-dump-truck-ee50f3', 'helicopter-9d1986', 'kidney-pool-605197', 'woven-storage-basket-983d80', 'shovel-997c4d', 'front-yard-fir-tree-0a278d'];
 const S = 3.4;   // studs a metre (Polyfork)
 const R = X.rnd;
@@ -58,8 +58,17 @@ const T = {
   lift: 34.95, clouds: [36.45, 38.28],
   orbit: [38.73, 40.6], toobig: [40.75, 43.6], stare: 42.15,
   rise: [43.85, 46.91], basket: [47.06, 50.07], float: [47.6, 48.75], peek: [48.85, 49.75], press: 50.18, boom: 50.42,
-  biggest: [51.17, 53.12], end: [53.33, 56.97],
+  biggest: [51.17, 53.12], end: [53.33, 56.97], legs: 2.3, braces: 7.95, rise1: 23.2,
 };
+// T was laid out on the v1 narration (these line starts, 56.97 s); remapT() moves every time onto the current timeline,
+// piecewise-linear between line starts, so a re-voice keeps every beat on its words.
+const T_LINES = [0.1, 2.4, 5.09, 9.39, 10.84, 15.1, 16.8, 21.23, 22.64, 24.39, 28.19, 31.53, 34.72, 38.73, 40.75, 43.85, 47.06, 51.17, 53.33, 56.97];
+function remapT(TL) {
+  const nu = [...TL.lines.map((l) => l.start), TL.duration];
+  if (nu.length !== T_LINES.length) { console.warn('remapT: line count changed, T kept'); return; }
+  const m = (v) => { let i = 0; while (i < T_LINES.length - 2 && v >= T_LINES[i + 1]) i++; const a = T_LINES[i], b = T_LINES[i + 1]; return nu[i] + (v - a) * (nu[i + 1] - nu[i]) / (b - a); };
+  for (const k of Object.keys(T)) T[k] = Array.isArray(T[k]) ? T[k].map(m) : m(T[k]);
+}
 
 // ---- helpers (as ep797) ----
 const _m4 = new THREE.Matrix4();
@@ -119,7 +128,7 @@ function poseYou(t) {
     place(c, Y.clone().add(v3(4.2, DECK_Y + j * 2.6, 3.2)), Math.PI + 0.2);
     armsUp(c, 0.9); jump = true; fc = 'grin'; look = W.camPos.clone(); c.legs.forEach((l, i) => { l.rotation.x = (i ? -0.5 : 0.3) * j; });
   } else if (ft < T.graft[0]) {                             // cute: on the deck beside her; she pats your shoulder
-    place(c, Y.clone().add(v3(3.0, DECK_Y, 3.6)), Math.PI);
+    place(c, Y.clone().add(v3(3.0, DECK_Y, 3.6)), -0.25);
     fc = ft < T.cute[0] + 0.55 ? 'happy' : 'sad'; look = ft < T.cute[0] + 0.5 ? W.gf.root.position.clone().add(v3(0, 5, 0)) : W.camPos.clone();
     if (ft >= T.cute[0] + 0.55) lean = 0.12;
   } else if (ft < T.burst) {                                // the graft / the truck: watching by the fence
@@ -214,10 +223,11 @@ function poseGF(t) {
     fc = 'angry'; look = W.you.root.position.clone().add(v3(0, 4, 0));
   } else if (ft < T.cute[0] - 0.4 || (ft >= T.graft[0] && ft < T.mansion[0] + 0.6)) { return hide();
   } else if (ft < T.graft[0]) {                               // cute: the pat
-    place(c, Y.clone().add(v3(-0.4, DECK_Y, 3.8)), Math.PI * 0.8);
+    place(c, Y.clone().add(v3(0.5, DECK_Y, 4.7)), 0.75);
     const k = smooth(T.cute[0] + 0.3, T.cute[0] + 0.6, t) * (1 - smooth(T.cute[1] - 0.15, T.cute[1] + 0.1, t));
     W.you.root.updateMatrixWorld(true);
-    const sh = W.you.root.localToWorld(v3(0.9 * W.you.sx[1], 4.75, 0)).add(v3(0, 0.25 * Math.abs(Math.sin(t * 12)) * k, 0));
+    const shs = [0, 1].map((q) => W.you.root.localToWorld(v3(0.9 * W.you.sx[q], 4.75, 0))), me = c.root.position;
+    const sh = (shs[0].distanceTo(me) < shs[1].distanceTo(me) ? shs[0] : shs[1]).add(v3(0, 0.25 * Math.abs(Math.sin(t * 12)) * k, 0));
     if (k > 0.01) hr = lp3(side(c, 0, 1.0, 2.6, 0.3), sh, k);
     fc = 'happy'; look = W.you.root.position.clone().add(v3(0, 5, 0));
   } else if (ft < T.seq[0]) {                                 // the mansion: at the pool
@@ -292,7 +302,7 @@ function propsAt(t) {
   W.collar.visible = W.bolt.visible && ft >= T.bolt[0] + 2.2;
   if (W.collar.visible) { const g = smooth(T.bolt[0] + 2.4, T.bolt[1] - 0.1, t); W.collar.scale.set(lerp(0.75, 1.35, g), lerp(0.75, 1.35, g), lerp(0.4, 1.6, g)); }
   // stage 2: the sapling, the truck, the fertilizer
-  W.sap.visible = ft >= T.graft[0] && ft < T.burst; W.tape.visible = W.sap.visible && ft >= T.graft[0] + 1.3;
+  W.sap.visible = ft >= T.graft[0] && ft < T.burst; W.tape.visible = false;   // the ring read as floating beside the graft (v2)
   W.notch.visible = W.sap.visible;
   W.truck.visible = ft >= T.truck - 0.1 && ft < T.burst + 1.2;
   { const u = smooth(T.truck, T.pour[0], t); W.truck.position.copy(W.truckEnd).add(v3(34 * (1 - u), 0, 10 * (1 - u))); W.truck.rotation.y = W.truckYaw + 0.25 * (1 - u); }
@@ -319,7 +329,6 @@ function propsAt(t) {
   W.seq.visible = sq.on;
   if (sq.on) { W.seq.scale.set(sq.r / 95, (sq.top + 900) / 3200, sq.r / 95); W.seq.position.copy(Y).setY(-900); }
   W.town.position.y = sq.on ? sq.lift : 0;
-  W.yardClip[4].constant = 0.4 + W.town.position.y;
   W.plate.visible = sq.on;
   W.roots.forEach((r, i) => { r.visible = sq.on; const k = Math.max(0.01, smooth(T.lift - 0.05, T.lift + 0.6 + i * 0.03, t)); r.scale.set(1, k, 1); });
   W.seqHouse.visible = sq.on && ft >= T.clouds[0] - 0.3;
@@ -388,17 +397,17 @@ function shots() {
   const Sx = [], add = (name, t0, f) => Sx.push({ name, t0: () => t0, f, t1: () => 0 });
   const C = () => W.crateAt;
   add('hook', 0, (u) => ({ pos: Y.clone().add(v3(6.5, 7.5, 24 - u * 2)), look: Y.clone().add(v3(1.8, 10.5, 3)), fov: 62 }));
-  add('legs', 2.3, (u) => ({ pos: C().clone().add(v3(2.6, -5.5, 10 - u * 1.2)), look: C().clone().add(v3(0, 1.2, 0)), fov: 46 }));
+  add('legs', T.legs, (u) => ({ pos: C().clone().add(v3(2.6, -5.5, 10 - u * 1.2)), look: C().clone().add(v3(0, 1.2, 0)), fov: 46 }));
   add('build', T.build[0] - 0.05, (u) => ({ pos: Y.clone().add(v3(16 - u * 3, 8.5, 30 - u * 2)), look: Y.clone().add(v3(0, 9, 0)), fov: 54 }));
-  add('braces', 7.95, (u) => ({ pos: Y.clone().add(v3(5 - u * 1.5, 7.2, 15)), look: Y.clone().add(v3(3.5, 10.5, 2.7)), fov: 46 }));
+  add('braces', T.braces, (u) => ({ pos: Y.clone().add(v3(5 - u * 1.5, 7.2, 15)), look: Y.clone().add(v3(3.5, 10.5, 2.7)), fov: 46 }));
   add('clever', T.clever[0], (u) => ({ pos: Y.clone().add(v3(8, 13, 26 - u * 2)), look: Y.clone().add(v3(1.5, 15.5, 2)), fov: 52 }));
   add('bolt', T.bolt[0], (u) => ({ pos: W.boltAt.clone().add(v3(2.6 - u * 0.6, -2.6, 7 - u * 0.8)), look: W.boltAt.clone().add(v3(-0.2, -0.4, 0.4)), fov: 44 }));
-  add('cute', T.cute[0] - 0.05, (u) => ({ pos: Y.clone().add(v3(3.5, DECK_Y + 5.2, 18 - u * 1.5)), look: Y.clone().add(v3(1.3, DECK_Y + 3.6, 3.5)), fov: 46 }));
+  add('cute', T.cute[0] - 0.05, (u) => ({ pos: Y.clone().add(v3(0.2, DECK_Y + 5.0, 17.5 - u * 1.5)), look: Y.clone().add(v3(1.8, DECK_Y + 3.6, 4)), fov: 48 }));
   add('graft', T.graft[0] - 0.05, (u) => ({ pos: W.sapAt.clone().add(v3(-9 + u * 1.2, 1.2, 10)), look: W.sapAt.clone().add(v3(0.8, -0.6, 1.2)), fov: 50 }));
   add('truck', T.truck - 0.05, (u) => ({ pos: Y.clone().add(v3(40 - u * 4, 14, 38)), look: Y.clone().add(v3(8, 6, 2)), fov: 56 }));
   add('genius', T.genius[0], (u) => ({ pos: W.sapAt.clone().add(v3(-7.5, 1.6, 9 - u * 0.6)), look: W.sapAt.clone().add(v3(1, -0.4, 1.4)), fov: 48 }));
   add('burst', T.burst - 0.05, (u) => ({ pos: Y.clone().add(v3(0.5, 4.4, 27)), look: Y.clone().add(v3(0, 13 + u * 6, 0)), fov: 58 }));
-  add('rise', 23.2, (u) => ({ pos: Y.clone().add(v3(40, 6, 70)), look: Y.clone().add(v3(0, 40 + u * 200, 0)), fov: 60 }));
+  add('rise', T.rise1, (u) => ({ pos: Y.clone().add(v3(40, 6, 70)), look: Y.clone().add(v3(0, 40 + u * 200, 0)), fov: 60 }));
   add('mansion', T.mansion[0], (u) => { const top = W.topDeck.position; return { pos: top.clone().add(v3(34 - u * 6, lerp(-40, 14, easeOut(u)), 52 - u * 8)), look: top.clone().add(v3(-4, lerp(-6, 10, u), -6)), fov: 56 }; });
   add('neigh', T.neigh[0], (u, t) => { const top = W.topDeck.position; const w = smooth(T.neigh[0], T.neigh[0] + 0.45, t);
     return { pos: NBX.clone().add(v3(-86, 350 - u * 4, 112)), look: lp3(top.clone().add(v3(-4, 4, -6)), NBX.clone().add(v3(-16, 322, 8)), easeInOut(w)), fov: 60 }; });
@@ -488,12 +497,37 @@ function renderAt(t) {
   return sh.name;
 }
 
+// delete the triangles (or hide the instances) whose centre in world space passes `inside`
+function cutTris(root, inside, which = () => true) {
+  root.updateMatrixWorld(true); const a = v3(), b = v3(), c = v3(); let cut = 0;
+  root.traverse((o) => {
+    if (!o.isMesh || !which(o)) return;
+    if (o.isInstancedMesh) { const M = new THREE.Matrix4(), Z = new THREE.Matrix4().makeScale(0, 0, 0);
+      for (let i = 0; i < o.count; i++) { o.getMatrixAt(i, M); a.setFromMatrixPosition(M).applyMatrix4(o.matrixWorld); if (inside(a)) { o.setMatrixAt(i, Z); cut++; } }
+      o.instanceMatrix.needsUpdate = true; return; }
+    const g = o.geometry.clone(); o.geometry = g; const P = g.attributes.position, mw = o.matrixWorld;
+    const idx = g.index ? g.index.array : Array.from({ length: P.count }, (_, i) => i), keep = [];
+    const groups = g.groups.length ? g.groups.map((gr) => ({ ...gr })) : [{ start: 0, count: idx.length, materialIndex: 0 }];
+    const ng = [];
+    for (const gr of groups) {   // per material group, so a multi-material mesh keeps its ranges
+      const s0 = keep.length;
+      for (let t = gr.start; t + 2 < Math.min(idx.length, gr.start + gr.count); t += 3) {
+        a.fromBufferAttribute(P, idx[t]).applyMatrix4(mw); b.fromBufferAttribute(P, idx[t + 1]).applyMatrix4(mw); c.fromBufferAttribute(P, idx[t + 2]).applyMatrix4(mw);
+        if (inside(a.add(b).add(c).multiplyScalar(1 / 3))) { cut++; continue; } keep.push(idx[t], idx[t + 1], idx[t + 2]); }
+      ng.push({ start: s0, count: keep.length - s0, materialIndex: gr.materialIndex });
+    }
+    g.setIndex(keep); g.clearGroups(); if (g.groups !== undefined && Array.isArray(o.material)) ng.forEach((gr) => g.addGroup(gr.start, gr.count, gr.materialIndex));
+  });
+  return cut;
+}
+
 async function pfModel(id) { const g = await new GLTFLoader().loadAsync(`/web/assets/polyfork/${id}.glb`); g.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); return g.scene; }
 const fitS = (o, opt) => fitModel(o, { ...opt, size: opt.size / S });   // fitModel takes metres; these are studs
 const sized = (o, metres, axis = 'y') => { const b = new THREE.Box3().setFromObject(o), s = b.getSize(v3()); const g = new THREE.Group(); g.add(o); o.position.set(-(b.min.x + b.max.x) / 2, -b.min.y, -(b.min.z + b.max.z) / 2); g.scale.setScalar(metres * S / s[axis]); return g; };
 
 export async function setup() {
   ctx = await initStage('ep805', { look: 'pro', avatars: [YOU, PAL, GF, NB] });
+  remapT(ctx.TL);
   const { scene, camera, renderer } = ctx; W.scene = scene; camera.far = 60000; camera.near = 0.08; camera.updateProjectionMatrix();
   renderer.localClippingEnabled = true;
   Object.assign(ctx.cap.style, { fontSize: '88px', top: '1330px', webkitTextStroke: '17px #000', textShadow: '0 7px 0 rgba(0,0,0,0.5)', letterSpacing: '-0.5px' });
@@ -507,9 +541,9 @@ export async function setup() {
   W.town = new THREE.Group(); scene.add(W.town);
   const sub = await suburb(scene); W.town.add(sub.group);
   // the backyard is cleared of the kit's fences and trees: a box (clipIntersection: clipped only inside all five planes)
-  W.yardClip = [new THREE.Plane(v3(-1, 0, 0), Y.x - 32), new THREE.Plane(v3(1, 0, 0), -(Y.x + 60)), new THREE.Plane(v3(0, 0, -1), Y.z - 34), new THREE.Plane(v3(0, 0, 1), -(Y.z + 33)), new THREE.Plane(v3(0, -1, 0), 0.4)];
-  W.yardC0 = W.yardClip.map((p) => p.constant);
-  sub.group.traverse((o) => { if (o.isMesh) [].concat(o.material).forEach((m) => { m.clippingPlanes = W.yardClip; m.clipIntersection = true; m.clipShadows = true; }); });
+  // the backyard is cleared of the kit's fences and trees: their triangles are deleted (v1 clipped them with material clip
+  // planes, but GTAO's and colormono's override-material passes ignore those: the fences came back as see-through ghosts)
+  cutTris(sub.group, (p) => p.x > Y.x - 32 && p.x < Y.x + 60 && p.z > Y.z - 34 && p.z < Y.z + 33 && p.y > 0.4);
   // the plate under the town (dirt) and the roots round its rim
   { const pm = X.std('#5b4430', { roughness: 1 }); const pg = new THREE.CylinderGeometry(380, 300, 140, 64, 4); const p = pg.attributes.position;
     for (let i = 0; i < p.count; i++) { if (p.getY(i) < 60) { const k = 1 + (R(i * 1.7) - 0.5) * 0.12; p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k); p.setY(i, p.getY(i) - R(i) * 30); } }
@@ -519,7 +553,7 @@ export async function setup() {
       const tg = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 9 + R(i + 3) * 6, 10, false); const m = new THREE.Mesh(tg, rm); m.position.copy(Y); m.castShadow = true; W.town.add(m); W.roots.push(m); } }
   // ---- the backyard: the oak (one tree of the Sketchfab oak set), the crate on its plank ----
   { const o = await loadModel('sf805_oaks'); W.oak = fitS(o, { size: OAK_H, hide: ['Object_11', 'Object_13', 'Object_14', 'Object_16', 'Object_18', 'Object_19', 'Object_20', 'Object_21'] }); W.oak.position.copy(Y); W.town.add(W.oak);
-    W.oak.traverse((m) => { if (m.isMesh && /^Object_[6-9]$/.test(m.name)) [].concat(m.material).forEach((q) => { q.clippingPlanes = [new THREE.Plane(v3(0, 1, 0), -23)]; q.clipShadows = true; }); }); }
+    W.oak.updateMatrixWorld(true); cutTris(W.oak, (p) => p.y < 23, (m) => /^Object_[6-9]$/.test(m.name)); }   // no leaves below the deck
   W.crate = X.crate(); W.crateAt = Y.clone().add(v3(0, 17, 2.6)); W.crate.position.copy(W.crateAt); W.town.add(W.crate);
   W.deck = X.deck(18, 13, 2.2, 7); W.deck.parts.forEach((p) => { p.userData.y0 = p.position.y; }); W.town.add(W.deck);
   W.braceTip = Y.clone().add(v3(5.4, DECK_Y - 3.2, 2.7)); W.beamEnd = Y.clone().add(v3(-8.6, DECK_Y - 1.2, 2.7));

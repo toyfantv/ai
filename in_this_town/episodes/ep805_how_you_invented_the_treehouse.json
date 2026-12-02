@@ -22,7 +22,7 @@
     "pitch": 1.0,
     "tempo": 1.0
    },
-   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, x1.10 (the user's choice for INV-014); tools/ep805/narr.py"
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.05 w/s, at most x1.10 (the user's choice for INV-014); tools/ep805/narr.py v2"
   }
  },
  "highlights": {},
@@ -30,7 +30,7 @@
   {
    "text": "Your girlfriend says yours is too small.",
    "speak": "Your girlfriend says yours is too small.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.2,
    "audio": "build/ep805/narr/line_00.wav",
    "captions": [
@@ -72,7 +72,7 @@
   {
    "text": "The treehouse. Her legs are hanging out the door.",
    "speak": "The treehouse. Her legs are hanging out the door.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.2,
    "audio": "build/ep805/narr/line_01.wav",
    "captions": [
@@ -120,7 +120,7 @@
   {
    "text": "So you bolt a bigger platform to the trunk, with triangle braces so it can't sag.",
    "speak": "So you bolt a bigger platform to the trunk, with triangle braces so it can't sag.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.15,
    "audio": "build/ep805/narr/line_02.wav",
    "captions": [
@@ -201,7 +201,7 @@
   {
    "text": "Clever!",
    "speak": "Clever!",
-   "tag": "[excited, delighted]",
+   "tag": "[excited, delighted, quick]",
    "pause": 0.45,
    "audio": "build/ep805/narr/line_03.wav",
    "captions": [
@@ -219,7 +219,7 @@
   {
    "text": "One giant bolt, not a hundred nails, so the tree grows around it.",
    "speak": "One giant bolt, not a hundred nails, so the tree grows around it.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.15,
    "audio": "build/ep805/narr/line_04.wav",
    "captions": [
@@ -285,7 +285,7 @@
   {
    "text": "She says it's cute.",
    "speak": "She says it's cute.",
-   "tag": "[deadpan, flat, dry]",
+   "tag": "[deadpan, flat, dry, quick]",
    "pause": 0.35,
    "audio": "build/ep805/narr/line_05.wav",
    "captions": [
@@ -312,7 +312,7 @@
   {
    "text": "So your buddy grafts a redwood onto the oak and dumps a truck of fertilizer on it.",
    "speak": "So your buddy grafts a redwood onto the oak and dumps a truck of fertilizer on it.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.15,
    "audio": "build/ep805/narr/line_06.wav",
    "captions": [
@@ -390,7 +390,7 @@
   {
    "text": "Genius!",
    "speak": "Genius!",
-   "tag": "[excited, delighted]",
+   "tag": "[excited, delighted, quick]",
    "pause": 0.35,
    "audio": "build/ep805/narr/line_07.wav",
    "captions": [
@@ -408,7 +408,7 @@
   {
    "text": "Holy sh*t.",
    "speak": "Holy shit.",
-   "tag": "[deadpan, flat, dry]",
+   "tag": "[deadpan, flat, dry, quick]",
    "pause": 0.55,
    "audio": "build/ep805/narr/line_08.wav",
    "captions": [
@@ -429,7 +429,7 @@
   {
    "text": "Now it's a mansion. Three floors, a pool, a helipad.",
    "speak": "Now it's a mansion. Three floors, a pool, a helipad.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.15,
    "audio": "build/ep805/narr/line_09.wav",
    "captions": [
@@ -486,7 +486,7 @@
   {
    "text": "Then your neighbour's has two helipads. H*ll no.",
    "speak": "Then your neighbor's has two helipads. Hell no.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.3,
    "audio": "build/ep805/narr/line_10.wav",
    "captions": [
@@ -537,7 +537,7 @@
   {
    "text": "So your buddy plants a giant sequoia. Under your house.",
    "speak": "So your buddy plants a giant sequoia. Under your house.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.15,
    "audio": "build/ep805/narr/line_11.wav",
    "captions": [
@@ -594,7 +594,7 @@
   {
    "text": "It punches through the clouds. The roots lift the whole d*mn town.",
    "speak": "It punches through the clouds. The roots lift the whole damn town.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.45,
    "audio": "build/ep805/narr/line_12.wav",
    "captions": [
@@ -663,7 +663,7 @@
   {
    "text": "Your top floor is now in orbit.",
    "speak": "Your top floor is now in orbit.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.15,
    "audio": "build/ep805/narr/line_13.wav",
    "captions": [
@@ -699,7 +699,7 @@
   {
    "text": "Now she says it's too big. You can't f*cking win.",
    "speak": "Now she says it's too big. You can't fucking win.",
-   "tag": "[deadpan, flat, dry]",
+   "tag": "[deadpan, flat, dry, quick]",
    "pause": 0.25,
    "audio": "build/ep805/narr/line_14.wav",
    "captions": [
@@ -756,7 +756,7 @@
   {
    "text": "Then your neighbour floats up in his. Still bigger.",
    "speak": "Then your neighbor floats up in his. Still bigger.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.15,
    "audio": "build/ep805/narr/line_15.wav",
    "captions": [
@@ -810,7 +810,7 @@
   {
    "text": "So you give him a housewarming basket. Of dynamite.",
    "speak": "So you give him a housewarming basket. Of dynamite.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 1.1,
    "audio": "build/ep805/narr/line_16.wav",
    "captions": [
@@ -864,7 +864,7 @@
   {
    "text": "Now yours is the biggest.",
    "speak": "Now yours is the biggest.",
-   "tag": "[upbeat, playful storyteller, confident, brisk]",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
    "pause": 0.2,
    "audio": "build/ep805/narr/line_17.wav",
    "captions": [
@@ -894,7 +894,7 @@
   {
    "text": "Congratulations! You've invented the treehouse!",
    "speak": "Congratulations! You've invented the treehouse!",
-   "tag": "[excited, delighted]",
+   "tag": "[excited, delighted, quick]",
    "pause": 0.0,
    "audio": "build/ep805/narr/line_18.wav",
    "captions": [
