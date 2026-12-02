@@ -3913,5 +3913,38 @@
     "source": "Sketchfab",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/saturn-v-launch-complex-61b48e7a6c384e17ae1681c50d8e67b6"
+  },
+  "sf808_cow": {
+    "author": "Miran Osman",
+    "desc": "a cartoon cow (ep808: the cow on the moon, in a space helmet)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "CARTOON Cow",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/cartoon-cow-2d03b410cec4450c8cc3191a30e859e1"
+  },
+  "sf808_knight": {
+    "author": "amir_designn",
+    "desc": "a mounted knight with a lance (ep808: the two armies charging across Gary's drive; vertex-painted in code)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "knight and horse",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/knight-and-horse-83c0f1b2b6ae407a9bcd99193dc027c2"
+  },
+  "sf808_polo": {
+    "author": "BHP3D",
+    "desc": "a detailed VW Polo hatchback with an interior, doors and wheels as nodes (ep808: Gary's car; wheels re-pivoted, the driver's door hinged in code)",
+    "file": "model.glb",
+    "kind": "vehicle",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "2016 Volkswagen Polo",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/2016-volkswagen-polo-bab77902c638427bb85e68b6762a481f"
   }
 }

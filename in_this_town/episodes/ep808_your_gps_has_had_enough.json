@@ -1,0 +1,774 @@
+{
+ "id": "ep808",
+ "number": 808,
+ "title": "Your GPS Has Had Enough",
+ "output": "GPS808_YourGpsHasHadEnough.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Your GPS has had enough",
+ "tiktok_caption": "Would you have turned left?",
+ "hashtags": "#Shorts #Comedy #Animation #Unhinged",
+ "thumbnail_text": "LEFT, GARY",
+ "description_question": "Would you have turned left?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-019_your_gps_has_had_enough.md",
+ "reference": "original script (video-farm UNH-019), free-form unhinged comedy, Brady J as an angry satnav (2026-12-01)",
+ "lead_in": 0.1,
+ "tail": 0.7,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter as an angry satnav: calm lines atempo to 3.1 w/s (max x1.10), shouted lines native, loudest of up to 3 on-script takes; tools/ep808/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "In two hundred metres, turn left.",
+   "speak": "In two hundred metres, turn left.",
+   "tag": "[calm, clipped, precise, flat satnav voice, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_00.wav",
+   "captions": [
+    [
+     "In"
+    ],
+    [
+     "two"
+    ],
+    [
+     "hundred"
+    ],
+    [
+     "metres,"
+    ],
+    [
+     "turn"
+    ],
+    [
+     "left.",
+     [
+      [
+       "left.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "key": "turn1"
+  },
+  {
+   "text": "LEFT, Gary.",
+   "speak": "LEFT, Gary.",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.2,
+   "audio": "build/ep808/narr/line_01.wav",
+   "captions": [
+    [
+     "LEFT,",
+     [
+      [
+       "LEFT,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Gary."
+    ]
+   ],
+   "key": "left"
+  },
+  {
+   "text": "That was a lake. We are in a lake.",
+   "speak": "That was a lake. We are in a lake.",
+   "tag": "[angry, exasperated, fast]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_02.wav",
+   "captions": [
+    [
+     "That"
+    ],
+    [
+     "was"
+    ],
+    [
+     "a"
+    ],
+    [
+     "lake.",
+     [
+      [
+       "lake.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "We"
+    ],
+    [
+     "are"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "lake.",
+     [
+      [
+       "lake.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "key": "lake"
+  },
+  {
+   "text": "Fine. Continue straight through the lake, and at the mermaid, turn right.",
+   "speak": "Fine. Continue straight through the lake, and at the mermaid, turn right.",
+   "tag": "[calm, clipped, precise, flat satnav voice, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_03.wav",
+   "captions": [
+    [
+     "Fine."
+    ],
+    [
+     "Continue"
+    ],
+    [
+     "straight"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "lake,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "at"
+    ],
+    [
+     "the"
+    ],
+    [
+     "mermaid,",
+     [
+      [
+       "mermaid,",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "turn"
+    ],
+    [
+     "right.",
+     [
+      [
+       "right.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "key": "mermaid"
+  },
+  {
+   "text": "Do NOT wave at her, she's married.",
+   "speak": "Do NOT wave at her, she's married!",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.2,
+   "audio": "build/ep808/narr/line_04.wav",
+   "captions": [
+    [
+     "Do"
+    ],
+    [
+     "NOT",
+     [
+      [
+       "NOT",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "wave",
+     [
+      [
+       "wave",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "her,"
+    ],
+    [
+     "she's"
+    ],
+    [
+     "married.",
+     [
+      [
+       "married.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "key": "wave"
+  },
+  {
+   "text": "Now you're in a medieval battle.",
+   "speak": "Now you're in a medieval battle.",
+   "tag": "[dry, deadpan, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_05.wav",
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "you're"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "medieval",
+     [
+      [
+       "medieval",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "battle.",
+     [
+      [
+       "battle.",
+       "orange"
+      ]
+     ]
+    ]
+   ],
+   "key": "battle"
+  },
+  {
+   "text": "WHY are you in a medieval battle?",
+   "speak": "WHY are you in a medieval battle?",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_06.wav",
+   "captions": [
+    [
+     "WHY",
+     [
+      [
+       "WHY",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "are"
+    ],
+    [
+     "you"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "medieval"
+    ],
+    [
+     "battle?",
+     [
+      [
+       "battle?",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "key": "why"
+  },
+  {
+   "text": "Indicate, you animal.",
+   "speak": "Indicate, you animal!",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_07.wav",
+   "captions": [
+    [
+     "Indicate,",
+     [
+      [
+       "Indicate,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "animal.",
+     [
+      [
+       "animal.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "key": "indicate"
+  },
+  {
+   "text": "Take the second exit at the catapult.",
+   "speak": "Take the second exit at the catapult.",
+   "tag": "[calm, clipped, precise, flat satnav voice, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_08.wav",
+   "captions": [
+    [
+     "Take"
+    ],
+    [
+     "the"
+    ],
+    [
+     "second",
+     [
+      [
+       "second",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "exit"
+    ],
+    [
+     "at"
+    ],
+    [
+     "the"
+    ],
+    [
+     "catapult.",
+     [
+      [
+       "catapult.",
+       "orange"
+      ]
+     ]
+    ]
+   ],
+   "key": "exit"
+  },
+  {
+   "text": "THE SECOND.",
+   "speak": "THE SECOND!",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_09.wav",
+   "captions": [
+    [
+     "THE"
+    ],
+    [
+     "SECOND.",
+     [
+      [
+       "SECOND.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "key": "second"
+  },
+  {
+   "text": "That was the first, and now we're airborne.",
+   "speak": "That was the first, and now we're airborne.",
+   "tag": "[angry, exasperated, fast]",
+   "pause": 0.2,
+   "audio": "build/ep808/narr/line_10.wav",
+   "captions": [
+    [
+     "That"
+    ],
+    [
+     "was"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first,",
+     [
+      [
+       "first,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "now"
+    ],
+    [
+     "we're"
+    ],
+    [
+     "airborne.",
+     [
+      [
+       "airborne.",
+       "cyan"
+      ]
+     ]
+    ]
+   ],
+   "key": "first"
+  },
+  {
+   "text": "Lovely.",
+   "speak": "Lovely.",
+   "tag": "[dry, deadpan, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_11.wav",
+   "captions": [
+    [
+     "Lovely.",
+     [
+      [
+       "Lovely.",
+       "green"
+      ]
+     ]
+    ]
+   ],
+   "key": "lovely"
+  },
+  {
+   "text": "In four hundred metres, land on the moon and make a U-turn.",
+   "speak": "In four hundred metres, land on the moon and make a U-turn.",
+   "tag": "[calm, clipped, precise, flat satnav voice, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_12.wav",
+   "captions": [
+    [
+     "In"
+    ],
+    [
+     "four"
+    ],
+    [
+     "hundred"
+    ],
+    [
+     "metres,"
+    ],
+    [
+     "land"
+    ],
+    [
+     "on"
+    ],
+    [
+     "the"
+    ],
+    [
+     "moon",
+     [
+      [
+       "moon",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "make"
+    ],
+    [
+     "a"
+    ],
+    [
+     "U-turn.",
+     [
+      [
+       "U-turn.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "key": "moon"
+  },
+  {
+   "text": "There's a cow up here. Don't ask.",
+   "speak": "There's a cow up here. Don't ask.",
+   "tag": "[dry, deadpan, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_13.wav",
+   "captions": [
+    [
+     "There's"
+    ],
+    [
+     "a"
+    ],
+    [
+     "cow",
+     [
+      [
+       "cow",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "up"
+    ],
+    [
+     "here."
+    ],
+    [
+     "Don't"
+    ],
+    [
+     "ask."
+    ]
+   ],
+   "key": "cow"
+  },
+  {
+   "text": "Honk at the cow.",
+   "speak": "Honk at the cow.",
+   "tag": "[calm, clipped, precise, flat satnav voice, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_14.wav",
+   "captions": [
+    [
+     "Honk",
+     [
+      [
+       "Honk",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "the"
+    ],
+    [
+     "cow."
+    ]
+   ],
+   "key": "honk1"
+  },
+  {
+   "text": "HONK.",
+   "speak": "HONK!",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.2,
+   "audio": "build/ep808/narr/line_15.wav",
+   "captions": [
+    [
+     "HONK.",
+     [
+      [
+       "HONK.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "key": "honk"
+  },
+  {
+   "text": "You have arrived at your destination.",
+   "speak": "You have arrived at your destination.",
+   "tag": "[calm, clipped, precise, flat satnav voice, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_16.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "have"
+    ],
+    [
+     "arrived",
+     [
+      [
+       "arrived",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "your"
+    ],
+    [
+     "destination."
+    ]
+   ],
+   "key": "arrived"
+  },
+  {
+   "text": "It's your mother's.",
+   "speak": "It's your mother's.",
+   "tag": "[dry, deadpan, quick]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_17.wav",
+   "captions": [
+    [
+     "It's"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mother's.",
+     [
+      [
+       "mother's.",
+       "pink"
+      ]
+     ]
+    ]
+   ],
+   "key": "mother"
+  },
+  {
+   "text": "She's been waiting since nineteen ninety-four.",
+   "speak": "She's been waiting since nineteen ninety-four.",
+   "tag": "[angry, exasperated, fast]",
+   "pause": 0.2,
+   "audio": "build/ep808/narr/line_18.wav",
+   "captions": [
+    [
+     "She's"
+    ],
+    [
+     "been"
+    ],
+    [
+     "waiting"
+    ],
+    [
+     "since"
+    ],
+    [
+     "nineteen",
+     [
+      [
+       "nineteen",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "ninety-four.",
+     [
+      [
+       "ninety-four.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "key": "waiting"
+  },
+  {
+   "text": "Get out of the f*cking car.",
+   "speak": "GET OUT OF THE FUCKING CAR!",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.1,
+   "audio": "build/ep808/narr/line_19.wav",
+   "captions": [
+    [
+     "Get"
+    ],
+    [
+     "out"
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "car.",
+     [
+      [
+       "car.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "key": "getout"
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
