@@ -3903,5 +3903,15 @@
     "source": "Sketchfab",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/medieval-fortress-kit-f246ce47e15f407b8399c1b270d782bd"
+  },
+  "sf812_saturn": {
+    "author": "Adastra",
+    "desc": "SATURN V & LAUNCH COMPLEX (ep812 rocket escape)",
+    "file": "model.glb",
+    "kind": "building",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/saturn-v-launch-complex-61b48e7a6c384e17ae1681c50d8e67b6"
   }
 }

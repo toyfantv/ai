@@ -1,0 +1,1036 @@
+{
+ "id": "ep812",
+ "number": 812,
+ "title": "Your Planet Is Losing Air",
+ "output": "ORIG812_YourPlanetIsLosingAir.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Your Planet Is Losing Air",
+ "tiktok_caption": "Would you have used the patch kit first?",
+ "hashtags": "#Shorts #Animation #Comedy #Rocket",
+ "thumbnail_text": "THE PLANET IS DEFLATING",
+ "description_question": "Would you have used the patch kit first?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/ORIG-003_your_planet_is_losing_air.md",
+ "reference": "original script (video-farm ORIG-003, 2026-12-01)",
+ "lead_in": 0.15,
+ "tail": 1.2,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12
+   },
+   "note": "Antoni (the house storyteller), el:ErXwobaYiN019PkySvjV:1.1:1.12 on eleven-v3-conversational via OpenRouter (the In This Town preset); tools/ep812/narr.py"
+  },
+  "bolt": {
+   "tiktok": "en_us_c3po",
+   "note": "TikTok TTS en_us_c3po (male robot), free"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your planet is losing air.",
+   "speak": "Your planet is losing air.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.25,
+   "scene": "hook",
+   "audio": "build/ep812/narr/line_00.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "planet",
+     [
+      [
+       "planet",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "losing"
+    ],
+    [
+     "air.",
+     [
+      [
+       "air.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "By Friday, it's a beach ball.",
+   "speak": "By Friday, it's a beach ball.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.3,
+   "scene": "curve",
+   "audio": "build/ep812/narr/line_01.wav",
+   "captions": [
+    [
+     "By"
+    ],
+    [
+     "Friday,",
+     [
+      [
+       "Friday,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "it's"
+    ],
+    [
+     "a"
+    ],
+    [
+     "beach",
+     [
+      [
+       "beach",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "ball.",
+     [
+      [
+       "ball.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you unroll a blueprint, calm as a lake. Lucky us.",
+   "speak": "So you unroll a blueprint, calm as a lake. Lucky us.",
+   "voice": "narrator",
+   "tag": "[warm, proud, sincere]",
+   "pause": 0.25,
+   "scene": "yard",
+   "audio": "build/ep812/narr/line_02.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "unroll"
+    ],
+    [
+     "a"
+    ],
+    [
+     "blueprint,",
+     [
+      [
+       "blueprint,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "calm"
+    ],
+    [
+     "as"
+    ],
+    [
+     "a"
+    ],
+    [
+     "lake."
+    ],
+    [
+     "Lucky",
+     [
+      [
+       "Lucky",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "us."
+    ]
+   ]
+  },
+  {
+   "text": "I have a patch kit.",
+   "speak": "I have a patch kit.",
+   "voice": "bolt",
+   "tag": "",
+   "pause": 0.2,
+   "scene": "patch",
+   "audio": "build/ep812/narr/line_03.wav",
+   "captions": [
+    [
+     "I"
+    ],
+    [
+     "have"
+    ],
+    [
+     "a"
+    ],
+    [
+     "patch",
+     [
+      [
+       "patch",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "kit.",
+     [
+      [
+       "kit.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Too small. You think bigger.",
+   "speak": "Too small. You think bigger.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.25,
+   "scene": "flick",
+   "audio": "build/ep812/narr/line_04.wav",
+   "captions": [
+    [
+     "Too"
+    ],
+    [
+     "small.",
+     [
+      [
+       "small.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "think"
+    ],
+    [
+     "bigger.",
+     [
+      [
+       "bigger.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Day one, the launch pad. Day two, the tower.",
+   "speak": "Day one, the launch pad. Day two, the tower.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.25,
+   "scene": "timelapse",
+   "audio": "build/ep812/narr/line_05.wav",
+   "captions": [
+    [
+     "Day"
+    ],
+    [
+     "one,",
+     [
+      [
+       "one,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "launch"
+    ],
+    [
+     "pad.",
+     [
+      [
+       "pad.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Day"
+    ],
+    [
+     "two,",
+     [
+      [
+       "two,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "tower.",
+     [
+      [
+       "tower.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Look at that weld. Surgeons would weep.",
+   "speak": "Look at that weld. Surgeons would weep.",
+   "voice": "narrator",
+   "tag": "[warm, proud, sincere]",
+   "pause": 0.3,
+   "scene": "weld",
+   "audio": "build/ep812/narr/line_06.wav",
+   "captions": [
+    [
+     "Look"
+    ],
+    [
+     "at"
+    ],
+    [
+     "that"
+    ],
+    [
+     "weld.",
+     [
+      [
+       "weld.",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "Surgeons",
+     [
+      [
+       "Surgeons",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "would"
+    ],
+    [
+     "weep."
+    ]
+   ]
+  },
+  {
+   "text": "The ground keeps sinking, so you lift the first stage faster.",
+   "speak": "The ground keeps sinking, so you lift the first stage faster.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.2,
+   "scene": "stage1",
+   "audio": "build/ep812/narr/line_07.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "ground"
+    ],
+    [
+     "keeps"
+    ],
+    [
+     "sinking,",
+     [
+      [
+       "sinking,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "you"
+    ],
+    [
+     "lift"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first",
+     [
+      [
+       "first",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "stage",
+     [
+      [
+       "stage",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "faster."
+    ]
+   ]
+  },
+  {
+   "text": "Nine engines, no manual. You absolute legend.",
+   "speak": "Nine engines, no manual. You absolute legend.",
+   "voice": "narrator",
+   "tag": "[warm, proud, sincere]",
+   "pause": 0.25,
+   "scene": "engines",
+   "audio": "build/ep812/narr/line_08.wav",
+   "captions": [
+    [
+     "Nine",
+     [
+      [
+       "Nine",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "engines,"
+    ],
+    [
+     "no",
+     [
+      [
+       "no",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "manual.",
+     [
+      [
+       "manual.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "absolute"
+    ],
+    [
+     "legend.",
+     [
+      [
+       "legend.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Stage two. Then the capsule. One seat.",
+   "speak": "Stage two. Then the capsule. One seat.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.15,
+   "scene": "stack",
+   "audio": "build/ep812/narr/line_09.wav",
+   "captions": [
+    [
+     "Stage"
+    ],
+    [
+     "two.",
+     [
+      [
+       "two.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Then"
+    ],
+    [
+     "the"
+    ],
+    [
+     "capsule.",
+     [
+      [
+       "capsule.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "One",
+     [
+      [
+       "One",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "seat."
+    ]
+   ]
+  },
+  {
+   "text": "And me?",
+   "speak": "And me?",
+   "voice": "bolt",
+   "tag": "",
+   "pause": 0.15,
+   "scene": "andme",
+   "audio": "build/ep812/narr/line_10.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "me?",
+     [
+      [
+       "me?",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Two seats.",
+   "speak": "Two seats.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.3,
+   "scene": "seats",
+   "audio": "build/ep812/narr/line_11.wav",
+   "captions": [
+    [
+     "Two",
+     [
+      [
+       "Two",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "seats."
+    ]
+   ]
+  },
+  {
+   "text": "Fuel lines frost as the sky shrinks to a dome.",
+   "speak": "Fuel lines frost as the sky shrinks to a dome.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.35,
+   "scene": "fuel",
+   "audio": "build/ep812/narr/line_12.wav",
+   "captions": [
+    [
+     "Fuel"
+    ],
+    [
+     "lines"
+    ],
+    [
+     "frost",
+     [
+      [
+       "frost",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "as"
+    ],
+    [
+     "the"
+    ],
+    [
+     "sky"
+    ],
+    [
+     "shrinks"
+    ],
+    [
+     "to"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dome.",
+     [
+      [
+       "dome.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Three.",
+   "speak": "Three.",
+   "voice": "narrator",
+   "tag": "[tense, slow, quiet]",
+   "pause": 0.45,
+   "scene": "cd3",
+   "audio": "build/ep812/narr/line_13.wav",
+   "captions": [
+    [
+     "Three.",
+     [
+      [
+       "Three.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Two.",
+   "speak": "Two.",
+   "voice": "narrator",
+   "tag": "[tense, slow, quiet]",
+   "pause": 0.45,
+   "scene": "cd2",
+   "audio": "build/ep812/narr/line_14.wav",
+   "captions": [
+    [
+     "Two.",
+     [
+      [
+       "Two.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "One.",
+   "speak": "One.",
+   "voice": "narrator",
+   "tag": "[tense, slow, quiet]",
+   "pause": 0.9,
+   "scene": "cd1",
+   "audio": "build/ep812/narr/line_15.wav",
+   "captions": [
+    [
+     "One.",
+     [
+      [
+       "One.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Ignition. Honestly, nobody else could've pulled that off.",
+   "speak": "Ignition. Honestly, nobody else could've pulled that off.",
+   "voice": "narrator",
+   "tag": "[warm, proud, sincere]",
+   "pause": 1.0,
+   "scene": "liftoff",
+   "audio": "build/ep812/narr/line_16.wav",
+   "captions": [
+    [
+     "Ignition.",
+     [
+      [
+       "Ignition.",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "Honestly,"
+    ],
+    [
+     "nobody",
+     [
+      [
+       "nobody",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "else",
+     [
+      [
+       "else",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "could've"
+    ],
+    [
+     "pulled"
+    ],
+    [
+     "that"
+    ],
+    [
+     "off."
+    ]
+   ]
+  },
+  {
+   "text": "From orbit, you finally see the leak. The North Pole is a valve.",
+   "speak": "From orbit, you finally see the leak. The North Pole is a valve.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.2,
+   "scene": "orbit",
+   "audio": "build/ep812/narr/line_17.wav",
+   "captions": [
+    [
+     "From"
+    ],
+    [
+     "orbit,",
+     [
+      [
+       "orbit,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "finally"
+    ],
+    [
+     "see"
+    ],
+    [
+     "the"
+    ],
+    [
+     "leak.",
+     [
+      [
+       "leak.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "North",
+     [
+      [
+       "North",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Pole",
+     [
+      [
+       "Pole",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "valve.",
+     [
+      [
+       "valve.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Told you. Patch kit.",
+   "speak": "Told you. Patch kit.",
+   "voice": "bolt",
+   "tag": "",
+   "pause": 0.25,
+   "scene": "toldyou",
+   "audio": "build/ep812/narr/line_18.wav",
+   "captions": [
+    [
+     "Told",
+     [
+      [
+       "Told",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "you.",
+     [
+      [
+       "you.",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "Patch"
+    ],
+    [
+     "kit."
+    ]
+   ]
+  },
+  {
+   "text": "You flip, dive, and plug it with the rocket. Fearless.",
+   "speak": "You flip, dive, and plug it with the rocket. Fearless.",
+   "voice": "narrator",
+   "tag": "[warm, proud, sincere]",
+   "pause": 0.6,
+   "scene": "dive",
+   "audio": "build/ep812/narr/line_19.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "flip,",
+     [
+      [
+       "flip,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "dive,",
+     [
+      [
+       "dive,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "plug"
+    ],
+    [
+     "it"
+    ],
+    [
+     "with"
+    ],
+    [
+     "the"
+    ],
+    [
+     "rocket.",
+     [
+      [
+       "rocket.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Fearless.",
+     [
+      [
+       "Fearless.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Full throttle pumps the whole world back up.",
+   "speak": "Full throttle pumps the whole world back up.",
+   "voice": "narrator",
+   "tag": "[warm storyteller, wry, unhurried]",
+   "pause": 0.5,
+   "scene": "inflate",
+   "audio": "build/ep812/narr/line_20.wav",
+   "captions": [
+    [
+     "Full",
+     [
+      [
+       "Full",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "throttle",
+     [
+      [
+       "throttle",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "pumps"
+    ],
+    [
+     "the"
+    ],
+    [
+     "whole"
+    ],
+    [
+     "world",
+     [
+      [
+       "world",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "back"
+    ],
+    [
+     "up."
+    ]
+   ]
+  },
+  {
+   "text": "You didn't escape your planet. You inflated it, you visionary.",
+   "speak": "You didn't escape your planet. You inflated it, you visionary.",
+   "voice": "narrator",
+   "tag": "[warm, proud, sincere]",
+   "pause": 0.0,
+   "scene": "end",
+   "audio": "build/ep812/narr/line_21.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "didn't"
+    ],
+    [
+     "escape",
+     [
+      [
+       "escape",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "planet."
+    ],
+    [
+     "You"
+    ],
+    [
+     "inflated",
+     [
+      [
+       "inflated",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "it,"
+    ],
+    [
+     "you"
+    ],
+    [
+     "visionary.",
+     [
+      [
+       "visionary.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
