@@ -28,19 +28,19 @@
    "note": "Lucas, the narrator: Antoni (American), the In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12; Lucas never speaks on screen"
   },
   "pilot": {
-   "note": "TikTok en_us_009, m (tools/isleR01/voices.py)"
+   "note": "ElevenLabs Jeremy (young, excited), m (tools/isleR01/voices.py; tools/isler/sound.py VOICES). No TikTok voices (the user, 2026-12-01)."
   },
   "celeste": {
-   "note": "TikTok en_au_001, f"
+   "note": "ElevenLabs Charlotte (young, polished), f (tools/isleR01/voices.py; tools/isler/sound.py VOICES). No TikTok voices (the user, 2026-12-01)."
   },
   "milo": {
-   "note": "TikTok en_us_006 (Joey), m"
+   "note": "ElevenLabs Charlie (young, friendly), m (tools/isleR01/voices.py; tools/isler/sound.py VOICES). No TikTok voices (the user, 2026-12-01)."
   },
   "noa": {
-   "note": "TikTok en_us_001 (Jessie), f"
+   "note": "ElevenLabs Jessica (young, warm, teasing), f (tools/isleR01/voices.py; tools/isler/sound.py VOICES). No TikTok voices (the user, 2026-12-01)."
   },
   "mayor": {
-   "note": "TikTok en_uk_001, m, through the palm PA: the rising chime, tape hiss, the res-resident skip"
+   "note": "ElevenLabs Will (young, soft) through the palm PA, m (tools/isleR01/voices.py; tools/isler/sound.py VOICES). No TikTok voices (the user, 2026-12-01)."
   }
  },
  "highlights": {},
@@ -333,8 +333,8 @@
    ]
   },
   {
-   "text": "my name's lucas. i hadn't told anyone my initial.",
-   "speak": "My name's Lucas. I hadn't told anyone my initial.",
+   "text": "my name's lucas. i hadn't told anyone my name.",
+   "speak": "My name's Lucas. I hadn't told anyone my name.",
    "tag": "[warm, easy, first person storytelling, remembering a happy day]",
    "pause": 0.2,
    "captions": [
@@ -345,7 +345,7 @@
      "i hadn't told anyone"
     ],
     [
-     "my initial."
+     "my name."
     ]
    ]
   }

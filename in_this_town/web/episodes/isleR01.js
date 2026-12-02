@@ -8,7 +8,7 @@ import { clamp, lerp, smooth, easeInOut, easeOut, v3 } from '../engine/core.js';
 import { initStage, shotAt, frame, expose } from '../engine/stage.js';
 import { loadVillagers, walkBetween, talkEnvelope } from '../engine/acnh.js';
 import { bakeEpisode } from '../engine/blendbake.js';
-import { buildWorld, installLook, applySet, makeKai, makeTrend, makeStaff, castAvatars, loadFaces, rest, walk, sit, kneel, head, hand, aimArm,
+import { buildWorld, installLook, applySet, deClip, makeKai, makeTrend, makeStaff, castAvatars, loadFaces, rest, walk, sit, kneel, head, hand, aimArm,
   vLook, fwdOf, rightOf, yawTo, seaplane, ticketR, bag, coconut, hatProp, noticeboardR, lei, hash, VU } from '../engine/isler.js';
 
 let ctx;
@@ -136,7 +136,7 @@ function poseCast(t, sh) {
     if (t < T.s7) {
       const ent = smooth(T.s6, T.s6 + 0.6, t), k = W.kai.root.position;
       const ahead = k.clone().addScaledVector(fwdOf(W.kai.root.rotation.y), 3.4).addScaledVector(rightOf(W.kai.root.rotation.y), 0.6);
-      const from = ahead.clone().addScaledVector(rightOf(W.kai.root.rotation.y), 6); const p = from.lerp(ahead, ent); onG(p);
+      const from = ahead.clone().addScaledVector(rightOf(W.kai.root.rotation.y), -6); const p = from.lerp(ahead, ent); onG(p);   // in from his left: the plaza palm is on his right
       M.root.position.copy(p); M.root.rotation.y = ent < 1 ? yawTo(p, k) - 0.4 * (1 - ent) : W.kai.root.rotation.y + Math.PI; walk(M, t * 7.2 + 1.5, 0.45);
       const grab = t >= T.s6 + 0.55; W.miloBag = grab;
       if (grab) { M.root.updateMatrixWorld(true); W.bag.visible = true; W.bag.position.copy(M.arms[1].localToWorld(v3(0, -M.dims.arm - 0.4, 0))); W.bag.rotation.set(0, M.root.rotation.y + Math.PI / 2, 0); M.arms[1].rotation.x = 0; }
@@ -149,7 +149,7 @@ function poseCast(t, sh) {
     M.root.visible = true;
     if (t < T.s10) { walkTo(M, t, T.s9 - 0.3, T.s10 + 0.2, W.plz0.clone().addScaledVector(W.plzSide, 2.0), W.plz1.clone().addScaledVector(W.plzSide, 2.0)); M.arms[0].rotation.set(-0.6, 0, 0.5); M.face('smirk', t); }
     else { M.root.position.copy(W.miloBoard); M.root.rotation.y = t >= T.s11 ? yawTo(PZ.board, W.miloBoard) - 0.45 : yawTo(W.miloBoard, PZ.board);
-      if (t >= T.s11) { aimArm(M, 1, head(W.kai).add(v3(0, -1.15, 0)).addScaledVector(rightOf(W.kai.root.rotation.y), 1.0), 1); M.face('smirk', t, t < T.e(10) ? ["everyone owes. it's basically rent.", T.l(10), T.e(10)] : null); }
+      if (t >= T.s11) { { const kh = head(W.kai).add(v3(0, -1.15, 0)), toM = M.root.position.clone().sub(kh).setY(0).normalize(); aimArm(M, 1, kh.addScaledVector(toM, 0.95), 1); } M.face('smirk', t, t < T.e(10) ? ["everyone owes. it's basically rent.", T.l(10), T.e(10)] : null); }
       else M.face('neutral', t); }
   }
   // ---- Noa: the point (S13-S19)
@@ -221,7 +221,7 @@ function poseStaff(t, sh) {
   const { pilot, horse, ostrich, eagle, tiger, eagle2 } = W.staff;
   // the pilot: in his seat (S1-S3); his line over the shoulder
   if (t < T.s4) { pilot.root.visible = true; W.plane.updateMatrixWorld(true); pilot.root.position.copy(W.plane.localToWorld(W.plane.seatPilot.clone().add(v3(0, -0.2, 0.05)))); pilot.root.rotation.y = W.plane.rotation.y;
-    pilot.body('sit', 0.6, { loop: false }); pilot.fx({ turn: t >= T.s3 ? -1.4 * smooth(T.s3, T.s3 + 0.35, t) : 0 }); pilot.face({ eyes: 'happy', talk: talkEnvelope(t, [T.l(2), T.e(2)], { rate: 8 }) });
+    pilot.body('sit', 0.6, { loop: false }); pilot.fx({ turn: t >= T.s3 ? -0.7 * smooth(T.s3, T.s3 + 0.35, t) : 0 }); pilot.face({ eyes: 'happy', talk: talkEnvelope(t, [T.l(2), T.e(2)], { rate: 8 }) });
     if (t >= T.s3) vLook(pilot, head(W.kai), smooth(T.s3, T.s3 + 0.35, t)); }
   // the horse: the hat (S5)
   if (t >= T.s5 - 0.6 && t < T.s6 + 0.5) { horse.root.visible = true; horse.root.position.copy(W.horseP); horse.root.rotation.y = W.horseYaw;
@@ -381,6 +381,14 @@ function renderAt(t) {
   poseKai(t, sh0);
   poseCast(t, sh0);
   poseStaff(t, sh0);
+  { const sitting = t >= T.s12 + 0.5 && t < T.s18 + 0.7 ? [W.noa] : [];   // Noa on the rock
+    const k0 = W.kai.root.position.clone();
+    const mv = deClip(W.R, [W.milo, W.celeste, W.noa, ...ISL.map((k) => W[k])], [], { skip: sitting, solidOnly: [W.kai] });   // trees, tent walls, each other
+    const dm = mv.get(W.milo); if (dm && W.miloBag && W.bag.visible) W.bag.position.add(dm);
+    const dk = mv.get(W.kai); if (dk) for (const o of [W.bag, W.lei]) if (o && o.visible && !(o === W.bag && W.miloBag) && o.position.distanceTo(k0) < 4) o.position.add(dk); }
+  if (Q.get('dbgclip')) { const m = W.milo.root.position, k = W.kai.root.position, near = (W.R.__solids || []).map((q) => [Math.hypot(q.x - m.x, q.z - m.z).toFixed(2), q.r.toFixed(2)]).sort((x, y) => x[0] - y[0]).slice(0, 3);
+    const pl = (W.R.palmList || []).map((q) => Math.hypot(q.x - m.x, q.z - m.z)).sort((x, y) => x - y).slice(0, 2).map((x) => x.toFixed(2));
+    console.warn('CLIP t ' + t.toFixed(2) + ' milo ' + m.toArray().map((x) => x.toFixed(1)) + ' up ' + (m.y - W.R.gm(m.x, m.z)).toFixed(2) + ' solids ' + JSON.stringify(near) + ' palmbase ' + pl + ' kai ' + k.toArray().map((x) => x.toFixed(1))); }
   W.inside = ['s21', 's22', 's23', 's24', 's8'].includes(sh0.name);
   W.R.P.kai.g.lamp.light.castShadow = W.inside;
   W.scene.updateMatrixWorld(true);
@@ -480,7 +488,7 @@ export async function setup() {
     W.dockStaff = [D.at(5, -1.8), D.at(7.5, 1.6)]; W.dockYaw = [D.yawOut + 1.2, D.yawOut - 1.6]; }
   // S13-S19: the point
   { const f = PT.toSea, s = PT.side;
-    W.noaP = PT.seat(1.3); W.kaiSeat = PT.seat(-1.5); W.ptStand = onG(PT.c.clone().addScaledVector(f, -5.5).addScaledVector(s, 3.5)); W.ptStand.y = Math.max(W.ptStand.y, PT.top - 0.2);
+    W.noaP = PT.seat(1.3).add(v3(0, 0.32, 0)); W.kaiSeat = PT.seat(-1.5); W.ptStand = onG(PT.c.clone().addScaledVector(f, -5.5).addScaledVector(s, 3.5)); W.ptStand.y = Math.max(W.ptStand.y, PT.top - 0.2);
     W.pt0 = onG(PT.c.clone().addScaledVector(f, -16).addScaledVector(s, 6)); W.noaStand = W.noaP.clone().lerp(W.kaiSeat, 0.42).addScaledVector(f, -1.6); W.noaGone = onG(PT.c.clone().addScaledVector(f, -14).addScaledVector(s, -7));
     W.toKaiFromNoa = W.ptStand.clone().sub(W.noaP).setY(0).normalize();
     W.cam13 = W.noaP.clone().addScaledVector(f, 9.5).addScaledVector(s, -2.5).add(v3(0, 2.4, 0)); W.cam13in = f.clone().negate(); W.look13 = W.noaP.clone().add(v3(0, 2.1, 0)).addScaledVector(s, 0.6);

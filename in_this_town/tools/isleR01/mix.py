@@ -210,7 +210,7 @@ put(W, E['s23'] + 0.1, swish(0.25, 1500, 6000), -28, 0.0)             # turned o
 PA = {7}                                                             # the mayor's tape through the palm horn
 for ln in TL['lines']:
     f = ln['file'].replace('\\', '/')
-    put(V, ln['start'], load(f), -3 if ln['i'] in PA else 0, 0, fade=0.03)
+    put(V, ln['start'], load(f), 1 if ln['i'] in PA else 0, 0, fade=0.03)
 
 OUT = W + V   # no music: world sound and voices only (the series rule)
 pk = np.abs(OUT).max()

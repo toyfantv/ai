@@ -211,21 +211,56 @@ export function makeStaff(id, o = {}) {
 }
 export const VU = 0.8 * 5.3;   // a typical villager's height in scene units (the old series' scale)
 // the head bone of a villager: turn it (after body()) to look at a point
+// a villager's head turned toward `target` (k 0..1): a WORLD-space yaw (clamped to maxYaw, measured from where the model
+// faces: root yaw + its fx turn) and a gentle pitch about the head's horizontal axis, applied on top of the clip's pose. The
+// old version applied the delta in the bone's own tilted frame and ignored fx.turn: heads rolled sideways or twisted past
+// 180 degrees (the dodo pilot, the horse; the user, 2026-12-01).
 export function vLook(v, target, k = 1, o = {}) {
   const h = v.model.getObjectByName('Head') || v.model.getObjectByName('Neck'); if (!h || k <= 0) return;
   v.root.updateMatrixWorld(true);
-  const hp = h.getWorldPosition(v3()), d = target.clone().sub(hp); d.y = 0; if (d.lengthSq() < 1e-6) return;
-  const yaw = Math.atan2(d.x, d.z) - v.root.rotation.y, yy = Math.atan2(Math.sin(yaw), Math.cos(yaw));
-  const pitch = o.pitch ?? Math.atan2(target.y - hp.y, Math.hypot(target.x - hp.x, target.z - hp.z));
-  const pq = new THREE.Quaternion(); h.parent.getWorldQuaternion(pq);
-  const want = new THREE.Quaternion().setFromEuler(new THREE.Euler(-clamp(pitch, -0.8, 0.9) * (o.pitchK ?? 0.6), clamp(yy, -1.3, 1.3), 0, 'YXZ'));
-  const rootQ = new THREE.Quaternion().setFromEuler(new THREE.Euler(0, v.root.rotation.y, 0));
-  const world = rootQ.multiply(want);
-  const local = pq.clone().invert().multiply(world);
-  // keep the bone's own rest tilt: blend the yaw / pitch on top of the clip's pose
-  const cur = h.quaternion.clone(), base = pq.clone().invert().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(0, v.root.rotation.y, 0)));
-  const delta = base.clone().invert().multiply(local);
-  h.quaternion.copy(cur.multiply(new THREE.Quaternion().slerp(delta, k)));
+  const hp = h.getWorldPosition(v3()), d = target.clone().sub(hp), flat = Math.hypot(d.x, d.z); if (flat < 1e-4) return;
+  const face = v.root.rotation.y + (v.model.rotation.y || 0), a = Math.atan2(d.x, d.z) - face, mx = o.maxYaw ?? 1.0;
+  const yaw = clamp(Math.atan2(Math.sin(a), Math.cos(a)), -mx, mx) * k;
+  const pitch = clamp(o.pitch ?? Math.atan2(d.y, flat), -0.6, 0.6) * (o.pitchK ?? 0.5) * k;
+  const look = v3(Math.sin(face + yaw), 0, Math.cos(face + yaw)), left = v3(0, 1, 0).cross(look).normalize();
+  const dq = new THREE.Quaternion().setFromAxisAngle(left, -pitch).multiply(new THREE.Quaternion().setFromAxisAngle(v3(0, 1, 0), yaw));
+  const wq = h.getWorldQuaternion(new THREE.Quaternion()), pq = h.parent.getWorldQuaternion(new THREE.Quaternion());
+  h.quaternion.copy(pq.invert().multiply(dq.multiply(wq)));
+}
+
+// keep standing / walking avatars out of the palm trunks, the houses' sloped canvas walls and each other (the user,
+// 2026-12-01: "a character clips a tree ... characters clip the tent ... clip each other"). Call it after every pose, before
+// the camera: `movers` may be pushed, `fixed` (the lead on his authored path) never moves. Sitting / raised characters (more
+// than o.dy above the ground: a rock, a cot, a seat, a house deck) are left alone, as is a doorway corridor and the middle of
+// a room. Returns Map(character -> the offset it moved): move anything it carries by the same offset.
+export function deClip(R, movers, fixed = [], o = {}) {
+  const P = R.P;
+  // a palm: the trunk at chest height (isles.js palms(): kind i % 2 leans (0.35, 0.1) or (-0.13, 0.25) per unit of scale there,
+  // turned by ry; 0.86 x scale thick at the base)
+  const trunkAt = (p, i) => { const [lx, lz] = i % 2 ? [-0.13, 0.25] : [0.35, 0.1], s = p.s || 1, c = Math.cos(p.ry || 0), n = Math.sin(p.ry || 0);
+    return { x: p.x + (lx * c + lz * n) * s, z: p.z + (-lx * n + lz * c) * s, r: 0.86 * s + 1.35 }; };
+  const solids = R.__solids || (R.__solids = [...(R.palmList || []).map(trunkAt),
+    ...(P.plaza && P.plaza.palm ? [trunkAt({ x: P.plaza.palm.x, z: P.plaza.palm.z, s: 1.25, ry: 0.3 }, 0)] : []), ...(o.solids || [])]);
+  const homes = [P.kai, ...(P.houses || [])].filter(Boolean), pr = o.personR ?? 2.6;
+  const up = (c) => c.root.position.y - R.gm(c.root.position.x, c.root.position.z);
+  const skip = o.skip || [], solidOnly = o.solidOnly || [];   // skip: sitting / staged this frame; solidOnly: kept off trees and walls, never pushed by people
+  const standing = (c) => c && c.root.visible && !skip.includes(c) && Math.abs(up(c)) < (o.dy ?? 1.0);
+  const others = [...movers, ...fixed, ...solidOnly].filter((c) => c && c.root.visible), moved = new Map();
+  for (let it = 0; it < 8; it++) for (const c of [...movers, ...solidOnly]) {
+    if (!standing(c)) continue; const p = c.root.position, p0 = p.clone(), dy = up(c);
+    for (const s of solids) { const dx = p.x - s.x, dz = p.z - s.z, dd = Math.hypot(dx, dz); if (dd < s.r) { const f = (s.r - dd) / Math.max(dd, 1e-3); p.x += dx * f; p.z += dz * f; } }
+    for (const h of homes) {
+      h.g.updateMatrixWorld(true); const l = h.g.worldToLocal(p.clone()), hw = h.g.dims.Wd / 2 + 0.8, hl = h.g.dims.L / 2 + 0.8;
+      if (Math.abs(l.x) >= hw || Math.abs(l.z) >= hl) continue;
+      if ((Math.abs(l.x) < 2.6 && l.z > 0) || (Math.abs(l.x) < hw - 3.4 && Math.abs(l.z) < hl - 1.4)) continue;   // the doorway, the room
+      if (hw - Math.abs(l.x) < hl - Math.abs(l.z)) l.x = Math.sign(l.x || 1) * hw; else l.z = Math.sign(l.z || 1) * hl;
+      const w = h.g.localToWorld(l); p.x = w.x; p.z = w.z; }
+    for (const q of others) {
+      if (q === c || solidOnly.includes(c)) continue; const qp = q.root.position, dx = p.x - qp.x, dz = p.z - qp.z, dd = Math.hypot(dx, dz);
+      if (dd < pr && Math.abs(p.y - qp.y) < 3) { const f = (pr - dd) / Math.max(dd, 1e-3) * (movers.includes(q) && standing(q) ? 0.5 : 1); p.x += (dd < 1e-3 ? 1 : dx) * f; p.z += dz * f; } }
+    if (p.distanceToSquared(p0) > 1e-8) { p.y = R.gm(p.x, p.z) + dy; moved.set(c, (moved.get(c) || v3()).add(p.clone().sub(p0))); }
+  }
+  return moved;
 }
 
 // ================================================================== props

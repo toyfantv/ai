@@ -2,9 +2,11 @@
 """The Island That Keeps Me, the reboot (ISLE-R01..R06): the shared voice + sound helpers every episode's voices.py / mix.py
 imports (sys.path.insert(0, 'tools/isler'); import sound as S).
 
-  S.tiktok(outdir, name, text, voice)   TikTok TTS through crash-sandbox tools/tts.py (proxy first, then the other routes; the
+  S.eleven(outdir, name, text, voice)   ElevenLabs (OpenRouter, eleven-v4): the series' voices, S.VOICES (young, by gender;
+                                        the user 2026-12-01: no TikTok voices). Cached in build/tts_cache.
+  S.tiktok(outdir, name, text, voice)   (old, not used since 12-01) TikTok TTS through crash-sandbox tools/tts.py (proxy first, then the other routes; the
                                         session cookie is never printed), cached as <outdir>/raw/<name>.mp3 (--fresh re-asks)
-  S.mayor_tape(text, outdir)            the mayor's DAY voice through the palm PA: TikTok en_uk_001, slow, band-limited, tape hiss
+  S.mayor_tape(text, outdir)            the mayor's DAY voice through the palm PA: VOICES['mayor'] (ElevenLabs), slow, band-limited, tape hiss
                                         and wow, the four rising chime notes first, and the tape SKIP on "res-resident" (the
                                         first syllable of "resident" played twice with a dropout: a real skip, never a spoken
                                         ellipsis). Returns (full, dry) arrays.
@@ -53,6 +55,33 @@ def tiktok(outdir, name, text, voice):
     if FRESH or not mp3.exists():
         print(name, 'via', farm_tts.tiktok(text, voice, mp3))
     return load(mp3)
+
+
+# the series' character voices (the user, 2026-12-01: "more natural sounding ElevenLabs voices, don't use any of the Tiktok
+# voices. Use young voices only"): ElevenLabs library voices, all young, gender-matched, none of them Antoni (the narrator's)
+VOICES = {
+    'noa': 'cgSgspJ2msm6clMCkdW9',      # Jessica: young American woman, playful, warm
+    'celeste': 'XB0fDUnXU5powFXDhCwa',  # Charlotte: young woman, polished, clipped
+    'milo': 'IKne3meq5aSn9XLyUdCD',     # Charlie: young Australian man, casual, friendly
+    'tyler': 'TX3LPaxmHKxFdv7VOQHJ',    # Liam: young American man (ep3+)
+    'pilot': 'bVMeCyTHy58xNoL34h3p',    # Jeremy: young man, excited (the dodo pilot)
+    'mayor': 'bIHbv24MWmeRgasZH58o',    # Will: young man, soft and chill, slowed through the palm PA
+}
+EL_MODEL = 'elevenlabs/eleven-v4'
+
+
+def eleven(outdir, name, text, voice, tag='', take=0, model=EL_MODEL):
+    """ElevenLabs through OpenRouter (itt-renderer tools/tts.py: the key from the env / ~/.env, never printed; mp3s cached in
+    build/tts_cache by voice + text + take). `voice` = a VOICES key or a voice id; `tag` = an eleven-v4 audio tag like [softly]."""
+    assert '..' not in text and '…' not in text, text   # no spoken ellipsis, ever
+    import importlib.util   # the renderer's tools/tts.py (a crash-sandbox `tts` is already imported under that name)
+    sp = importlib.util.spec_from_file_location('itt_tts', pathlib.Path(__file__).resolve().parents[1] / 'tts.py')
+    itt_tts = importlib.util.module_from_spec(sp); sp.loader.exec_module(itt_tts)
+    o = {'model': model, 'voice': VOICES.get(voice, voice)}
+    data = itt_tts.OpenRouterTTS().raw(o, (tag + ' ' + text).strip(), take)
+    raw = pathlib.Path(outdir) / 'raw'; raw.mkdir(parents=True, exist_ok=True)
+    (raw / f'{name}_el.mp3').write_bytes(data)
+    return load(raw / f'{name}_el.mp3')
 
 
 def trim(a, th=0.01, pad=0.03):
@@ -119,8 +148,9 @@ CHIME_NOTE = 0.38   # one note + its gap (s): the heads turn on note 1, at the c
 
 
 def mayor_tape(outdir, text='Good morning, resident. Welcome home.', name='mayor_day', speed=0.9, skip_word='resident'):
-    """-> (full, dry): the rising chime then the tape: TikTok en_uk_001, slow, the skip on the first syllable of `skip_word`"""
-    day = trim(tiktok(outdir, name, text, 'en_uk_001'))
+    """-> (full, dry): the rising chime then the tape: the mayor's ElevenLabs voice (VOICES['mayor']), slow, the skip on the
+    first syllable of `skip_word`"""
+    day = trim(eleven(outdir, name, text, 'mayor', tag='[calm, warm]'))
     day = tempo(day, speed)
     W = words(day); print(name, 'words', W)
     res = next(w for w in W if w[0].startswith(skip_word[:5]))
