@@ -1,0 +1,907 @@
+{
+ "id": "ep816",
+ "number": 816,
+ "title": "Nine Ships Have Died on This Rock",
+ "output": "LITE816_NineShips.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Nine ships have died on this rock",
+ "tiktok_caption": "Was the thing in the water the monster, or the only one trying to help?",
+ "hashtags": "#Shorts #Animation #Horror #Lighthouse",
+ "thumbnail_text": "NINE SHIPS HAVE DIED HERE",
+ "description_question": "Was the thing in the water the monster, or the only one trying to help?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/LITE-001_nine_ships_have_died_on_this_rock.md",
+ "reference": "original script (video-farm LITE-001), 2026-12-01",
+ "lead_in": 0.15,
+ "tail": 1.1,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.6,
+     3.0
+    ]
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - same narrator every episode"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Nine ships have died on this rock.",
+   "speak": "Nine ships have died on this rock.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Nine",
+     [
+      [
+       "Nine",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "ships",
+     [
+      [
+       "ships",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "have"
+    ],
+    [
+     "died"
+    ],
+    [
+     "on"
+    ],
+    [
+     "this"
+    ],
+    [
+     "rock."
+    ]
+   ]
+  },
+  {
+   "text": "Something under the water keeps count.",
+   "speak": "Something under the water keeps count.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "Something"
+    ],
+    [
+     "under"
+    ],
+    [
+     "the"
+    ],
+    [
+     "water"
+    ],
+    [
+     "keeps",
+     [
+      [
+       "keeps",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "count.",
+     [
+      [
+       "count.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you build a light.",
+   "speak": "So you build a light.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "build"
+    ],
+    [
+     "a"
+    ],
+    [
+     "light.",
+     [
+      [
+       "light.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Lovely technique, by the way.",
+   "speak": "Lovely technique, by the way.",
+   "tag": "[warm, sincere, proud]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "Lovely"
+    ],
+    [
+     "technique,",
+     [
+      [
+       "technique,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "by"
+    ],
+    [
+     "the"
+    ],
+    [
+     "way."
+    ]
+   ]
+  },
+  {
+   "text": "The supply boat brings granite every Sunday.",
+   "speak": "The supply boat brings granite every Sunday.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "supply"
+    ],
+    [
+     "boat"
+    ],
+    [
+     "brings"
+    ],
+    [
+     "granite",
+     [
+      [
+       "granite",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "every"
+    ],
+    [
+     "Sunday.",
+     [
+      [
+       "Sunday.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Forty courses. Then the lantern room.",
+   "speak": "Forty courses. Then the lantern room.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Forty",
+     [
+      [
+       "Forty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "courses.",
+     [
+      [
+       "courses.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Then"
+    ],
+    [
+     "the"
+    ],
+    [
+     "lantern",
+     [
+      [
+       "lantern",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "room.",
+     [
+      [
+       "room.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then the lens: hundreds of glass prisms, floating on mercury.",
+   "speak": "Then the lens. Hundreds of glass prisms, floating on mercury.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "the"
+    ],
+    [
+     "lens:"
+    ],
+    [
+     "hundreds",
+     [
+      [
+       "hundreds",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "glass"
+    ],
+    [
+     "prisms,"
+    ],
+    [
+     "floating"
+    ],
+    [
+     "on"
+    ],
+    [
+     "mercury.",
+     [
+      [
+       "mercury.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Beautiful work, honestly.",
+   "speak": "Beautiful work, honestly.",
+   "tag": "[warm, sincere, proud]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "Beautiful"
+    ],
+    [
+     "work,"
+    ],
+    [
+     "honestly.",
+     [
+      [
+       "honestly.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "It throws your light twenty miles.",
+   "speak": "It throws your light twenty miles.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "throws"
+    ],
+    [
+     "your"
+    ],
+    [
+     "light"
+    ],
+    [
+     "twenty",
+     [
+      [
+       "twenty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "miles.",
+     [
+      [
+       "miles.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The thing in the dark stays at the edge of the beam.",
+   "speak": "The thing in the dark stays at the edge of the beam.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.45,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "thing"
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "dark"
+    ],
+    [
+     "stays"
+    ],
+    [
+     "at"
+    ],
+    [
+     "the"
+    ],
+    [
+     "edge",
+     [
+      [
+       "edge",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "beam.",
+     [
+      [
+       "beam.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "But ships still wreck.",
+   "speak": "But ships still wreck.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "But"
+    ],
+    [
+     "ships"
+    ],
+    [
+     "still"
+    ],
+    [
+     "wreck.",
+     [
+      [
+       "wreck.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Always in the light. Never in the dark.",
+   "speak": "Always in the light. Never in the dark.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "Always",
+     [
+      [
+       "Always",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "light.",
+     [
+      [
+       "light.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Never",
+     [
+      [
+       "Never",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "dark.",
+     [
+      [
+       "dark.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You're braver than anyone I've ever watched.",
+   "speak": "You're braver than anyone I've ever watched.",
+   "tag": "[warm, sincere, proud]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "You're"
+    ],
+    [
+     "braver",
+     [
+      [
+       "braver",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "than"
+    ],
+    [
+     "anyone"
+    ],
+    [
+     "I've"
+    ],
+    [
+     "ever"
+    ],
+    [
+     "watched.",
+     [
+      [
+       "watched.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you build a fortress. Sea walls. Gates.",
+   "speak": "So you build a fortress. Sea walls. Gates.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "build"
+    ],
+    [
+     "a"
+    ],
+    [
+     "fortress.",
+     [
+      [
+       "fortress.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Sea"
+    ],
+    [
+     "walls."
+    ],
+    [
+     "Gates.",
+     [
+      [
+       "Gates.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The tide goes out. And in. Twice a minute.",
+   "speak": "The tide goes out. And in. Twice a minute.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "tide"
+    ],
+    [
+     "goes"
+    ],
+    [
+     "out.",
+     [
+      [
+       "out.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "And"
+    ],
+    [
+     "in.",
+     [
+      [
+       "in.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Twice",
+     [
+      [
+       "Twice",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "minute."
+    ]
+   ]
+  },
+  {
+   "text": "Like breathing. The stone is warm.",
+   "speak": "Like breathing. The stone is warm.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Like"
+    ],
+    [
+     "breathing.",
+     [
+      [
+       "breathing.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "stone"
+    ],
+    [
+     "is"
+    ],
+    [
+     "warm.",
+     [
+      [
+       "warm.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Best keeper I've ever had.",
+   "speak": "Best keeper I've ever had.",
+   "tag": "[warm, sincere, proud]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "Best",
+     [
+      [
+       "Best",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "keeper"
+    ],
+    [
+     "I've"
+    ],
+    [
+     "ever"
+    ],
+    [
+     "had.",
+     [
+      [
+       "had.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The thing in the water was never hunting.",
+   "speak": "The thing in the water was never hunting.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "thing"
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "water"
+    ],
+    [
+     "was"
+    ],
+    [
+     "never",
+     [
+      [
+       "never",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "hunting.",
+     [
+      [
+       "hunting.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "It was chasing ships away. From me.",
+   "speak": "It was chasing ships away. From me.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 2.7,
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "was"
+    ],
+    [
+     "chasing"
+    ],
+    [
+     "ships"
+    ],
+    [
+     "away.",
+     [
+      [
+       "away.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "From"
+    ],
+    [
+     "me.",
+     [
+      [
+       "me.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Eleven keepers. You built my light the brightest.",
+   "speak": "Eleven keepers. You built my light the brightest.",
+   "tag": "[calm, warm, deadpan storyteller]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Eleven",
+     [
+      [
+       "Eleven",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "keepers.",
+     [
+      [
+       "keepers.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "built"
+    ],
+    [
+     "my"
+    ],
+    [
+     "light"
+    ],
+    [
+     "the"
+    ],
+    [
+     "brightest.",
+     [
+      [
+       "brightest.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You're my favourite.",
+   "speak": "You're my favorite.",
+   "tag": "[warm, sincere, proud]",
+   "pause": 0.85,
+   "captions": [
+    [
+     "You're"
+    ],
+    [
+     "my"
+    ],
+    [
+     "favourite.",
+     [
+      [
+       "favourite.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Ten.",
+   "speak": "Ten.",
+   "tag": "[quiet, pleased]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "Ten.",
+     [
+      [
+       "Ten.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
