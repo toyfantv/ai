@@ -1,0 +1,712 @@
+{
+ "id": "ep806",
+ "number": 806,
+ "title": "A Pigeon Owes Me Twelve Dollars",
+ "output": "PIGEON806_APigeonOwesMeTwelveDollars.mp4",
+ "tts": "openrouter",
+ "youtube_title": "A pigeon owes me twelve dollars",
+ "tiktok_caption": "Would you have taken the breadcrumbs?",
+ "hashtags": "#Shorts #Animation #Comedy #Unhinged",
+ "thumbnail_text": "HE PULLED A SWORD",
+ "description_question": "Would you have taken the breadcrumbs?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/UNH-017_a_pigeon_owes_me_twelve_dollars.md",
+ "reference": "original script (video-farm UNH-017), free-form furious first-person rant (2026-12-01)",
+ "lead_in": 0.1,
+ "tail": 0.6,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, angry / shouting tags, the angriest of 2-3 on-script takes, atempo to 3.35 w/s (at most x1.15); tools/ep806/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "A pigeon owes me twelve dollars.",
+   "speak": "A pigeon owes me twelve dollars.",
+   "tag": "[furious, exasperated, shouting, fast]",
+   "pause": 0.12,
+   "audio": "build/ep806/narr/line_00.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "pigeon",
+     [
+      [
+       "pigeon",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "owes"
+    ],
+    [
+     "me"
+    ],
+    [
+     "twelve",
+     [
+      [
+       "twelve",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "dollars.",
+     [
+      [
+       "dollars.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "TWELVE.",
+   "speak": "TWELVE!",
+   "tag": "[screaming angrily, outraged]",
+   "pause": 0.2,
+   "audio": "build/ep806/narr/line_01.wav",
+   "captions": [
+    [
+     "TWELVE.",
+     [
+      [
+       "TWELVE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "I lent it to him outside a bank, like an idiot.",
+   "speak": "I lent it to him outside a bank, like an idiot.",
+   "tag": "[furious, exasperated, shouting, fast]",
+   "pause": 0.12,
+   "audio": "build/ep806/narr/line_02.wav",
+   "captions": [
+    [
+     "I"
+    ],
+    [
+     "lent"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "him"
+    ],
+    [
+     "outside"
+    ],
+    [
+     "a"
+    ],
+    [
+     "bank,",
+     [
+      [
+       "bank,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "like"
+    ],
+    [
+     "an"
+    ],
+    [
+     "idiot.",
+     [
+      [
+       "idiot.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So I followed that feathery little sh*t to his office.",
+   "speak": "So I followed that feathery little shit to his office.",
+   "tag": "[angry, furious, ranting, fast-paced]",
+   "pause": 0.06,
+   "audio": "build/ep806/narr/line_03.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "I"
+    ],
+    [
+     "followed"
+    ],
+    [
+     "that"
+    ],
+    [
+     "feathery"
+    ],
+    [
+     "little"
+    ],
+    [
+     "sh*t",
+     [
+      [
+       "sh*t",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "his"
+    ],
+    [
+     "office.",
+     [
+      [
+       "office.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "He has an OFFICE.",
+   "speak": "He has an OFFICE!",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.1,
+   "audio": "build/ep806/narr/line_04.wav",
+   "captions": [
+    [
+     "He"
+    ],
+    [
+     "has"
+    ],
+    [
+     "an"
+    ],
+    [
+     "OFFICE.",
+     [
+      [
+       "OFFICE.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Forty floors, in a cloud.",
+   "speak": "Forty floors, in a cloud.",
+   "tag": "[furious, exasperated, shouting, fast]",
+   "pause": 0.1,
+   "audio": "build/ep806/narr/line_05.wav",
+   "captions": [
+    [
+     "Forty",
+     [
+      [
+       "Forty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "floors,"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "cloud.",
+     [
+      [
+       "cloud.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "His secretary is a goose.",
+   "speak": "His secretary is a goose.",
+   "tag": "[angry, furious, ranting, fast-paced]",
+   "pause": 0.08,
+   "audio": "build/ep806/narr/line_06.wav",
+   "captions": [
+    [
+     "His"
+    ],
+    [
+     "secretary"
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "goose.",
+     [
+      [
+       "goose.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "She said he can't see me now, but she could squeeze me in at three.",
+   "speak": "She said he can't see me now, but she could squeeze me in at three.",
+   "tag": "[bitter, mocking voice, ranting]",
+   "pause": 0.06,
+   "audio": "build/ep806/narr/line_07.wav",
+   "captions": [
+    [
+     "She"
+    ],
+    [
+     "said"
+    ],
+    [
+     "he"
+    ],
+    [
+     "can't"
+    ],
+    [
+     "see"
+    ],
+    [
+     "me"
+    ],
+    [
+     "now,"
+    ],
+    [
+     "but"
+    ],
+    [
+     "she"
+    ],
+    [
+     "could"
+    ],
+    [
+     "squeeze",
+     [
+      [
+       "squeeze",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "me"
+    ],
+    [
+     "in"
+    ],
+    [
+     "at"
+    ],
+    [
+     "three.",
+     [
+      [
+       "three.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "HE'S A PIGEON.",
+   "speak": "HE'S A PIGEON!",
+   "tag": "[shouting, furious, yelling]",
+   "pause": 0.2,
+   "audio": "build/ep806/narr/line_08.wav",
+   "captions": [
+    [
+     "HE'S"
+    ],
+    [
+     "A"
+    ],
+    [
+     "PIGEON.",
+     [
+      [
+       "PIGEON.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So I kicked the door in, and he pulled a sword.",
+   "speak": "So I kicked the door in, and he pulled a sword.",
+   "tag": "[furious, exasperated, shouting, fast]",
+   "pause": 0.06,
+   "audio": "build/ep806/narr/line_09.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "I"
+    ],
+    [
+     "kicked"
+    ],
+    [
+     "the"
+    ],
+    [
+     "door",
+     [
+      [
+       "door",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "in,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "he"
+    ],
+    [
+     "pulled"
+    ],
+    [
+     "a"
+    ],
+    [
+     "sword.",
+     [
+      [
+       "sword.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A SWORD.",
+   "speak": "A SWORD!",
+   "tag": "[screaming angrily, outraged]",
+   "pause": 0.15,
+   "audio": "build/ep806/narr/line_10.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "SWORD.",
+     [
+      [
+       "SWORD.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "We fought across the boardroom, out the window, down the side of the building, and onto a passing whale.",
+   "speak": "We fought across the boardroom, out the window, down the side of the building, and onto a passing whale.",
+   "tag": "[furious, rapid, shouting]",
+   "pause": 0.12,
+   "audio": "build/ep806/narr/line_11.wav",
+   "captions": [
+    [
+     "We"
+    ],
+    [
+     "fought"
+    ],
+    [
+     "across"
+    ],
+    [
+     "the"
+    ],
+    [
+     "boardroom,",
+     [
+      [
+       "boardroom,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "out"
+    ],
+    [
+     "the"
+    ],
+    [
+     "window,",
+     [
+      [
+       "window,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "down"
+    ],
+    [
+     "the"
+    ],
+    [
+     "side"
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "building,",
+     [
+      [
+       "building,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "onto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "passing"
+    ],
+    [
+     "whale.",
+     [
+      [
+       "whale.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Do NOT ask why the whale was passing.",
+   "speak": "Do NOT ask why the whale was passing.",
+   "tag": "[furious, warning, shouting]",
+   "pause": 0.12,
+   "audio": "build/ep806/narr/line_12.wav",
+   "captions": [
+    [
+     "Do"
+    ],
+    [
+     "NOT",
+     [
+      [
+       "NOT",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "ask"
+    ],
+    [
+     "why"
+    ],
+    [
+     "the"
+    ],
+    [
+     "whale"
+    ],
+    [
+     "was"
+    ],
+    [
+     "passing.",
+     [
+      [
+       "passing.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "I won. He paid me. In breadcrumbs. Twelve of them.",
+   "speak": "I won. He paid me. In breadcrumbs. Twelve of them.",
+   "tag": "[furious, exasperated, shouting, fast]",
+   "pause": 0.12,
+   "audio": "build/ep806/narr/line_13.wav",
+   "captions": [
+    [
+     "I"
+    ],
+    [
+     "won.",
+     [
+      [
+       "won.",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "He"
+    ],
+    [
+     "paid"
+    ],
+    [
+     "me."
+    ],
+    [
+     "In"
+    ],
+    [
+     "breadcrumbs.",
+     [
+      [
+       "breadcrumbs.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Twelve",
+     [
+      [
+       "Twelve",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "them."
+    ]
+   ]
+  },
+  {
+   "text": "And I ATE them, because I have no f*cking self-respect.",
+   "speak": "And I ATE them, because I have no fucking self-respect.",
+   "tag": "[furious, ranting, shouting]",
+   "pause": 0.0,
+   "audio": "build/ep806/narr/line_14.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "I"
+    ],
+    [
+     "ATE",
+     [
+      [
+       "ATE",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "them,"
+    ],
+    [
+     "because"
+    ],
+    [
+     "I"
+    ],
+    [
+     "have"
+    ],
+    [
+     "no"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "self-respect.",
+     [
+      [
+       "self-respect.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

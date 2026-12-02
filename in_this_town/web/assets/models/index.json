@@ -3946,5 +3946,38 @@
     "title": "2016 Volkswagen Polo",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/2016-volkswagen-polo-bab77902c638427bb85e68b6762a481f"
+  },
+  "sf806_goose": {
+    "author": "OlegPopka",
+    "desc": "a white cartoon goose, standing (ep806: the secretary); hide the Icosphere backdrop",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Goose",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/goose-3d68cfc98dfa4ed39d26df5b126791f0"
+  },
+  "sf806_pigeon2": {
+    "author": "kenchoo",
+    "desc": "a rock pigeon standing, wings folded (grey, green-violet neck, orange eye, red feet); static, about 7k faces (ep806: the pigeon in a tie, with wings built in code)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Pigeon",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/ddd5ef4a94eb4159937a9de25c45697c"
+  },
+  "sf806_whale": {
+    "author": "Allie2k",
+    "desc": "a humpback whale, textured, 4968 faces (ep806: the passing whale)",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Game-ready Humpback Whale",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/game-ready-humpback-whale-da07e3ff73914ff28d2b8cf9da794036"
   }
 }
