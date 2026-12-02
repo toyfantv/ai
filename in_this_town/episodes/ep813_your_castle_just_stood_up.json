@@ -1,0 +1,866 @@
+{
+ "id": "ep813",
+ "number": 813,
+ "title": "Your Castle Just Stood Up",
+ "output": "ORIG813_YourCastleJustStoodUp.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Your castle just stood up",
+ "tiktok_caption": "Which part of your house would you make the fist?",
+ "hashtags": "#Shorts #Animation #Fantasy #Dragon",
+ "thumbnail_text": "MY CASTLE STOOD UP",
+ "description_question": "Which part of your house would you make the fist?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/ORIG-004_your_castle_just_stood_up.md",
+ "reference": "original script (video-farm ORIG-004, 2026-12-01)",
+ "lead_in": 0.2,
+ "tail": 2.4,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v3-conversational",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.5,
+     2.95
+    ],
+    "min_tempo": 1.04
+   },
+   "kokoro": "am_michael",
+   "speed": 1.0,
+   "note": "Antoni (American), In This Town preset el:ErXwobaYiN019PkySvjV:1.1:1.12 - the house storyteller"
+  },
+  "king": {
+   "note": "TikTok en_us_007 (male), crash-sandbox tools/tts.py tiktok() -> build/ep813/king/king.mp3",
+   "kokoro": "am_adam"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your castle just stood up.",
+   "voice": "narrator",
+   "pause": 0.686,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "castle"
+    ],
+    [
+     "just"
+    ],
+    [
+     "stood",
+     [
+      [
+       "stood",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "up.",
+     [
+      [
+       "up.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "An hour ago, a dragon burned the north tower. You're next.",
+   "voice": "narrator",
+   "pause": 0.15,
+   "captions": [
+    [
+     "An"
+    ],
+    [
+     "hour"
+    ],
+    [
+     "ago,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dragon",
+     [
+      [
+       "dragon",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "burned"
+    ],
+    [
+     "the"
+    ],
+    [
+     "north",
+     [
+      [
+       "north",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "tower.",
+     [
+      [
+       "tower.",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "You're"
+    ],
+    [
+     "next.",
+     [
+      [
+       "next.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Walls won't stop a dragon. So you give the walls legs.",
+   "voice": "narrator",
+   "pause": 0.15,
+   "captions": [
+    [
+     "Walls"
+    ],
+    [
+     "won't"
+    ],
+    [
+     "stop"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dragon."
+    ],
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "give"
+    ],
+    [
+     "the"
+    ],
+    [
+     "walls"
+    ],
+    [
+     "legs.",
+     [
+      [
+       "legs.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Mountains are already practising your face.",
+   "voice": "narrator",
+   "pause": 0.15,
+   "captions": [
+    [
+     "Mountains",
+     [
+      [
+       "Mountains",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "are"
+    ],
+    [
+     "already"
+    ],
+    [
+     "practising"
+    ],
+    [
+     "your",
+     [
+      [
+       "your",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "face.",
+     [
+      [
+       "face.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "speak": "Mountains are already practicing your face.",
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "The corner towers become legs, on knees of oak and iron.",
+   "voice": "narrator",
+   "pause": 0.163,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "corner"
+    ],
+    [
+     "towers"
+    ],
+    [
+     "become"
+    ],
+    [
+     "legs,",
+     [
+      [
+       "legs,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "on"
+    ],
+    [
+     "knees",
+     [
+      [
+       "knees",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "oak",
+     [
+      [
+       "oak",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "iron.",
+     [
+      [
+       "iron.",
+       "orange"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "That's my bedroom!",
+   "voice": "king",
+   "pause": 0.745,
+   "captions": [
+    [
+     "That's"
+    ],
+    [
+     "my"
+    ],
+    [
+     "bedroom!",
+     [
+      [
+       "bedroom!",
+       "pink"
+      ]
+     ]
+    ]
+   ],
+   "audio": "build/ep813/king/king.mp3"
+  },
+  {
+   "text": "The keep becomes the chest. The drawbridge, a jaw.",
+   "voice": "narrator",
+   "pause": 0.372,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "keep"
+    ],
+    [
+     "becomes"
+    ],
+    [
+     "the"
+    ],
+    [
+     "chest.",
+     [
+      [
+       "chest.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "drawbridge,",
+     [
+      [
+       "drawbridge,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "jaw.",
+     [
+      [
+       "jaw.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Bards are already fighting over who rhymes your name.",
+   "voice": "narrator",
+   "pause": 0.308,
+   "captions": [
+    [
+     "Bards",
+     [
+      [
+       "Bards",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "are"
+    ],
+    [
+     "already"
+    ],
+    [
+     "fighting",
+     [
+      [
+       "fighting",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "over"
+    ],
+    [
+     "who"
+    ],
+    [
+     "rhymes"
+    ],
+    [
+     "your",
+     [
+      [
+       "your",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "name.",
+     [
+      [
+       "name.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Battlements fold into fists. The bell tower goes on top.",
+   "voice": "narrator",
+   "pause": 0.15,
+   "captions": [
+    [
+     "Battlements"
+    ],
+    [
+     "fold"
+    ],
+    [
+     "into"
+    ],
+    [
+     "fists.",
+     [
+      [
+       "fists.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "bell",
+     [
+      [
+       "bell",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "tower",
+     [
+      [
+       "tower",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "goes"
+    ],
+    [
+     "on"
+    ],
+    [
+     "top."
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Then the sky goes dark.",
+   "voice": "narrator",
+   "pause": 1.048,
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "the"
+    ],
+    [
+     "sky"
+    ],
+    [
+     "goes"
+    ],
+    [
+     "dark.",
+     [
+      [
+       "dark.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "You ring the bell. The windows open like eyes.",
+   "voice": "narrator",
+   "pause": 0.15,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "ring"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bell.",
+     [
+      [
+       "bell.",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "The"
+    ],
+    [
+     "windows"
+    ],
+    [
+     "open",
+     [
+      [
+       "open",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "like"
+    ],
+    [
+     "eyes.",
+     [
+      [
+       "eyes.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Gravity just stepped aside for you.",
+   "voice": "narrator",
+   "pause": 0.608,
+   "captions": [
+    [
+     "Gravity",
+     [
+      [
+       "Gravity",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "just"
+    ],
+    [
+     "stepped"
+    ],
+    [
+     "aside"
+    ],
+    [
+     "for"
+    ],
+    [
+     "you.",
+     [
+      [
+       "you.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "It breathes fire. Your castle swallows it whole.",
+   "voice": "narrator",
+   "pause": 0.15,
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "breathes"
+    ],
+    [
+     "fire.",
+     [
+      [
+       "fire.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Your"
+    ],
+    [
+     "castle"
+    ],
+    [
+     "swallows",
+     [
+      [
+       "swallows",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "it"
+    ],
+    [
+     "whole.",
+     [
+      [
+       "whole.",
+       "orange"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Then punches back.",
+   "voice": "narrator",
+   "pause": 0.94,
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "punches",
+     [
+      [
+       "punches",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "back.",
+     [
+      [
+       "back.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "The sun will rise late tomorrow, out of respect.",
+   "voice": "narrator",
+   "pause": 0.376,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "sun",
+     [
+      [
+       "sun",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "will"
+    ],
+    [
+     "rise"
+    ],
+    [
+     "late",
+     [
+      [
+       "late",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "tomorrow,"
+    ],
+    [
+     "out"
+    ],
+    [
+     "of"
+    ],
+    [
+     "respect.",
+     [
+      [
+       "respect.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "One headbutt.",
+   "voice": "narrator",
+   "pause": 1.869,
+   "captions": [
+    [
+     "One"
+    ],
+    [
+     "headbutt.",
+     [
+      [
+       "headbutt.",
+       "red"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "Your castle sits back down. Historians are ordering bigger books.",
+   "voice": "narrator",
+   "pause": 0.15,
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "castle"
+    ],
+    [
+     "sits"
+    ],
+    [
+     "back"
+    ],
+    [
+     "down."
+    ],
+    [
+     "Historians",
+     [
+      [
+       "Historians",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "are"
+    ],
+    [
+     "ordering"
+    ],
+    [
+     "bigger",
+     [
+      [
+       "bigger",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "books.",
+     [
+      [
+       "books.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  },
+  {
+   "text": "The dragon stayed. It wants your autograph.",
+   "voice": "narrator",
+   "pause": 0.3,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "dragon"
+    ],
+    [
+     "stayed.",
+     [
+      [
+       "stayed.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "It"
+    ],
+    [
+     "wants"
+    ],
+    [
+     "your"
+    ],
+    [
+     "autograph.",
+     [
+      [
+       "autograph.",
+       "yellow"
+      ]
+     ]
+    ]
+   ],
+   "tag": "[calm, warm, epic storyteller]"
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

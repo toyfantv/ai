@@ -3883,5 +3883,25 @@
     "title": "Witch Treehouse",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/witch-treehouse-306e5b56f2fa458c822813a07dd62e84"
+  },
+  "sf813_dragon": {
+    "author": "LasquetiSpice",
+    "desc": "animated dragon, three motion loops - ep813 the dragon",
+    "file": "model.glb",
+    "kind": "prop",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/animated-dragon-three-motion-loops-eca98cf6cd084c1596cecf716e110c29"
+  },
+  "sf813_fortress": {
+    "author": "Aya Rady",
+    "desc": "Medieval Fortress Kit: 18 stone castle parts (round towers, gatehouse with twin towers, keeps, walls, stair ramp) - ep813 the castle mech",
+    "file": "model.glb",
+    "kind": "building",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/medieval-fortress-kit-f246ce47e15f407b8399c1b270d782bd"
   }
 }
