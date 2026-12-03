@@ -17,7 +17,7 @@ import { makeCharacter } from '../engine/character.js';
 import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai, heightFog } from '../engine/ponlook.js';
+// no Ponlai finish (2026-12-03: the user wants vivid and clear, no haze, no sub-frame ghosting)
 import { smoke } from '../engine/inventcar.js';
 import { installColorMono } from '../engine/colormono.js';
 import { installActionFX } from '../engine/actionfx.js';
@@ -367,9 +367,9 @@ function shots() {
   add('casters', T.casters - 0.03, (u, t) => { W.cart1.updateMatrixWorld(true); const p = W.cart1.localToWorld(v3(-6.5, 1.6, 6.5)); p.y = 1.6; return { pos: p, look: W.cart1.localToWorld(v3(0, 1.4, 0.6)), fov: 58 }; });
   add('possessed', T.poss - 0.02, (u, t) => { W.cart1.updateMatrixWorld(true); const w = W.cart1.casters[0].piv.getWorldPosition(v3()); const p = W.cart1.localToWorld(v3(-3.6, 0.9, 7.0)); p.y = 0.95; return { pos: p, look: w.clone().add(v3(0, 0.6, 0)), fov: 52 }; });
   add('vibrate', T.vib - 0.02, (u, t) => { W.cart1.updateMatrixWorld(true); const p = W.cart1.localToWorld(v3(-4.0, 4.6, 7.8)); return { pos: p, look: W.cart1.localToWorld(v3(0, 2.6, -0.8)), fov: 58 }; });
-  add('lot', T.lot - 0.02, (u) => ({ pos: W.cartStart.clone().add(v3(-12 + u * 1.5, 4.5, 7)), look: W.cartStart.clone().add(v3(3 + u * 2, 2.2, -1.5)), fov: 60 }));
+  add('lot', T.lot, (u) => ({ pos: W.cartStart.clone().add(v3(-12 + u * 1.5, 4.5, 7)), look: W.cartStart.clone().add(v3(3 + u * 2, 2.2, -1.5)), fov: 60 }));
   add('weld', T.weld - 0.02, (u) => { const c = W.cart2.position; return { pos: c.clone().add(v3(-5.6 + u * 0.5, 1.9, -0.4)), look: c.clone().add(v3(1.4, 1.1, -1.9)), fov: 58 }; });
-  add('grab', T.grab - 0.02, (u) => { const c = W.cart2.position; return { pos: c.clone().add(v3(-6.5, 4.6, 8.0 - u * 0.8)), look: c.clone().add(v3(0, 3.0, 0)), fov: 58 }; });
+  add('grab', T.grab - 0.05, (u) => { const c = W.cart2.position; return { pos: c.clone().add(v3(-6.5, 4.6, 8.0 - u * 0.8)), look: c.clone().add(v3(0, 3.0, 0)), fov: 58 }; });
   add('launch', T.ignite - 0.02, (u, t) => { const c = W.cart2.position; return { pos: v3(W.landStartX - 9, 2.2, W.cartStart.z + 8.5), look: c.clone().add(v3(1.5, 2.6, 0)), fov: 58 }; });
   add('flight', T.air + 0.12, (u, t) => { const c = W.cart2.position; return { pos: v3(c.x - 7, Math.max(6, c.y * 0.55 + 3), LOT.z + 27), look: v3(c.x + 1.5, (c.y + 3) * 0.62, LOT.z), fov: 62 }; });
   add('dunk', T.land - 0.25, (u) => ({ pos: CORR.clone().add(v3(-12 + u * 1.5, 8.5, 15 - u * 1.5)), look: CORR.clone().add(v3(1.5, 2.6, 0)), fov: 60 }));
@@ -426,6 +426,7 @@ function renderAt(t) {
   const steady = ['hook', 'chair', 'side', 'payoff', 'weld', 'grab'].includes(sh.name);
   const span = ['flight', 'congr', 'jam', 'dunk', 'launch'].includes(sh.name) ? 70 : 30;
   frame(ctx, real, sh, { steady, shake: 0, flash, flashColor: '#e6f6ff', shadowSpan: span, capT: t, captionsOff: T.end + 5 });
+  ctx.cap.style.opacity = '1';   // words switch cleanly (a scale pop, no fade)
   return sh.name;
 }
 
@@ -522,11 +523,12 @@ export async function setup() {
   { const st = document.createElement('style'); st.textContent = '#cap .green{color:#5dff6a}#cap .orange{color:#ffa63a}#cap .pink{color:#ff6ad5}'; document.head.appendChild(st); }
   await loadAlti(['neutral', 'happy', 'smug', 'focused', 'surprised', 'shocked', 'skeptic', 'nervous', 'scream', 'grin', 'laugh', 'sad', 'angry', 'terrified', 'scared', 'bored', 'pain', 'cry', 'dizzy', 'AUUUUGH', 'blink']);
   W.STORE = { ...DAY, ...P({ top: '#dfe6ee', horizon: '#eef2f6', haze: '#e8ecef', sunColor: '#fff3e2', hemiSky: '#f4f7ff', hemiGround: '#b9b2a6' }),
-    sunDir: v3(-0.35, 0.85, 0.4), sunI: 2.6, sunDisc: 0, hemiI: 1.05, amb: 0.22, envI: 0.55, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.2, contrast: 1.06,
-    clarity: 0.3, bounce: 0.45, fogNear: 200, fogFar: 600, stars: 0, moon: 0, win: 0, lamp: 0 };
+    sunDir: v3(-0.35, 0.85, 0.4), sunI: 2.6, sunDisc: 0, hemiI: 1.05, amb: 0.22, envI: 0.55, exposure: 1.05, bloom: 0, vig: 0, saturation: 1.34, contrast: 1.13,
+    clarity: 0.42, bounce: 0.45, fogNear: 3000, fogFar: 9000, stars: 0, moon: 0, win: 0, lamp: 0 };
   W.ENV = { ...DAY, ...P({ top: '#3f86e0', horizon: '#cfe6f7', haze: '#d4e6f2', sunColor: '#fff0d6', hemiSky: '#d9ecff', hemiGround: '#8a8a80' }),
-    sunDir: v3(0.5, 0.6, 0.62), sunI: 3.1, sunDisc: 0, hemiI: 0.85, amb: 0.14, envI: 0.4, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.2, contrast: 1.06,
-    clarity: 0.3, bounce: 0.4, fogNear: 300, fogFar: 1600, stars: 0, moon: 0, win: 0, lamp: 0 };
+    sunDir: v3(0.5, 0.6, 0.62), sunI: 3.1, sunDisc: 0, hemiI: 0.85, amb: 0.14, envI: 0.4, exposure: 1.05, bloom: 0, vig: 0, saturation: 1.34, contrast: 1.13,
+    clarity: 0.42, bounce: 0.4, fogNear: 3000, fogFar: 9000, stars: 0, moon: 0, win: 0, lamp: 0 };
+  applyEnv(ctx, W.ENV); applyEnv(ctx, W.STORE);   // build both environment maps up front (the first lot frame rendered white)
   // pink and cyan rims (no shadows)
   W.rims = [new THREE.DirectionalLight('#ff3399', 1.1), new THREE.DirectionalLight('#1ab2ff', 1.2)];
   W.rims.forEach((l) => { scene.add(l); scene.add(l.target); });
@@ -657,10 +659,8 @@ export async function setup() {
   { const tex = K.createVfxTextureAtlas(false); W.ring = new THREE.Mesh(K.createPolarRingGeometry(0.85, 1.0, 96, 4, 0.05), K.createGroundVortexMaterial(tex.noise, { flowTex: tex.flowmap, colorOuter: '#0a2a60', colorMid: '#1ab2ff', colorInner: '#9fe8ff', colorHot: '#ffffff', additive: true })); W.ring.frustumCulled = false; scene.add(W.ring); }
   W.afx = installActionFX(ctx);
   scene.traverse((o) => { if (o.isSprite) { o.material.fog = false; o.material.needsUpdate = true; } });
-  W.fog = heightFog(scene, { colour: '#dfe9f2', density: 0.0015, top: 20, falloff: 0.02, far: 2000 });
   W.ft = 0; W.realFt = 0; W.camPos = v3();
   W.shots = shots();
-  W.pl = installPonlai(ctx, { key: 0.2, strength: 0.45, minEx: 0.8, maxEx: 1.35, local: 0.22 });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   if (ctx.pro && ctx.pro.accumulate) {   // the fast moments: a short shutter (no see-through doubles)
     const acc0 = ctx.pro.accumulate, sh0 = ctx.pro.shutter;
@@ -668,7 +668,7 @@ export async function setup() {
   }
   W.cm = installColorMono(ctx);
   W.cm.keep(W.cart2);
-  W.fog.hookAll();
+  { const sv = W.store.visible, lv = W.lot.visible; W.store.visible = W.lot.visible = true; renderer.compile(scene, camera); W.store.visible = sv; W.lot.visible = lv; }   // compile both sets up front (the first lot frame came out white)
   window.__ep845 = { W, THREE, ctx, T };
   console.warn('ep845 shots ' + W.shots.map((x) => `${x.name}:${x.t0().toFixed(2)}`).join(' ') + ' cars ' + W.carList.join(',') + ' anime ' + W.anime.join(','));
   return expose(ctx, (t) => renderAt(t), 30.4, T);
