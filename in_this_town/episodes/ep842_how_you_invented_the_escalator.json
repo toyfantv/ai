@@ -1,0 +1,802 @@
+{
+ "id": "ep842",
+ "number": 842,
+ "title": "How You Invented the Escalator",
+ "output": "INV842_HowYouInventedTheEscalator.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How you invented the escalator",
+ "tiktok_caption": "Which step should he have stopped at?",
+ "hashtags": "#Shorts #Animation #Comedy #HowYouInvented",
+ "thumbnail_text": "MACH 4 ESCALATOR",
+ "description_question": "Which step should he have stopped at?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-042_escalator.md",
+ "reference": "original script (video-farm INV-042, script pack inv_series 042-047), OddTilt 'How you invented' style (2026-12-02)",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.2 w/s, at most x1.15 (the user's narrator for INV-042..047); tools/ep842/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your friend wants you upstairs, but your lazy a*s hates climbing steps.",
+   "speak": "Your friend wants you upstairs, but your lazy ass hates climbing steps.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep842/narr/line_00.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "friend"
+    ],
+    [
+     "wants"
+    ],
+    [
+     "you"
+    ],
+    [
+     "upstairs,",
+     [
+      [
+       "upstairs,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "but"
+    ],
+    [
+     "your"
+    ],
+    [
+     "lazy",
+     [
+      [
+       "lazy",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "a*s",
+     [
+      [
+       "a*s",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "hates"
+    ],
+    [
+     "climbing"
+    ],
+    [
+     "steps.",
+     [
+      [
+       "steps.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you slap a wooden ramp over the stairs and drench it in oil.",
+   "speak": "So you slap a wooden ramp over the stairs and drench it in oil.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep842/narr/line_01.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "slap"
+    ],
+    [
+     "a"
+    ],
+    [
+     "wooden",
+     [
+      [
+       "wooden",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "ramp",
+     [
+      [
+       "ramp",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "over"
+    ],
+    [
+     "the"
+    ],
+    [
+     "stairs"
+    ],
+    [
+     "and"
+    ],
+    [
+     "drench"
+    ],
+    [
+     "it"
+    ],
+    [
+     "in"
+    ],
+    [
+     "oil.",
+     [
+      [
+       "oil.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Except you slide right back down on your face.",
+   "speak": "Except you slide right back down on your face.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.3,
+   "audio": "build/ep842/narr/line_02.wav",
+   "captions": [
+    [
+     "Except"
+    ],
+    [
+     "you"
+    ],
+    [
+     "slide",
+     [
+      [
+       "slide",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "right"
+    ],
+    [
+     "back"
+    ],
+    [
+     "down"
+    ],
+    [
+     "on"
+    ],
+    [
+     "your"
+    ],
+    [
+     "face.",
+     [
+      [
+       "face.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you wrap a motorized canvas belt around two spinning steel rollers.",
+   "speak": "So you wrap a motorized canvas belt around two spinning steel rollers.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep842/narr/line_03.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "wrap"
+    ],
+    [
+     "a"
+    ],
+    [
+     "motorized",
+     [
+      [
+       "motorized",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "canvas"
+    ],
+    [
+     "belt",
+     [
+      [
+       "belt",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "around"
+    ],
+    [
+     "two"
+    ],
+    [
+     "spinning"
+    ],
+    [
+     "steel"
+    ],
+    [
+     "rollers.",
+     [
+      [
+       "rollers.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Clever!",
+   "speak": "Clever!",
+   "tag": "[excited, delighted, quick]",
+   "pause": 0.2,
+   "audio": "build/ep842/narr/line_04.wav",
+   "captions": [
+    [
+     "Clever!",
+     [
+      [
+       "Clever!",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Except your ankles bend at forty-five degrees.",
+   "speak": "Except your ankles bend at forty-five degrees.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.25,
+   "audio": "build/ep842/narr/line_05.wav",
+   "captions": [
+    [
+     "Except"
+    ],
+    [
+     "your"
+    ],
+    [
+     "ankles",
+     [
+      [
+       "ankles",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "bend"
+    ],
+    [
+     "at"
+    ],
+    [
+     "forty-five",
+     [
+      [
+       "forty-five",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "degrees.",
+     [
+      [
+       "degrees.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you hinge interlocking metal steps onto chain tracks that keep every tread flat.",
+   "speak": "So you hinge interlocking metal steps onto chain tracks that keep every tread flat.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep842/narr/line_06.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "hinge"
+    ],
+    [
+     "interlocking"
+    ],
+    [
+     "metal",
+     [
+      [
+       "metal",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "steps",
+     [
+      [
+       "steps",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "chain",
+     [
+      [
+       "chain",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "tracks"
+    ],
+    [
+     "that"
+    ],
+    [
+     "keep"
+    ],
+    [
+     "every"
+    ],
+    [
+     "tread"
+    ],
+    [
+     "flat.",
+     [
+      [
+       "flat.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Genius!",
+   "speak": "Genius!",
+   "tag": "[excited, delighted, quick]",
+   "pause": 0.2,
+   "audio": "build/ep842/narr/line_07.wav",
+   "captions": [
+    [
+     "Genius!",
+     [
+      [
+       "Genius!",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Until his dumb a*s gets his shoelace eaten at the top.",
+   "speak": "Until his dumb ass gets his shoelace eaten at the top.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.35,
+   "audio": "build/ep842/narr/line_08.wav",
+   "captions": [
+    [
+     "Until"
+    ],
+    [
+     "his"
+    ],
+    [
+     "dumb",
+     [
+      [
+       "dumb",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "a*s",
+     [
+      [
+       "a*s",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "gets"
+    ],
+    [
+     "his"
+    ],
+    [
+     "shoelace",
+     [
+      [
+       "shoelace",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "eaten",
+     [
+      [
+       "eaten",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "the"
+    ],
+    [
+     "top."
+    ]
+   ]
+  },
+  {
+   "text": "So you bolt down yellow comb teeth and a synced handrail.",
+   "speak": "So you bolt down yellow comb teeth and a synced handrail.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep842/narr/line_09.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "bolt"
+    ],
+    [
+     "down"
+    ],
+    [
+     "yellow",
+     [
+      [
+       "yellow",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "comb",
+     [
+      [
+       "comb",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "teeth",
+     [
+      [
+       "teeth",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "a"
+    ],
+    [
+     "synced"
+    ],
+    [
+     "handrail.",
+     [
+      [
+       "handrail.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then he complains it's too slow.",
+   "speak": "Then he complains it's too slow.",
+   "tag": "[deadpan, flat, dry, quick]",
+   "pause": 0.1,
+   "audio": "build/ep842/narr/line_10.wav",
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "he"
+    ],
+    [
+     "complains"
+    ],
+    [
+     "it's"
+    ],
+    [
+     "too",
+     [
+      [
+       "too",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "slow.",
+     [
+      [
+       "slow.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you wire the motor to a jet turbine,",
+   "speak": "So you wire the motor to a jet turbine,",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.05,
+   "audio": "build/ep842/narr/line_11.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "wire"
+    ],
+    [
+     "the"
+    ],
+    [
+     "motor"
+    ],
+    [
+     "to"
+    ],
+    [
+     "a"
+    ],
+    [
+     "jet",
+     [
+      [
+       "jet",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "turbine,",
+     [
+      [
+       "turbine,",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "and launch him through the ceiling at Mach four.",
+   "speak": "and launch him through the ceiling at Mach four.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 1.3,
+   "audio": "build/ep842/narr/line_12.wav",
+   "captions": [
+    [
+     "and"
+    ],
+    [
+     "launch",
+     [
+      [
+       "launch",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "him"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "ceiling",
+     [
+      [
+       "ceiling",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "Mach",
+     [
+      [
+       "Mach",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "four.",
+     [
+      [
+       "four.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Now nobody complains about taking the stairs.",
+   "speak": "Now nobody complains about taking the stairs.",
+   "tag": "[deadpan, flat, dry, quick]",
+   "pause": 0.15,
+   "audio": "build/ep842/narr/line_13.wav",
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "nobody",
+     [
+      [
+       "nobody",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "complains"
+    ],
+    [
+     "about"
+    ],
+    [
+     "taking"
+    ],
+    [
+     "the"
+    ],
+    [
+     "stairs.",
+     [
+      [
+       "stairs.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Congratulations! You've invented the escalator!",
+   "speak": "Congratulations! You've invented the escalator!",
+   "tag": "[excited, delighted, quick]",
+   "pause": 0.0,
+   "audio": "build/ep842/narr/line_14.wav",
+   "captions": [
+    [
+     "Congratulations!",
+     [
+      [
+       "Congratulations!",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "You've"
+    ],
+    [
+     "invented"
+    ],
+    [
+     "the"
+    ],
+    [
+     "escalator!",
+     [
+      [
+       "escalator!",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
