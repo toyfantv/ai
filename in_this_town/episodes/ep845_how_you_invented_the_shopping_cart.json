@@ -1,0 +1,679 @@
+{
+ "id": "ep845",
+ "number": 845,
+ "title": "How You Invented the Shopping Cart",
+ "output": "INV845_HowYouInventedTheShoppingCart.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How you invented the shopping cart",
+ "tiktok_caption": "Do you return your cart?",
+ "hashtags": "#Shorts #Animation #Comedy #HowYouInvented",
+ "thumbnail_text": "JUST RETURN THE CART",
+ "description_question": "Do you return your cart?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-045_shopping_cart.md",
+ "reference": "script pack INV-045 (video-farm), OddTilt 'How you invented' style (2026-12-02)",
+ "lead_in": 0.1,
+ "tail": 0.9,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.05 w/s, at most x1.10 (the user's choice for the INV-042..047 batch); tools/ep845/narr.py v2"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Hand baskets tap out after two gallons of milk, ripping your arms clean off.",
+   "speak": "Hand baskets tap out after two gallons of milk, ripping your arms clean off.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep845/narr/line_00.wav",
+   "captions": [
+    [
+     "Hand",
+     [
+      [
+       "Hand",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "baskets",
+     [
+      [
+       "baskets",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "tap"
+    ],
+    [
+     "out"
+    ],
+    [
+     "after"
+    ],
+    [
+     "two"
+    ],
+    [
+     "gallons"
+    ],
+    [
+     "of"
+    ],
+    [
+     "milk,",
+     [
+      [
+       "milk,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "ripping"
+    ],
+    [
+     "your"
+    ],
+    [
+     "arms",
+     [
+      [
+       "arms",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "clean"
+    ],
+    [
+     "off.",
+     [
+      [
+       "off.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you bolt wheels onto a folding chair with baskets.",
+   "speak": "So you bolt wheels onto a folding chair with baskets.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep845/narr/line_01.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "bolt"
+    ],
+    [
+     "wheels",
+     [
+      [
+       "wheels",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "folding",
+     [
+      [
+       "folding",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "chair",
+     [
+      [
+       "chair",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "with"
+    ],
+    [
+     "baskets."
+    ]
+   ]
+  },
+  {
+   "text": "Great, until forty of them clog the entire entrance.",
+   "speak": "Great, until forty of them clog the entire entrance.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep845/narr/line_02.wav",
+   "captions": [
+    [
+     "Great,"
+    ],
+    [
+     "until"
+    ],
+    [
+     "forty",
+     [
+      [
+       "forty",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "them"
+    ],
+    [
+     "clog",
+     [
+      [
+       "clog",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "entire"
+    ],
+    [
+     "entrance."
+    ]
+   ]
+  },
+  {
+   "text": "So you taper the wire frame and hinge the back gate so carts nest inside each other.",
+   "speak": "So you taper the wire frame and hinge the back gate so carts nest inside each other.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep845/narr/line_03.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "taper",
+     [
+      [
+       "taper",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "wire"
+    ],
+    [
+     "frame"
+    ],
+    [
+     "and"
+    ],
+    [
+     "hinge",
+     [
+      [
+       "hinge",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "back"
+    ],
+    [
+     "gate",
+     [
+      [
+       "gate",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "carts"
+    ],
+    [
+     "nest",
+     [
+      [
+       "nest",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "inside"
+    ],
+    [
+     "each"
+    ],
+    [
+     "other."
+    ]
+   ]
+  },
+  {
+   "text": "Then you add swivel casters to steer...",
+   "speak": "Then you add swivel casters to steer.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.3,
+   "audio": "build/ep845/narr/line_04.wav",
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "you"
+    ],
+    [
+     "add"
+    ],
+    [
+     "swivel",
+     [
+      [
+       "swivel",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "casters",
+     [
+      [
+       "casters",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "steer..."
+    ]
+   ]
+  },
+  {
+   "text": "Except one possessed wheel always violently vibrates for no reason.",
+   "speak": "Except one possessed wheel always violently vibrates for no reason.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep845/narr/line_05.wav",
+   "captions": [
+    [
+     "Except"
+    ],
+    [
+     "one"
+    ],
+    [
+     "possessed",
+     [
+      [
+       "possessed",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "wheel",
+     [
+      [
+       "wheel",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "always"
+    ],
+    [
+     "violently"
+    ],
+    [
+     "vibrates",
+     [
+      [
+       "vibrates",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "for"
+    ],
+    [
+     "no"
+    ],
+    [
+     "reason."
+    ]
+   ]
+  },
+  {
+   "text": "And since lazy b*stards still won't walk it to the corral,",
+   "speak": "And since lazy bastards still won't walk it to the corral,",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.05,
+   "audio": "build/ep845/narr/line_06.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "since"
+    ],
+    [
+     "lazy",
+     [
+      [
+       "lazy",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "b*stards",
+     [
+      [
+       "b*stards",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "still"
+    ],
+    [
+     "won't"
+    ],
+    [
+     "walk"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "corral,",
+     [
+      [
+       "corral,",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "you weld twin nitrous bottles to the bottom rack,",
+   "speak": "you weld twin nitrous bottles to the bottom rack,",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.35,
+   "audio": "build/ep845/narr/line_07.wav",
+   "captions": [
+    [
+     "you"
+    ],
+    [
+     "weld"
+    ],
+    [
+     "twin",
+     [
+      [
+       "twin",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "nitrous",
+     [
+      [
+       "nitrous",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "bottles",
+     [
+      [
+       "bottles",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bottom"
+    ],
+    [
+     "rack,"
+    ]
+   ]
+  },
+  {
+   "text": "launching him over four sedans and slam-dunking the cart straight into the return rack.",
+   "speak": "launching him over four sedans and slam-dunking the cart straight into the return rack.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.55,
+   "audio": "build/ep845/narr/line_08.wav",
+   "captions": [
+    [
+     "launching",
+     [
+      [
+       "launching",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "him"
+    ],
+    [
+     "over"
+    ],
+    [
+     "four",
+     [
+      [
+       "four",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "sedans",
+     [
+      [
+       "sedans",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "slam-dunking",
+     [
+      [
+       "slam-dunking",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "cart"
+    ],
+    [
+     "straight"
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "return",
+     [
+      [
+       "return",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "rack.",
+     [
+      [
+       "rack.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Here's your quarter back.",
+   "speak": "Here's your quarter back.",
+   "tag": "[deadpan, flat, dry, quick]",
+   "pause": 0.35,
+   "audio": "build/ep845/narr/line_09.wav",
+   "captions": [
+    [
+     "Here's"
+    ],
+    [
+     "your"
+    ],
+    [
+     "quarter",
+     [
+      [
+       "quarter",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "back."
+    ]
+   ]
+  },
+  {
+   "text": "Congratulations! You've invented the shopping cart!",
+   "speak": "Congratulations! You've invented the shopping cart!",
+   "tag": "[excited, delighted, quick]",
+   "pause": 0.0,
+   "audio": "build/ep845/narr/line_10.wav",
+   "captions": [
+    [
+     "Congratulations!",
+     [
+      [
+       "Congratulations!",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "You've"
+    ],
+    [
+     "invented"
+    ],
+    [
+     "the"
+    ],
+    [
+     "shopping",
+     [
+      [
+       "shopping",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "cart!",
+     [
+      [
+       "cart!",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

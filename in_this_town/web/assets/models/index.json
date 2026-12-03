@@ -3990,5 +3990,16 @@
     "title": "Nissan 350Z",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/nissan-350z-0b6b898a28364c389b0ac82e9b476f1a"
+  },
+  "sf845_cars": {
+    "author": "Comrade1280",
+    "desc": "ten detailed passenger cars (the four parked sedans the cart jumps, the lot's other row) (ep845: the shopping cart)",
+    "file": "model.glb",
+    "kind": "vehicle",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Generic passenger car pack",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5"
   }
 }
