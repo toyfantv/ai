@@ -17,7 +17,6 @@ import { makeCharacter } from '../engine/character.js';
 import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai, heightFog } from '../engine/ponlook.js';
 import * as K from '../engine/vfxkit/index.js';
 import { loadPF, pf, pfBox } from '../engine/shadowtown.js';
 import { loadPlate } from '../engine/nightglass.js';
@@ -43,10 +42,10 @@ const VILL = ['rosie', 'bob'];
 
 // ---- light per set
 const BASE = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff0d8', hemiSky: '#ffe9d0', hemiGround: '#5a4030' }),
-  sunDisc: 0, bloom: 0.02, vig: 0, saturation: 1.14, contrast: 1.06, clarity: 0.12, fogNear: 600, fogFar: 4200, stars: 0, moon: 0, win: 0, lamp: 0 };
+  sunDisc: 0, bloom: 0, vig: 0, saturation: qn('sat', 1.26), contrast: qn('con', 1.1), clarity: qn('cla', 0.3), fogNear: 1e6, fogFar: 2e6, stars: 0, moon: 0, win: 0, lamp: 0 };
 const KITE = { ...BASE, ...P({ hemiSky: '#f4f6f2', hemiGround: '#6a6458', sunColor: '#fff4e4' }), sunDir: v3(-0.35, 0.75, -0.55), sunI: qn('ksun', 1.2), hemiI: qn('khem', 0.6), amb: 0.06, envI: 0.45, bounce: 0.35, exposure: qn('kx', 0.95) };
 const BEDE = { ...KITE, ...P({ hemiSky: '#eef0ff', hemiGround: '#6a5e70' }), sunDir: v3(0.4, 0.7, -0.5) };
-const OUTE = { ...BASE, sunDir: v3(0.5, 0.62, 0.6), sunI: qn('osun', 2.8), hemiI: 0.6, amb: 0.05, envI: 0.5, bounce: 0.3, exposure: qn('ox', 0.95), fogNear: 300 * S, fogFar: 2400 * S };
+const OUTE = { ...BASE, sunDir: v3(0.5, 0.62, 0.6), sunI: qn('osun', 2.8), hemiI: 0.6, amb: 0.05, envI: 0.5, bounce: 0.3, exposure: qn('ox', 0.95) };
 const ENVS = { kit: KITE, bed: BEDE, out: OUTE };
 const KEYS = { kit: qn('kkey', 0.15), bed: 0.15, out: 0.18 };
 const SHOTX = {};
@@ -381,9 +380,8 @@ function renderAt(t) {
   const s0 = W.shots.find((s) => s.name === sh.name);
   W.shName = sh.name; W.set = s0.set;
   const env = { ...(ENVS[W.set] || KITE) }; if (SHOTX[W.shName]) env.exposure *= SHOTX[W.shName];
-  applyEnv(ctx, env); ctx.sky.mesh.visible = false; W.pl.set({ key: (KEYS[W.set] ?? 0.2) });
+  applyEnv(ctx, env); ctx.sky.visible = true; ctx.sky.mesh.visible = W.set === 'out';
   for (const [k, g] of Object.entries(W.sets)) g.visible = k === W.set;
-  W.skies.day.visible = W.set === 'out';
   for (const c of W.cast) { c.root.visible = false; }
   for (const o of W.props) o.visible = false;
   for (const v of W.vill) v.root.visible = false;
@@ -604,15 +602,9 @@ export async function setup() {
   // ---- effects
   W.sparks = B.sparks(scene, 400); W.dust = B.dustSprites(scene, 220); W.debris = B.debris(scene, 500);
   W.fxA = installActionFX(ctx);
-  W.skies = {};
-  { const plates = [], GAIN = [1.07, 0.99, 0.99, 0.95, 2.6, 2.53]; for (let i = 0; i < 6; i++) plates.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60, pitch: 10, fov: 54, aspect: 16 / 9, gain: GAIN[i] });
-    W.skies.day = skyRing(scene, plates, { gain: 1.0, sea: '#6fae4a', low: '#8ab4dd', top: '#4a86d2', fadeTop: 0.35 }); W.skies.day.position.copy(Lo(0, 0, 0)); }
-  ctx.sky.visible = false;
+  // vivid and clear (2026-12-03, the user): no Ponlai plates / height fog / auto exposure / LUT; the plain sky, no haze
   scene.traverse((o) => { if (o.isSprite) o.material.fog = false; });
-  heightFog(scene, { colour: '#d6e4ec', density: 0.0002, top: 6, falloff: 0.03, far: 3000 });
-  W.pl = installPonlai(ctx, { key: 0.2, strength: 0.4, minEx: 0.55, maxEx: 1.25,
-    localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },
-    lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.07 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
+  ctx.capFade = false;   // captions pop word to word, no opacity ramp
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx); for (const o of [W.rig, ...W.rigSlices]) W.cm.keep(o);
   W.shots = shots();
@@ -622,10 +614,6 @@ export async function setup() {
   console.warn('boxes island ' + JSON.stringify([W.islBox.min.toArray().map((x) => +x.toFixed(2)), W.islBox.max.toArray().map((x) => +x.toFixed(2))]) + ' bed ' + JSON.stringify([W.bedBox.min.toArray().map((x) => +x.toFixed(2)), W.bedBox.max.toArray().map((x) => +x.toFixed(2))]) + ' house ' + JSON.stringify(W.houseBox.max.toArray().map((x) => +x.toFixed(2))));
   window.__mids = W.shots.map((x) => +((x.t0() + Math.min(x.t1(), ctx.dur)) / 2).toFixed(2));
   console.warn('mids ' + window.__mids.join(' '));
-  if (ctx.pro && ctx.pro.accumulate) {   // fast moments and cuts: a short shutter (no see-through doubles, no smear across a cut)
-    const acc0 = ctx.pro.accumulate, sh0 = ctx.pro.shutter;
-    const fast = [T.flare, T.burn, T.drop, T.land, T.snap, T.pop0, T.pop, T.springIn, T.arcHit, T.boom, T.bedHit, T.roofHit, T.flump1, T.flump2];
-    ctx.pro.accumulate = (r, t) => { const cut = W.shots.some((x) => Math.abs(t - x.t0()) < 0.04); ctx.pro.shutter = cut || fast.some((f) => t > f - 0.1 && t < f + 0.5) ? sh0 * 0.3 : sh0; return acc0(r, t); };
-  }
+  // rendered with --samples 1: no sub-frame accumulation (it stacked fast moves into see-through copies)
   return expose(ctx, renderAt, 1.0, T);
 }
