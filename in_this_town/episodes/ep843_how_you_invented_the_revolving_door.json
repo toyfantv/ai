@@ -1,0 +1,685 @@
+{
+ "id": "ep843",
+ "number": 843,
+ "title": "How You Invented the Revolving Door",
+ "output": "INV843_HowYouInventedTheRevolvingDoor.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How you invented the revolving door",
+ "tiktok_caption": "Which step went too far?",
+ "hashtags": "#Shorts #Animation #Comedy #HowYouInvented",
+ "thumbnail_text": "2,000 RPM",
+ "description_question": "Which step went too far?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-043_revolving_door.md",
+ "reference": "script pack INV-042..047 (video-farm INV-043), OddTilt 'How you invented' style (2026-12-02)",
+ "lead_in": 0.1,
+ "tail": 0.9,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.05 w/s, at most x1.10 (the user's choice for the INV-042..047 batch); tools/ep843/narr.py v2"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Every time someone opens the lobby door, freezing wind turns the room into Antarctica.",
+   "speak": "Every time someone opens the lobby door, freezing wind turns the room into Antarctica.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep843/narr/line_00.wav",
+   "captions": [
+    [
+     "Every"
+    ],
+    [
+     "time"
+    ],
+    [
+     "someone"
+    ],
+    [
+     "opens"
+    ],
+    [
+     "the"
+    ],
+    [
+     "lobby"
+    ],
+    [
+     "door,"
+    ],
+    [
+     "freezing",
+     [
+      [
+       "freezing",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "wind",
+     [
+      [
+       "wind",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "turns"
+    ],
+    [
+     "the"
+    ],
+    [
+     "room"
+    ],
+    [
+     "into"
+    ],
+    [
+     "Antarctica.",
+     [
+      [
+       "Antarctica.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you build a double-door hallway.",
+   "speak": "So you build a double-door hallway.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep843/narr/line_01.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "build"
+    ],
+    [
+     "a"
+    ],
+    [
+     "double-door",
+     [
+      [
+       "double-door",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "hallway.",
+     [
+      [
+       "hallway.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Except two idiots open both doors at once and blast you into the wall.",
+   "speak": "Except two idiots open both doors at once and blast you into the wall.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.25,
+   "audio": "build/ep843/narr/line_02.wav",
+   "captions": [
+    [
+     "Except"
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "idiots",
+     [
+      [
+       "idiots",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "open"
+    ],
+    [
+     "both",
+     [
+      [
+       "both",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "doors"
+    ],
+    [
+     "at"
+    ],
+    [
+     "once"
+    ],
+    [
+     "and"
+    ],
+    [
+     "blast"
+    ],
+    [
+     "you"
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "wall.",
+     [
+      [
+       "wall.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you bolt four doors onto a center shaft inside a curved cylinder, blocking the wind even while it spins.",
+   "speak": "So you bolt four doors onto a center shaft inside a curved cylinder, blocking the wind even while it spins.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep843/narr/line_03.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "bolt"
+    ],
+    [
+     "four",
+     [
+      [
+       "four",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "doors",
+     [
+      [
+       "doors",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "center",
+     [
+      [
+       "center",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "shaft",
+     [
+      [
+       "shaft",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "inside"
+    ],
+    [
+     "a"
+    ],
+    [
+     "curved",
+     [
+      [
+       "curved",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "cylinder,",
+     [
+      [
+       "cylinder,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "blocking",
+     [
+      [
+       "blocking",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "wind"
+    ],
+    [
+     "even"
+    ],
+    [
+     "while"
+    ],
+    [
+     "it"
+    ],
+    [
+     "spins.",
+     [
+      [
+       "spins.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Smart, until his slow a*s gets his heel clipped.",
+   "speak": "Smart, until his slow ass gets his heel clipped.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.18,
+   "audio": "build/ep843/narr/line_04.wav",
+   "captions": [
+    [
+     "Smart,",
+     [
+      [
+       "Smart,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "until"
+    ],
+    [
+     "his"
+    ],
+    [
+     "slow"
+    ],
+    [
+     "a*s",
+     [
+      [
+       "a*s",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "gets"
+    ],
+    [
+     "his"
+    ],
+    [
+     "heel",
+     [
+      [
+       "heel",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "clipped.",
+     [
+      [
+       "clipped.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you add soft rubber seals and breakaway hinges.",
+   "speak": "So you add soft rubber seals and breakaway hinges.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep843/narr/line_05.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "add"
+    ],
+    [
+     "soft"
+    ],
+    [
+     "rubber",
+     [
+      [
+       "rubber",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "seals",
+     [
+      [
+       "seals",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "breakaway",
+     [
+      [
+       "breakaway",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "hinges.",
+     [
+      [
+       "hinges.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then he whines that pushing glass is too much cardio,",
+   "speak": "Then he whines that pushing glass is too much cardio,",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.05,
+   "audio": "build/ep843/narr/line_06.wav",
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "he"
+    ],
+    [
+     "whines",
+     [
+      [
+       "whines",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "that"
+    ],
+    [
+     "pushing"
+    ],
+    [
+     "glass"
+    ],
+    [
+     "is"
+    ],
+    [
+     "too"
+    ],
+    [
+     "much"
+    ],
+    [
+     "cardio,",
+     [
+      [
+       "cardio,",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "so you bolt a helicopter turboshaft to the roof,",
+   "speak": "so you bolt a helicopter turboshaft to the roof,",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.05,
+   "audio": "build/ep843/narr/line_07.wav",
+   "captions": [
+    [
+     "so"
+    ],
+    [
+     "you"
+    ],
+    [
+     "bolt"
+    ],
+    [
+     "a"
+    ],
+    [
+     "helicopter",
+     [
+      [
+       "helicopter",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "turboshaft",
+     [
+      [
+       "turboshaft",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "roof,"
+    ]
+   ]
+  },
+  {
+   "text": "and spin him at two thousand RPM straight through six city blocks.",
+   "speak": "and spin him at two thousand R P M, straight through six city blocks.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.35,
+   "audio": "build/ep843/narr/line_08.wav",
+   "captions": [
+    [
+     "and"
+    ],
+    [
+     "spin"
+    ],
+    [
+     "him"
+    ],
+    [
+     "at"
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "thousand",
+     [
+      [
+       "thousand",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "RPM",
+     [
+      [
+       "RPM",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "through"
+    ],
+    [
+     "six",
+     [
+      [
+       "six",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "city"
+    ],
+    [
+     "blocks.",
+     [
+      [
+       "blocks.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Zero drafts, and way faster foot traffic.",
+   "speak": "Zero drafts, and way faster foot traffic.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep843/narr/line_09.wav",
+   "captions": [
+    [
+     "Zero",
+     [
+      [
+       "Zero",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "drafts,",
+     [
+      [
+       "drafts,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "way"
+    ],
+    [
+     "faster",
+     [
+      [
+       "faster",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "foot"
+    ],
+    [
+     "traffic.",
+     [
+      [
+       "traffic.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
