@@ -1,0 +1,691 @@
+{
+ "id": "ep844",
+ "number": 844,
+ "title": "How You Invented the Microwave",
+ "output": "INV844_HowYouInventedTheMicrowave.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How you invented the microwave",
+ "tiktok_caption": "At which step should he have stopped?",
+ "hashtags": "#Shorts #Animation #Comedy #HowYouInvented",
+ "thumbnail_text": "THE MIDDLE IS STILL COLD",
+ "description_question": "At which step should he have stopped?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-044_microwave.md",
+ "reference": "original script (video-farm INV-044), OddTilt 'How you invented' style (script pack 2026-12-02)",
+ "lead_in": 0.1,
+ "tail": 1.0,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.05 w/s, at most x1.10 (the batch direction for INV-042..047); tools/ep844/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Your burrito is frozen solid, and waiting forty minutes for the oven feels illegal.",
+   "speak": "Your burrito is frozen solid, and waiting forty minutes for the oven feels illegal.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.12,
+   "audio": "build/ep844/narr/line_00.wav",
+   "captions": [
+    [
+     "Your"
+    ],
+    [
+     "burrito",
+     [
+      [
+       "burrito",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "frozen",
+     [
+      [
+       "frozen",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "solid,",
+     [
+      [
+       "solid,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "waiting"
+    ],
+    [
+     "forty",
+     [
+      [
+       "forty",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "minutes"
+    ],
+    [
+     "for"
+    ],
+    [
+     "the"
+    ],
+    [
+     "oven"
+    ],
+    [
+     "feels"
+    ],
+    [
+     "illegal.",
+     [
+      [
+       "illegal.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you blast it with a blowtorch, burning the outside to ash while the middle stays frozen.",
+   "speak": "So you blast it with a blowtorch, burning the outside to ash while the middle stays frozen.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.12,
+   "audio": "build/ep844/narr/line_01.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "blast"
+    ],
+    [
+     "it"
+    ],
+    [
+     "with"
+    ],
+    [
+     "a"
+    ],
+    [
+     "blowtorch,",
+     [
+      [
+       "blowtorch,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "burning"
+    ],
+    [
+     "the"
+    ],
+    [
+     "outside"
+    ],
+    [
+     "to"
+    ],
+    [
+     "ash",
+     [
+      [
+       "ash",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "while"
+    ],
+    [
+     "the"
+    ],
+    [
+     "middle",
+     [
+      [
+       "middle",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "stays"
+    ],
+    [
+     "frozen.",
+     [
+      [
+       "frozen.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Until a radar magnetron melts the chocolate in your pocket by vibrating the water molecules inside it.",
+   "speak": "Until a radar magnetron melts the chocolate in your pocket by vibrating the water molecules inside it.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.12,
+   "audio": "build/ep844/narr/line_02.wav",
+   "captions": [
+    [
+     "Until"
+    ],
+    [
+     "a"
+    ],
+    [
+     "radar",
+     [
+      [
+       "radar",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "magnetron",
+     [
+      [
+       "magnetron",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "melts"
+    ],
+    [
+     "the"
+    ],
+    [
+     "chocolate",
+     [
+      [
+       "chocolate",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "your"
+    ],
+    [
+     "pocket"
+    ],
+    [
+     "by"
+    ],
+    [
+     "vibrating",
+     [
+      [
+       "vibrating",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "water",
+     [
+      [
+       "water",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "molecules",
+     [
+      [
+       "molecules",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "inside"
+    ],
+    [
+     "it."
+    ]
+   ]
+  },
+  {
+   "text": "So you trap the waves in a steel box, add a spinning glass plate, and mesh the window so you don't cook your eyeballs.",
+   "speak": "So you trap the waves in a steel box, add a spinning glass plate, and mesh the window so you don't cook your eyeballs.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.12,
+   "audio": "build/ep844/narr/line_03.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "trap"
+    ],
+    [
+     "the"
+    ],
+    [
+     "waves"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "steel",
+     [
+      [
+       "steel",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "box,",
+     [
+      [
+       "box,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "add"
+    ],
+    [
+     "a"
+    ],
+    [
+     "spinning",
+     [
+      [
+       "spinning",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "glass",
+     [
+      [
+       "glass",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "plate,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "mesh",
+     [
+      [
+       "mesh",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "window"
+    ],
+    [
+     "so"
+    ],
+    [
+     "you"
+    ],
+    [
+     "don't"
+    ],
+    [
+     "cook"
+    ],
+    [
+     "your"
+    ],
+    [
+     "eyeballs.",
+     [
+      [
+       "eyeballs.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Perfect, until his impatient a*s tosses a metal fork inside and demands instant heat,",
+   "speak": "Perfect, until his impatient ass tosses a metal fork inside and demands instant heat,",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.05,
+   "audio": "build/ep844/narr/line_04.wav",
+   "captions": [
+    [
+     "Perfect,",
+     [
+      [
+       "Perfect,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "until"
+    ],
+    [
+     "his"
+    ],
+    [
+     "impatient"
+    ],
+    [
+     "a*s",
+     [
+      [
+       "a*s",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "tosses"
+    ],
+    [
+     "a"
+    ],
+    [
+     "metal",
+     [
+      [
+       "metal",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "fork",
+     [
+      [
+       "fork",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "inside"
+    ],
+    [
+     "and"
+    ],
+    [
+     "demands"
+    ],
+    [
+     "instant",
+     [
+      [
+       "instant",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "heat,"
+    ]
+   ]
+  },
+  {
+   "text": "so you wire it to an airport radar dish.",
+   "speak": "so you wire it to an airport radar dish.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep844/narr/line_05.wav",
+   "captions": [
+    [
+     "so"
+    ],
+    [
+     "you"
+    ],
+    [
+     "wire"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "an"
+    ],
+    [
+     "airport",
+     [
+      [
+       "airport",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "radar",
+     [
+      [
+       "radar",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "dish.",
+     [
+      [
+       "dish.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Which spawns a ball of plasma that vaporizes half the kitchen in zero point two seconds.",
+   "speak": "Which spawns a ball of plasma that vaporizes half the kitchen in zero point two seconds.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.55,
+   "audio": "build/ep844/narr/line_06.wav",
+   "captions": [
+    [
+     "Which"
+    ],
+    [
+     "spawns"
+    ],
+    [
+     "a"
+    ],
+    [
+     "ball"
+    ],
+    [
+     "of"
+    ],
+    [
+     "plasma",
+     [
+      [
+       "plasma",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "that"
+    ],
+    [
+     "vaporizes",
+     [
+      [
+       "vaporizes",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "half",
+     [
+      [
+       "half",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "kitchen",
+     [
+      [
+       "kitchen",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "zero"
+    ],
+    [
+     "point"
+    ],
+    [
+     "two"
+    ],
+    [
+     "seconds."
+    ]
+   ]
+  },
+  {
+   "text": "Now the plate is lava, and the middle is still sh*t-cold.",
+   "speak": "Now the plate is lava, and the middle is still shit cold.",
+   "tag": "[deadpan, flat, dry, quick]",
+   "pause": 0.0,
+   "audio": "build/ep844/narr/line_07.wav",
+   "captions": [
+    [
+     "Now"
+    ],
+    [
+     "the"
+    ],
+    [
+     "plate"
+    ],
+    [
+     "is"
+    ],
+    [
+     "lava,",
+     [
+      [
+       "lava,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "the"
+    ],
+    [
+     "middle"
+    ],
+    [
+     "is"
+    ],
+    [
+     "still",
+     [
+      [
+       "still",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "sh*t-cold.",
+     [
+      [
+       "sh*t-cold.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
