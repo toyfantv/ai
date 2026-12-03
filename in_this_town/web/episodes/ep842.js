@@ -20,7 +20,6 @@ import { makeCharacter, pose } from '../engine/character.js';
 import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P as PE, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai } from '../engine/ponlook.js';
 import { smoke } from '../engine/inventcar.js';
 import { installColorMono } from '../engine/colormono.js';
 import { installActionFX } from '../engine/actionfx.js';
@@ -488,8 +487,8 @@ export async function setup() {
   Object.assign(ctx.cap.style, { fontSize: '88px', top: '1150px', webkitTextStroke: '17px #000', textShadow: '0 7px 0 rgba(0,0,0,0.5)', letterSpacing: '-0.5px' });
   await loadAlti(['neutral', 'happy', 'smug', 'focused', 'surprised', 'shocked', 'skeptic', 'nervous', 'scream', 'grin', 'laugh', 'sad', 'angry', 'pain', 'dizzy', 'bored', 'sleepy', 'blink']);
   W.ENV = { ...DAY, ...PE({ top: '#5aa6ee', horizon: '#d7ecfb', haze: '#efe8dc', sunColor: '#fff1d8', hemiSky: '#fff8ee', hemiGround: '#d8c8b0' }),
-    sunDir: v3(0.42, 0.85, 0.32), sunI: 2.6, sunDisc: 0, hemiI: 1.05, amb: 0.2, envI: 0.4, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.15, contrast: 1.06,
-    clarity: 0.3, bounce: 0.45, fogNear: 400, fogFar: 1600, stars: 0, moon: 0, win: 0, lamp: 0 };
+    sunDir: v3(0.42, 0.85, 0.32), sunI: 2.6, sunDisc: 0, hemiI: 1.05, amb: 0.2, envI: 0.4, exposure: 1.05, bloom: 0, vig: 0, saturation: 1.3, contrast: 1.12,
+    clarity: 0.45, bounce: 0.45, fogNear: 5000, fogFar: 9000, stars: 0, moon: 0, win: 0, lamp: 0 };
   W.SPACE = { ...W.ENV, ...PE({ top: '#000004', horizon: '#04060f', haze: '#02030a', sunColor: '#fff6ea', hemiSky: '#7d93c8', hemiGround: '#1f3a6a' }), sunDir: v3(0.7, 0.45, 0.5), sunI: 3.4, hemiI: 0.35, amb: 0.05, fogNear: 50000, fogFar: 90000 };
   // ---- the mall and the mechanism ----
   W.mallG = new THREE.Group(); scene.add(W.mallG);
@@ -577,7 +576,7 @@ export async function setup() {
   scene.traverse((o) => { if (o.isSprite) { o.material.fog = false; o.material.needsUpdate = true; } });
   W.ft = 0; W.realFt = 0; W.camPos = v3();
   W.shots = shots();
-  W.pl = installPonlai(ctx, { key: 0.2, strength: 0.4, minEx: 0.85, maxEx: 1.3, local: 0.2 });
+  ctx.capFade = false;   // captions switch words cleanly (no opacity ramp); no Ponlai finish: vivid and clear (the user, 12-03)
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   if (ctx.pro && ctx.pro.accumulate) {   // the fast moments: a short shutter (no see-through doubles)
     const acc0 = ctx.pro.accumulate, sh0 = ctx.pro.shutter;

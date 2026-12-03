@@ -130,7 +130,7 @@ function captionAt(ctx, t, hideAfter) {
   const s = a < 1 ? lerp(0.55, 1.08, easeOut(a)) : 1.08 - 0.08 * clamp((t - c.start - 0.16) / 0.1);
   const big = hls.length ? 1.06 : 1;
   cap.style.transform = `scale(${s * big}) rotate(${(noise1(c.start * 7) * 1.5).toFixed(2)}deg)`;
-  cap.style.opacity = String(clamp(a * 2));
+  cap.style.opacity = ctx.capFade === false ? '1' : String(clamp(a * 2));
 }
 
 const tmp = new THREE.Vector3();
