@@ -306,15 +306,17 @@ export function plasmaDome(tex) {
   const low = new THREE.Mesh(K.createEnergyDomeGeometry(1, 64, 32), K.createEnergyDomeMaterial(tex.noise, { colorBase: '#0b3a68', colorRim: '#1ab2ff', colorHot: '#f0fff8', fresnelPower: 2.6, hdrBoost: 1.6 }));
   low.rotation.x = Math.PI; low.frustumCulled = false; low.userData.noAO = true; g.add(low);    // the lower half: a full ball
   const core = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 20), new THREE.MeshBasicMaterial({ color: new THREE.Color(4, 3.6, 4.4), transparent: true, depthWrite: false, toneMapped: false, fog: false })); core.userData.noAO = true; g.add(core);
+  // only the far (inner) side of the shell: the cast in front stays solid, never seen through the plasma
+  for (const m of [dome, low]) m.material.side = THREE.BackSide;
   const light = new THREE.PointLight('#e6a0ff', 0, 30 * S, 1.4); g.add(light);
   g.visible = false;
-  g.set = (t, t0, c, R = 3.4, dur = 1.6) => {
+  g.set = (t, t0, c, R = 3.4, dur = 1.6, kb = 1) => {   // kb: brightness (shell opacity + light)
     const a = t - t0; g.visible = a >= 0 && a < dur; if (!g.visible) { light.intensity = 0; return; }
     const grow = K.easeOutExpo(K.remap(a, 0, 0.22)), fade = 1 - K.remap(a, dur * 0.45, dur);
     g.position.copy(c); dome.scale.setScalar(Math.max(0.01, R * grow * S)); low.scale.setScalar(Math.max(0.01, R * grow * 0.96 * S));
-    for (const m of [dome, low]) { const u = m.material.uniforms; u.uTime.value = t; u.uOpacity.value = fade; }
+    for (const m of [dome, low]) { const u = m.material.uniforms; u.uTime.value = t; u.uOpacity.value = fade * kb; }
     core.scale.setScalar(Math.max(0.01, R * 0.38 * (0.3 + grow) * (1 - K.remap(a, 0.15, 0.7)) * S)); core.material.opacity = 1 - K.remap(a, 0.2, 0.7);
-    light.intensity = 900 * (1 - K.remap(a, 0.05, dur)); light.position.set(0, 0.5 * S, 0);
+    light.intensity = 900 * kb * (1 - K.remap(a, 0.05, dur)); light.position.set(0, 0.5 * S, 0);
   };
   return g;
 }

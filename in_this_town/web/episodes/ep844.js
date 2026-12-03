@@ -18,7 +18,6 @@ import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { hasAvatar } from '../engine/roblox.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai, heightFog } from '../engine/ponlook.js';
 import * as K from '../engine/vfxkit/index.js';
 import { loadPF, pf, pfBox } from '../engine/shadowtown.js';
 import { loadPlate } from '../engine/nightglass.js';
@@ -60,8 +59,8 @@ T.end = 37.72;
 
 // ---- light
 const BASE = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff0d8', hemiSky: '#ffe9d0', hemiGround: '#5a4030' }),
-  sunDisc: 0, bloom: 0.02, vig: 0, saturation: 1.12, contrast: 1.05, clarity: 0.12, fogNear: 600, fogFar: 4200, stars: 0, moon: 0, win: 0, lamp: 0 };
-const KITE = { ...BASE, ...P({ hemiSky: '#f4f6f2', hemiGround: '#6a6458', sunColor: '#fff4e4' }), sunDir: v3(-0.35, 0.75, -0.55), sunI: qn('ksun', 1.2), hemiI: qn('khem', 0.6), amb: 0.06, envI: 0.45, bounce: 0.35, exposure: qn('kx', 0.95) };
+  sunDisc: 0, bloom: 0, vig: 0, saturation: qn('vsat', 1.3), contrast: qn('vcon', 1.15), clarity: qn('vcla', 0.2), fogNear: 1e5, fogFar: 2e5, stars: 0, moon: 0, win: 0, lamp: 0 };
+const KITE = { ...BASE, ...P({ hemiSky: '#f4f6f2', hemiGround: '#6a6458', sunColor: '#fff4e4' }), sunDir: v3(-0.35, 0.75, -0.55), sunI: qn('ksun', 1.2), hemiI: qn('khem', 0.6), amb: 0.06, envI: 0.45, bounce: 0.35, exposure: qn('kx', 0.85) };
 const ROOFE = { ...BASE, ...P({ sunColor: '#fff1dc', hemiSky: '#cfe2ff', hemiGround: '#4a6a3a' }), sunDir: v3(0.45, 0.7, 0.55), sunI: qn('rsun', 2.6), hemiI: qn('rhem', 0.6), amb: 0.05, envI: 0.5, bounce: 0.3, exposure: qn('rx', 0.95) };
 const ENVS = { kit: KITE, roof: ROOFE };
 const KEYS = { kit: qn('kkey', 0.15), roof: qn('rkey', 0.17) };
@@ -326,9 +325,8 @@ function renderAt(t) {
   W.shName = sh.name; W.set = s0.set;
   let env = ENVS[W.set] || KITE; const ab = t - T.boom;
   if (W.set === 'kit' && ab > 0) env = { ...env, sunI: env.sunI * 2.2, hemiI: env.hemiI * 1.3 };   // the sky pours in through the hole
-  applyEnv(ctx, env); ctx.sky.mesh.visible = false; W.pl.set({ key: (KEYS[W.set] ?? 0.2) });
+  applyEnv(ctx, env); ctx.sky.mesh.visible = true;
   for (const [k, g] of Object.entries(W.sets)) g.visible = k === W.set;
-  W.skies.day.visible = true;
   for (const c of W.cast) { c.root.visible = false; c.torso.rotation.set(0, 0, 0); soot(c, 0); }
   for (const v of W.vill) if (v) v.root.visible = false;
   for (const o of W.props) o.visible = false;
@@ -382,7 +380,7 @@ function renderAt(t) {
     }
     const bc = Lk(MWP.x, WT + 0.15, MWP.z);
     impactAt(T.boom, bc, 1); shock(T.boom, bc, 0.08, 0.6);
-    W.dome.visible = true; W.dome.set(t, T.boom, bc, qn('domer', 2.4), qn('domed', 0.9));
+    W.dome.visible = true; W.dome.set(t, T.boom, bc, qn('domer', 1.1), qn('domed', 0.9), qn('domek', 0.5));
     if (ab > 0) { shake = Math.max(shake, 1.4 * Math.exp(-ab * 3.5)); afx = { streak: 0.8 * Math.exp(-ab * 2.5), angle: 0, focus: 0.4 * Math.exp(-ab * 2), cx: 0.5, cy: 0.45 }; }
     for (let i = 0; i < 18; i++) bursts.push({ t: T.boom + 0.05 + i * 0.12, p: Lk(MWP.x + (hash(i) - 0.5) * 3, 0.4 + hash(i + 1) * 1.6, BACKZ - 0.5 - hash(i + 2) * 2), r: 0.6, col: i % 3 ? '#5a5450' : '#8a827a', n: 3, op: 0.55, rise: 1.2 });
     for (let i = 0; i < 8; i++) bursts.push({ t: T.boom + i * 0.04, p: bc, r: 1.2, col: '#ffd6f0', n: 3, op: 0.5, rise: 0.4 });
@@ -535,16 +533,8 @@ export async function setup() {
   W.dome = fx(MW.plasmaDome(vt));
   W.arcs = MW.arcs(8); W.arcs.meshes.forEach((m) => scene.add(m));
   W.fxA = installActionFX(ctx);
-  // ---- the sky: Ponlai day plates
-  W.skies = {};
-  { const plates = [], GAIN = [1.07, 0.99, 0.99, 0.95, 2.6, 2.53]; for (let i = 0; i < 6; i++) plates.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60, pitch: 10, fov: 54, aspect: 16 / 9, gain: GAIN[i] });
-    W.skies.day = skyRing(scene, plates, { gain: 1.0, sea: '#6a9a4a', low: '#8ab4dd', top: '#4a86d2', fadeTop: 0.35 }); }
-  ctx.sky.visible = false;
+  // the sky: the engine's procedural day sky (no Ponlai plates, no fog: vivid and clear)
   scene.traverse((o) => { if (o.isSprite) o.material.fog = false; });
-  heightFog(scene, { colour: '#d6e4ec', density: 0.0002, top: 6, falloff: 0.03, far: 3000 });
-  W.pl = installPonlai(ctx, { key: 0.2, strength: 0.4, minEx: 0.55, maxEx: 1.25,
-    localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },
-    lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.08 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.shots = shots();
   window.__ep844 = { W, THREE, ctx, T };
