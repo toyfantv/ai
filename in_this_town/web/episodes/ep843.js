@@ -18,7 +18,6 @@ import { makeCharacter } from '../engine/character.js';
 import { loadAlti, blinkAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai, heightFog } from '../engine/ponlook.js';
 import { smoke } from '../engine/inventcar.js';
 import { installColorMono } from '../engine/colormono.js';
 import { installActionFX } from '../engine/actionfx.js';
@@ -496,7 +495,7 @@ function renderAt(t) {
   // every scene motion runs on the frame's own time: the pro look's sub-frames differ only by the camera jitter
   W.ft = t;
   applyEnv(ctx, envAt(t));
-  W.fog.U.hfDensity.value = 0.004;
+  // (no Ponlai height fog: vivid and clear, 12-03)
   let sh = shotAt(W.shots, t); W.shotName = sh.name; W.camPos = sh.pos.clone();
   for (let pass = 0; pass < 2; pass++) { propsAt(t); poseYou(t); poseBro(t); poseExtras(t); poseTFT(t); poseVillagers(t); W.scene.updateMatrixWorld(true); }
   // the tie on Bro's chest
@@ -527,11 +526,12 @@ export async function setup() {
   remapT(ctx.TL); buildDoorSchedule0();
   const { scene, camera, renderer } = ctx; W.scene = scene; camera.far = 4000; camera.near = 0.08; camera.updateProjectionMatrix();
   Object.assign(ctx.cap.style, { fontSize: '88px', top: '1330px', webkitTextStroke: '17px #000', textShadow: '0 7px 0 rgba(0,0,0,0.5)', letterSpacing: '-0.5px' });
+  ctx.capFade = false;   // captions switch words cleanly (no fade)
   await loadAlti(['neutral', 'happy', 'smug', 'focused', 'surprised', 'shocked', 'skeptic', 'suspicious', 'nervous', 'scream', 'grin', 'angry', 'terrified', 'scared', 'bored', 'cry', 'pain', 'dizzy', 'blink']);
   W.ENV = { ...DAY, ...P({ top: '#8fa9c4', horizon: '#dfe8f1', haze: '#d9e3ee', sunColor: '#f1f4ff', hemiSky: '#dbe8f7', hemiGround: '#c9d3df' }),
-    sunDir: v3(0.45, 0.7, 0.55), sunI: 2.2, sunDisc: 0, hemiI: 0.95, amb: 0.16, envI: 0.45, exposure: 1.0, bloom: 0.03, vig: 0, saturation: 1.15, contrast: 1.07,
-    clarity: 0.3, bounce: 0.35, fogNear: 160, fogFar: 900, stars: 0, moon: 0, win: 0, lamp: 0 };
-  W.WARM = { ...W.ENV, ...P({ top: '#8fa9c4', horizon: '#dfe8f1', haze: '#d9e3ee', sunColor: '#fff1dc', hemiSky: '#ffe6c8', hemiGround: '#c9a98a' }), hemiI: 1.0, amb: 0.2, saturation: 1.2 };
+    sunDir: v3(0.45, 0.7, 0.55), sunI: 2.2, sunDisc: 0, hemiI: 0.95, amb: 0.16, envI: 0.45, exposure: 1.0, bloom: 0, vig: 0, saturation: 1.3, contrast: 1.12,
+    clarity: 0.4, bounce: 0.35, fogNear: 400, fogFar: 2400, stars: 0, moon: 0, win: 0, lamp: 0 };
+  W.WARM = { ...W.ENV, ...P({ top: '#8fa9c4', horizon: '#dfe8f1', haze: '#d9e3ee', sunColor: '#fff1dc', hemiSky: '#ffe6c8', hemiGround: '#c9a98a' }), hemiI: 1.0, amb: 0.2, saturation: 1.35 };
   // ---- the lobby and the front wall ----
   scene.add(X.lobby());
   W.front = X.frontWall(); scene.add(W.front);
@@ -621,16 +621,14 @@ export async function setup() {
   W.trailCurve = new THREE.CatmullRomCurve3([v3(0, 0, 0), v3(1, 0, 0)]);
   W.trail = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ color: '#7ff3ff', transparent: true, opacity: 0.8, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false })); W.trail.frustumCulled = false; scene.add(W.trail);
   W.afx = installActionFX(ctx);
-  W.fog = heightFog(scene, { colour: '#dfe8f2', density: 0.004, top: 25, falloff: 0.03, far: 900 });
   W.ft = 0; W.camPos = v3();
   buildDoorSchedule(); W.phiStop = W.aStop + BROK;
   W.shots = shots();
-  W.pl = installPonlai(ctx, { key: 0.2, strength: 0.45, minEx: 0.8, maxEx: 1.35, local: 0.22 });
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.cm = installColorMono(ctx);
   W.cm.keep(W.door);
   scene.traverse((o) => { if (o.isSprite || o.isPoints || o.isLine) { const ms = Array.isArray(o.material) ? o.material : [o.material]; ms.forEach((m) => { m.userData.__hf = true; if (o.isSprite) { m.fog = false; m.needsUpdate = true; } }); } });
-  W.fog.hookAll();
+  // (no Ponlai finish)
   // see-through things stay out of the AO pass (it draws them opaque: black panes)
   scene.traverse((o) => { if (o.isMesh && o.material && !Array.isArray(o.material) && o.material.transparent) o.userData.noAO = true; });
   window.__ep843 = { W, THREE, ctx, T, doorA, slingPath };
