@@ -1,0 +1,673 @@
+{
+ "id": "ep847",
+ "number": 847,
+ "title": "How You Invented the Pop-Up Toaster",
+ "output": "INV847_HowYouInventedThePopUpToaster.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How you invented the pop-up toaster",
+ "tiktok_caption": "Which level do you toast on?",
+ "hashtags": "#Shorts #Animation #Comedy #HowYouInvented",
+ "thumbnail_text": "LEVEL 10 TOAST",
+ "description_question": "Which level do you toast on?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-047_popup_toaster.md",
+ "reference": "the user's script pack INV-042..047, section 6 (video-farm INV-047), OddTilt 'How you invented' style (2026-12-02)",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's narrator for INV-042..047); tools/ep847/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Toasting bread over open flames burns your knuckles and sacrifices breakfast to the floor.",
+   "speak": "Toasting bread over open flames burns your knuckles and sacrifices breakfast to the floor.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep847/narr/line_00.wav",
+   "captions": [
+    [
+     "Toasting"
+    ],
+    [
+     "bread"
+    ],
+    [
+     "over"
+    ],
+    [
+     "open"
+    ],
+    [
+     "flames",
+     [
+      [
+       "flames",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "burns"
+    ],
+    [
+     "your"
+    ],
+    [
+     "knuckles",
+     [
+      [
+       "knuckles",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "sacrifices"
+    ],
+    [
+     "breakfast"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "floor.",
+     [
+      [
+       "floor.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you run electricity through iron wire, which immediately melts itself into sparklers.",
+   "speak": "So you run electricity through iron wire, which immediately melts itself into sparklers.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep847/narr/line_01.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "run"
+    ],
+    [
+     "electricity",
+     [
+      [
+       "electricity",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "through"
+    ],
+    [
+     "iron",
+     [
+      [
+       "iron",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "wire,",
+     [
+      [
+       "wire,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "which"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "melts"
+    ],
+    [
+     "itself"
+    ],
+    [
+     "into"
+    ],
+    [
+     "sparklers.",
+     [
+      [
+       "sparklers.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Until you swap to nickel-chromium ribbons that glow orange-hot without burning up, toasting both sides at once.",
+   "speak": "Until you swap to nickel-chromium ribbons that glow orange-hot without burning up, toasting both sides at once.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.12,
+   "audio": "build/ep847/narr/line_02.wav",
+   "captions": [
+    [
+     "Until"
+    ],
+    [
+     "you"
+    ],
+    [
+     "swap"
+    ],
+    [
+     "to"
+    ],
+    [
+     "nickel-chromium",
+     [
+      [
+       "nickel-chromium",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "ribbons"
+    ],
+    [
+     "that"
+    ],
+    [
+     "glow"
+    ],
+    [
+     "orange-hot",
+     [
+      [
+       "orange-hot",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "without"
+    ],
+    [
+     "burning"
+    ],
+    [
+     "up,"
+    ],
+    [
+     "toasting"
+    ],
+    [
+     "both",
+     [
+      [
+       "both",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "sides",
+     [
+      [
+       "sides",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "once."
+    ]
+   ]
+  },
+  {
+   "text": "Genius!",
+   "speak": "Genius!",
+   "tag": "[excited, delighted, quick]",
+   "pause": 0.35,
+   "audio": "build/ep847/narr/line_03.wav",
+   "captions": [
+    [
+     "Genius!",
+     [
+      [
+       "Genius!",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then you add a heat-bending metal strip that trips a spring latch before your dumb a*s forgets and burns the house down.",
+   "speak": "Then you add a heat-bending metal strip that trips a spring latch before your dumb ass forgets and burns the house down.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep847/narr/line_04.wav",
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "you"
+    ],
+    [
+     "add"
+    ],
+    [
+     "a"
+    ],
+    [
+     "heat-bending",
+     [
+      [
+       "heat-bending",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "metal"
+    ],
+    [
+     "strip"
+    ],
+    [
+     "that"
+    ],
+    [
+     "trips"
+    ],
+    [
+     "a"
+    ],
+    [
+     "spring",
+     [
+      [
+       "spring",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "latch",
+     [
+      [
+       "latch",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "before"
+    ],
+    [
+     "your"
+    ],
+    [
+     "dumb"
+    ],
+    [
+     "a*s",
+     [
+      [
+       "a*s",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "forgets"
+    ],
+    [
+     "and"
+    ],
+    [
+     "burns"
+    ],
+    [
+     "the"
+    ],
+    [
+     "house",
+     [
+      [
+       "house",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "down.",
+     [
+      [
+       "down.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Except he complains level three is just warm bread, so you drop in a freight-train spring and an arc welder.",
+   "speak": "Except he complains level three is just warm bread, so you drop in a freight-train spring and an arc welder.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.12,
+   "audio": "build/ep847/narr/line_05.wav",
+   "captions": [
+    [
+     "Except"
+    ],
+    [
+     "he"
+    ],
+    [
+     "complains"
+    ],
+    [
+     "level"
+    ],
+    [
+     "three",
+     [
+      [
+       "three",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "just"
+    ],
+    [
+     "warm",
+     [
+      [
+       "warm",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "bread,"
+    ],
+    [
+     "so"
+    ],
+    [
+     "you"
+    ],
+    [
+     "drop"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "freight-train",
+     [
+      [
+       "freight-train",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "spring",
+     [
+      [
+       "spring",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "an"
+    ],
+    [
+     "arc",
+     [
+      [
+       "arc",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "welder.",
+     [
+      [
+       "welder.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Turning breakfast into a twin-barrel railgun that punches two slices clean through the upstairs bedroom.",
+   "speak": "Turning breakfast into a twin-barrel railgun that punches two slices clean through the upstairs bedroom.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.9,
+   "audio": "build/ep847/narr/line_06.wav",
+   "captions": [
+    [
+     "Turning"
+    ],
+    [
+     "breakfast"
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "twin-barrel",
+     [
+      [
+       "twin-barrel",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "railgun",
+     [
+      [
+       "railgun",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "that"
+    ],
+    [
+     "punches"
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "slices",
+     [
+      [
+       "slices",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "clean"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "upstairs",
+     [
+      [
+       "upstairs",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "bedroom.",
+     [
+      [
+       "bedroom.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Crispy outside, zero burnt knuckles.",
+   "speak": "Crispy outside, zero burnt knuckles.",
+   "tag": "[deadpan, flat, dry, quick]",
+   "pause": 0.3,
+   "audio": "build/ep847/narr/line_07.wav",
+   "captions": [
+    [
+     "Crispy",
+     [
+      [
+       "Crispy",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "outside,"
+    ],
+    [
+     "zero",
+     [
+      [
+       "zero",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "burnt"
+    ],
+    [
+     "knuckles.",
+     [
+      [
+       "knuckles.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Congratulations! You've invented the pop-up toaster!",
+   "speak": "Congratulations! You've invented the pop-up toaster!",
+   "tag": "[excited, delighted, quick]",
+   "pause": 0.0,
+   "audio": "build/ep847/narr/line_08.wav",
+   "captions": [
+    [
+     "Congratulations!",
+     [
+      [
+       "Congratulations!",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "You've"
+    ],
+    [
+     "invented"
+    ],
+    [
+     "the"
+    ],
+    [
+     "pop-up",
+     [
+      [
+       "pop-up",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "toaster!",
+     [
+      [
+       "toaster!",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
