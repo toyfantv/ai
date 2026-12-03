@@ -1,0 +1,619 @@
+{
+ "id": "ep846",
+ "number": 846,
+ "title": "How You Invented the Car Airbag",
+ "output": "INV046_HowYouInventedTheCarAirbag.mp4",
+ "tts": "openrouter",
+ "youtube_title": "How you invented the car airbag",
+ "tiktok_caption": "Five stars, zero spilled soda",
+ "hashtags": "#Shorts #Animation #Comedy #HowYouInvented",
+ "thumbnail_text": "THE AIRBAG WAS TOO SMALL",
+ "description_question": "At which step should you have stopped?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-046_car_airbag.md",
+ "reference": "original script (video-farm INV-046, the INV-042..047 script pack, 2026-12-02)",
+ "lead_in": 0.1,
+ "tail": 1.1,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, a quick confident storyteller (the INV-042..047 batch narrator, 2026-12-02); two takes a line, the loudest clean one kept, atempo to 3.2 w/s at most x1.10; tools/ep846/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Slamming the brakes turns your steering wheel into a steel forehead magnet.",
+   "speak": "Slamming the brakes turns your steering wheel into a steel forehead magnet.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep846/narr/line_00.wav",
+   "captions": [
+    [
+     "Slamming"
+    ],
+    [
+     "the"
+    ],
+    [
+     "brakes",
+     [
+      [
+       "brakes",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "turns"
+    ],
+    [
+     "your"
+    ],
+    [
+     "steering"
+    ],
+    [
+     "wheel"
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "steel",
+     [
+      [
+       "steel",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "forehead",
+     [
+      [
+       "forehead",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "magnet.",
+     [
+      [
+       "magnet.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A pillow flattens instantly,",
+   "speak": "A pillow flattens instantly,",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.05,
+   "audio": "build/ep846/narr/line_01.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "pillow",
+     [
+      [
+       "pillow",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "flattens",
+     [
+      [
+       "flattens",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "instantly,"
+    ]
+   ]
+  },
+  {
+   "text": "and compressed air inflates three seconds after your nose is already broken.",
+   "speak": "and compressed air inflates three seconds after your nose is already broken.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep846/narr/line_02.wav",
+   "captions": [
+    [
+     "and"
+    ],
+    [
+     "compressed",
+     [
+      [
+       "compressed",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "air"
+    ],
+    [
+     "inflates"
+    ],
+    [
+     "three",
+     [
+      [
+       "three",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "seconds",
+     [
+      [
+       "seconds",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "after"
+    ],
+    [
+     "your"
+    ],
+    [
+     "nose"
+    ],
+    [
+     "is"
+    ],
+    [
+     "already"
+    ],
+    [
+     "broken.",
+     [
+      [
+       "broken.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "So you wire a ball-in-tube sensor to a solid rocket igniter that blasts nitrogen gas in thirty milliseconds.",
+   "speak": "So you wire a ball in tube sensor to a solid rocket igniter that blasts nitrogen gas in thirty milliseconds.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep846/narr/line_03.wav",
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "wire"
+    ],
+    [
+     "a"
+    ],
+    [
+     "ball-in-tube",
+     [
+      [
+       "ball-in-tube",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "sensor"
+    ],
+    [
+     "to"
+    ],
+    [
+     "a"
+    ],
+    [
+     "solid"
+    ],
+    [
+     "rocket",
+     [
+      [
+       "rocket",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "igniter"
+    ],
+    [
+     "that"
+    ],
+    [
+     "blasts"
+    ],
+    [
+     "nitrogen",
+     [
+      [
+       "nitrogen",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "gas"
+    ],
+    [
+     "in"
+    ],
+    [
+     "thirty",
+     [
+      [
+       "thirty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "milliseconds.",
+     [
+      [
+       "milliseconds.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "And punch vent holes in the back so the bag deflates softly instead of snapping your neck.",
+   "speak": "And punch vent holes in the back so the bag deflates softly instead of snapping your neck.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.1,
+   "audio": "build/ep846/narr/line_04.wav",
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "punch"
+    ],
+    [
+     "vent",
+     [
+      [
+       "vent",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "holes",
+     [
+      [
+       "holes",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "back"
+    ],
+    [
+     "so"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bag"
+    ],
+    [
+     "deflates"
+    ],
+    [
+     "softly",
+     [
+      [
+       "softly",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "instead"
+    ],
+    [
+     "of"
+    ],
+    [
+     "snapping"
+    ],
+    [
+     "your"
+    ],
+    [
+     "neck.",
+     [
+      [
+       "neck.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Then he complains the bag looks too tiny, so you pack forty pounds of quarry propellant into the hub,",
+   "speak": "Then he complains the bag looks too tiny, so you pack forty pounds of quarry propellant into the hub",
+   "tag": "[excited, building up, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep846/narr/line_05.wav",
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "he"
+    ],
+    [
+     "complains"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bag"
+    ],
+    [
+     "looks"
+    ],
+    [
+     "too"
+    ],
+    [
+     "tiny,",
+     [
+      [
+       "tiny,",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "you"
+    ],
+    [
+     "pack"
+    ],
+    [
+     "forty",
+     [
+      [
+       "forty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "pounds",
+     [
+      [
+       "pounds",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "quarry"
+    ],
+    [
+     "propellant",
+     [
+      [
+       "propellant",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "hub,"
+    ]
+   ]
+  },
+  {
+   "text": "so when a shopping cart taps his bumper, it inflates a weather balloon that launches his car onto the roof.",
+   "speak": "so when a shopping cart taps his bumper, it inflates a weather balloon that launches his car onto the roof.",
+   "tag": "[excited, building up, fast-paced, quick delivery]",
+   "pause": 0.25,
+   "audio": "build/ep846/narr/line_06.wav",
+   "captions": [
+    [
+     "so"
+    ],
+    [
+     "when"
+    ],
+    [
+     "a"
+    ],
+    [
+     "shopping",
+     [
+      [
+       "shopping",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "cart",
+     [
+      [
+       "cart",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "taps",
+     [
+      [
+       "taps",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "his"
+    ],
+    [
+     "bumper,"
+    ],
+    [
+     "it"
+    ],
+    [
+     "inflates"
+    ],
+    [
+     "a"
+    ],
+    [
+     "weather",
+     [
+      [
+       "weather",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "balloon",
+     [
+      [
+       "balloon",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "that"
+    ],
+    [
+     "launches"
+    ],
+    [
+     "his"
+    ],
+    [
+     "car"
+    ],
+    [
+     "onto"
+    ],
+    [
+     "the"
+    ],
+    [
+     "roof.",
+     [
+      [
+       "roof.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Five-star safety rating, zero spilled soda.",
+   "speak": "Five star safety rating. Zero spilled soda.",
+   "tag": "[deadpan, flat, dry, proud]",
+   "pause": 0.0,
+   "audio": "build/ep846/narr/line_07.wav",
+   "captions": [
+    [
+     "Five-star",
+     [
+      [
+       "Five-star",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "safety"
+    ],
+    [
+     "rating,"
+    ],
+    [
+     "zero"
+    ],
+    [
+     "spilled"
+    ],
+    [
+     "soda.",
+     [
+      [
+       "soda.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

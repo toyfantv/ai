@@ -3979,5 +3979,16 @@
     "title": "Game-ready Humpback Whale",
     "type": "file",
     "url": "https://sketchfab.com/3d-models/game-ready-humpback-whale-da07e3ff73914ff28d2b8cf9da794036"
+  },
+  "sf846_350z": {
+    "author": "Blue3D",
+    "desc": "a Nissan 350Z coupe (doors in one mesh Object_8, split per side in code; hide the 'dummy' blockout meshes; ep846: the airbag test car, cabin built in web/engine/airbag846.js)",
+    "file": "model.glb",
+    "kind": "vehicle",
+    "licence": "CC-BY",
+    "source": "Sketchfab",
+    "title": "Nissan 350Z",
+    "type": "file",
+    "url": "https://sketchfab.com/3d-models/nissan-350z-0b6b898a28364c389b0ac82e9b476f1a"
   }
 }
