@@ -14,7 +14,6 @@ import { makeCharacter } from '../engine/character.js';
 import { loadAlti, blinkAt, visemeAt } from '../engine/altiface.js';
 import { initStage, applyEnv, shotAt, frame, expose, P, DAY } from '../engine/stage.js';
 import { jointify } from '../engine/infinitetower.js';
-import { installPonlai, heightFog } from '../engine/ponlook.js';
 import * as K from '../engine/vfxkit/index.js';
 import { loadPF, pf, pfBox } from '../engine/shadowtown.js';
 import { loadPlate } from '../engine/nightglass.js';
@@ -37,7 +36,7 @@ const YSC = qn('ysc', 1.12), BSC = qn('bsc', 1.0), XSC = 1.1;   // You, Bro (fit
 
 // ---- light
 const BASE = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff0d8', hemiSky: '#e9f2ff', hemiGround: '#5a5040' }),
-  sunDisc: 0, bloom: 0.02, vig: 0, saturation: 1.12, contrast: 1.06, clarity: 0.12, fogNear: 600, fogFar: 4200, stars: 0, moon: 0, win: 0, lamp: 0,
+  sunDisc: 0, bloom: 0, vig: 0, saturation: qn('sat', 1.28), contrast: qn('con', 1.12), clarity: qn('cla', 0.2), fogNear: 4000, fogFar: 9000, stars: 0, moon: 0, win: 0, lamp: 0,
   sunDir: v3(0.45, 0.72, 0.55), sunI: qn('sun', 2.6), hemiI: qn('hem', 0.55), amb: 0.05, envI: 0.5, bounce: 0.32, exposure: qn('ex', 0.95) };
 const XRAY = { ...BASE, sunI: 0.0, hemiI: 0.25, envI: 0.2, bounce: 0, exposure: 1.0 };
 const ENVS = { track: BASE, drive: BASE, xray: XRAY };
@@ -388,9 +387,8 @@ function renderAt(t) {
   const s0 = W.shots.find((s) => s.name === sh.name);
   W.shName = sh.name; W.set = s0.set;
   const env = ENVS[W.set] || BASE;
-  applyEnv(ctx, env); ctx.sky.mesh.visible = false; W.pl.set({ key: KEYS[W.set] ?? 0.18 });
+  applyEnv(ctx, env); ctx.sky.mesh.visible = W.set !== 'xray';
   for (const [k, g] of Object.entries(W.sets)) g.visible = k === W.set;
-  W.skies.day.visible = W.set !== 'xray';
   for (const c of W.cast) { c.root.visible = false; }
   for (const o of W.props) o.visible = false;
   for (const v of Object.values(W.vill)) v.root.visible = false;
@@ -615,17 +613,9 @@ export async function setup() {
   // ---- effects
   W.smoke = fx(E.puffs(220)); W.fxA = installActionFX(ctx);
   W.ring = fx(new THREE.Mesh(new THREE.RingGeometry(0.9 * S, 1.0 * S, 96), new THREE.MeshBasicMaterial({ color: '#1ab2ff', transparent: true, opacity: 0.9, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }))); W.ring.geometry.rotateX(-Math.PI / 2);
-  // ---- the sky: Ponlai day plates
-  W.skies = {};
-  { const plates = [], GAIN = [1.07, 0.99, 0.99, 0.95, 2.6, 2.53]; for (let i = 0; i < 6; i++) plates.push({ tex: await loadPlate(`/web/assets/ponlai/fight_sky${i}.jpg`), yaw: -i * 60, pitch: 10, fov: 54, aspect: 16 / 9, gain: GAIN[i] });
-    W.skies.day = skyRing(scene, plates, { gain: 1.0, sea: '#8aa070', low: '#9cc0e0', top: '#4a86d2', fadeTop: 0.35 }); }
-  // ---- the finish
-  ctx.sky.visible = false;
+  // ---- the finish: vivid and clear (no Ponlai plates, haze, local tone or LUT; the procedural sky; no bloom)
   scene.traverse((o) => { if (o.isSprite) o.material.fog = false; });
-  heightFog(scene, { colour: '#d6e4ec', density: 0.0002, top: 6, falloff: 0.03, far: 3000 });
-  W.pl = installPonlai(ctx, { key: 0.18, strength: 0.4, minEx: 0.55, maxEx: 1.25,
-    localTone: { hinge: 0.18, high: 0.24, low: 0.16, width: 90 },
-    lut: { shadows: { tint: [-0.012, 0.0, 0.016], sat: 1.0 }, mids: { tint: [0.006, 0.002, -0.006], sat: 1.08 }, highs: { tint: [0.014, 0.007, -0.01], sat: 0.97 }, contrast: 0.06 }, lutIntensity: 1 });
+  ctx.capFade = false;   // each caption word appears at full opacity (a clean switch, no fade-in)
   W.impact = K.createImpactPostPass(1080 / 1920); ctx.composer.addPass(W.impact);
   W.shots = shots();
   window.__ep846 = { W, THREE, ctx, T };
