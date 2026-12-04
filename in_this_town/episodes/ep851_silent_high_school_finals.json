@@ -1,0 +1,562 @@
+{
+ "id": "ep851",
+ "number": 851,
+ "title": "Silent High School Finals",
+ "output": "INV851_SilentHighSchoolFinals.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Never snap your pencil lead during finals",
+ "tiktok_caption": "Who else snapped their lead mid-exam?",
+ "hashtags": "#Shorts #Animation #Comedy #School",
+ "thumbnail_text": "DON'T SNAP THE LEAD",
+ "description_question": "Who else snapped their lead mid-exam?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-051_silent_high_school_finals.md",
+ "reference": "school hook pack INV-051 (video-farm), OddTilt-style (2026-12-03)",
+ "lead_in": 0.1,
+ "tail": 1.2,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.05 w/s, at most x1.10 (the user's choice for the INV-042..052 batches); tools/ep851/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Snapping your pencil lead during high school finals is a death sentence.",
+   "speak": "Snapping your pencil lead during high school finals is a death sentence.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep851/narr/line_00.wav",
+   "captions": [
+    [
+     "Snapping",
+     [
+      [
+       "Snapping",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "pencil",
+     [
+      [
+       "pencil",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "lead",
+     [
+      [
+       "lead",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "during"
+    ],
+    [
+     "high"
+    ],
+    [
+     "school"
+    ],
+    [
+     "finals",
+     [
+      [
+       "finals",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "death",
+     [
+      [
+       "death",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "sentence.",
+     [
+      [
+       "sentence.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The room is dead silent, Bubble C goes CRACK, and the teacher suplexes your desk—ragdolling your spine into the chalkboard.",
+   "speak": "The room is dead silent, Bubble C goes CRACK, and the teacher suplexes your desk, ragdolling your spine into the chalkboard.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep851/narr/line_01.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "room"
+    ],
+    [
+     "is"
+    ],
+    [
+     "dead"
+    ],
+    [
+     "silent,",
+     [
+      [
+       "silent,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Bubble",
+     [
+      [
+       "Bubble",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "C",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "goes"
+    ],
+    [
+     "CRACK,",
+     [
+      [
+       "CRACK,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "the"
+    ],
+    [
+     "teacher"
+    ],
+    [
+     "suplexes",
+     [
+      [
+       "suplexes",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "desk—ragdolling",
+     [
+      [
+       "desk—ragdolling",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "spine",
+     [
+      [
+       "spine",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "chalkboard.",
+     [
+      [
+       "chalkboard.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Never trust cheap plastic lead again!",
+   "speak": "Never trust cheap plastic lead again!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep851/narr/line_02.wav",
+   "captions": [
+    [
+     "Never",
+     [
+      [
+       "Never",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "trust"
+    ],
+    [
+     "cheap",
+     [
+      [
+       "cheap",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "plastic",
+     [
+      [
+       "plastic",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "lead",
+     [
+      [
+       "lead",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "again!",
+     [
+      [
+       "again!",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You drill out the pencil barrel, load a solid titanium rod, and swap the tiny clicker spring for a garage-door coil.",
+   "speak": "You drill out the pencil barrel, load a solid titanium rod, and swap the tiny clicker spring for a garage-door coil.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep851/narr/line_03.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "drill",
+     [
+      [
+       "drill",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "out"
+    ],
+    [
+     "the"
+    ],
+    [
+     "pencil"
+    ],
+    [
+     "barrel,",
+     [
+      [
+       "barrel,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "load"
+    ],
+    [
+     "a"
+    ],
+    [
+     "solid"
+    ],
+    [
+     "titanium",
+     [
+      [
+       "titanium",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "rod,",
+     [
+      [
+       "rod,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "swap"
+    ],
+    [
+     "the"
+    ],
+    [
+     "tiny",
+     [
+      [
+       "tiny",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "clicker"
+    ],
+    [
+     "spring",
+     [
+      [
+       "spring",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "for"
+    ],
+    [
+     "a"
+    ],
+    [
+     "garage-door",
+     [
+      [
+       "garage-door",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "coil.",
+     [
+      [
+       "coil.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You click the eraser once and shoot an armor-piercing Number Two dart into the ceiling, dropping the entire fluorescent light rig straight onto the teacher.",
+   "speak": "You click the eraser once and shoot an armor-piercing Number Two dart into the ceiling, dropping the entire fluorescent light rig straight onto the teacher.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep851/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "click",
+     [
+      [
+       "click",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "eraser",
+     [
+      [
+       "eraser",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "once"
+    ],
+    [
+     "and"
+    ],
+    [
+     "shoot"
+    ],
+    [
+     "an"
+    ],
+    [
+     "armor-piercing",
+     [
+      [
+       "armor-piercing",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Number",
+     [
+      [
+       "Number",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Two",
+     [
+      [
+       "Two",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "dart",
+     [
+      [
+       "dart",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "ceiling,",
+     [
+      [
+       "ceiling,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "dropping"
+    ],
+    [
+     "the"
+    ],
+    [
+     "entire"
+    ],
+    [
+     "fluorescent",
+     [
+      [
+       "fluorescent",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "light",
+     [
+      [
+       "light",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "rig",
+     [
+      [
+       "rig",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "onto"
+    ],
+    [
+     "the"
+    ],
+    [
+     "teacher.",
+     [
+      [
+       "teacher.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
