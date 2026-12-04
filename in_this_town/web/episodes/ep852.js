@@ -36,6 +36,7 @@ const AV = { you: 'farm_trend_rich_boy', drv: 'farm_sukuna', luffy: 'farm_luffy'
 const LSC = 1.1;
 const VILL = ['apollo', 'bob', 'rosie'];
 const G = 9.8;
+const DESKH = 0.9;   // homeroom desk top: seated thighs top out at 0.74 m, the apron's bottom is at DESKH - 0.09
 
 // ---- light per set (vivid and clear: no Ponlai, no haze, no bloom)
 const BASE = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff0d8', hemiSky: '#ffe9d0', hemiGround: '#5a4030' }),
@@ -316,8 +317,12 @@ function poseSchool(t) {
     ragPose(d, p, 7 * a, 0.4, 10 * a, t, 1); W.donut.visible = true; W.donut.position.copy(p).add(M(1.2 * a, 0.8 * a, 0.5)); }
   // the bus: parked, then thrown up and over
   const g = W.bus2; g.position.copy(Lc(PARK.x, 0, PARK.z)); g.rotation.set(0, 0, 0);
-  if (t >= T.boom) { const a = t - T.boom, up = Math.max(0, 9 * a - 0.5 * G * 1.2 * a * a); g.position.add(M(-1.5 * a, up, 2 * a)); g.rotation.set(Math.min(a, 1.25) * 2.1, 0.3 * a, Math.min(a, 1.25) * 0.8); }
+  if (t >= T.boom) { const a = t - T.boom, k = Math.min(a, 1.5) / 1.5, up = Math.max(0, 9 * a - 0.5 * G * 1.2 * a * a); g.position.add(M(-2.2 * k, up, 3 * k)); g.rotation.set(Math.PI * easeOut(k), 0.45 * k, 0.9 * Math.sin(Math.PI * k)); }   // over and onto its roof, settling flat
   g.updateMatrixWorld(true);
+  if (t >= T.boom) {   // rest the wreck on the lot: its rotated box's lowest point never below the asphalt
+    const bb = new THREE.Box3().setFromObject(g), gy = Lc(0, 0, 0).y;
+    if (bb.min.y < gy) { g.position.y += gy - bb.min.y; g.updateMatrixWorld(true); }
+  }
   W.wreck = t >= T.boom;
 }
 function poseRoom(t) {
@@ -594,8 +599,8 @@ export async function setup() {
     // the desks: 3 rows x 3 columns; seats are {root, rootY, desk}
     W.seats = [];
     for (let r = 0; r < 3; r++) for (let cI = 0; cI < 3; cI++) { const x = -2.0 + cI * 1.5, z = -0.9 + r * 1.35;
-      const d = B.desk(); d.position.copy(at(k, x, 0, z)); d.rotation.y = 0; W.sets[k].add(d); const ch = B.chair(); ch.position.copy(at(k, x, 0, z + 0.48)); W.sets[k].add(ch);
-      W.seats.push({ root: at(k, x, 0, z + 0.42), rootY: 0, desk: at(k, x, 0.74, z + 0.05) }); }
+      const d = B.desk(DESKH); d.position.copy(at(k, x, 0, z)); d.rotation.y = 0; W.sets[k].add(d); const ch = B.chair(); ch.position.copy(at(k, x, 0, z + 0.48)); W.sets[k].add(ch);
+      W.seats.push({ root: at(k, x, 0, z + 0.42), rootY: 0, desk: at(k, x, DESKH + 0.005, z + 0.05) }); }
     const ss = [W.seats[0], W.seats[1], W.seats[2]]; void ss;
     spot(k, '#fff2e0', [1.5, 2.9, 3.0], [-0.5, 0.6, -1.0], qn('rkey', 200), { angle: 1.0 });
     point(k, '#eaf2ff', [0, 2.9, 0], qn('rfill', 5), 7);
@@ -605,6 +610,7 @@ export async function setup() {
   // the seat height for the jointed cast: sit on the chair's top (0.455 m) with the thighs level
   { const c = W.you; rs(c); c.root.scale.setScalar(LSC); c.root.position.set(0, 0, 0); sitPose(c, 1, 1); c.root.updateMatrixWorld(true); const lb = new THREE.Box3(); c.legs.forEach((l) => l.traverse((o) => { if (o.isMesh && o.parent === l) lb.expandByObject(o); }));
     const thighBottom = (c.legs[0].getWorldPosition(v3()).y) - 0.08 * S; W.seatY = 0.455 * S - thighBottom + qn('sty2', 0) * S; W.seats.forEach((s) => { s.rootY = Lr(0, 0, 0).y + W.seatY; }); }
+  { const c = W.you; rs(c); c.root.scale.setScalar(LSC); c.root.position.set(0, W.seatY, 0); sitPose(c, 1, 1); c.root.updateMatrixWorld(true); const lb = new THREE.Box3(); c.legs.forEach((l) => l.traverse((o) => { if (o.isMesh) lb.expandByObject(o); })); W.thighTop = lb.max.y / S; W.kneeZ = lb.min.z / S; console.warn(`seated legs top ${W.thighTop.toFixed(3)} m, front ${W.kneeZ.toFixed(3)} m, back ${(lb.max.z / S).toFixed(3)}`); }
   W.mySeat = 4;
   W.kids = [{ c: kidsAv[0], seat: 0 }, { c: kidsAv[1], seat: 2 }, { c: kidsAv[2], seat: 3 }, { c: kidsAv[3], seat: 7 }];
   const avH = 1.68 * S * LSC / 1.1;

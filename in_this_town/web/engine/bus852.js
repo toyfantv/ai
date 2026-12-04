@@ -153,10 +153,10 @@ export function ramp(len = 3.2, lip = 1.25, w = 1.4) {
 }
 
 // ---------------------------------------------------------------- classroom furniture
-export function desk() {
+export function desk(H = 0.735) {   // H: the top's height (raised for the blocky cast so seated thighs clear the apron)
   return wrap((m) => { const top = std('#d6b07a', { roughness: 0.55 }), leg = std('#7e8893', { metalness: 0.7, roughness: 0.35 });
-    box(0.7, 0.03, 0.5, top, 0, 0.72, 0, m); box(0.62, 0.12, 0.42, std('#5d6670', { metalness: 0.4, roughness: 0.5 }), 0, 0.64, 0, m);
-    for (const x of [-0.31, 0.31]) for (const z of [-0.21, 0.21]) cyl(0.015, 0.015, 0.7, leg, x, 0.35, z, m, 10); });
+    box(0.7, 0.03, 0.5, top, 0, H - 0.015, 0, m); box(0.62, 0.06, 0.42, std('#5d6670', { metalness: 0.4, roughness: 0.5 }), 0, H - 0.06, 0, m);
+    for (const x of [-0.31, 0.31]) for (const z of [-0.21, 0.21]) cyl(0.015, 0.015, H - 0.03, leg, x, (H - 0.03) / 2, z, m, 10); });
 }
 export function chair() {
   return wrap((m) => { const sh = std('#2f7be0', { roughness: 0.5 }), leg = std('#7e8893', { metalness: 0.7, roughness: 0.35 });
