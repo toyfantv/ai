@@ -311,9 +311,22 @@ def delete(a):
 def fetch(a, what):
     s = json.load(open(state_file(a)))
     if what == "video":
-        data = http(s["host"], "video.mp4")
         out = os.path.join(work_dir(a), "video_gpu.mp4")
-        open(out, "wb").write(data); print("saved", out, len(data))
+        for k in range(4):   # streamed, retried: one stalled read through the proxy lost a finished render (ep873, 2026-12-04)
+            try:
+                req = urllib.request.Request(f"https://{s['host']}/video.mp4", None, {"User-Agent": UA}); n = 0
+                with urllib.request.urlopen(req, timeout=120) as r, open(out, "wb") as f:
+                    while True:
+                        b = r.read(1 << 20)
+                        if not b:
+                            break
+                        f.write(b); n += len(b)
+                print("saved", out, n); break
+            except Exception as e:
+                print(f"video fetch try {k + 1} failed: {e}", flush=True)
+                if k == 3:
+                    raise
+                time.sleep(10)
     else:
         if not a.frames_dir:
             sys.exit("--frames-dir is required for frames")
