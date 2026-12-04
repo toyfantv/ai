@@ -1,0 +1,514 @@
+{
+ "id": "ep849",
+ "number": 849,
+ "title": "The Middle School Locker",
+ "output": "INV849_TheMiddleSchoolLocker.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The middle school locker",
+ "tiktok_caption": "What was your locker combination?",
+ "hashtags": "#Shorts #Animation #Comedy #MiddleSchool",
+ "thumbnail_text": "LOCKER 214",
+ "description_question": "Did your locker ever open?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-049_middle_school_locker.md",
+ "reference": "the user's school hook shorts INV-048..052 (video-farm INV-049, 2026-12-03)",
+ "lead_in": 0.05,
+ "tail": 1.6,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's narrator for INV-042..052); tools/ep849/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Middle school lockers smell like fear and never f*cking open.",
+   "speak": "Middle school lockers smell like fear and never fucking open.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep849/narr/line_00.wav",
+   "captions": [
+    [
+     "Middle"
+    ],
+    [
+     "school"
+    ],
+    [
+     "lockers"
+    ],
+    [
+     "smell"
+    ],
+    [
+     "like"
+    ],
+    [
+     "fear",
+     [
+      [
+       "fear",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "never",
+     [
+      [
+       "never",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "open.",
+     [
+      [
+       "open.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Spin right to thirty, left past zero, breathe wrong, and it jams shut.",
+   "speak": "Spin right to thirty, left past zero, breathe wrong, and it jams shut.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep849/narr/line_01.wav",
+   "captions": [
+    [
+     "Spin"
+    ],
+    [
+     "right",
+     [
+      [
+       "right",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "thirty,",
+     [
+      [
+       "thirty,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "left",
+     [
+      [
+       "left",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "past"
+    ],
+    [
+     "zero,",
+     [
+      [
+       "zero,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "breathe"
+    ],
+    [
+     "wrong,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "it"
+    ],
+    [
+     "jams",
+     [
+      [
+       "jams",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "shut.",
+     [
+      [
+       "shut.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You kick the door, and the metal latch snaps back— ragdolling you across two hallways into a rolling mop bucket.",
+   "speak": "You kick the door, and the metal latch snaps back, ragdolling you across two hallways into a rolling mop bucket.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.3,
+   "audio": "build/ep849/narr/line_02.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "kick",
+     [
+      [
+       "kick",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "door,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "the"
+    ],
+    [
+     "metal"
+    ],
+    [
+     "latch"
+    ],
+    [
+     "snaps",
+     [
+      [
+       "snaps",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "back—"
+    ],
+    [
+     "ragdolling",
+     [
+      [
+       "ragdolling",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "across"
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "hallways",
+     [
+      [
+       "hallways",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "rolling"
+    ],
+    [
+     "mop",
+     [
+      [
+       "mop",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "bucket.",
+     [
+      [
+       "bucket.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Screw combinations— just wire the hinge to a car battery and an airbag igniter!",
+   "speak": "Screw combinations! Just wire the hinge to a car battery and an airbag igniter!",
+   "tag": "[angry, shouting, furious, yelling, fast-paced]",
+   "pause": 0.3,
+   "audio": "build/ep849/narr/line_03.wav",
+   "captions": [
+    [
+     "Screw",
+     [
+      [
+       "Screw",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "combinations—",
+     [
+      [
+       "combinations—",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "just"
+    ],
+    [
+     "wire"
+    ],
+    [
+     "the"
+    ],
+    [
+     "hinge"
+    ],
+    [
+     "to"
+    ],
+    [
+     "a"
+    ],
+    [
+     "car",
+     [
+      [
+       "car",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "battery",
+     [
+      [
+       "battery",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "an"
+    ],
+    [
+     "airbag",
+     [
+      [
+       "airbag",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "igniter!",
+     [
+      [
+       "igniter!",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You tap the key fob, accidentally turning Locker Two-Fourteen into a claymore mine that blows the kid next to you clean through a cinderblock wall.",
+   "speak": "You tap the key fob, accidentally turning Locker Two-Fourteen into a claymore mine that blows the kid next to you clean through a cinderblock wall.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep849/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "tap"
+    ],
+    [
+     "the"
+    ],
+    [
+     "key",
+     [
+      [
+       "key",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "fob,",
+     [
+      [
+       "fob,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "accidentally"
+    ],
+    [
+     "turning"
+    ],
+    [
+     "Locker"
+    ],
+    [
+     "Two-Fourteen",
+     [
+      [
+       "Two-Fourteen",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "claymore",
+     [
+      [
+       "claymore",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "mine",
+     [
+      [
+       "mine",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "that"
+    ],
+    [
+     "blows"
+    ],
+    [
+     "the"
+    ],
+    [
+     "kid",
+     [
+      [
+       "kid",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "next"
+    ],
+    [
+     "to"
+    ],
+    [
+     "you"
+    ],
+    [
+     "clean"
+    ],
+    [
+     "through"
+    ],
+    [
+     "a"
+    ],
+    [
+     "cinderblock",
+     [
+      [
+       "cinderblock",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "wall.",
+     [
+      [
+       "wall.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
