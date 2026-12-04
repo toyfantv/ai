@@ -1,0 +1,568 @@
+{
+ "id": "ep850",
+ "number": 850,
+ "title": "High School Cafeteria Pizza",
+ "output": "INV850_HighSchoolCafeteriaPizza.mp4",
+ "tts": "openrouter",
+ "youtube_title": "High school cafeteria pizza is bulletproof",
+ "tiktok_caption": "Was your school pizza this strong?",
+ "hashtags": "#Shorts #Animation #Comedy #School",
+ "thumbnail_text": "BULLETPROOF PIZZA",
+ "description_question": "Was your school pizza this strong?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-050_high_school_cafeteria_pizza.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03), INV-050",
+ "lead_in": 0.05,
+ "tail": 1.6,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's narrator for the INV series); tools/ep850/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "High school cafeteria pizza is basically a bulletproof yoga mat.",
+   "speak": "High school cafeteria pizza is basically a bulletproof yoga mat.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep850/narr/line_00.wav",
+   "captions": [
+    [
+     "High"
+    ],
+    [
+     "school"
+    ],
+    [
+     "cafeteria"
+    ],
+    [
+     "pizza",
+     [
+      [
+       "pizza",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "basically"
+    ],
+    [
+     "a"
+    ],
+    [
+     "bulletproof",
+     [
+      [
+       "bulletproof",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "yoga",
+     [
+      [
+       "yoga",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "mat.",
+     [
+      [
+       "mat.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You frisbee a cold rectangle across the lunchroom, and it ricochets off a concrete pillar— ragdolling a freshman over three tables.",
+   "speak": "You frisbee a cold rectangle across the lunchroom, and it ricochets off a concrete pillar, ragdolling a freshman over three tables.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep850/narr/line_01.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "frisbee",
+     [
+      [
+       "frisbee",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "cold"
+    ],
+    [
+     "rectangle",
+     [
+      [
+       "rectangle",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "across"
+    ],
+    [
+     "the"
+    ],
+    [
+     "lunchroom,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "it"
+    ],
+    [
+     "ricochets",
+     [
+      [
+       "ricochets",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "off"
+    ],
+    [
+     "a"
+    ],
+    [
+     "concrete"
+    ],
+    [
+     "pillar—",
+     [
+      [
+       "pillar—",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "ragdolling",
+     [
+      [
+       "ragdolling",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "freshman"
+    ],
+    [
+     "over"
+    ],
+    [
+     "three",
+     [
+      [
+       "three",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "tables.",
+     [
+      [
+       "tables.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Realizing the crust is military-grade Kevlar, you weld forty slices into pepperoni body armor.",
+   "speak": "Realizing the crust is military-grade Kevlar, you weld forty slices into pepperoni body armor.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep850/narr/line_02.wav",
+   "captions": [
+    [
+     "Realizing"
+    ],
+    [
+     "the"
+    ],
+    [
+     "crust"
+    ],
+    [
+     "is"
+    ],
+    [
+     "military-grade",
+     [
+      [
+       "military-grade",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "Kevlar,",
+     [
+      [
+       "Kevlar,",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "weld",
+     [
+      [
+       "weld",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "forty",
+     [
+      [
+       "forty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "slices"
+    ],
+    [
+     "into"
+    ],
+    [
+     "pepperoni",
+     [
+      [
+       "pepperoni",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "body"
+    ],
+    [
+     "armor.",
+     [
+      [
+       "armor.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The varsity linebacker charges you at twenty miles an hour and ragdolls limp off your mozzarella chest plate.",
+   "speak": "The varsity linebacker charges you at twenty miles an hour and ragdolls limp off your mozzarella chest plate.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep850/narr/line_03.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "varsity"
+    ],
+    [
+     "linebacker",
+     [
+      [
+       "linebacker",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "charges"
+    ],
+    [
+     "you"
+    ],
+    [
+     "at"
+    ],
+    [
+     "twenty",
+     [
+      [
+       "twenty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "miles",
+     [
+      [
+       "miles",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "an"
+    ],
+    [
+     "hour"
+    ],
+    [
+     "and"
+    ],
+    [
+     "ragdolls",
+     [
+      [
+       "ragdolls",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "limp",
+     [
+      [
+       "limp",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "off"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mozzarella",
+     [
+      [
+       "mozzarella",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "chest"
+    ],
+    [
+     "plate.",
+     [
+      [
+       "plate.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Until the lunch lady screams \"NO REFUNDS!\"—",
+   "speak": "Until the lunch lady screams, NO REFUNDS!",
+   "tag": "[angry, shouting, furious, yelling, fast-paced]",
+   "pause": 0.08,
+   "audio": "build/ep850/narr/line_04.wav",
+   "captions": [
+    [
+     "Until"
+    ],
+    [
+     "the"
+    ],
+    [
+     "lunch",
+     [
+      [
+       "lunch",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "lady",
+     [
+      [
+       "lady",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "screams"
+    ],
+    [
+     "\"NO",
+     [
+      [
+       "\"NO",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "REFUNDS!\"—",
+     [
+      [
+       "REFUNDS!\"—",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "and snipes you with a frozen calzone cannon that launches you straight under a falling vending machine.",
+   "speak": "and snipes you with a frozen calzone cannon that launches you straight under a falling vending machine.",
+   "tag": "[angry, shouting, furious, yelling, fast-paced]",
+   "pause": 0.0,
+   "audio": "build/ep850/narr/line_05.wav",
+   "captions": [
+    [
+     "and"
+    ],
+    [
+     "snipes",
+     [
+      [
+       "snipes",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "with"
+    ],
+    [
+     "a"
+    ],
+    [
+     "frozen",
+     [
+      [
+       "frozen",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "calzone",
+     [
+      [
+       "calzone",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "cannon",
+     [
+      [
+       "cannon",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "that"
+    ],
+    [
+     "launches",
+     [
+      [
+       "launches",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "straight"
+    ],
+    [
+     "under"
+    ],
+    [
+     "a"
+    ],
+    [
+     "falling",
+     [
+      [
+       "falling",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "vending",
+     [
+      [
+       "vending",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "machine.",
+     [
+      [
+       "machine.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
