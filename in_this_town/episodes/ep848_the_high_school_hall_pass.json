@@ -1,0 +1,583 @@
+{
+ "id": "ep848",
+ "number": 848,
+ "title": "The High School Hall Pass",
+ "output": "INV848_TheHighSchoolHallPass.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The high school hall pass",
+ "tiktok_caption": "What was your school's hall pass?",
+ "hashtags": "#Shorts #Animation #Comedy #School",
+ "thumbnail_text": "HALL PASS",
+ "description_question": "What was your school's hall pass?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-048_high_school_hall_pass.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03), OddTilt 'How you invented' style",
+ "lead_in": 0.05,
+ "tail": 1.2,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's narrator for the INV series); tools/ep848/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "High school teachers guard the bathroom pass like nuclear codes.",
+   "speak": "High school teachers guard the bathroom pass like nuclear codes.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep848/narr/line_00.wav",
+   "captions": [
+    [
+     "High"
+    ],
+    [
+     "school"
+    ],
+    [
+     "teachers"
+    ],
+    [
+     "guard"
+    ],
+    [
+     "the"
+    ],
+    [
+     "bathroom",
+     [
+      [
+       "bathroom",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "pass",
+     [
+      [
+       "pass",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "like"
+    ],
+    [
+     "nuclear",
+     [
+      [
+       "nuclear",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "codes.",
+     [
+      [
+       "codes.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You ask to pee, and he hands you a rusty hubcap from nineteen ninety-eight.",
+   "speak": "You ask to pee, and he hands you a rusty hubcap from nineteen ninety-eight.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep848/narr/line_01.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "ask"
+    ],
+    [
+     "to"
+    ],
+    [
+     "pee,",
+     [
+      [
+       "pee,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "he"
+    ],
+    [
+     "hands"
+    ],
+    [
+     "you"
+    ],
+    [
+     "a"
+    ],
+    [
+     "rusty",
+     [
+      [
+       "rusty",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "hubcap",
+     [
+      [
+       "hubcap",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "from"
+    ],
+    [
+     "nineteen",
+     [
+      [
+       "nineteen",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "ninety-eight.",
+     [
+      [
+       "ninety-eight.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You forge a laminated pass instead, and the hall monitor immediately dropkicks you down the stairs, ragdolling you straight through the varsity trophy case.",
+   "speak": "You forge a laminated pass instead, and the hall monitor immediately dropkicks you down the stairs, ragdolling you straight through the varsity trophy case.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep848/narr/line_02.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "forge"
+    ],
+    [
+     "a"
+    ],
+    [
+     "laminated",
+     [
+      [
+       "laminated",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "pass",
+     [
+      [
+       "pass",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "instead,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "the"
+    ],
+    [
+     "hall"
+    ],
+    [
+     "monitor"
+    ],
+    [
+     "immediately"
+    ],
+    [
+     "dropkicks",
+     [
+      [
+       "dropkicks",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "down"
+    ],
+    [
+     "the"
+    ],
+    [
+     "stairs,",
+     [
+      [
+       "stairs,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "ragdolling",
+     [
+      [
+       "ragdolling",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "straight"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "varsity"
+    ],
+    [
+     "trophy",
+     [
+      [
+       "trophy",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "case.",
+     [
+      [
+       "case.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Fine—if you can't go to the toilet, the toilet comes to third-period algebra!",
+   "speak": "Fine, if you can't go to the toilet, the toilet comes to third-period algebra!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.2,
+   "audio": "build/ep848/narr/line_03.wav",
+   "captions": [
+    [
+     "Fine—if"
+    ],
+    [
+     "you"
+    ],
+    [
+     "can't"
+    ],
+    [
+     "go"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "toilet,",
+     [
+      [
+       "toilet,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "toilet",
+     [
+      [
+       "toilet",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "comes"
+    ],
+    [
+     "to"
+    ],
+    [
+     "third-period",
+     [
+      [
+       "third-period",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "algebra!",
+     [
+      [
+       "algebra!",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You bolt a porcelain toilet onto a motorized chair wired to the city water main.",
+   "speak": "You bolt a porcelain toilet onto a motorized chair wired to the city water main.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.15,
+   "audio": "build/ep848/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "bolt"
+    ],
+    [
+     "a"
+    ],
+    [
+     "porcelain",
+     [
+      [
+       "porcelain",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "toilet",
+     [
+      [
+       "toilet",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "motorized",
+     [
+      [
+       "motorized",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "chair",
+     [
+      [
+       "chair",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "wired"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "city"
+    ],
+    [
+     "water",
+     [
+      [
+       "water",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "main.",
+     [
+      [
+       "main.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The teacher spite-flushes the handle, detonating the bowl like a frag grenade and crushing him flat under a falling ceiling A-C unit.",
+   "speak": "The teacher spite-flushes the handle, detonating the bowl like a frag grenade and crushing him flat under a falling ceiling A C unit.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep848/narr/line_05.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "teacher"
+    ],
+    [
+     "spite-flushes",
+     [
+      [
+       "spite-flushes",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "handle,"
+    ],
+    [
+     "detonating",
+     [
+      [
+       "detonating",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "bowl"
+    ],
+    [
+     "like"
+    ],
+    [
+     "a"
+    ],
+    [
+     "frag",
+     [
+      [
+       "frag",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "grenade",
+     [
+      [
+       "grenade",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "crushing"
+    ],
+    [
+     "him"
+    ],
+    [
+     "flat",
+     [
+      [
+       "flat",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "under"
+    ],
+    [
+     "a"
+    ],
+    [
+     "falling"
+    ],
+    [
+     "ceiling"
+    ],
+    [
+     "A-C",
+     [
+      [
+       "A-C",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "unit.",
+     [
+      [
+       "unit.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
