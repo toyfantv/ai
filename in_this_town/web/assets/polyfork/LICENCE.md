@@ -152,3 +152,11 @@ tree and flowering agave are listed above.
 | clay-storage-pot-626452.glb | Clay Storage Pot | "Clay Storage Pot" by Polyfork, https://polyfork.dev/asset/clay-storage-pot-626452, CC BY 4.0 |
 | cempas-chil-pot-04c481.glb | Cempasúchil Pot | "Cempasúchil Pot" by Polyfork, https://polyfork.dev/asset/cempas-chil-pot-04c481, CC BY 4.0 |
 | mulberry-tree-032f4e.glb | Mulberry Tree | "Mulberry Tree" by Polyfork, https://polyfork.dev/asset/mulberry-tree-032f4e, CC BY 4.0 |
+
+## Episode 852 (INV-052, The 7:00 AM School Bus)
+
+Fetched 2026-12-04 from the public `/cdn/<id>.glb` files, same licence as above (the bus shelter, school, houses, lamps and trees are listed above).
+
+| file | model | credit |
+|---|---|---|
+| roll-out-wheelie-bin-3b540e.glb | Roll-Out Wheelie Bin | "Roll-Out Wheelie Bin" by Polyfork, https://polyfork.dev/asset/roll-out-wheelie-bin-3b540e, CC BY 4.0 |

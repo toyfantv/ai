@@ -1,0 +1,559 @@
+{
+ "id": "ep852",
+ "number": 852,
+ "title": "The 7:00 AM School Bus",
+ "output": "INV852_The7AMSchoolBus.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The 7AM school bus",
+ "tiktok_caption": "Did your bus driver ever leave you?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "BUS 12 LEFT ME",
+ "description_question": "Did your bus driver ever leave you?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-052_school_bus.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep852/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "High school bus drivers love abandoning you in freezing rain at seven A.M.",
+   "speak": "High school bus drivers love abandoning you in freezing rain at seven A.M.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep852/narr/line_00.wav",
+   "captions": [
+    [
+     "High"
+    ],
+    [
+     "school"
+    ],
+    [
+     "bus",
+     [
+      [
+       "bus",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "drivers"
+    ],
+    [
+     "love"
+    ],
+    [
+     "abandoning",
+     [
+      [
+       "abandoning",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "in"
+    ],
+    [
+     "freezing",
+     [
+      [
+       "freezing",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "rain",
+     [
+      [
+       "rain",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "seven",
+     [
+      [
+       "seven",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "A.M.",
+     [
+      [
+       "A.M.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You sprint up to the glass door, and that maniac floors it—clipping your backpack with the side mirror and ragdolling you through six plastic trash cans.",
+   "speak": "You sprint up to the glass door, and that maniac floors it—clipping your backpack with the side mirror and ragdolling you through six plastic trash cans.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep852/narr/line_01.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "sprint",
+     [
+      [
+       "sprint",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "up"
+    ],
+    [
+     "to"
+    ],
+    [
+     "the"
+    ],
+    [
+     "glass"
+    ],
+    [
+     "door,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "that"
+    ],
+    [
+     "maniac",
+     [
+      [
+       "maniac",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "floors",
+     [
+      [
+       "floors",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "it—"
+    ],
+    [
+     "clipping"
+    ],
+    [
+     "your"
+    ],
+    [
+     "backpack",
+     [
+      [
+       "backpack",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "with"
+    ],
+    [
+     "the"
+    ],
+    [
+     "side"
+    ],
+    [
+     "mirror",
+     [
+      [
+       "mirror",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "ragdolling",
+     [
+      [
+       "ragdolling",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "through"
+    ],
+    [
+     "six",
+     [
+      [
+       "six",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "plastic"
+    ],
+    [
+     "trash",
+     [
+      [
+       "trash",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "cans.",
+     [
+      [
+       "cans.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You're never chasing Bus Twelve again!",
+   "speak": "You're never chasing Bus Twelve again!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep852/narr/line_02.wav",
+   "captions": [
+    [
+     "You're"
+    ],
+    [
+     "never",
+     [
+      [
+       "never",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "chasing"
+    ],
+    [
+     "Bus",
+     [
+      [
+       "Bus",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "Twelve",
+     [
+      [
+       "Twelve",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "again!",
+     [
+      [
+       "again!",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You strap four leaf-blower engines to your mattress and launch off a backyard ramp at ninety miles an hour.",
+   "speak": "You strap four leaf-blower engines to your mattress and launch off a backyard ramp at ninety miles an hour.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep852/narr/line_03.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "strap"
+    ],
+    [
+     "four",
+     [
+      [
+       "four",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "leaf-blower",
+     [
+      [
+       "leaf-blower",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "engines",
+     [
+      [
+       "engines",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "your"
+    ],
+    [
+     "mattress",
+     [
+      [
+       "mattress",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "launch",
+     [
+      [
+       "launch",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "off"
+    ],
+    [
+     "a"
+    ],
+    [
+     "backyard"
+    ],
+    [
+     "ramp",
+     [
+      [
+       "ramp",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "ninety",
+     [
+      [
+       "ninety",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "miles",
+     [
+      [
+       "miles",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "an"
+    ],
+    [
+     "hour."
+    ]
+   ]
+  },
+  {
+   "text": "You bail out cleanly into homeroom while your flaming twin bed drops from the sky—blowing up the school bus in the parking lot.",
+   "speak": "You bail out cleanly into homeroom while your flaming twin bed drops from the sky—blowing up the school bus in the parking lot.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep852/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "bail"
+    ],
+    [
+     "out"
+    ],
+    [
+     "cleanly"
+    ],
+    [
+     "into"
+    ],
+    [
+     "homeroom",
+     [
+      [
+       "homeroom",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "while"
+    ],
+    [
+     "your"
+    ],
+    [
+     "flaming",
+     [
+      [
+       "flaming",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "twin",
+     [
+      [
+       "twin",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "bed",
+     [
+      [
+       "bed",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "drops"
+    ],
+    [
+     "from"
+    ],
+    [
+     "the"
+    ],
+    [
+     "sky—"
+    ],
+    [
+     "blowing",
+     [
+      [
+       "blowing",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "up",
+     [
+      [
+       "up",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "school",
+     [
+      [
+       "school",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "bus",
+     [
+      [
+       "bus",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "the"
+    ],
+    [
+     "parking"
+    ],
+    [
+     "lot."
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
