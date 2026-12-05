@@ -1,0 +1,541 @@
+{
+ "id": "ep855",
+ "number": 855,
+ "title": "The School Nurse's Ice Pack",
+ "output": "INV855_TheSchoolNursesIcePack.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The school nurse's ice pack",
+ "tiktok_caption": "What does your school nurse give you for everything?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "ICE PACK FOR EVERYTHING",
+ "description_question": "What does your school nurse give you for everything?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-055_school_nurses_ice_pack.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03), INV-055 (2026-12-04), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep855/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "High school nurses think a soggy ice pack cures internal bleeding.",
+   "speak": "High school nurses think a soggy ice pack cures internal bleeding.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep855/narr/line_00.wav",
+   "captions": [
+    [
+     "High"
+    ],
+    [
+     "school"
+    ],
+    [
+     "nurses",
+     [
+      [
+       "nurses",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "think"
+    ],
+    [
+     "a"
+    ],
+    [
+     "soggy",
+     [
+      [
+       "soggy",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "ice",
+     [
+      [
+       "ice",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "pack",
+     [
+      [
+       "pack",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "cures",
+     [
+      [
+       "cures",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "internal",
+     [
+      [
+       "internal",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "bleeding.",
+     [
+      [
+       "bleeding.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "She sends you into the clinic freezer, where a polar bear backhands you across an Arctic glacier straight into an alien tractor beam.",
+   "speak": "She sends you into the clinic freezer, where a polar bear backhands you across an Arctic glacier straight into an alien tractor beam.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep855/narr/line_01.wav",
+   "captions": [
+    [
+     "She"
+    ],
+    [
+     "sends"
+    ],
+    [
+     "you"
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "clinic"
+    ],
+    [
+     "freezer,",
+     [
+      [
+       "freezer,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "where"
+    ],
+    [
+     "a"
+    ],
+    [
+     "polar",
+     [
+      [
+       "polar",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "bear",
+     [
+      [
+       "bear",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "backhands",
+     [
+      [
+       "backhands",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "across"
+    ],
+    [
+     "an"
+    ],
+    [
+     "Arctic",
+     [
+      [
+       "Arctic",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "glacier",
+     [
+      [
+       "glacier",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "into"
+    ],
+    [
+     "an"
+    ],
+    [
+     "alien",
+     [
+      [
+       "alien",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "tractor",
+     [
+      [
+       "tractor",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "beam.",
+     [
+      [
+       "beam.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Martian guards hurl you across their mothership, bouncing your face off three control panels.",
+   "speak": "Martian guards hurl you across their mothership, bouncing your face off three control panels.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep855/narr/line_02.wav",
+   "captions": [
+    [
+     "Martian",
+     [
+      [
+       "Martian",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "guards",
+     [
+      [
+       "guards",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "hurl",
+     [
+      [
+       "hurl",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "across"
+    ],
+    [
+     "their"
+    ],
+    [
+     "mothership,",
+     [
+      [
+       "mothership,",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "bouncing"
+    ],
+    [
+     "your"
+    ],
+    [
+     "face",
+     [
+      [
+       "face",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "off"
+    ],
+    [
+     "three",
+     [
+      [
+       "three",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "control",
+     [
+      [
+       "control",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "panels.",
+     [
+      [
+       "panels.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You only came in for a f*cking Band-Aid!",
+   "speak": "You only came in for a fucking Band-Aid!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep855/narr/line_03.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "only"
+    ],
+    [
+     "came"
+    ],
+    [
+     "in"
+    ],
+    [
+     "for"
+    ],
+    [
+     "a"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Band-Aid!",
+     [
+      [
+       "Band-Aid!",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You yank the saucer's wheel and crash onto the Moon—where the school nurse steps out of a crater and blasts you into orbit with a bazooka.",
+   "speak": "You yank the saucer's wheel and crash onto the Moon, where the school nurse steps out of a crater and blasts you into orbit with a bazooka.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep855/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "yank",
+     [
+      [
+       "yank",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "saucer's"
+    ],
+    [
+     "wheel",
+     [
+      [
+       "wheel",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "crash",
+     [
+      [
+       "crash",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "the"
+    ],
+    [
+     "Moon—",
+     [
+      [
+       "Moon—",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "where"
+    ],
+    [
+     "the"
+    ],
+    [
+     "school"
+    ],
+    [
+     "nurse",
+     [
+      [
+       "nurse",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "steps"
+    ],
+    [
+     "out"
+    ],
+    [
+     "of"
+    ],
+    [
+     "a"
+    ],
+    [
+     "crater",
+     [
+      [
+       "crater",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "blasts",
+     [
+      [
+       "blasts",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "into"
+    ],
+    [
+     "orbit",
+     [
+      [
+       "orbit",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "with"
+    ],
+    [
+     "a"
+    ],
+    [
+     "bazooka.",
+     [
+      [
+       "bazooka.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}

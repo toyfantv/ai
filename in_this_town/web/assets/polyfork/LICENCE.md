@@ -161,6 +161,17 @@ Fetched 2026-12-04 from the public `/cdn/<id>.glb` files, same licence as above 
 |---|---|---|
 | roll-out-wheelie-bin-3b540e.glb | Roll-Out Wheelie Bin | "Roll-Out Wheelie Bin" by Polyfork, https://polyfork.dev/asset/roll-out-wheelie-bin-3b540e, CC BY 4.0 |
 
+## ep855 (INV-055 The School Nurse's Ice Pack)
+
+Fetched 2026-12-04 from the public `/cdn/<id>.glb` files, same licence as above.
+
+| file | model | credit |
+|---|---|---|
+| bear-base.glb | Bear (recoloured white in ep855 as a polar bear) | "Bear" by Polyfork, https://polyfork.dev/asset/bear-base, CC BY 4.0 |
+| rocket-launcher-032299.glb | Rocket Launcher | "Rocket Launcher" by Polyfork, https://polyfork.dev/asset/rocket-launcher-032299, CC BY 4.0 |
+| field-console-a92adc.glb | Field Console | "Field Console" by Polyfork, https://polyfork.dev/asset/field-console-a92adc, CC BY 4.0 |
+| wall-first-aid-box-95c087.glb | Wall First Aid Box | "Wall First Aid Box" by Polyfork, https://polyfork.dev/asset/wall-first-aid-box-95c087, CC BY 4.0 |
+
 ## ep858 (INV-053 The Lost & Found Bin)
 
 Fetched 2026-12-04 from the public `/cdn/<id>.glb` files, same licence as above.
