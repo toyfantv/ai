@@ -166,6 +166,7 @@ function standard(T, src, caustic) {
     roughness: 0.75, metalness: 0, side: THREE.FrontSide,
   });
   if (m.map) { m.map.colorSpace = THREE.SRGBColorSpace; m.map.anisotropy = 4; }
+  m.name = src.name || '';   // the part's material name (head / hand ...): episodes can retint skin (ep864's zombies)
   if (m.map && U.skinGlow && /(head|hand)$/i.test(src.name || '')) { m.emissive.set('#ffffff'); m.emissiveMap = m.map; m.emissiveIntensity = U.skinGlow; }   // the pro look's skin
   if (m.transparent) m.depthWrite = m.opacity > 0.5;
   if (caustic) patchCaustics(m);
