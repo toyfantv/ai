@@ -1,6 +1,6 @@
 // ep854 INV-054 "Fifth-Period Dodgeball" (video-farm stories/oddtilt-originals/INV-054_fifth_period_dodgeball.md: the user's school hook
 // shorts, 2026-12-04), ~27 s, 9:16, narrated by Brady J (tools/ep854/narr.py).
-// The gym, fifth period: Coach Buck hands a red dodgeball to Chad (the street boy, built 1.6x) and his two hulking teammates (Goku, Sukuna)
+// The gym, fifth period: Coach Buck hands a red dodgeball to Chad (the rich flex boy, light-skinned, built 1.6x) and his two hulking teammates (Goku, Sukuna)
 // beat their chests. Chad winds up and drills you (the soft boy) in the chest: impact frame; you skip three times across the court
 // and punch through the end wall's drywall. Splash into the middle of the Pacific; a yellow submarine surfaces under you, scoops you
 // up, and its deck tube fires you into the sky. You hit the red dust of Mars (Earth in the sky) and stand up shouting. You run, jump
@@ -31,7 +31,7 @@ const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search)
 const EPID = 'ep854';
 const qn = (k, d) => +(Q.get(k) ?? d);
 const QS = 0.93;
-const AV = { you: 'farm_trend_soft_boy', chad: 'farm_trend_street_boy', goku: 'farm_goku', sukuna: 'farm_sukuna', luffy: 'farm_luffy', zoro: 'farm_zoro', yuji: 'farm_yuji', gojo: 'farm_gojo' };
+const AV = { you: 'farm_trend_soft_boy', chad: 'farm_trend_rich_boy', goku: 'farm_goku', sukuna: 'farm_sukuna', luffy: 'farm_luffy', zoro: 'farm_zoro', yuji: 'farm_yuji', gojo: 'farm_gojo' };
 const LSC = 1.1, CSC = qn('csc', 1.6), HSC = 1.45;
 const VILL = ['buck', 'bob', 'rosie', 'punchy', 'kid_cat'];
 const G = 9.8;
@@ -444,7 +444,7 @@ export async function setup() {
   // ---- the cast
   U.skinGlow = 0.12;
   const mk = (av, alti, skin) => { const c = makeCharacter({ avatar: av, alti, skin, caustic: false, scale: QS }); c.alti = !!alti; scene.add(c.root); c.root.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); jointify(c); return c; };
-  W.you = mk(AV.you, true, '#f1ccaa'); W.chad = mk(AV.chad, true, '#7c563e');
+  W.you = mk(AV.you, true, '#f1ccaa'); W.chad = mk(AV.chad, true, '#efc6a2');
   W.hulks = [mk(AV.goku, false), mk(AV.sukuna, false)];
   const crowdAv = [AV.luffy, AV.zoro, AV.yuji, AV.gojo].map((a) => mk(a, false));
   U.skinGlow = 0.1;
@@ -543,7 +543,7 @@ export async function setup() {
     const e = D.earth(420 * S); e.position.copy(at(k, 0, -440, 0)); e.rotation.set(0.3, 0.8, 0); W.sets[k].add(e);
     spot(k, '#ffe0b0', [30, 40, 30], [0, 0, 0], qn('pkey', 160), { angle: 0.6, dist: 120 });
   }
-  W.pancake = prop(D.pancake({ shirt: '#adafb2', pants: '#a59994', skin: '#7c563e', hair: '#1c1410', shoes: '#f4f4f4' })); W.pancake.scale.multiplyScalar(qn('pks', 1.9));
+  W.pancake = prop(D.pancake({ shirt: '#73706e', pants: '#4c4b4b', skin: '#efc6a2', hair: '#3a2a1c', shoes: '#dcd4d4' })); W.pancake.scale.multiplyScalar(qn('pks', 1.9));
   W.ball = prop(D.dodgeball('#e8262a'));
   W.hulkBalls = [prop(D.dodgeball('#2f7be0')), prop(D.dodgeball('#ffcf1a'))];
   // ---- villagers: Coach Buck, the bleachers
