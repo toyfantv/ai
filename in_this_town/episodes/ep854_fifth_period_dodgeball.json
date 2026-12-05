@@ -1,0 +1,541 @@
+{
+ "id": "ep854",
+ "number": 854,
+ "title": "Fifth-Period Dodgeball",
+ "output": "INV854_FifthPeriodDodgeball.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Fifth-period dodgeball",
+ "tiktok_caption": "Who was the Chad in your gym class?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "NOBODY GETS ME OUT",
+ "description_question": "Who was the Chad in your gym class?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-054_fifth_period_dodgeball.md",
+ "reference": "the user's school hook shorts INV-048..055 (2026-12-03/04), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep854/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Middle school gym teachers hand rubber dodgeballs to kids built like silverback gorillas.",
+   "speak": "Middle school gym teachers hand rubber dodgeballs to kids built like silverback gorillas.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep854/narr/line_00.wav",
+   "captions": [
+    [
+     "Middle"
+    ],
+    [
+     "school"
+    ],
+    [
+     "gym",
+     [
+      [
+       "gym",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "teachers"
+    ],
+    [
+     "hand"
+    ],
+    [
+     "rubber",
+     [
+      [
+       "rubber",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "dodgeballs",
+     [
+      [
+       "dodgeballs",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "kids"
+    ],
+    [
+     "built"
+    ],
+    [
+     "like"
+    ],
+    [
+     "silverback",
+     [
+      [
+       "silverback",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "gorillas.",
+     [
+      [
+       "gorillas.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Chad drills your chest so hard you skip across the court, punch through the drywall, and splash into the middle of the Pacific Ocean.",
+   "speak": "Chad drills your chest so hard you skip across the court, punch through the drywall, and splash into the middle of the Pacific Ocean.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep854/narr/line_01.wav",
+   "captions": [
+    [
+     "Chad",
+     [
+      [
+       "Chad",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "drills",
+     [
+      [
+       "drills",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "chest",
+     [
+      [
+       "chest",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "hard"
+    ],
+    [
+     "you"
+    ],
+    [
+     "skip",
+     [
+      [
+       "skip",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "across"
+    ],
+    [
+     "the"
+    ],
+    [
+     "court,",
+     [
+      [
+       "court,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "punch"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "drywall,",
+     [
+      [
+       "drywall,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "splash",
+     [
+      [
+       "splash",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "middle"
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "Pacific",
+     [
+      [
+       "Pacific",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Ocean.",
+     [
+      [
+       "Ocean.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A passing submarine scoops you up and fires you out a torpedo tube onto the surface of Mars.",
+   "speak": "A passing submarine scoops you up and fires you out a torpedo tube onto the surface of Mars.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep854/narr/line_02.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "passing"
+    ],
+    [
+     "submarine",
+     [
+      [
+       "submarine",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "scoops",
+     [
+      [
+       "scoops",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "up"
+    ],
+    [
+     "and"
+    ],
+    [
+     "fires",
+     [
+      [
+       "fires",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "out"
+    ],
+    [
+     "a"
+    ],
+    [
+     "torpedo",
+     [
+      [
+       "torpedo",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "tube",
+     [
+      [
+       "tube",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "the"
+    ],
+    [
+     "surface"
+    ],
+    [
+     "of"
+    ],
+    [
+     "Mars.",
+     [
+      [
+       "Mars.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Nobody gets you out in fifth-period P-E!",
+   "speak": "Nobody gets you out in fifth-period P.E.!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep854/narr/line_03.wav",
+   "captions": [
+    [
+     "Nobody",
+     [
+      [
+       "Nobody",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "gets"
+    ],
+    [
+     "you"
+    ],
+    [
+     "out",
+     [
+      [
+       "out",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "fifth-period",
+     [
+      [
+       "fifth-period",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "P-E!",
+     [
+      [
+       "P-E!",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You hijack a NASA rover, re-enter Earth's atmosphere at Mach ten, and crush Chad flat under two tons of flaming titanium.",
+   "speak": "You hijack a NASA rover, re-enter Earth's atmosphere at Mach ten, and crush Chad flat under two tons of flaming titanium.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep854/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "hijack",
+     [
+      [
+       "hijack",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "NASA",
+     [
+      [
+       "NASA",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "rover,",
+     [
+      [
+       "rover,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "re-enter"
+    ],
+    [
+     "Earth's",
+     [
+      [
+       "Earth's",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "atmosphere"
+    ],
+    [
+     "at"
+    ],
+    [
+     "Mach",
+     [
+      [
+       "Mach",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "ten,",
+     [
+      [
+       "ten,",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "crush",
+     [
+      [
+       "crush",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Chad",
+     [
+      [
+       "Chad",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "flat",
+     [
+      [
+       "flat",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "under"
+    ],
+    [
+     "two"
+    ],
+    [
+     "tons"
+    ],
+    [
+     "of"
+    ],
+    [
+     "flaming",
+     [
+      [
+       "flaming",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "titanium.",
+     [
+      [
+       "titanium.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
