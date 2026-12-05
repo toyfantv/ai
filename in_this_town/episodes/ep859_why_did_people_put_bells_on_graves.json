@@ -1,0 +1,33 @@
+{
+ "id": "ep859",
+ "number": 859,
+ "title": "Why Did People Put Bells On Graves?",
+ "output": "BELLS859_WhyBellsOnGraves.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube w7PGmnhNUMY (Zack D. Films, \"Why Did People Put Bells On Graves?\", 2024-06-17): remade scene for scene on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/w7PGmnhNUMY/w7PGmnhNUMY.mp4",
+ "fps": 60,
+ "duration": 35.4,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "Imagine waking up in a coffin and realizing that you were mistakenly buried alive"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Now this wouldn't happen with the medical guidelines we have today"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But in the 19th century old coffins were found with scratch marks on the inside making this a legitimate concern"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "So as a solution they started adding strings inside the coffins that traveled up to the ground and were connected to a little bell"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "And if you woke up underground in a coffin you could just ring the bell signaling that you're still alive"
+  }
+ ]
+}
