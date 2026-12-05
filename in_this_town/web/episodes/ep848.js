@@ -42,6 +42,13 @@ const BASE = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2
   sunDisc: 0, bloom: 0, vig: 0, saturation: qn('sat', 1.3), contrast: qn('con', 1.12), clarity: qn('cla', 0.42), fogNear: 1e6, fogFar: 2e6, stars: 0, moon: 0, win: 0, lamp: 0 };
 const CLSE = { ...BASE, ...P({ hemiSky: '#f4f6f2', hemiGround: '#6a6458', sunColor: '#fff4e4' }), sunDir: v3(0.35, 0.75, 0.55), sunI: qn('csun', 1.1), hemiI: qn('chem', 0.62), amb: 0.06, envI: 0.45, bounce: 0.35, exposure: qn('cx', 1.0) };
 const HALE = { ...CLSE, ...P({ hemiSky: '#eef2ff', hemiGround: '#5e5a66' }), sunDir: v3(0.6, 0.7, 0.3), exposure: qn('hx', 1.0) };
+// ---- WARM (the default since 2026-12-04, the user: "the videos come out too bright, can you try using a warm light?" -> "all five
+// warm"; ?warm=0 = the first final's light): a ~3200 K amber key, a cooler dimmer fill / sky, lower exposure, cream surfaces
+// (warmSet below). Rims and the grade (sat / contrast / clarity) unchanged. Same recipe as ep850 (itt-renderer 27b1bbb).
+const WARM = qn('warm', 1);
+const qs = (k, d) => (Q.get(k) ? '#' + Q.get(k) : d);
+if (WARM) for (const E of [CLSE, HALE]) Object.assign(E, P({ sunColor: qs('wsun', '#ffdab0'), hemiSky: '#c4d2ec', hemiGround: '#5a4a3a' }), { sunI: E.sunI * qn('wsi', 0.9), hemiI: qn('whem', 0.46), amb: 0.045, envI: 0.36, bounce: 0.28, exposure: qn('wex', 1.0) });
+const KEYC = WARM ? qs('wkey', '#ffd6a8') : '#fff1e0', COOLC = WARM ? '#c6d6ff' : null, WF = WARM ? qn('wfill', 0.6) : 1;
 const ENVS = { cls: CLSE, hall: HALE };
 const RIM = { pink: '#ff3399', cyan: '#1ab2ff' };
 
@@ -533,9 +540,9 @@ export async function setup() {
     // the water main on the right wall
     W.main = H.waterMain(); W.main.position.copy(at(k, MAINP.x, 0, MAINP.z)); W.main.rotation.y = -Math.PI / 2; W.sets[k].add(W.main); W.main.visible = true;
     // light: a warm shadow-casting key from the front-right, the window-side cool fill, a practical by the door
-    spot(k, '#fff1e0', [2.4, 2.9, 1.8], [-0.3, 0.6, -1.2], qn('ck', 260), { angle: 1.0 });
-    point(k, '#dceaff', [-2.8, 2.2, 0.5], qn('cfill', 10), 7);
-    point(k, '#ffe2c0', [1.0, 2.6, -2.4], qn('cbd', 8), 5);
+    spot(k, KEYC, [2.4, 2.9, 1.8], [-0.3, 0.6, -1.2], qn('ck', 260), { angle: 1.0 });
+    point(k, COOLC || '#dceaff', [-2.8, 2.2, 0.5], qn('cfill', 10) * WF, 7);
+    point(k, WARM ? '#ffc58a' : '#ffe2c0', [1.0, 2.6, -2.4], qn('cbd', 8) * WF, 5);
     console.warn('boxes tdesk ' + JSON.stringify([W.tdBox.min.toArray().map((x) => +x.toFixed(2)), W.tdBox.max.toArray().map((x) => +x.toFixed(2))]) + ' table ' + JSON.stringify([tb.min.toArray().map((x) => +x.toFixed(2)), tb.max.toArray().map((x) => +x.toFixed(2))]) + ' chair ' + JSON.stringify([cb.min.toArray().map((x) => +x.toFixed(2)), cb.max.toArray().map((x) => +x.toFixed(2))]) + ' board ' + JSON.stringify([W.boardBox.min.toArray().map((x) => +x.toFixed(2)), W.boardBox.max.toArray().map((x) => +x.toFixed(2))]));
   }
   // ---- the HALL: the landing (z 0..3 at 2.4 m), the flight down (z 0 -> -4), the floor (to z -7) with the trophy case
@@ -562,10 +569,16 @@ export async function setup() {
     { const sp = T7.canvasTex(512, 256, (c, w, h) => { c.fillStyle = '#ffd33d'; c.fillRect(0, 0, w, h); c.fillStyle = '#c4161c'; c.font = '900 72px "Arial Black", Arial'; c.textAlign = 'center'; c.fillText('NO RUNNING', w / 2, 110); c.fillStyle = '#222'; c.font = '900 44px "Arial Black", Arial'; c.fillText('ON THE STAIRS', w / 2, 180); });
       const m = new THREE.Mesh(new THREE.PlaneGeometry(0.9 * S, 0.45 * S), new THREE.MeshStandardMaterial({ map: sp, roughness: 0.6 })); m.position.copy(at(k, -0.985, HT + 1.7, -0.6)); m.rotation.y = Math.PI / 2; W.sets[k].add(m); }
     W.tcase = LK.trophy ? H.trophyCase(() => LK.trophy(), () => B.plaque()) : null; W.tcase.position.copy(at(k, 0, 0, CASEZ)); W.sets[k].add(W.tcase);
-    spot(k, '#fff1e0', [2.6, 4.6, 0.8], [0, 1.2, -2.5], qn('hk', 380), { angle: 1.05 });
-    point(k, '#dce6ff', [-0.4, 2.6, -5.6], qn('hcase', 9), 5);
-    point(k, '#ffe7c8', [0.2, HT + 2.3, 1.6], qn('hland', 9), 5);
+    spot(k, KEYC, [2.6, 4.6, 0.8], [0, 1.2, -2.5], qn('hk', 380), { angle: 1.05 });
+    point(k, COOLC || '#dce6ff', [-0.4, 2.6, -5.6], qn('hcase', 9) * WF, 5);
+    point(k, WARM ? '#ffc58a' : '#ffe7c8', [0.2, HT + 2.3, 1.6], qn('hland', 9) * WF, 5);
   }
+  // warm: tone the sets' white-ish surfaces (walls, floors, ceiling tiles, desks) down to cream; coloured props keep their colour
+  if (WARM) { const cream = new THREE.Color(qs('wcream', '#ece2cf')), done = new Map(), lum = (c) => 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+    for (const g of Object.values(W.sets)) g.traverse((o) => { if (!o.isMesh) return; const ms = Array.isArray(o.material) ? o.material : [o.material];
+      const out = ms.map((m) => { if (!m || !m.color || m.emissiveMap || (m.emissive && lum(m.emissive) > 0.05)) return m; if (done.has(m)) return done.get(m);
+        let n = m; if (m.map || lum(m.color) > 0.6) { n = m.clone(); n.color.multiply(cream); } done.set(m, n); return n; });
+      o.material = Array.isArray(o.material) ? out : out[0]; }); }
   // ---- the villagers (the back of the classroom)
   const avH = 1.68 * S * LSC / 1.1;
   W.vill = VILL.map((id) => { const v = makeVillager(id, { unit: 0.8 * avH }); scene.add(v.root); v.root.visible = false; return v; });
