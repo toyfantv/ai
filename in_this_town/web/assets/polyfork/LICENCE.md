@@ -160,3 +160,14 @@ Fetched 2026-12-04 from the public `/cdn/<id>.glb` files, same licence as above 
 | file | model | credit |
 |---|---|---|
 | roll-out-wheelie-bin-3b540e.glb | Roll-Out Wheelie Bin | "Roll-Out Wheelie Bin" by Polyfork, https://polyfork.dev/asset/roll-out-wheelie-bin-3b540e, CC BY 4.0 |
+
+## ep858 (INV-053 The Lost & Found Bin)
+
+Fetched 2026-12-04 from the public `/cdn/<id>.glb` files, same licence as above.
+
+| file | model | credit |
+|---|---|---|
+| fairy-tale-castle-wall-c4cd8f.glb | Fairy-Tale Castle Wall (ep858) | "Fairy-Tale Castle Wall" by Polyfork, https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f, CC BY 4.0 |
+| castle-round-tower-cde2e6.glb | Castle Round Tower (ep858) | "Castle Round Tower" by Polyfork, https://polyfork.dev/asset/castle-round-tower-cde2e6, CC BY 4.0 |
+| barded-war-horse-6e921e.glb | Barded War Horse (ep858, its Run clip) | "Barded War Horse" by Polyfork, https://polyfork.dev/asset/barded-war-horse-6e921e, CC BY 4.0 |
+| saguaro-cactus-8b588d.glb | Saguaro Cactus (ep858) | "Saguaro Cactus" by Polyfork, https://polyfork.dev/asset/saguaro-cactus-8b588d, CC BY 4.0 |

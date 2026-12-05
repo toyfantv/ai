@@ -1,0 +1,523 @@
+{
+ "id": "ep858",
+ "number": 858,
+ "title": "The Lost & Found Bin",
+ "output": "INV858_TheLostAndFoundBin.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The Lost and Found bin",
+ "tiktok_caption": "What did you lose in the Lost and Found?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "NEVER REACH IN",
+ "description_question": "What did you lose in the Lost and Found?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-053_lost_and_found_bin.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03) and their sequels (INV-053..), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 2.4,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep858/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Reaching into the middle school Lost and Found bin is a suicide mission.",
+   "speak": "Reaching into the middle school Lost and Found bin is a suicide mission.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep858/narr/line_00.wav",
+   "captions": [
+    [
+     "Reaching"
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "middle"
+    ],
+    [
+     "school"
+    ],
+    [
+     "Lost",
+     [
+      [
+       "Lost",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "Found",
+     [
+      [
+       "Found",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "bin",
+     [
+      [
+       "bin",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "a"
+    ],
+    [
+     "suicide",
+     [
+      [
+       "suicide",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "mission.",
+     [
+      [
+       "mission.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You lean in for your missing hoodie and plummet through forty damp jackets straight into fourteenth-century France.",
+   "speak": "You lean in for your missing hoodie and plummet through forty damp jackets straight into fourteenth-century France.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep858/narr/line_01.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "lean"
+    ],
+    [
+     "in"
+    ],
+    [
+     "for"
+    ],
+    [
+     "your"
+    ],
+    [
+     "missing"
+    ],
+    [
+     "hoodie",
+     [
+      [
+       "hoodie",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "plummet",
+     [
+      [
+       "plummet",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "through"
+    ],
+    [
+     "forty",
+     [
+      [
+       "forty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "damp",
+     [
+      [
+       "damp",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "jackets",
+     [
+      [
+       "jackets",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "into"
+    ],
+    [
+     "fourteenth-century",
+     [
+      [
+       "fourteenth-century",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "France.",
+     [
+      [
+       "France.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "An armored knight clips your ribs with a lance, launching you head-over-heels over a castle wall into the Nevada desert.",
+   "speak": "An armored knight clips your ribs with a lance, launching you head-over-heels over a castle wall into the Nevada desert.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep858/narr/line_02.wav",
+   "captions": [
+    [
+     "An"
+    ],
+    [
+     "armored"
+    ],
+    [
+     "knight",
+     [
+      [
+       "knight",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "clips"
+    ],
+    [
+     "your"
+    ],
+    [
+     "ribs",
+     [
+      [
+       "ribs",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "with"
+    ],
+    [
+     "a"
+    ],
+    [
+     "lance,",
+     [
+      [
+       "lance,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "launching"
+    ],
+    [
+     "you"
+    ],
+    [
+     "head-over-heels",
+     [
+      [
+       "head-over-heels",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "over"
+    ],
+    [
+     "a"
+    ],
+    [
+     "castle",
+     [
+      [
+       "castle",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "wall",
+     [
+      [
+       "wall",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "Nevada",
+     [
+      [
+       "Nevada",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "desert.",
+     [
+      [
+       "desert.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You are not leaving without your f*cking sweatshirt!",
+   "speak": "You are not leaving without your fucking sweatshirt!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep858/narr/line_03.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "are"
+    ],
+    [
+     "not",
+     [
+      [
+       "not",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "leaving"
+    ],
+    [
+     "without"
+    ],
+    [
+     "your"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "sweatshirt!",
+     [
+      [
+       "sweatshirt!",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You tackle a cactus wearing your hoodie on a live bombing range—right as a stealth fighter drops a five-hundred-pound bomb directly on your skull.",
+   "speak": "You tackle a cactus wearing your hoodie on a live bombing range—right as a stealth fighter drops a five-hundred-pound bomb directly on your skull.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep858/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "tackle",
+     [
+      [
+       "tackle",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "cactus",
+     [
+      [
+       "cactus",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "wearing"
+    ],
+    [
+     "your"
+    ],
+    [
+     "hoodie",
+     [
+      [
+       "hoodie",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "on"
+    ],
+    [
+     "a"
+    ],
+    [
+     "live"
+    ],
+    [
+     "bombing",
+     [
+      [
+       "bombing",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "range—"
+    ],
+    [
+     "right"
+    ],
+    [
+     "as"
+    ],
+    [
+     "a"
+    ],
+    [
+     "stealth",
+     [
+      [
+       "stealth",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "fighter",
+     [
+      [
+       "fighter",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "drops"
+    ],
+    [
+     "a"
+    ],
+    [
+     "five-hundred-pound",
+     [
+      [
+       "five-hundred-pound",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "bomb",
+     [
+      [
+       "bomb",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "directly"
+    ],
+    [
+     "on"
+    ],
+    [
+     "your"
+    ],
+    [
+     "skull.",
+     [
+      [
+       "skull.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
