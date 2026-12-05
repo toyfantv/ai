@@ -1,0 +1,1041 @@
+{
+ "id": "ep853",
+ "number": 853,
+ "title": "You Asked an AI to Make You Go Viral",
+ "output": "VIRAL853_YouAskedAnAI.mp4",
+ "tts": "openrouter",
+ "youtube_title": "I asked an AI to make me go viral",
+ "tiktok_caption": "25,000 views in one day... then 4",
+ "hashtags": "#Shorts #Roblox #Animation #Story",
+ "thumbnail_text": "4 VIEWS?!",
+ "description_question": "Would you keep uploading?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/COM-001_you_asked_an_ai_to_make_you_go_viral.md",
+ "reference": "YouTube JVskIm_HykQ (Soggywaffle, 'I Asked AI to Make Viral Roblox Stories'): its words are the plot, its music the ending",
+ "lead_in": 0.1,
+ "tail": 12.0,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "ErXwobaYiN019PkySvjV",
+    "pitch": 1.1,
+    "tempo": 1.12,
+    "max_tempo": 1.15,
+    "pace": [
+     2.8,
+     3.0
+    ]
+   },
+   "note": "Antoni, the In This Town storyteller (el:ErXwobaYiN019PkySvjV:1.1:1.12)"
+  },
+  "you": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "bVMeCyTHy58xNoL34h3p",
+    "pitch": 1.04,
+    "tempo": 1.06
+   },
+   "note": "Jeremy: young man, excited (the kid)"
+  },
+  "ai_squeak": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "bVMeCyTHy58xNoL34h3p",
+    "pitch": 1.45,
+    "tempo": 1.05
+   },
+   "note": "the AI's first-trial voice: Jeremy pitched up (the 'voice was off' gag)"
+  },
+  "ai_deep": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "pNInz6obpgDQGcFmaJgB",
+    "pitch": 0.97,
+    "tempo": 1.08
+   },
+   "note": "Adam: the deep voice the source names ('Adam, Dominant and Firm' on Eleven v4)"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "voice": "narrator",
+   "text": "You asked an AI to make you go viral.",
+   "speak": "You asked an AI to make you go viral.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "asked"
+    ],
+    [
+     "an"
+    ],
+    [
+     "AI",
+     [
+      [
+       "AI",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "make"
+    ],
+    [
+     "you"
+    ],
+    [
+     "go"
+    ],
+    [
+     "viral.",
+     [
+      [
+       "viral.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "You told it to study every Roblox story channel with two million subscribers, and then you let it cook.",
+   "speak": "You told it to study every Roblox story channel with two million subscribers, and then you let it cook.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "told"
+    ],
+    [
+     "it"
+    ],
+    [
+     "to"
+    ],
+    [
+     "study"
+    ],
+    [
+     "every"
+    ],
+    [
+     "Roblox",
+     [
+      [
+       "Roblox",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "story"
+    ],
+    [
+     "channel"
+    ],
+    [
+     "with"
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "million",
+     [
+      [
+       "million",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "subscribers,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "then"
+    ],
+    [
+     "you"
+    ],
+    [
+     "let"
+    ],
+    [
+     "it"
+    ],
+    [
+     "cook.",
+     [
+      [
+       "cook.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "Twenty-seven seconds later, it served the first video.",
+   "speak": "Twenty-seven seconds later, it served the first video.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Twenty-seven",
+     [
+      [
+       "Twenty-seven",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "seconds",
+     [
+      [
+       "seconds",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "later,"
+    ],
+    [
+     "it"
+    ],
+    [
+     "served"
+    ],
+    [
+     "the"
+    ],
+    [
+     "first",
+     [
+      [
+       "first",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "video."
+    ]
+   ]
+  },
+  {
+   "voice": "ai_squeak",
+   "text": "In this town, a little rain cloud follows everyone around.",
+   "speak": "In this town, a little rain cloud follows everyone around.",
+   "tag": "[cheerful, high-pitched]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "In"
+    ],
+    [
+     "this"
+    ],
+    [
+     "town,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "little"
+    ],
+    [
+     "rain",
+     [
+      [
+       "rain",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "cloud",
+     [
+      [
+       "cloud",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "follows"
+    ],
+    [
+     "everyone"
+    ],
+    [
+     "around."
+    ]
+   ]
+  },
+  {
+   "voice": "you",
+   "text": "Camera's good. Captions are good. But that voice is off.",
+   "speak": "Camera's good. Captions are good. But that voice is off.",
+   "tag": "[unimpressed, deadpan]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Camera's"
+    ],
+    [
+     "good.",
+     [
+      [
+       "good.",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "Captions"
+    ],
+    [
+     "are"
+    ],
+    [
+     "good.",
+     [
+      [
+       "good.",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "But"
+    ],
+    [
+     "that"
+    ],
+    [
+     "voice",
+     [
+      [
+       "voice",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "off.",
+     [
+      [
+       "off.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "So you gave it a deeper voice.",
+   "speak": "So you gave it a deeper voice.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "So"
+    ],
+    [
+     "you"
+    ],
+    [
+     "gave"
+    ],
+    [
+     "it"
+    ],
+    [
+     "a"
+    ],
+    [
+     "deeper",
+     [
+      [
+       "deeper",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "voice.",
+     [
+      [
+       "voice.",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "ai_deep",
+   "text": "In this town, everybody falls asleep at nine o'clock.",
+   "speak": "In this town, everybody falls asleep at nine o'clock.",
+   "tag": "[deep, dominant, firm, dramatic storyteller]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "In"
+    ],
+    [
+     "this"
+    ],
+    [
+     "town,"
+    ],
+    [
+     "everybody"
+    ],
+    [
+     "falls"
+    ],
+    [
+     "asleep",
+     [
+      [
+       "asleep",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "at"
+    ],
+    [
+     "nine",
+     [
+      [
+       "nine",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "o'clock."
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "It named your channel Rulesville. Garbage. You kept Brickle.",
+   "speak": "It named your channel Rulesville. Garbage. You kept Brickle.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "It"
+    ],
+    [
+     "named"
+    ],
+    [
+     "your"
+    ],
+    [
+     "channel"
+    ],
+    [
+     "Rulesville.",
+     [
+      [
+       "Rulesville.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Garbage.",
+     [
+      [
+       "Garbage.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "kept"
+    ],
+    [
+     "Brickle.",
+     [
+      [
+       "Brickle.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "The rule: one upload every two and a half hours, so YouTube doesn't get suspicious.",
+   "speak": "The rule: one upload every two and a half hours, so YouTube doesn't get suspicious.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "rule:"
+    ],
+    [
+     "one"
+    ],
+    [
+     "upload"
+    ],
+    [
+     "every",
+     [
+      [
+       "every",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "two",
+     [
+      [
+       "two",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "a"
+    ],
+    [
+     "half",
+     [
+      [
+       "half",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "hours,"
+    ],
+    [
+     "so"
+    ],
+    [
+     "YouTube"
+    ],
+    [
+     "doesn't"
+    ],
+    [
+     "get"
+    ],
+    [
+     "suspicious.",
+     [
+      [
+       "suspicious.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "Three thirty: five hundred views. Eight thirty: six thousand.",
+   "speak": "Three thirty: five hundred views. Eight thirty: six thousand.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Three"
+    ],
+    [
+     "thirty:"
+    ],
+    [
+     "five",
+     [
+      [
+       "five",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "hundred",
+     [
+      [
+       "hundred",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "views."
+    ],
+    [
+     "Eight"
+    ],
+    [
+     "thirty:"
+    ],
+    [
+     "six",
+     [
+      [
+       "six",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "thousand.",
+     [
+      [
+       "thousand.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "you",
+   "text": "Eleven P.M. Everyone's asleep. Nine K views.",
+   "speak": "Eleven P.M. Everyone's asleep. Nine K views.",
+   "tag": "[whispering, excited]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "Eleven"
+    ],
+    [
+     "P.M."
+    ],
+    [
+     "Everyone's"
+    ],
+    [
+     "asleep.",
+     [
+      [
+       "asleep.",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Nine",
+     [
+      [
+       "Nine",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "K",
+     [
+      [
+       "K",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "views."
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "One thirty: twelve thousand. You set an alarm for four.",
+   "speak": "One thirty: twelve thousand. You set an alarm for four.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.2,
+   "captions": [
+    [
+     "One"
+    ],
+    [
+     "thirty:"
+    ],
+    [
+     "twelve",
+     [
+      [
+       "twelve",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "thousand.",
+     [
+      [
+       "thousand.",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "You"
+    ],
+    [
+     "set"
+    ],
+    [
+     "an"
+    ],
+    [
+     "alarm",
+     [
+      [
+       "alarm",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "for"
+    ],
+    [
+     "four.",
+     [
+      [
+       "four.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "You woke up at ten.",
+   "speak": "You woke up at ten.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.25,
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "woke"
+    ],
+    [
+     "up"
+    ],
+    [
+     "at"
+    ],
+    [
+     "ten.",
+     [
+      [
+       "ten.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "you",
+   "text": "Twenty-five thousand views? This is actually insane!",
+   "speak": "Twenty-five thousand views? This is actually insane!",
+   "tag": "[shocked, ecstatic, shouting]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "Twenty-five",
+     [
+      [
+       "Twenty-five",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "thousand",
+     [
+      [
+       "thousand",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "views?"
+    ],
+    [
+     "This"
+    ],
+    [
+     "is"
+    ],
+    [
+     "actually"
+    ],
+    [
+     "insane!",
+     [
+      [
+       "insane!",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "Then the new one loaded.",
+   "speak": "Then the new one loaded.",
+   "tag": "[warm, playful storyteller, lively]",
+   "pause": 0.35,
+   "captions": [
+    [
+     "Then"
+    ],
+    [
+     "the"
+    ],
+    [
+     "new",
+     [
+      [
+       "new",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "one"
+    ],
+    [
+     "loaded."
+    ]
+   ]
+  },
+  {
+   "voice": "you",
+   "text": "Four views?",
+   "speak": "Four views?",
+   "tag": "[stunned, disbelieving]",
+   "pause": 0.4,
+   "captions": [
+    [
+     "Four",
+     [
+      [
+       "Four",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "views?"
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "Shadow banned.",
+   "speak": "Shadow banned.",
+   "tag": "[deadpan, dry]",
+   "pause": 0.6,
+   "captions": [
+    [
+     "Shadow",
+     [
+      [
+       "Shadow",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "banned.",
+     [
+      [
+       "banned.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "But this isn't a failure. Twenty-five thousand views, in one day, on a brand new channel.",
+   "speak": "But this isn't a failure. Twenty-five thousand views, in one day, on a brand new channel.",
+   "tag": "[warm, hopeful, uplifting storyteller]",
+   "pause": 0.3,
+   "captions": [
+    [
+     "But"
+    ],
+    [
+     "this"
+    ],
+    [
+     "isn't"
+    ],
+    [
+     "a"
+    ],
+    [
+     "failure.",
+     [
+      [
+       "failure.",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Twenty-five",
+     [
+      [
+       "Twenty-five",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "thousand",
+     [
+      [
+       "thousand",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "views,"
+    ],
+    [
+     "in"
+    ],
+    [
+     "one",
+     [
+      [
+       "one",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "day,",
+     [
+      [
+       "day,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "on"
+    ],
+    [
+     "a"
+    ],
+    [
+     "brand"
+    ],
+    [
+     "new",
+     [
+      [
+       "new",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "channel."
+    ]
+   ]
+  },
+  {
+   "voice": "narrator",
+   "text": "And you're still uploading.",
+   "speak": "And you're still uploading.",
+   "tag": "[warm, hopeful, uplifting storyteller]",
+   "pause": 0.0,
+   "captions": [
+    [
+     "And"
+    ],
+    [
+     "you're"
+    ],
+    [
+     "still",
+     [
+      [
+       "still",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "uploading.",
+     [
+      [
+       "uploading.",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
+}
