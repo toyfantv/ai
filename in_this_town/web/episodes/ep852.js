@@ -45,6 +45,18 @@ const RAINE = { ...BASE, ...P({ top: '#2c5aa0', horizon: '#9fc0e2', sunColor: '#
 const YARDE = { ...BASE, ...P({ top: '#2f7fe0', horizon: '#ffe0b8', sunColor: '#ffe6c0', hemiSky: '#ffe9d0', hemiGround: '#4a6a30' }), sunDir: v3(0.6, 0.55, 0.55), sunI: qn('ysun', 2.9), hemiI: 0.6, amb: 0.05, envI: 0.5, bounce: 0.3, exposure: qn('yx', 0.95) };
 const SCHE = { ...YARDE, sunDir: v3(0.45, 0.7, 0.6) };
 const ROOME = { ...BASE, ...P({ hemiSky: '#f4f6f2', hemiGround: '#6a6458', sunColor: '#fff4e4' }), sunDir: v3(0.5, 0.75, 0.4), sunI: qn('osun', 1.0), hemiI: 0.6, amb: 0.06, envI: 0.45, bounce: 0.35, exposure: qn('ox', 0.98) };
+// ---- WARM (default on; ?warm=0 = the bright 461/469 look). The user, 2026-12-04: "the videos come out too bright, can you try using
+// a warm light?" (the ep850 look, itt-renderer 27b1bbb): lower exposure, a ~3200 K amber key, a cooler dimmer fill / sky, cream surfaces.
+// Outdoors a warm early-morning / golden sun; the rain stop stays moody but warm-tinted (a dawn glow on the horizon, amber lamps).
+const WARM = qn('warm', 1);
+const WK = '#ffd29e', WF = '#c6d6ff';   // warm key, cool fill
+if (WARM) {
+  Object.assign(RAINE, P({ top: '#34507e', horizon: '#e6b98a', haze: '#d8c4ae', sunColor: '#ffd6a8', hemiSky: '#aebbd4', hemiGround: '#4a4038' }), { sunI: qn('rsun', 1.5), hemiI: qn('rhem', 0.6), amb: 0.06, envI: 0.42, bounce: 0.28, exposure: qn('rx', 0.9) });
+  Object.assign(YARDE, P({ top: '#3a78cc', horizon: '#ffc890', sunColor: '#ffcf94', hemiSky: '#c4d2ec', hemiGround: '#4a5a30' }), { sunDir: v3(0.6, 0.48, 0.55), sunI: qn('ysun', 2.6), hemiI: 0.48, amb: 0.045, envI: 0.42, bounce: 0.26, exposure: qn('yx', 0.86) });
+  Object.assign(SCHE, P({ top: '#2f68bc', horizon: '#f2b47a', haze: '#c9d6e4', sunColor: '#ffcf94', hemiSky: '#c4d2ec', hemiGround: '#4a5a30' }), { sunDir: v3(0.45, 0.6, 0.6), sunI: qn('ysun', 2.6), hemiI: 0.48, amb: 0.045, envI: 0.42, bounce: 0.26, exposure: qn('yx', 0.86) });
+  Object.assign(ROOME, P({ hemiSky: '#c4d2ec', hemiGround: '#6a5a48', sunColor: WK }), { sunI: qn('osun', 0.9), hemiI: 0.46, amb: 0.05, envI: 0.4, bounce: 0.3, exposure: qn('ox', 0.88) });
+}
+const WC = (warm, cold) => (WARM ? warm : cold);
 const ENVS = { street: RAINE, yard: YARDE, school: SCHE, room: ROOME };
 const RIM = { pink: '#ff3399', cyan: '#1ab2ff' };
 
@@ -500,9 +512,9 @@ export async function setup() {
     for (let i = 0; i < 8; i++) pfAt(H[(i + 1) % 3], k, -44 + i * 13, 0, -22, { ry: 0 });
     for (let i = 0; i < 4; i++) { const car = pfAt('town-car-56eeb6', k, -30 + i * 17, 0, -7.4, { ry: Math.PI / 2 }); void car; }
     // light: a cool overcast key (the sun), warm sodium lamps and a shelter tube; the bus's headlamps ride with it
-    for (const x of [-14, -5.5, 9, 21]) point(k, '#ffcf8a', [x, 5.6, 0.2], qn('lamp', 14), 9);
-    point(k, '#e8f4ff', [0, CURB + 2.4, 3.0], qn('shl', 6), 4);
-    spot(k, '#f2f6ff', [-6, 9, 9], [0, 0.5, 0], qn('skey', 260), { angle: 0.9 });
+    for (const x of [-14, -5.5, 9, 21]) point(k, WC('#ffb870', '#ffcf8a'), [x, 5.6, 0.2], qn('lamp', WC(17, 14)), 9);
+    point(k, WC(WF, '#e8f4ff'), [0, CURB + 2.4, 3.0], qn('shl', WC(4, 6)), 4);
+    spot(k, WC('#ffd6a8', '#f2f6ff'), [-6, 9, 9], [0, 0.5, 0], qn('skey', WC(230, 260)), { angle: 0.9 });
     W.heap = new THREE.Group(); W.sets[k].add(W.heap);
   }
   // the bus (the street's moving one and the parked one at school), its numbers, lamps and the kerb-side mirror marker
@@ -519,7 +531,7 @@ export async function setup() {
     const mir = new THREE.Object3D(); mir.position.set(-len / 2 + qn('mirx', 0.3) * S, qn('miry', 1.95) * S, wid / 2 + qn('mirz', 0.3) * S); g.add(mir); g.userData.mirror = mir;
     return g; };
   W.bus = mkBus(); W.sets.street.add(W.bus);
-  { const hl = new THREE.SpotLight('#fff2d8', 0, 40 * S, 0.5, 0.5, 1.3); hl.position.set(-W.bus.userData.len / 2 - 0.1 * S, 1.0 * S, 0); hl.target.position.set(-W.bus.userData.len / 2 - 10 * S, 0, 0.5 * S); W.bus.add(hl, hl.target); W.lightsBy.street.push([hl, qn('headl', 120)]); }
+  { const hl = new THREE.SpotLight(WC('#ffdcaa', '#fff2d8'), 0, 40 * S, 0.5, 0.5, 1.3); hl.position.set(-W.bus.userData.len / 2 - 0.1 * S, 1.0 * S, 0); hl.target.position.set(-W.bus.userData.len / 2 - 10 * S, 0, 0.5 * S); W.bus.add(hl, hl.target); W.lightsBy.street.push([hl, qn('headl', 120)]); }
   W.bus2 = mkBus();
   BUS.len = W.bus.userData.len / S;
   W.mirrorW = (t) => { busPose(t); W.bus.updateMatrixWorld(true); return W.bus.userData.mirror.getWorldPosition(v3()); };
@@ -548,7 +560,7 @@ export async function setup() {
     for (const [x, z] of [[-8, 6], [8, 8], [-9, -4], [9, -6]]) pfAt('oak-tree-50ee7c', k, x, 0, z);
     for (let i = 0; i < 6; i++) pfAt('broadleaf-oak-997c22', k, -25 + i * 10, 0, 30 + 5 * hash(i));
     const rp = B.ramp(3.2, 1.25, 1.5); rp.position.copy(at(k, 0, 0, 0)); W.sets[k].add(rp);
-    spot(k, '#fff1dc', [5, 7, -6], [0, 0.5, -1], qn('ykey', 160), { angle: 0.9 });
+    spot(k, WC(WK, '#fff1dc'), [5, 7, -6], [0, 0.5, -1], qn('ykey', WC(140, 160)), { angle: 0.9 });
   }
   // the bed rig: mattress + four blowers + straps (a prop that rides in the yard and over the school)
   W.bed = prop(B.mattress());
@@ -567,14 +579,14 @@ export async function setup() {
   { const k = 'school'; setG(k);
     plane(k, new THREE.MeshStandardMaterial({ map: grassT([60, 60], '#5aac40'), roughness: 0.9 }), 300, 300, 0, -0.02, 0);
     plane(k, new THREE.MeshStandardMaterial({ map: asphalt([8, 6]), roughness: 0.55 }), 44, 30, 2, 0, 4);
-    for (let i = 0; i < 10; i++) plane(k, new THREE.MeshStandardMaterial({ color: '#f4f4f4', roughness: 0.5 }), 0.12, 5, -16 + i * 3.2, 0.006, 14);
+    for (let i = 0; i < 10; i++) plane(k, new THREE.MeshStandardMaterial({ color: WC('#e6dcc6', '#f4f4f4'), roughness: 0.5 }), 0.12, 5, -16 + i * 3.2, 0.006, 14);
     W.sets[k].add(W.bus2);
     const sc = pfAt('public-school-19ade5', k, 0, 0, -20, { ry: 0 }); const sb = pfBox('public-school-19ade5'); W.schoolBox = sb;
     // homeroom's open window: a dark room with a warm glow behind the facade's grid, the frame swung open
     const wn = new THREE.Mesh(new THREE.PlaneGeometry(1.5 * S, 1.6 * S), new THREE.MeshStandardMaterial({ color: '#3a2a20', emissive: '#ffb070', emissiveIntensity: 0.35, roughness: 0.9 })); wn.position.copy(at(k, WIN.x, WIN.y, -20 + 6 + 0.06)); W.sets[k].add(wn); W.winPlane = wn;
     for (const [x, z] of [[-14, 8], [16, 10], [-18, -4], [20, -2], [-6, 24], [10, 26]]) pfAt('broadleaf-oak-997c22', k, x, 0, z);
     for (let i = 0; i < 4; i++) pfAt('town-car-56eeb6', k, -14 + i * 3.2, 0, 14.5, { ry: 0 });
-    spot(k, '#fff0dc', [PARK.x + 8, 14, PARK.z + 10], [PARK.x, 0, PARK.z], qn('ckey', 200), { angle: 0.8 });
+    spot(k, WC(WK, '#fff0dc'), [PARK.x + 8, 14, PARK.z + 10], [PARK.x, 0, PARK.z], qn('ckey', WC(175, 200)), { angle: 0.8 });
   }
   W.winW = Lc(WIN.x, WIN.y, -20 + 6 + 0.1);
   W.youFly = (t) => { const from = W.bedAt(Math.min(t, T.leap)).clone().add(M(0, 0.6, 0)), u = clamp((t - T.leap) / (T.inWin - T.leap)); const p = lp3(from, W.winW, u); p.y += Math.sin(u * Math.PI) * 2.0 * S; return p; };
@@ -582,17 +594,17 @@ export async function setup() {
   W.boomL = new THREE.PointLight('#ff8a2a', 0, 40 * S, 1.6); scene.add(W.boomL);
   // ---- the ROOM (homeroom): 8 x 7 m, the window wall at x = -4 (the open window), desks in rows facing -z (the board)
   { const k = 'room'; setG(k);
-    const fl = tex(256, 256, (c) => { for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { c.fillStyle = (i + j) % 2 ? '#e8e2d4' : '#cfc6b2'; c.fillRect(i * 64, j * 64, 64, 64); } }, [8, 7]);
+    const fl = tex(256, 256, (c) => { for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { c.fillStyle = (i + j) % 2 ? WC('#e0d4bc', '#e8e2d4') : WC('#c6b89e', '#cfc6b2'); c.fillRect(i * 64, j * 64, 64, 64); } }, [8, 7]);
     plane(k, new THREE.MeshStandardMaterial({ map: fl, roughness: 0.4 }), 8, 7, 0, 0, 0);
-    const wm = new THREE.MeshStandardMaterial({ color: '#f2e6c8', roughness: 0.9 }), cm = new THREE.MeshStandardMaterial({ color: '#f6f4ee', roughness: 0.9 });
+    const wm = new THREE.MeshStandardMaterial({ color: WC('#e6d5ae', '#f2e6c8'), roughness: 0.9 }), cm = new THREE.MeshStandardMaterial({ color: WC('#ddd3c2', '#f6f4ee'), roughness: 0.9 });
     box(k, wm, 8, 3, 0.1, 0, 1.5, -3.5); box(k, wm, 8, 3, 0.1, 0, 1.5, 3.5); box(k, wm, 0.1, 3, 7, 4, 1.5, 0); box(k, cm, 8, 0.1, 7, 0, 3.05, 0);
     // the window wall (x = -4) with an opening 1.6 x 1.4 at z = -0.6, sill 0.9
     const wz0 = -1.4, wz1 = 0.2, wy0 = 0.9, wy1 = 2.3;
     box(k, wm, 0.1, 3, wz0 + 3.5, -4, 1.5, (-3.5 + wz0) / 2); box(k, wm, 0.1, 3, 3.5 - wz1, -4, 1.5, (3.5 + wz1) / 2);
     box(k, wm, 0.1, wy0, wz1 - wz0, -4, wy0 / 2, (wz0 + wz1) / 2); box(k, wm, 0.1, 3 - wy1, wz1 - wz0, -4, (3 + wy1) / 2, (wz0 + wz1) / 2);
-    const frm = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.5 }); for (const [h, d, y, z] of [[0.06, wz1 - wz0, wy0, (wz0 + wz1) / 2], [0.06, wz1 - wz0, wy1, (wz0 + wz1) / 2], [wy1 - wy0, 0.06, (wy0 + wy1) / 2, wz0], [wy1 - wy0, 0.06, (wy0 + wy1) / 2, wz1]]) box(k, frm, 0.12, h, d, -3.98, y, z);
+    const frm = new THREE.MeshStandardMaterial({ color: WC('#ece0c8', '#ffffff'), roughness: 0.5 }); for (const [h, d, y, z] of [[0.06, wz1 - wz0, wy0, (wz0 + wz1) / 2], [0.06, wz1 - wz0, wy1, (wz0 + wz1) / 2], [wy1 - wy0, 0.06, (wy0 + wy1) / 2, wz0], [wy1 - wy0, 0.06, (wy0 + wy1) / 2, wz1]]) box(k, frm, 0.12, h, d, -3.98, y, z);
     // outside the window: a sky plane, the far school lot (a green band), lit
-    const out = new THREE.Mesh(new THREE.PlaneGeometry(30 * S, 16 * S), new THREE.MeshBasicMaterial({ map: T7.canvasTex(256, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#3f86da'); g.addColorStop(0.62, '#cfe6f6'); g.addColorStop(0.63, '#5aac40'); g.addColorStop(1, '#3f7a32'); c.fillStyle = g; c.fillRect(0, 0, w, h); }), toneMapped: false }));
+    const out = new THREE.Mesh(new THREE.PlaneGeometry(30 * S, 16 * S), new THREE.MeshBasicMaterial({ map: T7.canvasTex(256, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#3f86da'); g.addColorStop(0.62, '#cfe6f6'); g.addColorStop(0.63, '#5aac40'); g.addColorStop(1, '#3f7a32'); c.fillStyle = g; c.fillRect(0, 0, w, h); }), toneMapped: false, color: WC('#e0cfb4', '#ffffff') }));
     out.position.copy(at(k, -18, 1.6, -0.6)); out.rotation.y = Math.PI / 2; W.sets[k].add(out);
     const cb = B.chalkboard(3.4, 1.2); cb.position.copy(at(k, 0.2, 1.6, -3.44)); W.sets[k].add(cb);
     pfAt('teacher-s-desk-381eeb', k, 1.6, 0, -2.5, { ry: 0 }); pfAt('classroom-globe-16a96e', k, 2.0, 0.78, -2.5);
@@ -602,8 +614,8 @@ export async function setup() {
       const d = B.desk(DESKH); d.position.copy(at(k, x, 0, z)); d.rotation.y = 0; W.sets[k].add(d); const ch = B.chair(); ch.position.copy(at(k, x, 0, z + 0.48)); W.sets[k].add(ch);
       W.seats.push({ root: at(k, x, 0, z + 0.42), rootY: 0, desk: at(k, x, DESKH + 0.005, z + 0.05) }); }
     const ss = [W.seats[0], W.seats[1], W.seats[2]]; void ss;
-    spot(k, '#fff2e0', [1.5, 2.9, 3.0], [-0.5, 0.6, -1.0], qn('rkey', 200), { angle: 1.0 });
-    point(k, '#eaf2ff', [0, 2.9, 0], qn('rfill', 5), 7);
+    spot(k, WC(WK, '#fff2e0'), [1.5, 2.9, 3.0], [-0.5, 0.6, -1.0], qn('rkey', WC(185, 200)), { angle: 1.0 });
+    point(k, WC(WF, '#eaf2ff'), [0, 2.9, 0], qn('rfill', WC(3.5, 5)), 7);
     W.winL = new THREE.PointLight('#ff8a2a', 0, 9 * S, 1.6); W.winL.position.copy(at(k, -4.6, 1.8, -0.6)); scene.add(W.winL);
   }
   W.winR = Lr(-4.2, 1.6, -0.6);
@@ -620,7 +632,7 @@ export async function setup() {
   // ---- effects
   W.sparks = TB.sparks(scene, 300); W.dust = TB.dustSprites(scene, 120); W.debris = TB.debris(scene, 400);
   W.fire = B.fireSprites(scene, 420); W.smoke = B.smokeSprites(scene, 160);
-  W.rainM = rain(scene, 9000, v3(60 * S / 3.4, 30 * S / 3.4, 60 * S / 3.4).multiplyScalar(1)); W.rainM.U.uVel.value.set(-0.25 * S * 3, -9 * S, 0.1 * S); W.rainM.U.uLen.value = 0.55 * S; W.rainM.U.uWidth.value = 0.012 * S; W.rainM.U.uAlpha.value = qn('ra', 0.55); W.rainM.U.uColor.value.set('#e6f0ff');
+  W.rainM = rain(scene, 9000, v3(60 * S / 3.4, 30 * S / 3.4, 60 * S / 3.4).multiplyScalar(1)); W.rainM.U.uVel.value.set(-0.25 * S * 3, -9 * S, 0.1 * S); W.rainM.U.uLen.value = 0.55 * S; W.rainM.U.uWidth.value = 0.012 * S; W.rainM.U.uAlpha.value = qn('ra', 0.55); W.rainM.U.uColor.value.set(WC('#eee4d4', '#e6f0ff'));
   W.rip = ripples(scene, 600, 12 * S); W.rip.U.uAlpha.value = 0.45;
   W.fxA = installActionFX(ctx);
   scene.traverse((o) => { if (o.isSprite) o.material.fog = false; });
