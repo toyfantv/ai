@@ -33,6 +33,7 @@ const W = {};
 const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();
 const EPID = 'ep850';
 const qn = (k, d) => +(Q.get(k) ?? d);
+const qs = (k, d) => (Q.get(k) ? '#' + Q.get(k) : d);
 const QS = 0.93;
 const AV = { you: 'farm_trend_soft_boy', fresh: 'farm_trend_tech_boy', lb: 'farm_buff_noob', gojo: 'farm_gojo', yuji: 'farm_yuji', luffy: 'farm_luffy', sukuna: 'farm_sukuna', zoro: 'farm_zoro', goku: 'farm_goku' };
 const LSC = qn('lsc', 1.1);
@@ -44,6 +45,11 @@ const VILL = [LADY, 'punchy', 'rosie', 'apollo', 'raymond'];
 const ENV = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff2dc', hemiSky: '#f3f6ff', hemiGround: '#8a7a68' }),
   sunDisc: 0, bloom: 0, vig: 0, saturation: qn('sat', 1.3), contrast: qn('con', 1.12), clarity: qn('cla', 0.4), fogNear: 1e6, fogFar: 2e6, stars: 0, moon: 0, win: 0, lamp: 0,
   sunDir: v3(-0.55, 0.62, 0.35), sunI: qn('sun', 2.4), hemiI: qn('hem', 0.75), amb: 0.08, envI: 0.5, bounce: 0.35, exposure: qn('ex', 1.0) };
+// ---- WARM (?warm=1, or the ep850w wrapper; 2026-12-04 test for the user's "too bright, try a warm light"): a ~3200 K amber key, a
+// cooler dimmer fill / sky, lower exposure, cream surfaces instead of white. Rims, grade (sat / contrast / clarity) unchanged.
+const WARM = qn('warm', globalThis.__EP850_WARM ? 1 : 0);
+if (WARM) Object.assign(ENV, P({ sunColor: qs('wsun', '#ffd29e'), hemiSky: '#c4d2ec', hemiGround: '#6a5a48' }), { sunI: qn('sun', 2.2), hemiI: qn('hem', 0.58), amb: 0.06, envI: 0.42, bounce: 0.3, exposure: qn('ex', 0.9) });
+const WT = (m, hex) => { if (WARM) m.color.set(hex); return m; };   // warm: multiply a white-ish surface down to cream
 const RIM = { pink: '#ff3399', cyan: '#1ab2ff' };
 
 // ---- the room (metres): x -10..10, z -7.6..7, ceiling 3.6
@@ -517,22 +523,22 @@ export async function setup() {
   // ---- the CAFETERIA
   { const fl = T7.canvasTex(256, 256, (c) => { for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { c.fillStyle = (i + j) % 2 ? '#f1ece2' : ((i * 3 + j) % 5 ? '#e1d9c8' : '#2f8fd6'); c.fillRect(i * 64, j * 64, 64, 64); c.strokeStyle = 'rgba(0,0,0,0.12)'; c.strokeRect(i * 64, j * 64, 64, 64); } c.fillStyle = 'rgba(0,0,0,0.05)'; for (let i = 0; i < 500; i++) c.fillRect(hash(i) * 256, hash(i + 7) * 256, 2, 2); });
     fl.wrapS = fl.wrapT = THREE.RepeatWrapping; fl.repeat.set(20 / 1.2, 14.6 / 1.2);
-    const floor = new THREE.Mesh(new THREE.PlaneGeometry(20 * S, 14.6 * S), new THREE.MeshStandardMaterial({ map: fl, roughness: 0.3 })); floor.rotation.x = -Math.PI / 2; floor.position.copy(L(0, 0, (RZ0 + RZ1) / 2)); floor.receiveShadow = true; room.add(floor);
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(20 * S, 14.6 * S), WT(new THREE.MeshStandardMaterial({ map: fl, roughness: 0.3 }), '#ece2cf')); floor.rotation.x = -Math.PI / 2; floor.position.copy(L(0, 0, (RZ0 + RZ1) / 2)); floor.receiveShadow = true; room.add(floor);
     const wall = T7.canvasTex(512, 512, (c, w, h) => { c.fillStyle = '#f5e9c8'; c.fillRect(0, 0, w, h); c.fillStyle = '#2f8fd6'; c.fillRect(0, h * 0.62, w, h * 0.06); c.fillStyle = '#e8dcb8'; c.fillRect(0, h * 0.68, w, h * 0.32); c.strokeStyle = 'rgba(120,110,90,0.35)'; c.lineWidth = 2; for (let y = h * 0.68; y < h; y += 26) { c.beginPath(); c.moveTo(0, y); c.lineTo(w, y); c.stroke(); for (let x = ((y / 26) % 2) * 26; x < w; x += 52) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + 26); c.stroke(); } } });
-    const wallP = (w, x, z, ry) => { const t2 = wall.clone(); t2.wrapS = THREE.RepeatWrapping; t2.repeat.set(w / 3.6, 1); t2.needsUpdate = true; const p = new THREE.Mesh(new THREE.PlaneGeometry(w * S, CEIL * S), new THREE.MeshStandardMaterial({ map: t2, roughness: 0.85 })); p.position.copy(L(x, CEIL / 2, z)); p.rotation.y = ry; p.receiveShadow = true; room.add(p); return p; };
+    const wallP = (w, x, z, ry) => { const t2 = wall.clone(); t2.wrapS = THREE.RepeatWrapping; t2.repeat.set(w / 3.6, 1); t2.needsUpdate = true; const p = new THREE.Mesh(new THREE.PlaneGeometry(w * S, CEIL * S), WT(new THREE.MeshStandardMaterial({ map: t2, roughness: 0.85 }), '#eee2c8')); p.position.copy(L(x, CEIL / 2, z)); p.rotation.y = ry; p.receiveShadow = true; room.add(p); return p; };
     wallP(20, 0, RZ0, 0); wallP(20, 0, RZ1, Math.PI); wallP(14.6, RX, (RZ0 + RZ1) / 2, -Math.PI / 2);
     // the left wall: big windows (the sun comes through them: the wall is a frame of boxes that cast no shadow except the mullions)
-    { const wm = new THREE.MeshStandardMaterial({ color: '#f5e9c8', roughness: 0.85 }), fr = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.5 });
+    { const wm = new THREE.MeshStandardMaterial({ color: WARM ? '#e6d5ae' : '#f5e9c8', roughness: 0.85 }), fr = new THREE.MeshStandardMaterial({ color: WARM ? '#ece0c8' : '#ffffff', roughness: 0.5 });
       box(wm, 0.1, 0.95, 14.6, -RX, 0.475, (RZ0 + RZ1) / 2, false); box(wm, 0.1, 0.6, 14.6, -RX, CEIL - 0.3, (RZ0 + RZ1) / 2, false);
       for (let z = RZ0 + 0.3; z < RZ1; z += 2.4) { const v = SC.windowView(2.1, 2.05, 'trees'); v.position.copy(L(-RX - 0.05, 1.98, z + 1.05)); v.rotation.y = Math.PI / 2; room.add(v); }
       for (let z = RZ0 + 0.3; z <= RZ1 + 0.01; z += 2.4) box(fr, 0.14, 2.05, 0.12, -RX + 0.03, 1.98, z, true);
       box(fr, 0.14, 0.08, 14.6, -RX + 0.03, 1.98, (RZ0 + RZ1) / 2, true); }
-    const ceil = new THREE.Mesh(new THREE.PlaneGeometry(20 * S, 14.6 * S), new THREE.MeshStandardMaterial({ color: '#f4f2ee', roughness: 0.9 })); ceil.rotation.x = Math.PI / 2; ceil.position.copy(L(0, CEIL, (RZ0 + RZ1) / 2)); room.add(ceil);
+    const ceil = new THREE.Mesh(new THREE.PlaneGeometry(20 * S, 14.6 * S), new THREE.MeshStandardMaterial({ color: WARM ? '#ddd3c2' : '#f4f2ee', roughness: 0.9 })); ceil.rotation.x = Math.PI / 2; ceil.position.copy(L(0, CEIL, (RZ0 + RZ1) / 2)); room.add(ceil);
     for (let x = -7.5; x <= 7.5; x += 5) for (const z of [-4.5, -0.6, 3.5]) pfAt('pendant-strip-light-a7006f', x, CEIL - 3.0, z, { ry: Math.PI / 2 });
     // tables, trays, cartons
     const benchCols = ['#2f7fe0', '#ff7a1a', '#16b39a', '#e53935', '#8e44ff'];
     W.tables = [];
-    COLS.forEach((x, i) => ROWS.forEach((z, j) => { const tb = Z.table(benchCols[(i + j * 2) % 5]); tb.position.copy(L(x, 0, z)); room.add(tb); W.tables.push(tb); }));
+    COLS.forEach((x, i) => ROWS.forEach((z, j) => { const tb = Z.table(benchCols[(i + j * 2) % 5]); tb.position.copy(L(x, 0, z)); room.add(tb); W.tables.push(tb); if (WARM) tb.traverse((o) => { if (o.isMesh && o.material.map && !o.material.userData.warm) { o.material.color.set('#eee4d0'); o.material.userData.warm = 1; } }); }));
     W.trayIds = [];
     const trayAt = (x, z, ry, withPizza = true, i = 0) => { const g = new THREE.Group(); const tr = pf('serving-tray-a1cf27'); g.add(tr); if (withPizza) { const p = Z.pizza(); p.position.set(0.05 * S, 0.05 * S, 0); p.set(-1.5); g.add(p); } const ct = Z.carton(i % 2 ? '#e53935' : '#2c7be5'); ct.position.set(-0.15 * S, 0.04 * S, 0.06 * S); g.add(ct); g.position.copy(L(x, Z.TB.top, z)); g.rotation.y = ry; return g; };
     // the background trays (all tables but the freshman's path)
@@ -563,9 +569,10 @@ export async function setup() {
       const vm2 = model('pf_vending_machine', { height: 1.9 * S }); vm2.rotation.y = yaw; const b3 = new THREE.Box3().setFromObject(vm2); vm2.position.copy(L(VM.x + 1.2, 0, RZ1 - 0.05 - W.vmD)).add(v3(-b3.getCenter(v3()).x, -b3.min.y, -b3.max.z + W.vmD * S)); room.add(vm2); }
   }
   // ---- the light: the sun through the windows is the key; a warm fill from the strip lights; shadow-free bounce
-  { const fill = new THREE.PointLight('#fff2dc', 0, 14 * S, 1.6); fill.position.copy(L(0, 3.2, -0.6)); fill.intensity = qn('fill', 18); scene.add(fill);
-    const f2 = new THREE.PointLight('#e8f0ff', qn('fill2', 10), 12 * S, 1.6); f2.position.copy(L(-3, 3.2, -5.0)); scene.add(f2);
-    const f3 = new THREE.PointLight('#e8f0ff', qn('fill2', 10), 12 * S, 1.6); f3.position.copy(L(-3, 3.2, 4.5)); scene.add(f3); }
+  { const fill = new THREE.PointLight(WARM ? '#ffc98c' : '#fff2dc', 0, 14 * S, 1.6); fill.position.copy(L(0, 3.2, -0.6)); fill.intensity = qn('fill', WARM ? 16 : 18); scene.add(fill);
+    const coolF = WARM ? '#c6d6ff' : '#e8f0ff', f2i = qn('fill2', WARM ? 6 : 10);
+    const f2 = new THREE.PointLight(coolF, f2i, 12 * S, 1.6); f2.position.copy(L(-3, 3.2, -5.0)); scene.add(f2);
+    const f3 = new THREE.PointLight(coolF, f2i, 12 * S, 1.6); f3.position.copy(L(-3, 3.2, 4.5)); scene.add(f3); }
   // ---- villagers: the lunch lady behind the counter, four students at the tables
   const avH = 1.68 * S * LSC / 1.1;
   W.vill = VILL.map((id) => { const v = makeVillager(id, { unit: 0.8 * avH }); scene.add(v.root); v.root.visible = false; return v; });
