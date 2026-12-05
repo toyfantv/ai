@@ -1,0 +1,120 @@
+{
+ "id": "ep894",
+ "number": 894,
+ "title": "The Strange Spider from Spain",
+ "output": "SPIDER894_TheStrangeSpiderFromSpain.mp4",
+ "tts": "none",
+ "youtube_title": "Spanish is easy, right?",
+ "tiktok_caption": "mañana, araña, maña, telaraña... 🕷️",
+ "hashtags": "#Shorts #Roblox #Animation #Spanish",
+ "thumbnail_text": "ARAÑA?!",
+ "description_question": "Can you say it in one breath?",
+ "script": "D:/Claude/crash-sandbox/stories/scripts/COM-002_the_strange_spider_from_spain.md",
+ "reference": "YouTube cdYe1zD0zrU (kkokkoramen, 'Spanish Is Easy... Right?'): its audio is the soundtrack, unchanged; its words are the story",
+ "lead_in": 0.0,
+ "tail": 0.0,
+ "fps": 60,
+ "voices": {},
+ "lines": [
+  {
+   "voice": "leo",
+   "text": "Spanish is easy, right?"
+  },
+  {
+   "voice": "leo",
+   "text": "How do you say \"tomorrow\" in Spanish?"
+  },
+  {
+   "voice": "spider",
+   "text": "MAÑANA."
+  },
+  {
+   "voice": "leo",
+   "text": "Morning?"
+  },
+  {
+   "voice": "spider",
+   "text": "MAÑANA."
+  },
+  {
+   "voice": "leo",
+   "text": "Spider?"
+  },
+  {
+   "voice": "spider",
+   "text": "ARAÑA."
+  },
+  {
+   "voice": "leo",
+   "text": "Scratches?"
+  },
+  {
+   "voice": "spider",
+   "text": "ARAÑA."
+  },
+  {
+   "voice": "leo",
+   "text": "Skill?"
+  },
+  {
+   "voice": "spider",
+   "text": "MAÑA."
+  },
+  {
+   "voice": "leo",
+   "text": "Spider web?"
+  },
+  {
+   "voice": "spider",
+   "text": "TELARAÑA."
+  },
+  {
+   "voice": "leo",
+   "text": "Strange?"
+  },
+  {
+   "voice": "spider",
+   "text": "EXTRAÑA."
+  },
+  {
+   "voice": "leo",
+   "text": "Spain?"
+  },
+  {
+   "voice": "spider",
+   "text": "ESPAÑA."
+  },
+  {
+   "voice": "leo",
+   "text": "Mountain?"
+  },
+  {
+   "voice": "spider",
+   "text": "MONTAÑA."
+  },
+  {
+   "voice": "spider",
+   "text": "Try this."
+  },
+  {
+   "voice": "leo",
+   "text": "Tomorrow morning, the strange spider from Spain skillfully scratches the spider web on the mountain."
+  },
+  {
+   "voice": "spider",
+   "text": "Mañana por la mañana,"
+  },
+  {
+   "voice": "spider",
+   "text": "la extraña araña de España"
+  },
+  {
+   "voice": "spider",
+   "text": "araña con maña,"
+  },
+  {
+   "voice": "spider",
+   "text": "la telaraña de la montaña."
+  }
+ ]
+}
