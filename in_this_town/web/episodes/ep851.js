@@ -28,6 +28,8 @@ import * as X from '../engine/finals851.js';
 let ctx;
 const W = {};
 const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();
+const qn = (k, d) => +(Q.get(k) ?? d);
+const WARM = +(Q.get('warm') ?? 1);
 const QS = 0.93;
 const YOU = 'farm_trend_emo_boy', TEACH = 'farm_tv_coach', TOY = 'farm_toy_fan_tv';
 const ANIME = ['farm_gojo', 'farm_sukuna', 'farm_yuji', 'farm_luffy', 'farm_zoro', 'farm_goku'];
@@ -355,7 +357,7 @@ function rigAt(t) {
   g.position.copy(RIGP); g.rotation.set(0, 0, 0); g.chains.forEach((c) => { c.visible = true; c.rotation.set(0, 0, 0); }); g.anchors.forEach((a) => { a.visible = true; });
   g.body.position.set(0, 0, 0); g.body.rotation.set(0, 0, 0); g.body.visible = true; g.chainLen(16 - RIGP.y - 0.5);
   g.body.tubes.forEach((tb) => { tb.visible = !(ft >= T.smash && ft >= T.click); });
-  g.body.tubeM.emissiveIntensity = ft >= T.click && ft >= T.chain1 ? 2.4 * (Math.sin(t * 47) > -0.3 ? 1 : 0.2) : 2.4;
+  { const ti = WARM ? 1.4 : 2.4; g.body.tubeM.emissiveIntensity = ft >= T.click && ft >= T.chain1 ? ti * (Math.sin(t * 47) > -0.3 ? 1 : 0.2) : ti; }
   if (!(ft >= T.click)) return;
   if (ft >= T.chain1 && ft < T.chain2) {
     // swing about the +x chain's foot
@@ -513,7 +515,18 @@ export async function setup() {
   W.GARENV = { ...DAY, ...P({ top: '#3f86e0', horizon: '#cfe6f7', haze: '#d4e6f2', sunColor: '#ffe9c8', hemiSky: '#e6f0ff', hemiGround: '#8d8a80' }),
     sunDir: v3(-0.25, 0.55, -0.8), sunI: 2.7, sunDisc: 0, hemiI: 0.95, amb: 0.2, envI: 0.45, exposure: 1.05, bloom: 0, vig: 0, saturation: 1.32, contrast: 1.13,
     clarity: 0.42, bounce: 0.4, fogNear: 3000, fogFar: 9000, stars: 0, moon: 0, win: 0, lamp: 0 };
+  // ---- WARM (default since 2026-12-04, the user: "too bright, can you try using a warm light?" -> "all five warm"; ?warm=0 = the old
+  // bright look): the ep850 recipe: a ~3200 K amber key, a cooler dimmer sky / fill, exposure 0.9, near-white surfaces toned to cream.
+  if (WARM) {
+    Object.assign(W.ROOMENV, P({ sunColor: '#ffcf96', hemiSky: '#c4d2ec', hemiGround: '#6a5a48' }), { sunI: qn('sun', 2.3), hemiI: qn('hem', 0.82), amb: 0.12, envI: 0.4, bounce: 0.35, exposure: qn('ex', 1.08) });
+    Object.assign(W.GARENV, P({ top: '#4a7fc8', horizon: '#f0c89a', haze: '#e8c8a0', sunColor: '#ffc684', hemiSky: '#c0cde6', hemiGround: '#6a5a48' }), { sunI: qn('gsun', 2.3), hemiI: qn('ghem', 0.8), amb: 0.12, envI: 0.38, bounce: 0.32, exposure: qn('gex', 1.04) });
+  }
   applyEnv(ctx, W.GARENV); applyEnv(ctx, W.ROOMENV);
+  W.warmify = (root) => { if (!WARM) return; const cream = new THREE.Color('#e6d3b2'), c = new THREE.Color(), hsl = {};
+    root.traverse((o) => { if (!o.isMesh) return; for (const m of [].concat(o.material)) { if (!m || m.userData.warm) continue; m.userData.warm = 1;
+      if (m.isMeshBasicMaterial) { if (m.map) m.color.set('#ffcf9c'); continue; }                                   // the sky through windows / the door: golden hour
+      if (m.emissive && m.emissiveIntensity > 0 && m.emissive.getHex() !== 0) { if (m.emissiveIntensity < 2) { m.emissive.set('#ffd8a4'); m.emissiveIntensity *= 0.8; } else m.emissiveIntensity *= 0.6; continue; }   // ceiling panels warm; the rig's tubes dimmer
+      m.color.getHSL(hsl); if (m.map ? hsl.l > 0.9 : (hsl.l > 0.8 && hsl.s < 0.35)) m.color.copy(c.copy(m.color).multiply(cream)); } }); };
   W.rims = [new THREE.DirectionalLight('#ff3399', 1.05), new THREE.DirectionalLight('#1ab2ff', 1.15)];
   W.rims.forEach((l) => { scene.add(l); scene.add(l.target); });
   // ---- the exam room ----
@@ -529,6 +542,7 @@ export async function setup() {
   W.chalk = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.1, 0.45), X.std('#ffffff')); scene.add(W.chalk);
   // ---- the garage ----
   W.gar = X.garage(G0); scene.add(W.gar);
+  W.warmify(W.room); W.warmify(W.gar);
   W.pencilBench = X.mechPencil(); W.gar.add(W.pencilBench); W.modBench = X.mechPencil({ mod: true }); W.gar.add(W.modBench);
   const viseL = () => W.gar.vise.localToWorld(W.gar.viseJaw.clone());
   W.viseTip = () => { W.gar.updateMatrixWorld(true); return viseL(); };
