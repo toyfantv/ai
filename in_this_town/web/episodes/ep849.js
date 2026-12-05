@@ -43,6 +43,12 @@ const VILL = ['kiki', 'punchy', 'rosie', 'bob'];
 const BASE = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2', sunColor: '#fff0d8', hemiSky: '#f6f4ee', hemiGround: '#6a6458' }),
   sunDisc: 0, bloom: 0, vig: 0, saturation: qn('sat', 1.3), contrast: qn('con', 1.12), clarity: qn('cla', 0.4), fogNear: 1e6, fogFar: 2e6, stars: 0, moon: 0, win: 0, lamp: 0 };
 const HALL = { ...BASE, sunDir: v3(-0.35, 0.75, -0.55), sunI: qn('hsun', 0.9), hemiI: qn('hhem', 0.65), amb: 0.06, envI: 0.45, bounce: 0.35, exposure: qn('hx', 1.0) };
+// ---- WARM (default since 2026-12-04, the user: "too bright, can you try using a warm light?"; ?warm=0 = the first final 459's
+// light): a ~3200 K amber key, cooler dimmer fills / sky (exposure kept at 1.0: mean luma ~118 like ep850), cream surfaces instead of white. Rims and grade unchanged.
+const WARM = qn('warm', 1);
+if (WARM) Object.assign(HALL, P({ sunColor: '#ffd29e', hemiSky: '#c4d2ec', hemiGround: '#5e5244' }), { sunI: qn('hsun', 0.8), hemiI: qn('hhem', 0.5), amb: 0.05, envI: 0.38, bounce: 0.3, exposure: qn('hx', 1.0) });
+const KEY = WARM ? '#ffc98c' : '#fff3e2', FILL = WARM ? '#d4dcf4' : '#fff1dc', FILLK = WARM ? 0.7 : 1;
+const CREAM = (o, hex = '#ece0c6') => { if (WARM) o.traverse((m) => { if (!m.isMesh) return; for (const mt of [].concat(m.material)) { if (!mt || !mt.color || mt.userData.warm) continue; const c = mt.color; if (c.r + c.g + c.b > 2.4) { c.multiply(new THREE.Color(hex)); mt.userData.warm = 1; } } }); return o; };
 const RIM = { pink: '#ff3399', cyan: '#1ab2ff' };
 
 // ---- the set (metres)
@@ -508,14 +514,14 @@ export async function setup() {
   const set = new THREE.Group(); scene.add(set); W.set = set;
   const pfAt = (id, x, y, z, o = {}) => { const m = pf(id, { ...o }); m.position.copy(L(x, y, z)); set.add(m); return m; };
   const spot = (col, p, tg, I, { angle = 0.85, pen = 0.6, shadow = true, dist = 60 } = {}) => { const l = new THREE.SpotLight(col, 0, dist, angle, pen, 1.4); l.position.copy(L(...p)); l.target.position.copy(L(...tg)); l.castShadow = shadow; if (shadow) { l.shadow.mapSize.set(2048, 2048); l.shadow.bias = -0.0004; } scene.add(l, l.target); W.lights.push([l, I]); return l; };
-  const point = (col, p, I, dist = 14) => { const l = new THREE.PointLight(col, 0, dist * S, 1.8); l.position.copy(L(...p)); scene.add(l); W.lights.push([l, I]); return l; };
+  const point = (col, p, I, dist = 14) => { const l = new THREE.PointLight(col, 0, dist * S, 1.8); l.position.copy(L(...p)); scene.add(l); W.lights.push([l, I * FILLK]); return l; };
   W.rimP = new THREE.DirectionalLight(RIM.pink, 0); W.rimC = new THREE.DirectionalLight(RIM.cyan, 0); scene.add(W.rimP, W.rimP.target, W.rimC, W.rimC.target);
   const wallTex = (top, dado) => T7.canvasTex(256, 768, (c, w, h) => { c.fillStyle = top; c.fillRect(0, 0, w, h); c.fillStyle = dado; c.fillRect(0, h * 0.62, w, h * 0.38); c.fillStyle = 'rgba(255,255,255,0.55)'; c.fillRect(0, h * 0.615, w, 10); c.fillStyle = 'rgba(0,0,0,0.05)'; for (let i = 0; i < 300; i++) c.fillRect(hash(i) * w, hash(i * 3) * h, 2, 2); });
   const wallM = (top, dado) => { const tx = wallTex(top, dado); tx.wrapS = THREE.RepeatWrapping; return new THREE.MeshStandardMaterial({ map: tx, roughness: 0.92 }); };
   const wallPlane = (mat, w, h, x, y, z, ry) => { const m = mat.clone(); if (mat.map) { m.map = mat.map.clone(); m.map.repeat.set(w / 1.5, 1); m.map.needsUpdate = true; } const p = new THREE.Mesh(new THREE.PlaneGeometry(w * S, h * S), m); p.position.copy(L(x, y, z)); p.rotation.y = ry; p.receiveShadow = true; set.add(p); return p; };
-  const tiles = (x0, x1, z0, z1) => { for (let x = x0; x < x1; x++) for (let z = z0; z < z1; z++) pfAt('school-floor-tile-2da3a7', x + 0.5, 0, z + 0.5); };
-  const ceiling = (x0, x1, z0, z1) => { for (let x = x0; x < x1; x++) for (let z = z0; z < z1; z++) { const c = pfAt('ceiling-bay-module-9c0661', x + 0.5, 0, z + 0.5); c.traverse((o) => { if (o.isMesh) o.castShadow = false; }); } };
-  const wm = wallM('#ece6d6', '#3f5c7a'), cwm = wallM('#f2ead8', '#d8c9a8');
+  const tiles = (x0, x1, z0, z1) => { for (let x = x0; x < x1; x++) for (let z = z0; z < z1; z++) CREAM(pfAt('school-floor-tile-2da3a7', x + 0.5, 0, z + 0.5), '#efe3cc'); };
+  const ceiling = (x0, x1, z0, z1) => { for (let x = x0; x < x1; x++) for (let z = z0; z < z1; z++) { const c = CREAM(pfAt('ceiling-bay-module-9c0661', x + 0.5, 0, z + 0.5), '#e2d6c2'); c.traverse((o) => { if (o.isMesh) o.castShadow = false; }); } };
+  const wm = wallM(WARM ? '#e6d8ba' : '#ece6d6', '#3f5c7a'), cwm = wallM(WARM ? '#eadbb8' : '#f2ead8', WARM ? '#cdb990' : '#d8c9a8');
   // ---- the corridor: floor and ceiling (x -2..2, z -8..18), the cross halls (B z 5..7, C z 10..12) out to |x| 5
   tiles(-2, 2, -8, 18); ceiling(-2, 2, -8, 18);
   for (const [z0, z1] of [[5, 7], [10, 12]]) { tiles(-5, -2, z0, z1); tiles(2, 5, z0, z1); ceiling(-5, -2, z0, z1); ceiling(2, 5, z0, z1);
@@ -536,9 +542,9 @@ export async function setup() {
   lockerRow(XL, -8, -0.21, -1); lockerRow(XL, 0.21, 5, -1); lockerRow(XL, 7, 10, -1); lockerRow(XL, 12, 18, -1);
   lockerRow(XR, -8, -2.8, 1); lockerRow(XR, 1.6, 5, 1); lockerRow(XR, 7, 10, 1); lockerRow(XR, 12, 18, 1);
   // the cinderblock section on the right (z -2.8..1.6), its breakout patch facing the hero locker; the classroom behind it
-  W.cinder = LK.cinderWall(-2.8, 1.6, 3.0, HOLE); W.cinder.position.copy(L(WALLX, 0, 0)); set.add(W.cinder); W.cinderPatch = W.cinder.patchBlocks();
+  W.cinder = LK.cinderWall(-2.8, 1.6, 3.0, HOLE, WARM ? '#dccaa6' : '#e6dfcf'); W.cinder.position.copy(L(WALLX, 0, 0)); set.add(W.cinder); W.cinderPatch = W.cinder.patchBlocks();
   W.patchRubble = new THREE.Group(); set.add(W.patchRubble); W.props.push(W.patchRubble);
-  { const rm = new THREE.MeshStandardMaterial({ color: '#cfc8b8', roughness: 0.95 }); for (let i = 0; i < 26; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry((0.06 + 0.12 * hash(i)) * S, (0.04 + 0.06 * hash(i + 1)) * S, (0.06 + 0.1 * hash(i + 2)) * S), rm); b.position.copy(L(WALLX + 0.25 + 1.4 * hash(i + 3), 0.03, lerp(HOLE[0] - 0.2, HOLE[1] + 0.2, hash(i + 4)))); b.rotation.set(hash(i + 5), hash(i + 6) * 3, hash(i + 7)); b.castShadow = b.receiveShadow = true; W.patchRubble.add(b); } }
+  { const rm = new THREE.MeshStandardMaterial({ color: WARM ? '#c8b896' : '#cfc8b8', roughness: 0.95 }); for (let i = 0; i < 26; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry((0.06 + 0.12 * hash(i)) * S, (0.04 + 0.06 * hash(i + 1)) * S, (0.06 + 0.1 * hash(i + 2)) * S), rm); b.position.copy(L(WALLX + 0.25 + 1.4 * hash(i + 3), 0.03, lerp(HOLE[0] - 0.2, HOLE[1] + 0.2, hash(i + 4)))); b.rotation.set(hash(i + 5), hash(i + 6) * 3, hash(i + 7)); b.castShadow = b.receiveShadow = true; W.patchRubble.add(b); } }
   // the classroom (x 1.94..8, z -4.6..2.6): tiles, ceiling, walls, the board, the teacher's desk, pupil desks in two rows (the flight
   // line z -1.35..-0.15 kept clear), chairs, a globe, a clock, a display board
   { tiles(2, 8, -5, 3); ceiling(2, 8, -5, 3);
@@ -546,11 +552,11 @@ export async function setup() {
     pfAt('teaching-board-7ba611', 7.93, 0.0, -1.0, { ry: -Math.PI / 2 }); pfAt('teacher-s-desk-381eeb', 7.0, 0, 1.6, { ry: -Math.PI / 2 });
     pfAt('classroom-globe-16a96e', 7.1, 0.76, 1.95); pfAt('wall-clock-0c555c', 7.95, 2.35, -3.0, { ry: -Math.PI / 2 }); pfAt('wall-display-board-626293', 4.6, 0.0, -4.57);
     const dsrc = await X.loadModel('sf771_desk'); const db = new THREE.Box3().setFromObject(dsrc); const dsz = db.getSize(v3()); const dk = 0.75 * S / dsz.y;
-    for (const [x, z] of [[3.2, -2.5], [4.6, -2.5], [6.0, -3.3], [3.2, 1.2], [4.6, 1.2], [6.0, 1.9]]) { const d = dsrc.clone(true); d.scale.setScalar(dk); const b2 = new THREE.Box3().setFromObject(d); d.position.copy(L(x, 0, z)).sub(v3((b2.min.x + b2.max.x) / 2, b2.min.y, (b2.min.z + b2.max.z) / 2)); d.position.add(L(x, 0, z)).sub(L(x, 0, z)); d.position.y -= 0; d.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } }); set.add(d);
+    for (const [x, z] of [[3.2, -2.5], [4.6, -2.5], [6.0, -3.3], [3.2, 1.2], [4.6, 1.2], [6.0, 1.9]]) { const d = dsrc.clone(true); d.scale.setScalar(dk); const b2 = new THREE.Box3().setFromObject(d); d.position.copy(L(x, 0, z)).sub(v3((b2.min.x + b2.max.x) / 2, b2.min.y, (b2.min.z + b2.max.z) / 2)); d.position.add(L(x, 0, z)).sub(L(x, 0, z)); d.position.y -= 0; d.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } }); CREAM(d, '#eee2ca'); set.add(d);
       const ch = pf('stacking-pupil-chair-738aac', {}); ch.position.copy(L(x + 0.5, 0, z)); ch.rotation.y = -Math.PI / 2; set.add(ch); }
     W.deskBox = dsz.multiplyScalar(dk / S);
-    spot('#fff3e2', [4.0, 2.85, 1.6], [4.6, 0.3, -0.7], qn('ck', 170), { angle: 1.0 });
-    point('#fff1dc', [6.0, 2.6, -2.0], 14, 8); }
+    spot(KEY, [4.0, 2.85, 1.6], [4.6, 0.3, -0.7], qn('ck', 170), { angle: 1.0 });
+    point(FILL, [6.0, 2.6, -2.0], 14, 8); }
   // the hall's dressing: signs at the crossings, strip lights, PA speakers, posters, a banner, the extinguisher, the bucket
   for (const [z, txt] of [[6, 'B HALL'], [11, 'C HALL']]) { const s = LK.hallSign(txt); s.position.copy(L(0, 3.0, z)); set.add(s); }
   for (let z = -7; z <= 17; z += 3) pfAt('pendant-strip-light-a7006f', 0, 0.15, z, { ry: Math.PI / 2 });
@@ -570,9 +576,9 @@ export async function setup() {
   { const bb = pfBox('mop-bucket-trolley-ed94e7'); W.bucketBox = bb; W.rimY = bb.max.y; W.seatY = bb.max.y * qn('seatk', 0.72); }
   W.bucketZ = bucketZ; W.bucketAt = placeBucket;
   // light: a shadow-casting key over the hero locker, one down the far corridor; strip-light fills; the classroom's key (above)
-  spot('#fff3e2', [0.7, 2.85, 1.4], [-1.2, 0.9, -0.2], qn('hk', 200), { angle: 1.0 });
-  spot('#fff3e2', [0.3, 2.85, 13.5], [0, 0, 11], qn('hk2', 170), { angle: 1.15 });
-  for (const z of [-6, -2, 3, 6, 9, 11, 15, 17]) point('#fff1dc', [0, 2.6, z], qn('hp', 14), 7);
+  spot(KEY, [0.7, 2.85, 1.4], [-1.2, 0.9, -0.2], qn('hk', 200), { angle: 1.0 });
+  spot(KEY, [0.3, 2.85, 13.5], [0, 0, 11], qn('hk2', 170), { angle: 1.15 });
+  for (const z of [-6, -2, 3, 6, 9, 11, 15, 17]) point(FILL, [0, 2.6, z], qn('hp', 14), 7);
   W.chargeLight = new THREE.PointLight('#ff7a1a', 0, 4 * S, 1.6); scene.add(W.chargeLight);
   // ---- the villagers
   const avH = 1.6 * S * LSC;
