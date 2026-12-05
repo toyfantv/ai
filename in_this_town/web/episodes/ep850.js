@@ -47,7 +47,7 @@ const ENV = { ...DAY, ...P({ top: '#3f86da', horizon: '#cfe6f6', haze: '#d6e8f2'
   sunDir: v3(-0.55, 0.62, 0.35), sunI: qn('sun', 2.4), hemiI: qn('hem', 0.75), amb: 0.08, envI: 0.5, bounce: 0.35, exposure: qn('ex', 1.0) };
 // ---- WARM (?warm=1, or the ep850w wrapper; 2026-12-04 test for the user's "too bright, try a warm light"): a ~3200 K amber key, a
 // cooler dimmer fill / sky, lower exposure, cream surfaces instead of white. Rims, grade (sat / contrast / clarity) unchanged.
-const WARM = qn('warm', globalThis.__EP850_WARM ? 1 : 0);
+const WARM = qn('warm', 1);   // on by default since final 2026-12-04 (the user: "Yes, all five warm"); ?warm=0 = the old bright look of 457
 if (WARM) Object.assign(ENV, P({ sunColor: qs('wsun', '#ffd29e'), hemiSky: '#c4d2ec', hemiGround: '#6a5a48' }), { sunI: qn('sun', 2.2), hemiI: qn('hem', 0.58), amb: 0.06, envI: 0.42, bounce: 0.3, exposure: qn('ex', 0.9) });
 const WT = (m, hex) => { if (WARM) m.color.set(hex); return m; };   // warm: multiply a white-ish surface down to cream
 const RIM = { pink: '#ff3399', cyan: '#1ab2ff' };
