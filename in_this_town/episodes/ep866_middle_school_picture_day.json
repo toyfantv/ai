@@ -1,0 +1,529 @@
+{
+ "id": "ep866",
+ "number": 866,
+ "title": "Middle School Picture Day",
+ "output": "INV866_MiddleSchoolPictureDay.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Middle school picture day",
+ "tiktok_caption": "Did your school photo come out possessed too?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "DON'T BLINK",
+ "description_question": "Did your school photo come out possessed too?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-059_middle_school_picture_day.md",
+ "reference": "the user's school hook shorts INV-048..058 (2026-12-03..06), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep866/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Middle school photographers always snap the picture mid-blink so you look possessed.",
+   "speak": "Middle school photographers always snap the picture mid-blink so you look possessed.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep866/narr/line_00.wav",
+   "captions": [
+    [
+     "Middle"
+    ],
+    [
+     "school"
+    ],
+    [
+     "photographers",
+     [
+      [
+       "photographers",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "always"
+    ],
+    [
+     "snap"
+    ],
+    [
+     "the"
+    ],
+    [
+     "picture"
+    ],
+    [
+     "mid-blink",
+     [
+      [
+       "mid-blink",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "you"
+    ],
+    [
+     "look"
+    ],
+    [
+     "possessed.",
+     [
+      [
+       "possessed.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The studio strobe flashes so bright it knocks you backward through the blue backdrop into an Egyptian pyramid.",
+   "speak": "The studio strobe flashes so bright it knocks you backward through the blue backdrop into an Egyptian pyramid.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep866/narr/line_01.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "studio"
+    ],
+    [
+     "strobe",
+     [
+      [
+       "strobe",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "flashes",
+     [
+      [
+       "flashes",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "bright",
+     [
+      [
+       "bright",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "it"
+    ],
+    [
+     "knocks"
+    ],
+    [
+     "you"
+    ],
+    [
+     "backward",
+     [
+      [
+       "backward",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "blue",
+     [
+      [
+       "blue",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "backdrop",
+     [
+      [
+       "backdrop",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "an"
+    ],
+    [
+     "Egyptian",
+     [
+      [
+       "Egyptian",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "pyramid.",
+     [
+      [
+       "pyramid.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A cursed pharaoh dropkicks your chest through a booby-trapped wall straight onto a secret Pentagon runway.",
+   "speak": "A cursed pharaoh dropkicks your chest through a booby-trapped wall straight onto a secret Pentagon runway.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep866/narr/line_02.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "cursed",
+     [
+      [
+       "cursed",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "pharaoh",
+     [
+      [
+       "pharaoh",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "dropkicks",
+     [
+      [
+       "dropkicks",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "chest",
+     [
+      [
+       "chest",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "through"
+    ],
+    [
+     "a"
+    ],
+    [
+     "booby-trapped",
+     [
+      [
+       "booby-trapped",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "wall",
+     [
+      [
+       "wall",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "onto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "secret",
+     [
+      [
+       "secret",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Pentagon",
+     [
+      [
+       "Pentagon",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "runway.",
+     [
+      [
+       "runway.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Mom paid forty bucks for glossy wallet prints!",
+   "speak": "Mom paid forty bucks for glossy wallet prints!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep866/narr/line_03.wav",
+   "captions": [
+    [
+     "Mom",
+     [
+      [
+       "Mom",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "paid"
+    ],
+    [
+     "forty",
+     [
+      [
+       "forty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "bucks",
+     [
+      [
+       "bucks",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "for"
+    ],
+    [
+     "glossy",
+     [
+      [
+       "glossy",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "wallet",
+     [
+      [
+       "wallet",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "prints!",
+     [
+      [
+       "prints!",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You hijack a stealth bomber to fly back for retakes, accidentally dropping a bunker-buster onto the photographer's skull and blowing the gymnasium sky-high.",
+   "speak": "You hijack a stealth bomber to fly back for retakes, accidentally dropping a bunker-buster onto the photographer's skull and blowing the gymnasium sky-high.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep866/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "hijack",
+     [
+      [
+       "hijack",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "stealth",
+     [
+      [
+       "stealth",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "bomber",
+     [
+      [
+       "bomber",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "to"
+    ],
+    [
+     "fly"
+    ],
+    [
+     "back"
+    ],
+    [
+     "for"
+    ],
+    [
+     "retakes,",
+     [
+      [
+       "retakes,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "accidentally",
+     [
+      [
+       "accidentally",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "dropping"
+    ],
+    [
+     "a"
+    ],
+    [
+     "bunker-buster",
+     [
+      [
+       "bunker-buster",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "the"
+    ],
+    [
+     "photographer's",
+     [
+      [
+       "photographer's",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "skull",
+     [
+      [
+       "skull",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "blowing"
+    ],
+    [
+     "the"
+    ],
+    [
+     "gymnasium",
+     [
+      [
+       "gymnasium",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "sky-high.",
+     [
+      [
+       "sky-high.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
