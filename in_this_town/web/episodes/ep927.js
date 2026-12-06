@@ -273,8 +273,8 @@ function poseScout(t, shot) {
   if (t < T.c_trench2) {
     const up = smooth(4.45, 4.95, t), duck = smooth(5.98, 6.15, t);
     if (up < 0.02) { sitPose(c, F(BENCH.x, BENCH.y, BENCH.z), PI, TRENCH.floor);
-      const hp = F(BENCH.x, BENCH.y + 0.32, BENCH.z - 0.42); hold.helmA.visible = true; hold.helmA.position.copy(hp); hold.helmA.rotation.set(-1.2, 0.3, 0.2);
-      arm(c, 0, hp.clone().add(M(-0.1, 0, 0)), v3(0, -1, 0.3)); arm(c, 1, hp.clone().add(M(0.1, 0, 0)), v3(0, -1, 0.3)); W.helmOn.visible = false;
+      const hp = F(BENCH.x, BENCH.y + qn('hpy', 0.4), BENCH.z - qn('hpz', 0.62)); hold.helmA.visible = true; hold.helmA.position.copy(hp); hold.helmA.rotation.set(qn('hrx', -1.2), 0.3, 0.2);
+      const hw = qn('hpw', 0.24); arm(c, 0, hp.clone().add(M(-hw, 0.02, 0.06)), v3(0, -1, 0.3)); arm(c, 1, hp.clone().add(M(hw, 0.02, 0.06)), v3(0, -1, 0.3)); W.helmOn.visible = false;
       c.neck.rotation.x = 0.45; face(c, 'sad', t, 0.3); return; }
     const x = lerp(BENCH.x - 0.6, 0.6, smooth(4.5, 5.0, t)), y = lerp(TRENCH.floor, TRENCH.step, smooth(4.75, 5.05, t)) - 0.5 * duck;
     place(c, F(x, y, lerp(0.1, -0.5, smooth(4.6, 5.0, t))), PI);
@@ -497,6 +497,9 @@ function renderAt(t) {
   W.scene.updateMatrixWorld(true);
   sh = shotAt(W.shots, t);
   { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(',').map(Number); sh = { ...sh, pos: L(W.set, o[0], o[1], o[2]), look: L(W.set, o[3], o[4], o[5]), fov: o[6] || 50, roll: 0 }; } }
+  { const hq = Q.get('dbghelm'); if (hq) { const [who, ang] = hq.split(','); const c = who === 'en' ? W.en : W.sc, hp = W.headP(c);
+      const pos = ang === 'top' ? hp.clone().add(v3(0.05 * S, qn('hd', 2.0) * S, 0)) : hp.clone().add(fwd(c.root.rotation.y + (+ang) * Math.PI / 180).multiplyScalar(qn('hd', 2.0) * S)).add(v3(0, 0.25 * S, 0));
+      sh = { ...sh, pos, look: hp.clone().add(v3(0, 0.1 * S, 0)), fov: 40, roll: 0 }; } }
   const cam = ctx.camera; cam.position.copy(sh.pos); ctx.sky.mesh.position.copy(sh.pos); cam.fov = sh.fov || 50; cam.updateProjectionMatrix();
   // the rims (behind the subject), warm-cool, gentle
   { const fw = sh.look.clone().sub(sh.pos).setY(0).normalize(), rt = v3(-fw.z, 0, fw.x), dist = Math.max(1.5 * S, Math.min(12 * S, sh.pos.distanceTo(sh.look)));
@@ -580,16 +583,35 @@ export async function setup() {
   W.headP = (c) => { c.root.updateMatrixWorld(true); return c.neck.localToWorld(c.eyeL.clone()); };
   W.hipsP = (c) => { c.root.updateMatrixWorld(true); return c.hips.getWorldPosition(v3()); };
   // helmets: the scout's on his head (horizon blue, Adrian), a flying one; the enemy's (black, no crest) + his red bandana
-  W.helmOn = TR.helmet('#6f8fc4'); W.sc.neck.add(W.helmOn); W.helmOn.position.copy(W.sc.headTopL).add(v3(0, -0.12 * S, 0)); W.helmOn.scale.setScalar(1.1);
-  W.flyHelm = TR.helmet('#6f8fc4'); W.flyHelm.scale.setScalar(1.1 * AVS); scene.add(W.flyHelm);
-  { const eh = TR.helmet('#26262a', false); W.en.neck.add(eh); eh.position.copy(W.en.headTopL).add(v3(0, -0.12 * S, 0)); eh.scale.setScalar(1.1);
+  // fit the helmet to the head's own vertices (the head + its hair, in neck space): the dome (an ellipsoid on the brim plane) must hold
+  // every vertex above the brim with a margin, so nothing of the head pokes through (the user: "the helmet is meshed into his head")
+  const fitHelm = (c) => {
+    rs(c); c.root.position.set(0, 0, 0); c.root.updateMatrixWorld(true);
+    const P = [], v = v3();
+    c.root.traverse((o) => { if (!o.isMesh || !o.geometry?.attributes?.position) return; const bx = new THREE.Box3().setFromObject(o);
+      const cy = c.neck.worldToLocal(bx.getCenter(v3())); if (c.neck.worldToLocal(bx.max.clone()).y < c.headTopL.y - 0.5 * S || Math.abs(cy.x) > 0.25 * S) return;
+      const pa = o.geometry.attributes.position, sk = o.isSkinnedMesh;
+      for (let k = 0; k < pa.count; k++) { v.fromBufferAttribute(pa, k); if (sk) o.applyBoneTransform(k, v); P.push(c.neck.worldToLocal(o.localToWorld(v.clone()))); } });
+    const top = Math.max(...P.map((p) => p.y)), yb = top - qn('helmd', 0.15) * S, up = P.filter((p) => p.y > yb);
+    const bb = new THREE.Box3().setFromPoints(up), cx = (bb.min.x + bb.max.x) / 2, cz = (bb.min.z + bb.max.z) / 2;
+    const hx = (bb.max.x - bb.min.x) / 2, hz = (bb.max.z - bb.min.z) / 2, hy = top - yb;
+    let k = 0; for (const p of up) k = Math.max(k, Math.hypot((p.x - cx) / hx, (p.y - yb) / hy, (p.z - cz) / hz));
+    const m = k * qn('helmm', 1.05) + 0.03;                       // a margin + the shell
+    const sc = v3(hx * m / (0.15 * S), hy * m / (0.123 * S), hz * m / (0.168 * S));
+    console.warn(`helmet fit: ${up.length} verts above the brim, k ${k.toFixed(3)}, dome ${[hx * m, hy * m, hz * m].map((x) => (x / S).toFixed(3))} m`);
+    return { pos: v3(cx, yb, cz), sc };
+  };
+  const hfS = fitHelm(W.sc), hfE = fitHelm(W.en); W.helmFit = hfS;
+  W.helmOn = TR.helmet('#6f8fc4'); W.sc.neck.add(W.helmOn); W.helmOn.position.copy(hfS.pos); W.helmOn.scale.copy(hfS.sc);
+  W.flyHelm = TR.helmet('#6f8fc4'); W.flyHelm.scale.copy(hfS.sc).multiplyScalar(AVS); scene.add(W.flyHelm);
+  { const eh = TR.helmet('#26262a', false); W.en.neck.add(eh); eh.position.copy(hfE.pos); eh.scale.copy(hfE.sc);
     const band = new THREE.Mesh(new THREE.CylinderGeometry(0.27 * S, 0.29 * S, 0.17 * S, 20, 1, true), new THREE.MeshStandardMaterial({ color: '#c8242a', roughness: 0.8, side: THREE.DoubleSide }));
     band.position.copy(W.en.eyeL).add(v3(0, -0.2 * S, 0.02 * S)); W.en.neck.add(band); band.scale.set(1, 1, 1.05); }
   // held props
   W.hold = { bino: TR.binoculars(), helmA: TR.helmet('#6f8fc4'), mirror: TR.stickWith('mirror'), glove: TR.stickWith('glove'), pan: TR.stickWith('pan'), lunch: TR.stickWith('lunch'),
     note: TR.notebook(), pencil: TR.pencil(), saw: TR.saw(), glass: TR.spyglass(), eGlass: TR.spyglass(), shovel: pf('shovel-997c4d', { s: 1 }),
     brush: (() => { const g = new THREE.Group(); TR.cylM(0.012, 0.014, 0.28, TR.std('#a06a3a'), 0, 0.14, 0, g); TR.boxM(0.07, 0.07, 0.025, TR.std('#2a1e16'), 0, 0.3, 0, g); return g; })() };
-  W.hold.helmA.scale.setScalar(1.1);
+  W.hold.helmA.scale.copy(hfS.sc);
   for (const o of Object.values(W.hold)) scene.add(o);
 
   W.sets = {}; W.lightsBy = {};
