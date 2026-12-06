@@ -1,0 +1,550 @@
+{
+ "id": "ep857",
+ "number": 857,
+ "title": "The Bathroom Hand Dryer",
+ "output": "INV857_TheBathroomHandDryer.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The bathroom hand dryer",
+ "tiktok_caption": "Does your school hand dryer actually dry anything?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "JET ENGINE DRYER",
+ "description_question": "Does your school hand dryer actually dry anything?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-057_bathroom_hand_dryer.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03), INV-057 (2026-12-06), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep857/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "High school bathroom hand dryers sound like jet engines and leave your hands completely wet.",
+   "speak": "High school bathroom hand dryers sound like jet engines and leave your hands completely wet.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep857/narr/line_00.wav",
+   "captions": [
+    [
+     "High"
+    ],
+    [
+     "school"
+    ],
+    [
+     "bathroom"
+    ],
+    [
+     "hand",
+     [
+      [
+       "hand",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "dryers",
+     [
+      [
+       "dryers",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "sound"
+    ],
+    [
+     "like"
+    ],
+    [
+     "jet",
+     [
+      [
+       "jet",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "engines",
+     [
+      [
+       "engines",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "leave"
+    ],
+    [
+     "your"
+    ],
+    [
+     "hands"
+    ],
+    [
+     "completely",
+     [
+      [
+       "completely",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "wet.",
+     [
+      [
+       "wet.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You press the silver button, and a hurricane blast slams you through four stall doors into a Kansas tornado.",
+   "speak": "You press the silver button, and a hurricane blast slams you through four stall doors into a Kansas tornado.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep857/narr/line_01.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "press"
+    ],
+    [
+     "the"
+    ],
+    [
+     "silver",
+     [
+      [
+       "silver",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "button,",
+     [
+      [
+       "button,",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hurricane",
+     [
+      [
+       "hurricane",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "blast",
+     [
+      [
+       "blast",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "slams",
+     [
+      [
+       "slams",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "through"
+    ],
+    [
+     "four",
+     [
+      [
+       "four",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "stall",
+     [
+      [
+       "stall",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "doors",
+     [
+      [
+       "doors",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "Kansas",
+     [
+      [
+       "Kansas",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "tornado.",
+     [
+      [
+       "tornado.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A flying tractor clips your jaw, spinning you out of the funnel cloud onto a Navy battleship.",
+   "speak": "A flying tractor clips your jaw, spinning you out of the funnel cloud onto a Navy battleship.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep857/narr/line_02.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "flying",
+     [
+      [
+       "flying",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "tractor",
+     [
+      [
+       "tractor",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "clips"
+    ],
+    [
+     "your"
+    ],
+    [
+     "jaw,",
+     [
+      [
+       "jaw,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "spinning",
+     [
+      [
+       "spinning",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "out"
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "funnel",
+     [
+      [
+       "funnel",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "cloud",
+     [
+      [
+       "cloud",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "Navy",
+     [
+      [
+       "Navy",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "battleship.",
+     [
+      [
+       "battleship.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "All you wanted was a single f*cking paper towel!",
+   "speak": "All you wanted was a single fucking paper towel!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep857/narr/line_03.wav",
+   "captions": [
+    [
+     "All"
+    ],
+    [
+     "you"
+    ],
+    [
+     "wanted"
+    ],
+    [
+     "was"
+    ],
+    [
+     "a"
+    ],
+    [
+     "single"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "paper",
+     [
+      [
+       "paper",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "towel!",
+     [
+      [
+       "towel!",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The crew loads you into a sixteen-inch deck cannon and shoots you straight into the principal's sedan—blowing up the parking lot.",
+   "speak": "The crew loads you into a sixteen-inch deck cannon and shoots you straight into the principal's sedan, blowing up the parking lot.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep857/narr/line_04.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "crew",
+     [
+      [
+       "crew",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "loads"
+    ],
+    [
+     "you"
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "sixteen-inch",
+     [
+      [
+       "sixteen-inch",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "deck"
+    ],
+    [
+     "cannon",
+     [
+      [
+       "cannon",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "shoots",
+     [
+      [
+       "shoots",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "straight"
+    ],
+    [
+     "into"
+    ],
+    [
+     "the"
+    ],
+    [
+     "principal's",
+     [
+      [
+       "principal's",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "sedan—",
+     [
+      [
+       "sedan—",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "blowing",
+     [
+      [
+       "blowing",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "up",
+     [
+      [
+       "up",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "parking",
+     [
+      [
+       "parking",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "lot.",
+     [
+      [
+       "lot.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
