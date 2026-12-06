@@ -1,0 +1,550 @@
+{
+ "id": "ep868",
+ "number": 868,
+ "title": "High School Group Projects",
+ "output": "INV868_HighSchoolGroupProjects.mp4",
+ "tts": "openrouter",
+ "youtube_title": "High school group projects",
+ "tiktok_caption": "Who was the Kyle in your group project?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "KYLE EATS GLUE",
+ "description_question": "Who was the Kyle in your group project?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-058_high_school_group_projects.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03), INV-053..055 (2026-12-04), INV-058 (2026-12-06), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep868/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "High school group projects mean doing ninety percent of the work while Kyle eats glue.",
+   "speak": "High school group projects mean doing ninety percent of the work while Kyle eats glue.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep868/narr/line_00.wav",
+   "captions": [
+    [
+     "High"
+    ],
+    [
+     "school"
+    ],
+    [
+     "group",
+     [
+      [
+       "group",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "projects",
+     [
+      [
+       "projects",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "mean"
+    ],
+    [
+     "doing"
+    ],
+    [
+     "ninety",
+     [
+      [
+       "ninety",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "percent",
+     [
+      [
+       "percent",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "the"
+    ],
+    [
+     "work"
+    ],
+    [
+     "while"
+    ],
+    [
+     "Kyle",
+     [
+      [
+       "Kyle",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "eats",
+     [
+      [
+       "eats",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "glue.",
+     [
+      [
+       "glue.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You ask him to write one sentence, and he shoves a rolling whiteboard into your chest, knocking you down an elevator shaft into subterranean China.",
+   "speak": "You ask him to write one sentence, and he shoves a rolling whiteboard into your chest, knocking you down an elevator shaft into subterranean China.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep868/narr/line_01.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "ask"
+    ],
+    [
+     "him"
+    ],
+    [
+     "to"
+    ],
+    [
+     "write"
+    ],
+    [
+     "one",
+     [
+      [
+       "one",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "sentence,",
+     [
+      [
+       "sentence,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "he"
+    ],
+    [
+     "shoves",
+     [
+      [
+       "shoves",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "rolling"
+    ],
+    [
+     "whiteboard",
+     [
+      [
+       "whiteboard",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "your"
+    ],
+    [
+     "chest,",
+     [
+      [
+       "chest,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "knocking"
+    ],
+    [
+     "you"
+    ],
+    [
+     "down"
+    ],
+    [
+     "an"
+    ],
+    [
+     "elevator",
+     [
+      [
+       "elevator",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "shaft",
+     [
+      [
+       "shaft",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "subterranean",
+     [
+      [
+       "subterranean",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "China.",
+     [
+      [
+       "China.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A bullet train clips your sneakers, flinging you out a tunnel onto Mount Everest.",
+   "speak": "A bullet train clips your sneakers, flinging you out a tunnel onto Mount Everest.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep868/narr/line_02.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "bullet",
+     [
+      [
+       "bullet",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "train",
+     [
+      [
+       "train",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "clips",
+     [
+      [
+       "clips",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "sneakers,",
+     [
+      [
+       "sneakers,",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "flinging",
+     [
+      [
+       "flinging",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "out"
+    ],
+    [
+     "a"
+    ],
+    [
+     "tunnel",
+     [
+      [
+       "tunnel",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "onto"
+    ],
+    [
+     "Mount",
+     [
+      [
+       "Mount",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "Everest.",
+     [
+      [
+       "Everest.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Kyle is not getting credit for your f*cking slideshow!",
+   "speak": "Kyle is not getting credit for your fucking slideshow!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep868/narr/line_03.wav",
+   "captions": [
+    [
+     "Kyle",
+     [
+      [
+       "Kyle",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "not",
+     [
+      [
+       "not",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "getting"
+    ],
+    [
+     "credit",
+     [
+      [
+       "credit",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "for"
+    ],
+    [
+     "your"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "slideshow!",
+     [
+      [
+       "slideshow!",
+       "pink"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You ride an avalanche straight back into third-period history and crush Kyle flat under a six-ton boulder.",
+   "speak": "You ride an avalanche straight back into third-period history and crush Kyle flat under a six-ton boulder.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep868/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "ride",
+     [
+      [
+       "ride",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "an"
+    ],
+    [
+     "avalanche",
+     [
+      [
+       "avalanche",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "back"
+    ],
+    [
+     "into"
+    ],
+    [
+     "third-period",
+     [
+      [
+       "third-period",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "history",
+     [
+      [
+       "history",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "crush",
+     [
+      [
+       "crush",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "Kyle",
+     [
+      [
+       "Kyle",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "flat",
+     [
+      [
+       "flat",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "under"
+    ],
+    [
+     "a"
+    ],
+    [
+     "six-ton",
+     [
+      [
+       "six-ton",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "boulder.",
+     [
+      [
+       "boulder.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
