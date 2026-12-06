@@ -1,0 +1,523 @@
+{
+ "id": "ep869",
+ "number": 869,
+ "title": "The High School Science Fair",
+ "output": "INV869_TheHighSchoolScienceFair.mp4",
+ "tts": "openrouter",
+ "youtube_title": "The high school science fair",
+ "tiktok_caption": "Was your science fair rigged too?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "RIGGED SCIENCE FAIR",
+ "description_question": "Was your science fair rigged too?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-060_high_school_science_fair.md",
+ "reference": "the user's five school hook shorts INV-048..052 (2026-12-03), INV-060 (2026-12-06), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 1.6,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep869/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "High school science fairs always rig first place for the kid whose dad works at NASA.",
+   "speak": "High school science fairs always rig first place for the kid whose dad works at NASA.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep869/narr/line_00.wav",
+   "captions": [
+    [
+     "High"
+    ],
+    [
+     "school"
+    ],
+    [
+     "science",
+     [
+      [
+       "science",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "fairs",
+     [
+      [
+       "fairs",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "always"
+    ],
+    [
+     "rig",
+     [
+      [
+       "rig",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "first",
+     [
+      [
+       "first",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "place",
+     [
+      [
+       "place",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "for"
+    ],
+    [
+     "the"
+    ],
+    [
+     "kid"
+    ],
+    [
+     "whose"
+    ],
+    [
+     "dad",
+     [
+      [
+       "dad",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "works"
+    ],
+    [
+     "at"
+    ],
+    [
+     "NASA.",
+     [
+      [
+       "NASA.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "His fusion project misfires and blasts you through the gym bleachers straight into an active volcano in Iceland.",
+   "speak": "His fusion project misfires and blasts you through the gym bleachers straight into an active volcano in Iceland.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep869/narr/line_01.wav",
+   "captions": [
+    [
+     "His"
+    ],
+    [
+     "fusion",
+     [
+      [
+       "fusion",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "project"
+    ],
+    [
+     "misfires",
+     [
+      [
+       "misfires",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "blasts",
+     [
+      [
+       "blasts",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "gym"
+    ],
+    [
+     "bleachers",
+     [
+      [
+       "bleachers",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "into"
+    ],
+    [
+     "an"
+    ],
+    [
+     "active",
+     [
+      [
+       "active",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "volcano",
+     [
+      [
+       "volcano",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "in"
+    ],
+    [
+     "Iceland.",
+     [
+      [
+       "Iceland.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "A geyser of lava launches you out the crater, skipping your ribs across the deck of a Russian icebreaker.",
+   "speak": "A geyser of lava launches you out the crater, skipping your ribs across the deck of a Russian icebreaker.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep869/narr/line_02.wav",
+   "captions": [
+    [
+     "A"
+    ],
+    [
+     "geyser",
+     [
+      [
+       "geyser",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "of"
+    ],
+    [
+     "lava",
+     [
+      [
+       "lava",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "launches",
+     [
+      [
+       "launches",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "out"
+    ],
+    [
+     "the"
+    ],
+    [
+     "crater,",
+     [
+      [
+       "crater,",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "skipping"
+    ],
+    [
+     "your"
+    ],
+    [
+     "ribs",
+     [
+      [
+       "ribs",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "across"
+    ],
+    [
+     "the"
+    ],
+    [
+     "deck"
+    ],
+    [
+     "of"
+    ],
+    [
+     "a"
+    ],
+    [
+     "Russian",
+     [
+      [
+       "Russian",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "icebreaker.",
+     [
+      [
+       "icebreaker.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You are taking home that f*cking plastic trophy!",
+   "speak": "You are taking home that fucking plastic trophy!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep869/narr/line_03.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "are"
+    ],
+    [
+     "taking"
+    ],
+    [
+     "home"
+    ],
+    [
+     "that"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "plastic",
+     [
+      [
+       "plastic",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "trophy!",
+     [
+      [
+       "trophy!",
+       "yellow"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You catapult a ten-ton glacier chunk back through the gymnasium roof—crushing the rich kid's booth and exploding his reactor.",
+   "speak": "You catapult a ten-ton glacier chunk back through the gymnasium roof, crushing the rich kid's booth and exploding his reactor.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep869/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "catapult",
+     [
+      [
+       "catapult",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "ten-ton",
+     [
+      [
+       "ten-ton",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "glacier",
+     [
+      [
+       "glacier",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "chunk"
+    ],
+    [
+     "back"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "gymnasium"
+    ],
+    [
+     "roof—",
+     [
+      [
+       "roof—",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "crushing",
+     [
+      [
+       "crushing",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "rich",
+     [
+      [
+       "rich",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "kid's"
+    ],
+    [
+     "booth",
+     [
+      [
+       "booth",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "exploding",
+     [
+      [
+       "exploding",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "his"
+    ],
+    [
+     "reactor.",
+     [
+      [
+       "reactor.",
+       "green"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
