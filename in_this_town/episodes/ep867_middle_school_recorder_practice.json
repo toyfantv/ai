@@ -1,0 +1,553 @@
+{
+ "id": "ep867",
+ "number": 867,
+ "title": "Middle School Recorder Practice",
+ "output": "INV867_MiddleSchoolRecorderPractice.mp4",
+ "tts": "openrouter",
+ "youtube_title": "Middle school recorder practice",
+ "tiktok_caption": "Who else survived recorder practice?",
+ "hashtags": "#Shorts #Animation #Comedy #Roblox",
+ "thumbnail_text": "HOT CROSS BUNS",
+ "description_question": "Who else survived recorder practice?",
+ "script": "D:/Claude/crash-sandbox/stories/oddtilt-originals/INV-056_middle_school_recorder_practice.md",
+ "reference": "the user's school hook shorts INV-048..055 (2026-12-03/04), INV-056 (2026-12-06), OddTilt 'How you invented' production",
+ "lead_in": 0.05,
+ "tail": 0.8,
+ "fps": 60,
+ "voices": {
+  "narrator": {
+   "openrouter": {
+    "model": "elevenlabs/eleven-v4",
+    "voice": "eVbXsk380msCd98VvvmQ",
+    "pitch": 1.0,
+    "tempo": 1.0
+   },
+   "note": "Brady J (ElevenLabs, eVbXsk380msCd98VvvmQ) on eleven-v4 via OpenRouter, fast-paced tags + atempo to 3.1 w/s, at most x1.10 (the user's UNH/INV narrator); tools/ep867/narr.py"
+  }
+ },
+ "highlights": {},
+ "lines": [
+  {
+   "text": "Giving thirty middle schoolers plastic recorders is basically psychological warfare.",
+   "speak": "Giving thirty middle schoolers plastic recorders is basically psychological warfare.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep867/narr/line_00.wav",
+   "captions": [
+    [
+     "Giving"
+    ],
+    [
+     "thirty",
+     [
+      [
+       "thirty",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "middle"
+    ],
+    [
+     "schoolers"
+    ],
+    [
+     "plastic",
+     [
+      [
+       "plastic",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "recorders",
+     [
+      [
+       "recorders",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "is"
+    ],
+    [
+     "basically"
+    ],
+    [
+     "psychological",
+     [
+      [
+       "psychological",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "warfare.",
+     [
+      [
+       "warfare.",
+       "red"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "The kid behind you squeaks a sour note so violent it blasts you through the band-room wall into a medieval dungeon.",
+   "speak": "The kid behind you squeaks a sour note so violent it blasts you through the band-room wall into a medieval dungeon.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep867/narr/line_01.wav",
+   "captions": [
+    [
+     "The"
+    ],
+    [
+     "kid"
+    ],
+    [
+     "behind"
+    ],
+    [
+     "you"
+    ],
+    [
+     "squeaks",
+     [
+      [
+       "squeaks",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "a"
+    ],
+    [
+     "sour",
+     [
+      [
+       "sour",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "note",
+     [
+      [
+       "note",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "so"
+    ],
+    [
+     "violent",
+     [
+      [
+       "violent",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "it"
+    ],
+    [
+     "blasts",
+     [
+      [
+       "blasts",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "you"
+    ],
+    [
+     "through"
+    ],
+    [
+     "the"
+    ],
+    [
+     "band-room",
+     [
+      [
+       "band-room",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "wall",
+     [
+      [
+       "wall",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "medieval",
+     [
+      [
+       "medieval",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "dungeon.",
+     [
+      [
+       "dungeon.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "An executioner swings a spiked mace, knocking you up a stone spiral staircase straight onto an offshore oil rig.",
+   "speak": "An executioner swings a spiked mace, knocking you up a stone spiral staircase straight onto an offshore oil rig.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.2,
+   "audio": "build/ep867/narr/line_02.wav",
+   "captions": [
+    [
+     "An"
+    ],
+    [
+     "executioner",
+     [
+      [
+       "executioner",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "swings"
+    ],
+    [
+     "a"
+    ],
+    [
+     "spiked",
+     [
+      [
+       "spiked",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "mace,",
+     [
+      [
+       "mace,",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "knocking"
+    ],
+    [
+     "you"
+    ],
+    [
+     "up"
+    ],
+    [
+     "a"
+    ],
+    [
+     "stone",
+     [
+      [
+       "stone",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "spiral",
+     [
+      [
+       "spiral",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "staircase",
+     [
+      [
+       "staircase",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "straight"
+    ],
+    [
+     "onto"
+    ],
+    [
+     "an"
+    ],
+    [
+     "offshore",
+     [
+      [
+       "offshore",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "oil",
+     [
+      [
+       "oil",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "rig.",
+     [
+      [
+       "rig.",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "Nobody ruins your f*cking solo on Hot Cross Buns!",
+   "speak": "Nobody ruins your fucking solo on Hot Cross Buns!",
+   "tag": "[angry, shouting, furious, yelling, fast]",
+   "pause": 0.25,
+   "audio": "build/ep867/narr/line_03.wav",
+   "captions": [
+    [
+     "Nobody"
+    ],
+    [
+     "ruins"
+    ],
+    [
+     "your"
+    ],
+    [
+     "f*cking",
+     [
+      [
+       "f*cking",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "solo",
+     [
+      [
+       "solo",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "on"
+    ],
+    [
+     "Hot",
+     [
+      [
+       "Hot",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "Cross",
+     [
+      [
+       "Cross",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "Buns!",
+     [
+      [
+       "Buns!",
+       "orange"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "text": "You jam your recorder into a pressurized gas pipe and blow one note—detonating the entire music wing into orbit.",
+   "speak": "You jam your recorder into a pressurized gas pipe and blow one note, detonating the entire music wing into orbit.",
+   "tag": "[upbeat, playful storyteller, confident, fast-paced, quick delivery]",
+   "pause": 0.0,
+   "audio": "build/ep867/narr/line_04.wav",
+   "captions": [
+    [
+     "You"
+    ],
+    [
+     "jam",
+     [
+      [
+       "jam",
+       "orange"
+      ]
+     ]
+    ],
+    [
+     "your"
+    ],
+    [
+     "recorder",
+     [
+      [
+       "recorder",
+       "cyan"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "a"
+    ],
+    [
+     "pressurized",
+     [
+      [
+       "pressurized",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "gas",
+     [
+      [
+       "gas",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "pipe",
+     [
+      [
+       "pipe",
+       "green"
+      ]
+     ]
+    ],
+    [
+     "and"
+    ],
+    [
+     "blow"
+    ],
+    [
+     "one",
+     [
+      [
+       "one",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "note—",
+     [
+      [
+       "note—",
+       "yellow"
+      ]
+     ]
+    ],
+    [
+     "detonating",
+     [
+      [
+       "detonating",
+       "red"
+      ]
+     ]
+    ],
+    [
+     "the"
+    ],
+    [
+     "entire"
+    ],
+    [
+     "music",
+     [
+      [
+       "music",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "wing",
+     [
+      [
+       "wing",
+       "pink"
+      ]
+     ]
+    ],
+    [
+     "into"
+    ],
+    [
+     "orbit.",
+     [
+      [
+       "orbit.",
+       "cyan"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": {
+  "key": 50,
+  "music_gain": 0.0,
+  "music": [],
+  "cues": []
+ }
+}
