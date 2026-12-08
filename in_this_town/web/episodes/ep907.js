@@ -23,7 +23,7 @@ import * as K from '../engine/vfxkit/index.js';
 import { suburb } from '../engine/door741.js';
 
 let ctx;
-const W = {};
+const W = { ttTurn: -1 };
 const Q = typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();
 const qn = (k, d) => +(Q.get(k) ?? d);
 const QS = 0.93;
@@ -128,6 +128,47 @@ function wound(r, along = 'y') {
 }
 
 // ---- the cast ----
+// jointify() reads each mesh's GEOMETRY bounds (captured avatars are baked that way); makeCharacter's parts sit at mesh.position,
+// so unbaked it pulled every leg, shoe, sleeve and hand onto its pivot (the soles ended a stud above the road: final 487).
+function bakeLimbs(c) {
+  const bake = (m) => { m.updateMatrix(); m.geometry = m.geometry.clone().applyMatrix4(m.matrix); m.position.set(0, 0, 0); m.rotation.set(0, 0, 0); m.scale.set(1, 1, 1); m.updateMatrix(); };
+  [...c.legs, ...c.arms].forEach((g) => g.children.filter((m) => m.isMesh).forEach(bake));
+  // the sleeve in two, so there is a real elbow: y 0.13 .. -0.95 and -0.65 .. -1.37 (they overlap)
+  c.arms.forEach((g) => {
+    const m = g.children.filter((x) => x.isMesh)[0]; m.geometry.computeBoundingBox(); const b = m.geometry.boundingBox;
+    const piece = (y1, y0, k) => m.geometry.clone().translate(0, -(b.min.y + b.max.y) / 2, 0).scale(k, (y1 - y0) / (b.max.y - b.min.y), k).translate(0, (y0 + y1) / 2, 0);
+    const lo = m.clone(); lo.geometry = piece(-0.65, -1.37, 0.985); m.geometry = piece(0.13, -0.95, 1); g.add(lo);
+  });
+}
+// the lowest point of what he stands on: the visible legs, else the torso's block
+const _bc = new THREE.Vector3();
+function soleY(c) {
+  c.root.updateMatrixWorld(true); let lo = 1e9; const list = [];
+  c.legs.forEach((l) => { if (l.visible) l.traverse((m) => { if (m.isMesh) list.push(m); }); });
+  if (!list.length) list.push(c.torso.children.find((m) => m.isMesh));
+  for (const m of list) { if (!m.geometry.boundingBox) m.geometry.computeBoundingBox(); const b = m.geometry.boundingBox;
+    for (const x of [b.min.x, b.max.x]) for (const y of [b.min.y, b.max.y]) for (const z of [b.min.z, b.max.z]) lo = Math.min(lo, _bc.set(x, y, z).applyMatrix4(m.matrixWorld).y); }
+  return lo;
+}
+// soles on the road (airborne: only never below it)
+function plant(c, air = false) { const d = soleY(c) - W.floor; if (!air || d < 0) c.root.position.y -= d; c.root.updateMatrixWorld(true); }
+// soft contact shadows: one under each sole, the dropped torso and each limb
+function contactShadows(scene) {
+  const tex = canvasTex(128, 128, (x) => { const g = x.createRadialGradient(64, 64, 8, 64, 64, 62); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.55, 'rgba(255,255,255,0.75)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); });
+  const list = [];
+  for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: tex, color: '#06060f', transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 })); m.renderOrder = -1; m.visible = false; scene.add(m); list.push(m); }
+  let n = 0;
+  const put = (p, w, d, yaw, h, k = 0.9) => { const m = list[n++]; const a = k * (1 - clamp(h / 1.6)); m.visible = a > 0.02; m.position.set(p.x, W.floor + 0.045, p.z); m.scale.set(w, 1, d); m.rotation.y = yaw; m.material.opacity = a; };
+  return () => {
+    n = 0; list.forEach((m) => { m.visible = false; });
+    for (const c of [W.tt, W.gun0, W.shed]) {
+      const yaw = c.root.rotation.y; let any = false;
+      c.legs.forEach((l) => { if (!l.visible) return; any = true; const p = l.localToWorld(v3(0, -2, 0.07)); put(p, 2.0, 2.4, yaw, Math.max(0, p.y - W.floor)); });
+      if (!any) { const p = c.torso.localToWorld(v3(0, 0, 0)); put(p, 3.4, 2.4, yaw, Math.max(0, p.y - W.floor)); }
+    }
+    W.limbs.forEach((L) => { if (!L.obj.visible) return; const p = L.obj.position, ax = v3(0, 1, 0).applyQuaternion(L.obj.quaternion); put(p, 1.9, 3.0, Math.atan2(ax.x, ax.z), Math.max(0, p.y - W.floor - 0.5)); });
+  };
+}
 function castOf(spec, cache) {
   const c = makeCharacter({ caustic: false, scale: QS, ...spec });
   // Alti Wyre faces on the procedural head; its own drawn face planes off
@@ -135,7 +176,7 @@ function castOf(spec, cache) {
   c.lid = null;
   attachAlti(c, [c.head], { ...spec, alti: true }, cache);
   c.root.traverse((o) => { if (o.isMesh) o.castShadow = true; });
-  jointify(c);
+  bakeLimbs(c); jointify(c);
   W.scene.add(c.root);
   rs(c); c.root.position.set(0, 0, 0); c.root.updateMatrixWorld(true);
   c.sx = [0, 1].map((s) => Math.sign(c.root.worldToLocal(c.arms[s].getWorldPosition(v3())).x) || (s ? -1 : 1));
@@ -148,7 +189,7 @@ function simulate(L) {
   // L: { p0, q0, v, w, corners (local), floor }
   const p = L.p0.clone(), q = L.q0.clone(), v = L.v.clone(), w = L.w.clone(), out = [];
   const tq = new THREE.Quaternion(), tmp = v3(), G = 34;
-  let rest = false;
+  let rest = false, down = false;
   for (let i = 0; i < SIMN; i++) {
     out.push([p.x, p.y, p.z, q.x, q.y, q.z, q.w]);
     if (rest) continue;
@@ -156,12 +197,12 @@ function simulate(L) {
     const wl = w.length(); if (wl > 1e-6) { tq.setFromAxisAngle(tmp.copy(w).divideScalar(wl), wl * SIMDT); q.premultiply(tq).normalize(); }
     // the lowest corner against the road
     let lo = 1e9; for (const c of L.corners) { const y = tmp.copy(c).applyQuaternion(q).add(p).y; if (y < lo) lo = y; }
-    if (lo < L.floor) {
+    if (lo < L.floor || down) {   // down: it has stopped bouncing, so it stays on the road while it tips flat
       p.y += L.floor - lo;
-      if (v.y < 0) { v.y = -v.y * 0.38; v.x *= 0.68; v.z *= 0.68; w.multiplyScalar(0.62); if (v.y < 1.2) v.y = 0; }
+      if (down) v.y = 0; else if (v.y < 0) { v.y = -v.y * 0.27; v.x *= 0.6; v.z *= 0.6; w.multiplyScalar(0.5); if (v.y < 1.6) v.y = 0; }
       const sp = Math.hypot(v.x, v.z);
-      if (v.y === 0) {   // sliding: friction, and the limb settles onto its broadest face
-        v.x *= Math.pow(0.02, SIMDT); v.z *= Math.pow(0.02, SIMDT); w.multiplyScalar(Math.pow(0.004, SIMDT));
+      if (v.y === 0) { down = true;   // sliding: friction, and the limb settles onto its broadest face
+        v.x *= Math.pow(0.02, SIMDT); v.z *= Math.pow(0.02, SIMDT); w.multiplyScalar(Math.pow(1e-6, SIMDT));
         const up = v3(0, 1, 0).applyQuaternion(q.clone().invert()); const ax = Math.abs(up.x) > Math.abs(up.z) ? 'x' : 'z';   // never on its end: a limb lies on a long face
         const want = v3(); want[ax] = Math.sign(up[ax]); const qa = new THREE.Quaternion().setFromUnitVectors(want.clone().applyQuaternion(q), v3(0, 1, 0)).multiply(q);
         q.slerp(qa, 1 - Math.pow(1e-6, SIMDT));
@@ -191,8 +232,8 @@ function poseTT(t) {
     const g = smooth(T.oh - 0.2, T.oh + 0.2, ft) * (1 - smooth(T.s1 - 0.2, T.s1, ft));
     const sw = Math.sin(ft * 5) * 0.15 * g;
     c.root.updateMatrixWorld(true);
-    reach(c, 0, side(c, 0, 1.9 + sw, 3.0 + 0.6 * g, 1.2 * g + 0.2), v3(c.sx[0], -1, -0.3));
-    reach(c, 1, side(c, 1, 1.9 - sw, 3.0 + 0.6 * g, 1.2 * g + 0.2), v3(c.sx[1], -1, -0.3));
+    reach(c, 0, side(c, 0, 2.5 + sw, 2.0 + 0.5 * g, 0.8 * g + 0.2), v3(c.sx[0], -1, -0.3));
+    reach(c, 1, side(c, 1, 2.5 - sw, 2.0 + 0.5 * g, 0.8 * g + 0.2), v3(c.sx[1], -1, -0.3));
     vis = talk(ft, 2) || talk(ft, 3);
   } else if (ft < T.s2) {                                       // one arm: hurt, then smug again
     const a = ft - T.s1;
@@ -209,8 +250,9 @@ function poseTT(t) {
     c.torso.rotation.x += Math.sin(ft * 9) * 0.03 * smooth(T.run, T.run + 0.3, ft);
   } else if (ft < T.s4) {                                       // one leg: lurches toward the missing one
     const a = ft - T.s3, k = smooth(0, 0.18, a);
-    c.root.rotation.z = -0.22 * k; c.root.position.y += Math.sin(clamp(a / 0.2) * Math.PI) * 0.35;
-    c.legs[1].rotation.z = 0.12 * k; fc = 'scream';
+    c.root.rotation.z = -0.22 * k;
+    c.legs[1].rotation.z = 0.22 * k;   // the last sole stays flat on the road
+    fc = 'scream';
   } else {                                                      // no legs: the torso drops onto the road
     const a = ft - T.s4, h = 2, fall = Math.sqrt(2 * h * QS / 34);
     const y = a < fall ? h - 0.5 * 34 / QS * a * a : 0;
@@ -220,8 +262,9 @@ function poseTT(t) {
     fc = a < 0.45 ? 'scream' : ft < T.shed - 0.05 ? 'dizzy' : 'terrified';
     vis = talk(ft, 6);
   }
-  c.root.updateMatrixWorld(true);
-  lookAtP(c, ft > T.shed && ft < T.turkey ? headP(W.shed) : headP(W.gun0), 0.8);
+  { const a = ft - T.s4, fall = Math.sqrt(2 * 2 * QS / 34); plant(c, a >= 0 && a < fall + 0.2); }
+  lookAtP(c, headP(W.gun0), 0.8); if (ft > T.s4) c.neck.rotation.y += 0.55 * smooth(T.shed - 0.1, T.shed + 0.15, ft) * W.ttTurn;   // his face stays to the camera
+ 
   face(c, fc, t, 0.3, { noBlink: ['scream', 'dizzy', 'terrified'].includes(fc), viseme: vis });
   c.root.updateMatrixWorld(true);
 }
@@ -256,7 +299,7 @@ function poseGun(t) {
   for (let i = 0; i < 4; i++) if (ft >= SHOTS[i] && ft < SHOTS[i] + 0.6) fc = i === 3 ? 'grin' : 'smirk';
   if (ft > T.s4 + 0.6) fc = 'smug';
   c.root.updateMatrixWorld(true);
-  lookAtP(c, tgt, 0.75);
+  plant(c); lookAtP(c, tgt, 0.75);
   face(c, fc, t, 0.7, { viseme: vis });
   c.root.updateMatrixWorld(true);
   // the pistol in his hand, along the forearm
@@ -272,7 +315,7 @@ function poseGun(t) {
 // ---- Shed ----
 function poseShed(t) {
   const c = W.shed; rs(c); const ft = t;
-  c.root.position.copy(SHED0); c.root.position.y = W.floor; c.root.rotation.y = yawTo(SHED0, SH0) - 0.35 - 0.3 * smooth(T.s4 + 0.4, T.turkey, t);
+  c.root.position.copy(SHED0); c.root.position.y = W.floor; c.root.rotation.y = yawTo(SHED0, SH0) - 0.35 - 0.75 * smooth(T.s4 + 0.4, T.turkey, t);
   let fc = 'neutral', vis = null, cower = 0;
   for (let i = 0; i < 4; i++) { const a = ft - SHOTS[i]; if (a >= 0 && a < 1.2) cower = Math.max(cower, Math.sin(clamp(a / 0.15) * Math.PI / 2) * (1 - smooth(0.6, 1.2, a))); }
   if (ft < T.what) fc = 'nervous'; else if (ft < 2.1) { fc = 'surprised'; vis = talk(ft, 1); } else if (ft < T.s1) fc = 'nervous'; else fc = 'terrified';
@@ -280,12 +323,12 @@ function poseShed(t) {
   c.root.updateMatrixWorld(true);
   // the drumstick in the right hand at the chest (held out to the gunman at the end), the left hand up when he flinches
   const give = smooth(T.turkey - 0.15, T.turkey + 0.3, ft);
-  const hold = side(c, 0, 0.8, 2.9, 1.5).lerp(side(c, 0, 0.7, 3.6, 3.4), give);
+  const hold = side(c, 0, 1.2, 2.0, 1.3).lerp(side(c, 0, 1.2, 2.1, 2.0), give);
   reach(c, 0, hold, v3(c.sx[0], -1, -0.3));
   reach(c, 1, side(c, 1, 1.0, lerp(2.6, 5.0, cower), lerp(0.6, 1.6, cower)), v3(c.sx[1], -1, -0.3));
-  c.torso.rotation.x = -0.12 * cower; c.root.position.y += 0;
-  c.root.updateMatrixWorld(true);
-  lookAtP(c, ft < T.s1 ? headP(W.gun0) : ft < T.shed ? chest(W.tt) : headP(W.gun0), 0.8);
+  c.torso.rotation.x = -0.12 * cower; 
+  plant(c);
+  lookAtP(c, ft < T.s1 ? headP(W.gun0) : ft < T.shed ? chest(W.tt) : headP(W.gun0), lerp(0.8, 0.15, smooth(T.shed, T.turkey, ft)));
   face(c, fc, t, 0.1, { noBlink: fc === 'terrified' || fc === 'scared', viseme: vis });
   c.root.updateMatrixWorld(true);
   const hand = handOf(c, 0), elb = c.elbow[0].getWorldPosition(v3()), fwd = hand.clone().sub(elb).normalize();
@@ -319,7 +362,7 @@ function particles(t, ft) {
     // a puff where the limb first hits the road
     const L = W.limbs[i]; if (L.land != null && ft > s + L.land) for (let j = 0; j < 6; j++) dl.push({ t0: s + L.land + j * 0.01, pos: L.landP.clone().add(v3((R(j + 40 + i) - 0.5) * 1.5, 0.2, (R(j + 41 + i) - 0.5) * 1.5)), vel: v3((R(j + 42) - 0.5) * 4, 0.8, (R(j + 43) - 0.5) * 4), size: 0.9, grow: 2, dur: 0.8, color: '#d9d2c4', alpha: 0.4, rise: 0.3 });
   }
-  if (ft > T.s4 + 0.3) { const p = W.tt.root.position.clone(); for (let j = 0; j < 10; j++) dl.push({ t0: T.s4 + 0.3 + j * 0.01, pos: p.clone().add(v3((R(j + 60) - 0.5) * 3, 0.2, (R(j + 61) - 0.5) * 3)), vel: v3((R(j + 62) - 0.5) * 6, 1, (R(j + 63) - 0.5) * 6), size: 1.3, grow: 2.2, dur: 1.0, color: '#d9d2c4', alpha: 0.45, rise: 0.4 }); }
+  if (ft > T.s4 + 0.3) { const p = W.tt.root.position.clone(); for (let j = 0; j < 10; j++) dl.push({ t0: T.s4 + 0.3 + j * 0.01, pos: p.clone().add(v3((R(j + 60) - 0.5) * 3, 0.2, (R(j + 61) - 0.5) * 3)), vel: v3((R(j + 62) - 0.5) * 6, 1, (R(j + 63) - 0.5) * 6), size: 0.7, grow: 1.8, dur: 0.4, color: '#d9d2c4', alpha: 0.3, rise: 0.2 }); }
   W.smoke.set(ft, dl); W.casings.set(ft, sl);
 }
 
@@ -327,24 +370,24 @@ function particles(t, ft) {
 function shots() {
   const S = [], add = (name, t0, f) => S.push({ name, t0: () => t0, f, t1: () => 0 });
   const mid = () => TT0.clone().lerp(SH0, 0.5);
-  add('demand', 0, (u) => { const h = headP(W.gun0); return { pos: h.clone().add(v3(lerp(-11.5, -10.2, u), -1.4, lerp(9.5, 8.6, u))), look: h.clone().add(v3(-1.2, -1.6, 0)), fov: 52 }; });
-  add('what', 1.42, (u) => { const a = headP(W.shed), b = headP(W.tt); const m = a.clone().lerp(b, 0.5); return { pos: m.clone().add(v3(lerp(5.5, 5.0, u), -0.8, 15.5)), look: m.clone().add(v3(0.6, -1.7, 0)), fov: 52 }; });
-  add('taunt', 2.0, (u) => { const h = headP(W.tt); return { pos: h.clone().add(v3(lerp(8.6, 7.8, u), -1.2, lerp(10.5, 9.6, u))), look: h.clone().add(v3(0.3, -1.9, 0)), fov: 54 }; });
+  add('demand', 0, (u) => { const h = headP(W.gun0); return { pos: h.clone().add(v3(lerp(-11.5, -10.2, u), -1.4, lerp(9.5, 8.6, u))), look: h.clone().add(v3(-1.2, -2.5, 0)), fov: 52 }; });
+  add('what', 1.42, (u) => { const a = headP(W.shed), b = headP(W.tt); const m = a.clone().lerp(b, 0.5); return { pos: m.clone().add(v3(lerp(5.5, 5.0, u), -0.8, 15.5)), look: m.clone().add(v3(0.6, -3.5, 0)), fov: 52 }; });
+  add('taunt', 2.0, (u) => { const h = headP(W.tt); return { pos: h.clone().add(v3(lerp(8.6, 7.8, u), -1.2, lerp(10.5, 9.6, u))), look: h.clone().add(v3(0.3, -2.7, 0)), fov: 54 }; });
   // limb shot 1: a 3/4 wide over the gunman's shoulder
   add('w1', 4.5, (u) => ({ pos: v3(lerp(-26.5, -27.5, u), 5.6, 13.6), look: v3(-58, 3.4, 7.8), fov: 40 }));
   add('p1', 4.93, (u) => { const L = W.limbs[0].obj.getWorldPosition(v3()); return { pos: L.clone().add(v3(4.5 - 1.2 * u, 1.6, 7.5 - 1.5 * u)), look: L, fov: 46 }; });
   add('w1b', 5.13, (u) => ({ pos: v3(-28.5, 6.2, 15.0), look: v3(-61, 2.8, 9.0), fov: 44 }));
-  add('onearm', 5.42, (u) => { const h = headP(W.tt); return { pos: h.clone().add(v3(lerp(9.6, 8.6, u), -1.0, lerp(11.5, 10.4, u))), look: h.clone().add(v3(0.2, -2.1, 0)), fov: 56 }; });
+  add('onearm', 5.42, (u) => { const h = headP(W.tt); return { pos: h.clone().add(v3(lerp(9.6, 8.6, u), -1.0, lerp(11.5, 10.4, u))), look: h.clone().add(v3(0.2, -2.7, 0)), fov: 56 }; });
   // limb shot 2: the reverse 3/4 from in front of Two Time, a whip pan after the arm
   add('w2', 8.02, (u, t) => { const ft = W.ft; const L = W.limbs[1].obj.visible ? W.limbs[1].obj.getWorldPosition(v3()) : TT0.clone().add(v3(0, 3, 0)); const k = smooth(T.s2 + 0.1, T.s2 + 0.45, ft);
-    const base = v3(-51, 3.4, 7.8); return { pos: v3(lerp(-85, -86, u), lerp(5.0, 5.4, u), 15.5), look: base.lerp(v3(L.x, Math.max(1.5, L.y), L.z), k * 0.8), fov: 42 }; });
-  add('empty', 9.18, (u) => { const h = headP(W.tt); return { pos: h.clone().add(v3(lerp(10.5, 9.6, u), -0.6, lerp(12.5, 11.5, u))), look: h.clone().add(v3(-0.6, -2.3, -0.5)), fov: 58 }; });
+    const base = v3(-51, 0.6, 7.8); return { pos: v3(lerp(-85, -86, u), lerp(5.0, 5.4, u), 15.5), look: base.lerp(v3(L.x, Math.max(1.5, L.y), L.z), k * 0.96), fov: 42 }; });
+  add('empty', 9.18, (u) => { const h = headP(W.tt); return { pos: h.clone().add(v3(lerp(10.5, 9.6, u), -0.6, lerp(12.5, 11.5, u))), look: h.clone().add(v3(-0.6, -2.6, -0.5)), fov: 58 }; });
   // limb shots 3 and 4: a low wide, a punch-in on the drop
   add('w3', 10.55, (u) => ({ pos: v3(lerp(-30, -31.5, u), 2.8, 13.8), look: v3(-58, 3.0, 8.2), fov: 40 }));
   add('p3', 11.07, (u) => { const p = W.tt.root.position; return { pos: p.clone().add(v3(1.5 - 0.6 * u, 2.6, -9.8)), look: p.clone().add(v3(0, 1.6, 0)), fov: 50 }; });
   add('w3b', 11.19, (u) => ({ pos: v3(-32, 3.2, 14.5), look: v3(-60, 1.8, 8.5), fov: 42 }));
   add('torso', 11.32, (u) => { const p = W.tt.root.position; return { pos: p.clone().add(v3(lerp(7.5, 6.7, u), 2.6, lerp(10.5, 9.5, u))), look: p.clone().add(v3(-1.0, 1.4, -0.3)), fov: 58 }; });
-  add('shed', 12.0, (u) => { const h = headP(W.shed); return { pos: h.clone().add(v3(lerp(-1.8, -1.4, u), -0.5, lerp(12.4, 11.4, u))), look: h.clone().add(v3(0.9, -2.3, 0)), fov: 56 }; });
+  add('shed', 12.0, (u) => { const h = headP(W.shed); return { pos: h.clone().add(v3(lerp(-1.8, -1.4, u), -0.5, lerp(12.4, 11.4, u))), look: h.clone().add(v3(0.9, -2.8, 0)), fov: 56 }; });
   S.sort((a, b) => a.t0() - b.t0());
   S.forEach((x, i) => { if (S[i + 1]) { const v = S[i + 1].t0(); x.t1 = () => v; } }); S[S.length - 1].t1 = () => ctx.dur + 1; void mid; return S;
 }
@@ -368,7 +411,7 @@ function vfx(t, ft, cam) {
   const im = W.impact.uniforms; K.resetImpactPostUniforms(W.impact); if (im.uTime) im.uTime.value = t;
   const at = (p) => K.setImpactTargetWorldPos(W.impact, p, cam);
   for (let i = 0; i < 4; i++) { const q = K.remap(t, SHOTS[i] + ESC[i].hold / 60, SHOTS[i] + ESC[i].hold / 60 + 0.4 + 0.05 * i); if (q > 0 && q < 1) { im.uShockwaveProgress.value = q; im.uShockwaveStrength.value = (0.03 + 0.008 * i) * (1 - q); at(W.hitP[i]); } }
-  if (im.uChroma) { const i = hitIdx(t, () => 0.12); im.uChroma.value = i >= 0 ? 0.004 + 0.002 * i : 0; }
+  if (im.uChroma) im.uChroma.value = 0;   // no colour split: its offset copies of every edge read as ghosting (final 487)
   const sh = W.shotName, f = (a, d, s) => (t > a && t < a + d ? s * (1 - (t - a) / d) : 0);
   let focus = 0; for (let i = 0; i < 4; i++) focus = Math.max(focus, f(SHOTS[i], 0.3 + 0.08 * i, 0.6 + 0.12 * i));
   if (sh === 'p1' || sh === 'p3') focus = Math.max(focus, 0.75);
@@ -384,7 +427,7 @@ function renderAt(t) {
   const ft = ftOf(t); W.ft = ft;
   applyEnv(ctx, W.ENV);
   for (let pass = 0; pass < 2; pass++) { poseTT(ft); poseShed(ft); poseGun(ft); W.scene.updateMatrixWorld(true); }
-  limbsAt(ft);
+  limbsAt(ft); W.contact();
   let sh = shotAt(W.shots, t); W.shotName = sh.name;
   { const cq = Q.get('dbgcam'); if (cq) { const o = cq.split(';')[Math.round(t * 100) % cq.split(';').length].split(',').map(Number); sh = { ...sh, pos: v3(o[0], o[1], o[2]), look: v3(o[3], o[4], o[5]), fov: o[6] || 50 }; } }
   // camera shake after each shot, harder each time (from the end of the hit-stop)
@@ -442,8 +485,8 @@ export async function setup() {
   const cache = {};
   const sun = canvasTex(256, 256, (x, w) => { x.translate(w / 2, w / 2); x.strokeStyle = '#2f4f86'; x.fillStyle = '#2f4f86'; x.lineWidth = 9; for (let i = 0; i < 8; i++) { x.rotate(Math.PI / 4); x.beginPath(); x.moveTo(30, -10); x.quadraticCurveTo(80, -40, 100, 10); x.lineTo(60, 8); x.fill(); } x.beginPath(); x.arc(0, 0, 30, 0, 7); x.stroke(); });
   const blame = canvasTex(256, 256, (x, w, h) => { x.fillStyle = '#d4202c'; x.font = '900 52px Arial'; x.textAlign = 'center'; x.fillText('BLAME', w / 2, 92); x.fillText('JOHN.', w / 2, 150); x.fillStyle = '#f5cd30'; x.fillRect(108, 166, 40, 36); x.fillStyle = '#2c64c8'; x.fillRect(108, 202, 40, 40); });
-  W.tt = castOf({ skin: '#f1f0ec', shirt: '#1f2d4a', sleeves: '#1f2d4a', pants: '#8b93a3', shoes: '#2a2e38', hair: '#1b2740', hairStyle: 'spiky' }, cache);
-  W.gun0 = castOf({ skin: '#eeeae4', shirt: '#17181d', sleeves: '#17181d', pants: '#17181d', shoes: '#0d0d10', hair: '#111114', hairStyle: 'short', collar: '#f4f4f4' }, cache);
+  W.tt = castOf({ skin: '#f1f0ec', shirt: '#1f2d4a', sleeves: '#1f2d4a', pants: '#8b93a3', shoes: '#e6e8ee', hair: '#1b2740', hairStyle: 'spiky' }, cache);
+  W.gun0 = castOf({ skin: '#eeeae4', shirt: '#17181d', sleeves: '#17181d', pants: '#17181d', shoes: '#7a4426', hair: '#111114', hairStyle: 'short', collar: '#f4f4f4' }, cache);
   W.shed = castOf({ skin: '#f5cd30', shirt: '#f6f6f2', sleeves: '#f6f6f2', pants: '#2c64c8', shoes: '#22252c', hair: '#3a2416', hairStyle: 'bacon' }, cache);
   const decal = (c, tex, y = 1.05) => { const d = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5), new THREE.MeshStandardMaterial({ map: tex, transparent: true, roughness: 0.8, polygonOffset: true, polygonOffsetFactor: -2 })); d.position.set(0, y, 0.505); c.torso.add(d); };
   decal(W.tt, sun); decal(W.shed, blame, 1.0);
@@ -455,7 +498,7 @@ export async function setup() {
     const gl = std('#08080a', { roughness: 0.15, metalness: 0.4 }); for (const s of [-1, 1]) box(0.5, 0.3, 0.06, gl, s * 0.3, 0.8, 0.66, n); box(0.2, 0.06, 0.06, gl, 0, 0.86, 0.66, n);
     box(0.24, 1.0, 0.04, std('#7a0d14'), 0, 1.25, 0.52, W.gun0.torso); }
   W.pistol = pistol(); scene.add(W.pistol);
-  W.turkey = drumstick(); scene.add(W.turkey);
+  W.turkey = drumstick(); W.turkey.scale.setScalar(0.78); scene.add(W.turkey);
   // the cut ends on the body (shoulders: on the torso's sides; hips: under the torso)
   W.wounds = [];
   { const c = W.tt; const ws = [[c.arms[0], 'x'], [c.arms[1], 'x'], [c.legs[0], 'y'], [c.legs[1], 'y']];
@@ -465,9 +508,12 @@ export async function setup() {
   // ---- the limbs that come off: copies of Two Time's own, with a cut end ----
   W.limbs = [];
   { const c = W.tt; [c.arms[0], c.arms[1], c.legs[0], c.legs[1]].forEach((src, i) => {
-      const obj = src.clone(true); obj.position.set(0, 0, 0); obj.rotation.set(0, 0, 0); obj.scale.setScalar(QS);
-      const cap = wound(i < 2 ? 0.46 : 0.46); cap.position.set(0, i < 2 ? 0.13 : 0.03, 0); obj.add(cap);
-      obj.matrixAutoUpdate = true; obj.visible = false; scene.add(obj); W.limbs.push({ obj, src }); }); }
+      const body = src.clone(true); body.position.set(0, 0, 0); body.rotation.set(0, 0, 0); body.visible = true;
+      const obj = new THREE.Group(); obj.add(body); obj.scale.setScalar(QS);
+      const cap = wound(i < 2 ? 0.46 : 0.46); cap.position.set(0, i < 2 ? 0.13 : 0.03, 0); body.add(cap);
+      obj.updateMatrixWorld(true); const cen = obj.worldToLocal(new THREE.Box3().setFromObject(body).getCenter(v3())); body.position.copy(cen).negate();
+      obj.matrixAutoUpdate = true; obj.visible = false; scene.add(obj); W.limbs.push({ obj, src, cen }); }); }
+  W.contact = contactShadows(scene);
   W.smoke = smoke(scene, 220);
   W.casings = splinters(scene, 12, new THREE.CylinderGeometry(0.07, 0.07, 0.24, 10).rotateX(Math.PI / 2));
   W.afx = installActionFX(ctx);
@@ -481,7 +527,7 @@ export async function setup() {
     W.hitP[i] = box3.getCenter(v3()).add(v3(0, i < 2 ? 0.35 : 0.4, 0));
     poseGun(t0); poseTT(t0); W.scene.updateMatrixWorld(true);
     L.src.updateMatrixWorld(true);
-    const p0 = v3(), q0 = new THREE.Quaternion(), s0 = v3(); L.src.matrixWorld.decompose(p0, q0, s0);
+    const p0 = v3(), q0 = new THREE.Quaternion(), s0 = v3(); L.src.matrixWorld.decompose(p0, q0, s0); p0.copy(L.src.localToWorld(L.cen.clone()));
     const mz = W.pistol.localToWorld(W.pistol.muzzle.clone()), port = W.pistol.localToWorld(W.pistol.port.clone());
     const dir = W.hitP[i].clone().sub(mz).normalize();
     W.muzzleAt.push(mz); W.dirAt.push(dir); W.portAt.push(port);
@@ -492,11 +538,11 @@ export async function setup() {
     const lb = new THREE.Box3(); o.traverse((m) => { if (m.isMesh && m.visible) lb.expandByObject(m); });
     const corners = []; for (const x of [lb.min.x, lb.max.x]) for (const y of [lb.min.y, lb.max.y]) for (const z of [lb.min.z, lb.max.z]) corners.push(v3(x, y, z));
     const e = ESC[i], bulletDir = dir.clone().setY(0).normalize();
-    const v = bulletDir.clone().multiplyScalar(e.v).add(v3(0, e.up, 0)).add(v3(0, 0, [1.6, 2.6, 0.8, 1.8][i]));   // all away from Shed (north-west of Two Time)
+    const v = bulletDir.clone().multiplyScalar(e.v).add(v3(0, e.up, 0)).add(v3(0, 0, [0.9, 0.4, 1.3, 1.8][i]));   // all away from Shed (north-west of Two Time)
     const w = v3(R(i * 3 + 1) - 0.5, R(i * 3 + 2) - 0.5, R(i * 3 + 3) - 0.5).normalize().add(v3(0, 0, 0.6)).normalize().multiplyScalar(e.spin);
     L.path = simulate({ p0, q0, v, w, corners, floor: W.floor + 0.02 });
     // the first touch of the road (for the puff)
-    for (let k = 1; k < L.path.length; k++) { if (L.path[k][1] > L.path[k - 1][1] && L.path[k - 1][1] < p0.y - 0.5) { L.land = k * SIMDT; L.landP = v3(L.path[k][0], W.floor, L.path[k][2]); break; } }
+    for (let k = 1; k < L.path.length; k++) { if (k > 1 && L.path[k][1] > L.path[k - 1][1] && L.path[k - 1][1] < L.path[k - 2][1]) { L.land = k * SIMDT; L.landP = v3(L.path[k][0], W.floor, L.path[k][2]); break; } }
   }
   // blood: a burst out of each wound along the bullet, a gush back the other way, drips from the stumps, a pool at the end
   W.stump = (i) => { const w = W.wounds[i]; w.updateMatrixWorld(true); return w.getWorldPosition(v3()); };
@@ -520,5 +566,9 @@ export async function setup() {
   renderer.compile(scene, camera);
   window.__ep907 = { W, THREE, ctx, T };
   console.warn('ep907 floor ' + W.floor.toFixed(2) + ' shots ' + W.shots.map((x) => `${x.name}:${x.t0().toFixed(2)}`).join(' ') + ' land ' + W.limbs.map((L) => (L.land ?? -1).toFixed(2)).join(',') + ' rest ' + W.limbs.map((L) => L.path[L.path.length - 1].slice(0, 3).map((x) => x.toFixed(1)).join(',')).join(' | '));
+  { const at = (x, z) => { const rc = new THREE.Raycaster(v3(x, 60, z), v3(0, -1, 0)); const h = rc.intersectObject(W.sub.group, true).find((q) => { let o = q.object, v = true; while (o) { v = v && o.visible; o = o.parent; } return v; }); return h ? h.point.y.toFixed(3) : '?'; };
+    console.warn('limbs flat at (s after the shot): ' + W.limbs.map((L) => { const e = L.path[L.path.length - 1]; let k = L.path.length - 1; while (k > 0 && Math.abs(L.path[k][1] - e[1]) < 0.02) k--; return (k * SIMDT).toFixed(2); }).join(' '));
+    console.warn('road height: ' + [TT0, SH0, SHED0, ...W.limbs.map((L) => { const q = L.path[L.path.length - 1]; return v3(q[0], 0, q[2]); })].map((p) => at(p.x, p.z)).join(' '));
+    for (const t of [0.5, 3, 6, 9.5, 10.9, 11.1, 11.6, 12.4]) { poseTT(t); poseShed(t); poseGun(t); console.warn('soles over the road t=' + t + ': ' + [W.tt, W.gun0, W.shed].map((c) => (soleY(c) - W.floor).toFixed(3)).join(' ')); } }
   return expose(ctx, (t) => renderAt(t), 11.4, T);
 }

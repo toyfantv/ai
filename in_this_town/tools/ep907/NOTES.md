@@ -28,3 +28,10 @@ escalating camera shake, a reaction face between shots. The gunshot SFX get heav
 - 138481 JustInvoke (Bullet Blood 4): the flesh impact
 - 210102 GrayJoy (brass casing drops), 580287 kmmediafactory (bullet shell): casings
 - The set: Polyfork's Neighborhood Pathways kit (CC BY 4.0, already recorded with the kit in web/assets/polyfork).
+
+## Final 497 (2026-12-07): the floating fixed (487 superseded)
+The user: "the two characters look like they are floating in air". `infinitetower.js jointify()` reads each mesh's geometry
+bounds (captured avatars are baked that way) and resets mesh.position, so on makeCharacter's procedural bodies it pulled the
+legs, shoes, sleeves and hands onto their pivots: shoes at the hips (they read as belts), soles ~1 stud above the road. The
+episode now bakes the limb meshes first (`bakeLimbs`), plants the soles (`plant`), adds contact shadows, spins the severed
+limbs about their own centres and lays them flat. Also: no colour split (uChroma) after the shots, it doubled every edge.
