@@ -1,0 +1,101 @@
+{
+ "id": "ep993",
+ "number": 993,
+ "title": "How a Fridge Becomes a Nuclear Bunker",
+ "output": "FRIDGE993_NuclearBunker.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 3BjuHK1VAdc (The Gmod Player): remade shot for shot on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/3BjuHK1VAdc/src.mp4",
+ "fps": 60,
+ "duration": 53.517,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you hide in a fridge, it won't save you from a nuclear bomb."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But if you paint it white, it can save you from the flash."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "A fridge keeps heat out, and white bounces the rest away."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "This is called anti-flash white."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But then, the blast hits at 160 miles per hour, and your fridge flies like a toy."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "So you bury it, and the blast rolls right over you."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But then comes fallout, radioactive dust falling from the sky."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Its radiation goes right through the fridge."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "So you pile on dirt."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Three feet of it cuts radiation 1,000 times."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But now, there's no air."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "So you add a pipe bent down at the top."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Not a mistake."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Fallout falls like sand, so it can't get in."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Now you wait two weeks until fallout is 1,000 times weaker."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Food?"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "You're in a fridge."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Add a radio, a flashlight, and a bucket."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Don't ask about the bucket."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Congratulations."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "You survived a nuke in a fridge."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Just don't let anyone plug it in."
+  }
+ ]
+}
