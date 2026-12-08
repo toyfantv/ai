@@ -1,0 +1,17 @@
+{
+ "id": "ep957",
+ "number": 957,
+ "title": "The Super Football Built by Soldiers",
+ "output": "MELON957.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube m2Gtkt-rbvI (The Gmod Player), remade shot for shot on its original audio",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/m2Gtkt-rbvI/src/m2Gtkt-rbvI.mp4",
+ "fps": 60,
+ "duration": 16.75,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "American soldiers would paint footballs to look like watermelons cut the top off and hide three or four grenades inside then place those fake watermelons out in real melon fields each grenade's pin was tied to a thin wire anchored to the ground so when hungry enemy soldiers grabbed a melon and lifted it the wires would yank the pins free and the grenades would explode"
+  }
+ ]
+}
