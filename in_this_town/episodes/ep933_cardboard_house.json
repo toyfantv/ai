@@ -1,0 +1,16 @@
+{
+ "id": "ep933",
+ "number": 933,
+ "title": "How a Giant Cardboard Box Becomes a House",
+ "output": "ODD_CardboardHouse.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube t081mEnZIho (Pile To Palace): remade beat for beat on its original soundtrack",
+ "fps": 60,
+ "duration": 42.667,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you climb inside the giant box your new fridge came in, you have a house. But it's just one tiny room. So you stack a second box on top and now you have two floors. But there's no way to get upstairs. So you cut a hole in the ceiling and build stairs out of shoeboxes. But inside it's pitch black. So you cut out windows and cover them with bubble wrap. And now the sun shines in. But the first time it rains the walls go soggy. So you wrap the whole house in packing tape. And now the rain slides right off. But it's still just an empty box. So you bring in a sleeping bag, a lamp, and a mini fridge. Now it's the coolest house in the whole neighborhood. Then it's recycling day and your dad drags it out to the curb. And now he knows where all his packing tape went."
+  }
+ ]
+}
