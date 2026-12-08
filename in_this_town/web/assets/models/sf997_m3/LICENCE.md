@@ -1,0 +1,1 @@
+"M3 Grease gun" by FPReloads, https://sketchfab.com/3d-models/58ff75f71cc04ecda241915e042917ff, licensed under CC Attribution (http://creativecommons.org/licenses/by/4.0/). Downloaded 2026-12-06 through the Sketchfab API for ep997 (remake of 9gRBglSRFPQ).

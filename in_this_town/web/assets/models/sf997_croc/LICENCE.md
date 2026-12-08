@@ -1,0 +1,1 @@
+"crocodile high quality" by Beerus, https://sketchfab.com/3d-models/a242e4634a234d3fb909c54b2c39d7b8, licensed under CC Attribution (http://creativecommons.org/licenses/by/4.0/). Downloaded 2026-12-06 through the Sketchfab API for ep997 (remake of 9gRBglSRFPQ). rig.json: jaw / head weights and the eye's faces, computed here (tools/ep997/rig.py).

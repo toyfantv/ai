@@ -1,0 +1,1 @@
+"TYPE-56 LOW POLY" by Jonathan Sinaga, https://sketchfab.com/3d-models/ff45c1b453e44e0781d565475e6d2ed9, licensed under CC Attribution (http://creativecommons.org/licenses/by/4.0/). Downloaded 2026-12-06 through the Sketchfab API for ep997 (remake of 9gRBglSRFPQ).
