@@ -1,0 +1,45 @@
+{
+ "id": "ep948",
+ "number": 948,
+ "title": "How You Invented Noise Cancelling Headphones",
+ "output": "NC948_Headphones.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube TAsZmUcvke0 (Odd Tilt): remade shot for shot on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/TAsZmUcvke0/TAsZmUcvke0.mp4",
+ "fps": 60,
+ "duration": 27.95,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "Your roommate keeps bouncing on his bed all night, so you put on your headphones."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Except you can still hear his bed f*cking squeaking, so you attach microphones to make them play inverted sound waves, canceling the noise out."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Genius!"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Except the headphones can't keep up when he starts screaming as well, so you add a processor that constantly adjusts the sound waves in real time."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Clever."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But now his girlfriend starts screaming too!"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "And the high-pitched sound goes through the gaps in the headphones, so you add thick foam cushions that seal around your ears."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Now you can sleep peacefully."
+  }
+ ]
+}
