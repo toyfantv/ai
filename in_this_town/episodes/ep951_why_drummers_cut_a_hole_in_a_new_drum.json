@@ -1,0 +1,37 @@
+{
+ "id": "ep951",
+ "number": 951,
+ "title": "Why Do Drummers Cut a Hole in a Brand-New Drum?",
+ "output": "DRUM951_PortHole.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 6fD_fCZGPmo (FlashIQ): real footage remade as an animated explainer, shot for shot, on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/6fD_fCZGPmo/6fD_fCZGPmo.mp4",
+ "fps": 60,
+ "duration": 21.55,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "Ever wonder why drummers purposely cut a hole in a bass drum they just bought?"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Seems like they are wrecking perfectly good gear."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "You've probably seen them carefully cut or melt a round opening in the front head."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "That hole is known as a port."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Since every drummer wants a different size and spot, a lot of them make their own."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "The port lets them slide a mic inside and since trapped air can escape through it, the drum sounds way cleaner."
+  }
+ ]
+}
