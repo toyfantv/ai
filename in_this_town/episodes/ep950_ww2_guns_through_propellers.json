@@ -1,0 +1,16 @@
+{
+ "id": "ep950",
+ "number": 950,
+ "title": "How Did WW2 Guns Fire Through Propellers?",
+ "output": "PROP950.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 8yqGuA4wgNc (Cutaway Lab): remade shot for shot on its original soundtrack",
+ "models": [
+  "sf950_spitfire (KojfDiscord, CC BY 4.0)",
+  "sf950_spandau (jkillgore, CC BY 4.0)"
+ ],
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/8yqGuA4wgNc/8yqGuA4wgNc.mp4",
+ "fps": 60,
+ "duration": 20.666,
+ "lines": []
+}
