@@ -1,0 +1,83 @@
+{
+ "id": "ep1001",
+ "number": 1001,
+ "title": "Baby Egg Stole His Dad's Moustache",
+ "output": "EGG1001.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube Bh-w20O-EvY (Xonova USA): a parody remade beat for beat on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/Bh-w20O-EvY/Bh-w20O-EvY.mp4",
+ "fps": 60,
+ "duration": 26.006,
+ "lines": [
+  {
+   "i": 0,
+   "role": "hs",
+   "text": "Is that a mini Eggman?",
+   "start": 0.85,
+   "end": 2.78,
+   "file": null,
+   "whisper": false,
+   "fx": null
+  },
+  {
+   "i": 1,
+   "role": "bb",
+   "text": "I will destroy you!",
+   "start": 4.06,
+   "end": 5.38,
+   "file": null,
+   "whisper": false,
+   "fx": null
+  },
+  {
+   "i": 2,
+   "role": "bb",
+   "text": "I will destroy you!",
+   "start": 6.36,
+   "end": 7.58,
+   "file": null,
+   "whisper": false,
+   "fx": null
+  },
+  {
+   "i": 3,
+   "role": "hs",
+   "text": "Aww, you're too cute to be evil.",
+   "start": 7.88,
+   "end": 10.38,
+   "file": null,
+   "whisper": false,
+   "fx": null
+  },
+  {
+   "i": 4,
+   "role": "dr",
+   "text": "Give me back my baby!",
+   "start": 12.78,
+   "end": 15.14,
+   "file": null,
+   "whisper": false,
+   "fx": null
+  },
+  {
+   "i": 5,
+   "role": "hs",
+   "text": "Wait, that's your son?",
+   "start": 16.42,
+   "end": 17.84,
+   "file": null,
+   "whisper": false,
+   "fx": null
+  },
+  {
+   "i": 6,
+   "role": "dr",
+   "text": "Not my mustache!",
+   "start": 18.36,
+   "end": 19.4,
+   "file": null,
+   "whisper": false,
+   "fx": null
+  }
+ ]
+}
