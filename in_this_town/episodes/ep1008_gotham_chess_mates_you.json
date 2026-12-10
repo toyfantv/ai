@@ -1,0 +1,33 @@
+{
+ "id": "ep1008",
+ "number": 1008,
+ "title": "Gotham Chess mates you in real life",
+ "output": "CHESS1008_CheekyBoy.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube vx7hLjIz9dw (fiddydinky): a 3D animated Short remade shot for shot in three.js on its original soundtrack; the streamer is a generic stand-in",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/vx7hLjIz9dw/vx7hLjIz9dw.mp4",
+ "fps": 60,
+ "duration": 23.27,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "You're playing chess on your f*cking PC, but then you realize Gotham Chess is spectating your game on stream, so you try sacrificing the Rook to impress Gotham, but you actually make a huge blunder and lose the f*cking game!"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "So you know you're done for."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "You check Gotham's livestream and see that he's gone."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Then you hear someone knocking at your front door, so you, being a cheeky boy, you hide in the closet."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But he sacrifices the Rook and f*cking checkmates you in real life."
+  }
+ ]
+}
