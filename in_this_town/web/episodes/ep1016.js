@@ -92,7 +92,7 @@ const PZ = {
   shove: { armL: [-1.45, 0, 0.12], armR: [-1.45, 0, -0.12], elbowL: [-0.1, 0, 0], elbowR: [-0.1, 0, 0], torso: [0.25, 0, 0], thighL: [-0.5, 0, 0], kneeL: [0.4, 0, 0], thighR: [0.35, 0, 0] },
   point: { armR: [-1.55, 0.2, -0.3], elbowR: [-0.1, 0, 0], armL: [0.1, 0, 0.6], elbowL: [-1.8, 0, 0], torso: [-0.05, 0, 0] },
   cross: { armL: [-1.25, 0, 0.25], armR: [-1.25, 0, -0.25], elbowL: [-1.75, 0.9, 0], elbowR: [-1.75, -0.9, 0], neck: [-0.15, 0, 0] },
-  kneel: { thighL: [-1.45, 0.1, 0], kneeL: [1.5, 0, 0], footL: [0, 0, 0], thighR: [0.2, -0.05, 0], kneeR: [1.55, 0, 0], footR: [-0.6, 0, 0], torso: [0.12, 0, 0] },
+  kneel: { thighL: [-1.45, 0.1, 0], kneeL: [1.5, 0, 0], footL: [0, 0, 0], thighR: [0.2, -0.05, 0], kneeR: [1.55, 0, 0], footR: [-1.0, 0, 0], torso: [0.12, 0, 0] },
   plead: { armL: [-1.2, 0.3, 0.1], armR: [-1.2, -0.3, -0.1], elbowL: [-0.9, 0.8, 0], elbowR: [-0.9, -0.8, 0], neck: [-0.3, 0, 0] },
   heart: { armL: [-1.0, 0.2, 0.2], armR: [-1.0, -0.2, -0.2], elbowL: [-1.4, 0.5, 0], elbowR: [-1.4, -0.5, 0], neck: [-0.12, 0, 0.12] },
   // Amy
@@ -129,7 +129,7 @@ function topCast(t) {
   } else {
     // he turns to her (smitten), walks over, kneels
     const tw = ease(15.45, 15.8, t), wk = ease(16.25, 16.9, t), kn = ease(16.85, 17.25, t);
-    sx = THR.x + 0.6 + 0.0 * wk; sz = THR.z + 0.87 + 0.38 * wk; sy = DY - 0.255 * kn;
+    sx = THR.x + 0.6 + 0.08 * wk; sz = THR.z + 0.87 + 0.05 * wk; sy = DY - 0.242 * kn;
     syaw = lerp(0.25, 0.9, tw);
     L = [[PZ.stand, 1], [PZ.cross, 1 - ease(15.4, 15.6, t)], [PZ.heart, ease(15.6, 15.85, t) * (1 - kn)], [PZ.kneel, kn], [PZ.plead, kn]];
     if (wk > 0 && wk < 1) { const p = Math.sin(t * 14); L.push([{ thighL: [p * 0.5, 0, 0], thighR: [-p * 0.5, 0, 0], kneeL: [Math.max(0, -p) * 0.6, 0, 0], kneeR: [Math.max(0, p) * 0.6, 0, 0] }, 1]); }
@@ -332,7 +332,7 @@ function topCam(t) {
 function botCam(t) {
   const g = girlState; let pos, look, fov = 46, name;
   const run2 = t >= 11.45;
-  const onPlat = (!run2 && t > 6.6) || (run2 && t > 16.7);
+  const onPlat = (!run2 && t > 7.05) || (run2 && t > 17.05);
   if (!onPlat) {
     name = run2 ? 'run2' : 'run1';
     const zc = Math.min(g.z, 23.5), yc = K.trackY(Math.max(0, zc));
@@ -340,8 +340,8 @@ function botCam(t) {
     if (!run2 && t > 1.85 && t < 3.3) { look[2] = lerp(look[2], 11.5 + 2.5, 0.4); }
     if (run2 && t > 13.2 && t < 14.1) { pos[1] += 0.4 * Math.sin(PI * (t - 13.2) / 0.9); }
   } else {
-    name = 'date'; const k = run2 ? ease(16.7, 23.6, t) : ease(6.6, 11.45, t);
-    pos = [lerp(0.9, 0.7, k), K.TRACK.rampH + 1.6, K.TRACK.plat.z - 3.4 + 0.3 * k]; look = [0.5, K.TRACK.rampH + 0.8, K.TRACK.plat.z + 0.5]; fov = 44;
+    name = 'date'; const k = run2 ? ease(17.05, 23.6, t) : ease(7.05, 11.45, t);
+    pos = [lerp(0.9, 0.7, k), K.TRACK.rampH + 1.75, K.TRACK.plat.z - 3.9 + 0.3 * k]; look = [0.5, K.TRACK.rampH + 0.8, K.TRACK.plat.z + 0.5]; fov = 44;
   }
   return { name, pos, look, fov };
 }
@@ -364,7 +364,7 @@ function renderAt(t) {
     ctx.scene.updateMatrixWorld(true);
     frame(ctx, t, sh, { steady: !top && c.name !== 'date', shadowSpan: top ? 14 : 26, captionsOff: ctx.dur - 0.05, shake: top && t > 9.88 && t < 10.05 ? 0.5 : !top && ((t > 2.28 && t < 2.42) || (t > 13.66 && t < 13.8)) ? 0.5 : 0 });
     // impact frames: two-tone, one frame each on the shove and the bully's mud-dive
-    const imp = top ? (t >= 9.9 && t < 9.95) : ((t >= 2.3 && t < 2.335) || (t >= 13.68 && t < 13.715));
+    const imp = top ? (t >= 9.9 && t < 9.933) : ((t >= 2.3 && t < 2.335) || (t >= 13.68 && t < 13.715));
     g.save(); g.filter = imp ? 'grayscale(1) contrast(5) brightness(1.15)' : 'none';
     if (top) g.drawImage(gl, 0, 0, Wp, Hp / 2, 0, 0, Wp, Hp / 2); else g.drawImage(gl, 0, Hp / 2, Wp, Hp / 2, 0, Hp / 2, Wp, Hp / 2);
     g.restore();

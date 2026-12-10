@@ -40,7 +40,7 @@ st = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', f'{D}/video_gpu
                     capture_output=True, text=True).stderr
 ys = [float(v) for v in re.findall(r'YAVG=([\d.]+)', st)]; Y0 = sum(ys) / len(ys)
 import math
-GAM = max(0.85, min(1.45, math.log(Y0 / 255) / math.log(118 / 255)))
+GAM = max(0.7, min(1.45, math.log(Y0 / 255) / math.log(118 / 255)))
 print(f'mean luma {Y0:.1f} -> gamma {GAM:.3f}')
 ff('-i', f'{D}/video_gpu.mp4', '-i', SRC, '-map', '0:v', '-map', '1:a', '-vf', f'eq=gamma={GAM:.3f}:saturation=1.02', *enc, files['9x16'])
 
