@@ -1,0 +1,29 @@
+{
+ "id": "ep1011",
+ "number": 1011,
+ "title": "Season 1 villains must make at least ONE return",
+ "output": "VILLAIN1011_SeasonOne.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 5i3flfJIMYE (Chips and Gears): a voiced Tumblr text post, staged as an animated scene on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/5i3flfJIMYE/5i3flfJIMYE.mp4",
+ "fps": 60,
+ "duration": 17.81,
+ "lines": [
+  {
+   "voice": "hero (original audio)",
+   "text": "Oh shit, are you one of the good guys now? I totally missed your redemption arc."
+  },
+  {
+   "voice": "villain (original audio)",
+   "text": "No, no, I'm still a villain. I haven't learned a damn thing."
+  },
+  {
+   "voice": "hero (original audio)",
+   "text": "Okay, but if you're not a good guy, what are you doing here?"
+  },
+  {
+   "voice": "villain (original audio)",
+   "text": "I am a season one villain. This is season five. The good guys have bigger problems than me. I think they like me hanging around because it reminds them of the good old days."
+  }
+ ]
+}
