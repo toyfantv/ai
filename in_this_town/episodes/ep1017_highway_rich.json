@@ -1,0 +1,25 @@
+{
+ "id": "ep1017",
+ "number": 1017,
+ "title": "Living Next To A Highway Will Make You Rich!",
+ "output": "HWY1017_HighwayRich.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 8AzHya92uTQ (fiddydinky): a 3D animated Short remade shot for shot in three.js on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/8AzHya92uTQ/8AzHya92uTQ.mp4",
+ "fps": 60,
+ "duration": 25.02,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you live next to a highway, you could get very rich by doing this simple trick."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "At first, the constant honking and polluted air would drive you crazy, which will make you want to move out or even sell the house."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But instead, you should place a massive sign that makes people think they are heading to the wrong city, which will create total chaos and force the government to buy your house at an extremely high price."
+  }
+ ]
+}
