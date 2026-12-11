@@ -1,0 +1,17 @@
+{
+ "id": "ep1020",
+ "number": 1020,
+ "title": "How You Invented the Washing Machine",
+ "output": "WASH1020_WashingMachine.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube epl5fHH4Ozw (Odd Tilt): remade shot for shot on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/epl5fHH4Ozw/epl5fHH4Ozw.mp4",
+ "fps": 60,
+ "duration": 37.7,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "You wanna share underwear with your friend, but it's always so smelly. So you scrub it in the river with your hands. Clever! Except your knuckles get torn up, so you rub it against a board with ridges carved into it. But scrubbing takes forever, so you throw it in a barrel of soapy water and turn it with a crank. Genius! Except your arm is tired from earlier, so you build a nuclear power plant and connect a motor to it. But your DUMBA*S friend keeps wearing it before it's dry, so you poke holes in the barrel and spin it so fast the water flies out. Except the vibrations make it move and it mows down an old man, so you bolt a concrete block inside to keep it still. Now you can share your underwear!"
+  }
+ ]
+}
