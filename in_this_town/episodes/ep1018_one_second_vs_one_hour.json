@@ -1,0 +1,17 @@
+{
+ "id": "ep1018",
+ "number": 1018,
+ "title": "1s vs 1h",
+ "output": "SHRIMP1018_1sVs1h.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube xDnToe-5KYc (Capybluh): a noob cooks a shrimp with a hair dryer for 1 second, 1 minute, 10 minutes and 1 hour; remade beat for beat on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/xDnToe-5KYc/xDnToe-5KYc.mp4",
+ "fps": 60,
+ "duration": 56.3,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "One second. One minute. Ten minutes. One hour."
+  }
+ ]
+}
