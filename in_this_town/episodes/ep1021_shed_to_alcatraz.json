@@ -1,0 +1,69 @@
+{
+ "id": "ep1021",
+ "number": 1021,
+ "title": "How a Shed Becomes Alcatraz",
+ "output": "ALCA1021_ShedToAlcatraz.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 8h033m3Wfr4 (Liam3d): a 3D animated Short remade shot for shot in three.js on its original narration",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/8h033m3Wfr4/8h033m3Wfr4.mp4",
+ "fps": 60,
+ "duration": 57.56,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you lock a criminal in a wooden shed, you have a jail!"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But he just kicks down the wall, so you rebuild it from stone, with iron bars on the window."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "This is a cell, but he cuts through the bars with a smuggled blade, so you make the bars from super hard steel."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But he digs through the back of his cell instead, so you build the cells back to back in the middle of a huge hall, where no cell touches an outside wall."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Dig through, and you're still inside."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "This is a cell block, but a hundred prisoners in the yard can rush the guards, so you put the guards in a steel cage above the cells, with rifles, where no one can reach them."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "This is a gun gallery, but at dinner, every prisoner is holding a knife."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "So you hide tear gas in the dining hall ceiling, and count every spoon after every meal."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But someone still climbs the wall and runs, so you move the whole prison onto a rock in a freezing bay."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "And that water is not there to keep boats out, it's there to keep prisoners in."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "It's so cold, and the current is so strong, that anyone who swims for it gets dragged out to sea."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Add metal detectors, a searchlight sweeping the water, and a view of a city you'll never reach."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Congratulations!"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "You have built Alcatraz."
+  }
+ ]
+}
