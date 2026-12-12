@@ -1,0 +1,17 @@
+{
+ "id": "ep1027",
+ "number": 1027,
+ "title": "If You Hear A Voice Calling You",
+ "output": "VOICE1027_IfYouHearAVoice.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 777wX305rCc (Secret Zone): remade beat for beat on its original soundtrack",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/777wX305rCc/777wX305rCc.mp4",
+ "fps": 60,
+ "duration": 62.22,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you are playing Roblox and suddenly you hear a voice calling you pay attention you need to quickly identify if the source is a family member or a mimicry event. First check the timing if your mother calls you from the kitchen during dinnertime it is likely a normal situation however if the voice comes from a room you know is empty or at a time when you are home alone do not answer. Second under no circumstances should you respond to the first call a human being will call you again with a different tone or a louder voice if you do not answer an entity will repeat your name with the exact same pitch and timing like a looped recording if the voice does not change stay silent third do not look toward the doorway if you acknowledge the source of the sound by making eye contact the manifestation becomes physical keep your eyes on your screen and lower the game volume if you hear your name coming through your headphones while the game is muted leave the server and turn off your device immediately and finally if the voice starts calling you from right behind your chair do not turn around stay perfectly still and wait until you hear the sound of a door closing elsewhere in the house"
+  }
+ ]
+}
