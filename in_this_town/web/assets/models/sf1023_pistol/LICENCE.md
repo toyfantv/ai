@@ -1,0 +1,1 @@
+"Makarov Pistol Handgun Free" by Danya, https://sketchfab.com/3d-models/fc8763e751234b80a4ab9168576ec658, licensed under CC Attribution (http://creativecommons.org/licenses/by/4.0/). Downloaded 2026-12-11 through the Sketchfab API for ep1023 (remake of AtPy447-jNw).

@@ -1,0 +1,1 @@
+"Crocodile Skull" by toaste, https://sketchfab.com/3d-models/86f6a2b477284fd1ab4e544e2846c014, licensed under CC Attribution (http://creativecommons.org/licenses/by/4.0/). Downloaded 2026-12-11 through the Sketchfab API for ep1023 (remake of AtPy447-jNw).

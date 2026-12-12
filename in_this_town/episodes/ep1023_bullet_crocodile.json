@@ -1,0 +1,29 @@
+{
+ "id": "ep1023",
+ "number": 1023,
+ "title": "Can a Bullet Kill a Crocodile?",
+ "output": "CROC1023_BulletCrocodile.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube AtPy447-jNw (ZipStories): a 3D animated animal-facts Short remade shot for shot in three.js on its original narration",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/AtPy447-jNw/AtPy447-jNw.mp4",
+ "fps": 60,
+ "duration": 21.92,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you shoot a bullet at a crocodile that's running at you, most people think it would kill it instantly."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But that's not exactly what would happen."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "A crocodile's body is built to withstand attacks from other animals, with thick skin protecting powerful muscles underneath, while its heavily reinforced skull acts like natural armor."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "So, a low-caliber round fired straight into its head could simply bounce off, making you the target."
+  }
+ ]
+}

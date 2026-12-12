@@ -1,0 +1,1 @@
+"Free Gorilla" by Filip, https://sketchfab.com/3d-models/ad28003205884841a028e80edb4089ef, licensed under CC Attribution (http://creativecommons.org/licenses/by/4.0/). Downloaded 2026-12-11 through the Sketchfab API for ep1023 (remake of AtPy447-jNw).
