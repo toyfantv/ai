@@ -1,0 +1,81 @@
+{
+ "id": "ep1025",
+ "number": 1025,
+ "title": "How a Log Becomes a Raft",
+ "output": "RAFT1025_LogToRaft.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube yw_E9dojmwk (HowItsBuilt): a 3D animated Short remade shot for shot in three.js on its original narration",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/yw_E9dojmwk/yw_E9dojmwk.mp4",
+ "fps": 60,
+ "duration": 63.43,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you push a log into the water and sit on it, you have a raft."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But the log rolls over and throws you off, so you lay several logs side by side."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But the waves pull them apart, so you tie them together with rope."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Log by log, this is the lashing."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But the logs still twist against each other, so you tie two poles across the top."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "These are the crossbeams."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But waves wash over the logs, and you sit in the water, so you build a raised deck of thin poles on top."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But the current takes you wherever it wants, so you hang a long oar off the back and steer with it."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "This is the steering oar, but you only move as fast as the current, so you raise a mast and hang a sail on it."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "And the wind does the work."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "This is the square sail."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But the wind pushes a flat raft sideways, so you push boards down between the logs, deep into the water."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "These are the dagger boards, but the sun burns down all day, so you build a small hut of leaves on the deck."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But rope rubbing on wood wears through, so you cut a groove into each log, and the rope lies protected inside it."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "In 1947, six men sailed a raft like this across the Pacific."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "It took them 101 days."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "That's how it's built."
+  }
+ ]
+}
