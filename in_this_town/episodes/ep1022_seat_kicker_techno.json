@@ -1,0 +1,45 @@
+{
+ "id": "ep1022",
+ "number": 1022,
+ "title": "Cinema Seat Kicker to Hard Techno",
+ "output": "TECH1022_SeatKickerTechno.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube 1uPSwkGqPG8 (HOZONE): a producer samples the kid kicking his cinema seat into hard techno; remade shot for shot on its original audio",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/1uPSwkGqPG8/1uPSwkGqPG8.mp4",
+ "fps": 60,
+ "duration": 25.02,
+ "lines": [
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "If a kid keeps kicking your seat at the movies,"
+  },
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "most people politely ask them to stop,"
+  },
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "but you are a producer,"
+  },
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "so you sample the kick,"
+  },
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "add bass,"
+  },
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "add hi-hats,"
+  },
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "add vocals and FX,"
+  },
+  {
+   "voice": "narrator (original audio, Korean)",
+   "text": "and make hard techno."
+  }
+ ]
+}
