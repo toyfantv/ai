@@ -1,0 +1,41 @@
+{
+ "id": "ep1024",
+ "number": 1024,
+ "title": "What Happens If You Step on a Landmine",
+ "output": "ALCA1021_ShedToAlcatraz.mp4",
+ "tts": "none (the original audio)",
+ "reference": "YouTube nV2ltzdiyBM (ZipStories): a 3D animated Short remade shot for shot in three.js on its original narration",
+ "audio": "D:/Claude/crash-sandbox/assets/youtube/nV2ltzdiyBM/nV2ltzdiyBM.mp4",
+ "fps": 60,
+ "duration": 22.7,
+ "lines": [
+  {
+   "voice": "narrator (original audio)",
+   "text": "If you step on a landmine, most people think you should take off your shoes and run."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But that only works in Indian Bollywood movies."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "In real life, the moment you try to run, the mine could explode."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "You might think jumping away is a better idea."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "But what if you land on another mine?"
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Your best chance of survival is to stop moving, warn everyone to stay away, and call the police or emergency services."
+  },
+  {
+   "voice": "narrator (original audio)",
+   "text": "Because with a landmine, the next move you make could be your last."
+  }
+ ]
+}
